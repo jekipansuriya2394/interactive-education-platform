@@ -1,6 +1,36 @@
 {
   "audits": [
     {
+      "id": "seo_1796306211564",
+      "auditedAt": "2026-12-03T13:56:51.564Z",
+      "totalPostsAudited": 0,
+      "cannibalizationWarnings": [],
+      "missingMetaSlugs": [],
+      "recommendations": [
+        "Continue building topic clusters around Price Action, Risk Management, and Options Education."
+      ],
+      "latestOptimization": {
+        "optimizedTitle": "Support and Resistance Zones: How Institutional Liquidity Works",
+        "keywords": [
+          "support and resistance",
+          "supply and demand zones",
+          "breakout trading"
+        ],
+        "schemaMarkup": {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Support and Resistance Zones: How Institutional Liquidity Works",
+          "description": "Educational guide on Support and Resistance Zones: How Institutional Liquidity Works",
+          "author": {
+            "@type": "Organization",
+            "name": "Noble Education"
+          },
+          "datePublished": "2026-12-03T13:56:51.564Z"
+        },
+        "seoScore": 94
+      }
+    },
+    {
       "id": "seo_1796304003685",
       "auditedAt": "2026-12-03T13:20:03.685Z",
       "totalPostsAudited": 0,
