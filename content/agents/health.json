@@ -1,10 +1,10 @@
 {
   "latest": {
-    "id": "health_1796307018617",
-    "checkedAt": "2026-12-03T14:10:18.617Z",
+    "id": "health_1796307281613",
+    "checkedAt": "2026-12-03T14:14:41.613Z",
     "baseUrl": "https://jekipansuriya2394.github.io/interactive-education-platform",
     "uptimePct": 14,
-    "avgLatencyMs": 192,
+    "avgLatencyMs": 103,
     "routesChecked": 7,
     "routesHealthy": 1,
     "checks": [
@@ -12,7 +12,7 @@
         "url": "https://jekipansuriya2394.github.io/interactive-education-platform/",
         "status": 200,
         "ok": true,
-        "latencyMs": 306,
+        "latencyMs": 270,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
@@ -25,7 +25,7 @@
         "url": "https://jekipansuriya2394.github.io/interactive-education-platform/about",
         "status": 404,
         "ok": false,
-        "latencyMs": 173,
+        "latencyMs": 84,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
@@ -38,7 +38,7 @@
         "url": "https://jekipansuriya2394.github.io/interactive-education-platform/courses",
         "status": 404,
         "ok": false,
-        "latencyMs": 178,
+        "latencyMs": 87,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
@@ -51,7 +51,7 @@
         "url": "https://jekipansuriya2394.github.io/interactive-education-platform/gallery",
         "status": 404,
         "ok": false,
-        "latencyMs": 169,
+        "latencyMs": 70,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
@@ -64,7 +64,7 @@
         "url": "https://jekipansuriya2394.github.io/interactive-education-platform/blog",
         "status": 404,
         "ok": false,
-        "latencyMs": 192,
+        "latencyMs": 72,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
@@ -77,7 +77,7 @@
         "url": "https://jekipansuriya2394.github.io/interactive-education-platform/results",
         "status": 404,
         "ok": false,
-        "latencyMs": 157,
+        "latencyMs": 75,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
@@ -90,7 +90,7 @@
         "url": "https://jekipansuriya2394.github.io/interactive-education-platform/contact",
         "status": 404,
         "ok": false,
-        "latencyMs": 170,
+        "latencyMs": 65,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
@@ -112,6 +112,118 @@
     ]
   },
   "history": [
+    {
+      "id": "health_1796307281613",
+      "checkedAt": "2026-12-03T14:14:41.613Z",
+      "baseUrl": "https://jekipansuriya2394.github.io/interactive-education-platform",
+      "uptimePct": 14,
+      "avgLatencyMs": 103,
+      "routesChecked": 7,
+      "routesHealthy": 1,
+      "checks": [
+        {
+          "url": "https://jekipansuriya2394.github.io/interactive-education-platform/",
+          "status": 200,
+          "ok": true,
+          "latencyMs": 270,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": "max-age=600"
+          }
+        },
+        {
+          "url": "https://jekipansuriya2394.github.io/interactive-education-platform/about",
+          "status": 404,
+          "ok": false,
+          "latencyMs": 84,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": null
+          }
+        },
+        {
+          "url": "https://jekipansuriya2394.github.io/interactive-education-platform/courses",
+          "status": 404,
+          "ok": false,
+          "latencyMs": 87,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": null
+          }
+        },
+        {
+          "url": "https://jekipansuriya2394.github.io/interactive-education-platform/gallery",
+          "status": 404,
+          "ok": false,
+          "latencyMs": 70,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": null
+          }
+        },
+        {
+          "url": "https://jekipansuriya2394.github.io/interactive-education-platform/blog",
+          "status": 404,
+          "ok": false,
+          "latencyMs": 72,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": null
+          }
+        },
+        {
+          "url": "https://jekipansuriya2394.github.io/interactive-education-platform/results",
+          "status": 404,
+          "ok": false,
+          "latencyMs": 75,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": null
+          }
+        },
+        {
+          "url": "https://jekipansuriya2394.github.io/interactive-education-platform/contact",
+          "status": 404,
+          "ok": false,
+          "latencyMs": 65,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": null
+          }
+        }
+      ],
+      "contentHealth": {
+        "totalBlogPosts": 0,
+        "outdatedCount": 0,
+        "brokenLocalMedia": [],
+        "mobileReady": true,
+        "recommendations": []
+      },
+      "recommendations": [
+        "One or more routes returned non-200 status; inspect deployment."
+      ]
+    },
     {
       "id": "health_1796307018617",
       "checkedAt": "2026-12-03T14:10:18.617Z",

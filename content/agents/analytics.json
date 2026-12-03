@@ -1,17 +1,21 @@
 {
   "latest": {
-    "id": "ana_1796307017262",
-    "generatedAt": "2026-12-03T14:10:17.262Z",
+    "id": "ana_1796307280881",
+    "generatedAt": "2026-12-03T14:14:40.881Z",
     "period": "daily",
     "integrations": {
-      "googleAnalytics4": "Error: GA4 API error (403): {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"User does not have sufficient permissions for this property. To learn more about Property ID, see https://developers.google.com/analytics/devguides/repo",
+      "googleAnalytics4": "Connected",
       "googleSearchConsole": "Connected"
     },
     "metrics": {
       "publishedArticles": 0,
       "trackedKeywords": 0,
       "uptimePct": 14,
-      "avgLatencyMs": 609,
+      "avgLatencyMs": 192,
+      "activeUsers28d": 0,
+      "pageViews28d": 0,
+      "bounceRate": 0,
+      "avgSessionDurationSec": 0,
       "clicks28d": 0,
       "impressions28d": 0,
       "ctrPct": 0,
@@ -19,11 +23,37 @@
     },
     "topBlogs": [],
     "recommendations": [
-      "GA4 status: Error: GA4 API error (403): {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"User does not have sufficient permissions for this property. To learn more about Property ID, see https://developers.google.com/analytics/devguides/repo. Ensure GA4_PROPERTY_ID & GOOGLE_SERVICE_ACCOUNT_JSON are configured with Viewer access.",
       "Publish at least 5 cornerstone Trading Education guides to accelerate organic search indexing."
     ]
   },
   "history": [
+    {
+      "id": "ana_1796307280881",
+      "generatedAt": "2026-12-03T14:14:40.881Z",
+      "period": "daily",
+      "integrations": {
+        "googleAnalytics4": "Connected",
+        "googleSearchConsole": "Connected"
+      },
+      "metrics": {
+        "publishedArticles": 0,
+        "trackedKeywords": 0,
+        "uptimePct": 14,
+        "avgLatencyMs": 192,
+        "activeUsers28d": 0,
+        "pageViews28d": 0,
+        "bounceRate": 0,
+        "avgSessionDurationSec": 0,
+        "clicks28d": 0,
+        "impressions28d": 0,
+        "ctrPct": 0,
+        "topQueries": []
+      },
+      "topBlogs": [],
+      "recommendations": [
+        "Publish at least 5 cornerstone Trading Education guides to accelerate organic search indexing."
+      ]
+    },
     {
       "id": "ana_1796307017262",
       "generatedAt": "2026-12-03T14:10:17.262Z",
