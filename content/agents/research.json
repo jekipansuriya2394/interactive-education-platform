@@ -1,6 +1,76 @@
 {
   "reports": [
     {
+      "id": "res_1796307790362",
+      "createdAt": "2026-12-03T14:23:10.362Z",
+      "lastVerifiedAt": "2026-12-03T14:23:10.362Z",
+      "recommendedTopic": "NEET UG Biology, Physics & Chemistry NCERT-Focused Preparation Guide",
+      "category": "NEET UG",
+      "contentType": "Study Materials",
+      "examYear": "2026-27",
+      "keywords": [
+        "neet ug ncert biology",
+        "neet physics chemistry strategy",
+        "nta neet ug guide"
+      ],
+      "educationalAngles": [
+        "Comprehensive NCERT line-by-line decoding strategies specifically tailored for NEET UG Biology, Physics, and Chemistry mastery.",
+        "Time management and high-yield topic prioritization frameworks for aspirants targeting the 2026-27 medical entrance cycles.",
+        "Integrated numerical and conceptual problem-solving methodologies bridging NCERT theory with NEET application-level questions."
+      ],
+      "sources": [
+        {
+          "source": "NTA NEET UG Portal",
+          "headline": "NEET UG Official Notifications & Syllabus",
+          "url": "https://neet.nta.nic.in/",
+          "notificationDate": "2026-12-03",
+          "lastVerifiedAt": "2026-12-03T14:23:06.989Z",
+          "isOfficial": true
+        },
+        {
+          "source": "NTA Official",
+          "headline": "National Testing Agency Medical Entrance Notices",
+          "url": "https://www.nta.ac.in/",
+          "notificationDate": "2026-12-03",
+          "lastVerifiedAt": "2026-12-03T14:23:06.989Z",
+          "isOfficial": true
+        },
+        {
+          "headline": "US Senate votes 46–52 against taking up bid to overturn fixed-stay student visa rule: Why Indian F-1 students remain protected by a court order for now",
+          "url": "https://timesofindia.indiatimes.com/education/news/us-senate-votes-4652-against-taking-up-bid-to-overturn-fixed-stay-student-visa-rule-why-indian-f-1-students-remain-protected-by-a-court-order-for-now/articleshow/136413725.cms",
+          "notificationDate": "2026-12-03",
+          "lastVerifiedAt": "2026-12-03T14:23:06.829Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "CCL Apprentice recruitment 2026: Applications open for 1,181 trade, technician and graduate posts",
+          "url": "https://timesofindia.indiatimes.com/education/news/ccl-apprentice-recruitment-2026-applications-open-for-1181-trade-technician-and-graduate-posts/articleshow/136410543.cms",
+          "notificationDate": "2026-12-03",
+          "lastVerifiedAt": "2026-12-03T14:23:06.829Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "UIDAI offers paid internships for engineering, management graduates; apply by December 8: Check eligibility, stipend details",
+          "url": "https://timesofindia.indiatimes.com/education/news/uidai-offers-paid-internships-for-engineering-management-graduates-apply-by-december-8-check-eligibility-stipend-details/articleshow/136416254.cms",
+          "notificationDate": "2026-12-03",
+          "lastVerifiedAt": "2026-12-03T14:23:06.829Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "JKSSB recruitment 2026: Notification released for 178 driver, technician and other posts",
+          "url": "https://timesofindia.indiatimes.com/education/news/jkssb-recruitment-2026-notification-released-for-178-driver-technician-and-other-posts/articleshow/136412018.cms",
+          "notificationDate": "2026-12-03",
+          "lastVerifiedAt": "2026-12-03T14:23:06.829Z",
+          "source": "Times of India Education",
+          "region": "India"
+        }
+      ],
+      "verifiedCount": 6
+    },
+    {
       "id": "res_1796307720258",
       "createdAt": "2026-12-03T14:22:00.258Z",
       "lastVerifiedAt": "2026-12-03T14:22:00.258Z",
@@ -156,6 +226,7 @@
     }
   ],
   "usedTopics": [
+    "NEET UG Biology, Physics & Chemistry NCERT-Focused Preparation Guide",
     "JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap",
     "GSEB & CBSE Class 10 and 12 Board Exam Preparation Strategy & Subject-Wise Study Plan"
   ]

@@ -1,6 +1,36 @@
 {
   "audits": [
     {
+      "id": "seo_1796307790365",
+      "auditedAt": "2026-12-03T14:23:10.365Z",
+      "totalPostsAudited": 1,
+      "cannibalizationWarnings": [],
+      "missingMetaSlugs": [],
+      "recommendations": [
+        "Continue building topic clusters around GSEB/CBSE Std 8-12, JEE Main, NEET UG, GUJCET, DDCET, and GTU Engineering."
+      ],
+      "latestOptimization": {
+        "optimizedTitle": "NEET UG Biology, Physics & Chemistry NCERT-Focused Preparation Guide",
+        "keywords": [
+          "neet ug ncert biology",
+          "neet physics chemistry strategy",
+          "nta neet ug guide"
+        ],
+        "schemaMarkup": {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "NEET UG Biology, Physics & Chemistry NCERT-Focused Preparation Guide",
+          "description": "Academic guide on NEET UG Biology, Physics & Chemistry NCERT-Focused Preparation Guide",
+          "author": {
+            "@type": "Organization",
+            "name": "Noble Education"
+          },
+          "datePublished": "2026-12-03T14:23:10.365Z"
+        },
+        "seoScore": 94
+      }
+    },
+    {
       "id": "seo_1796307720282",
       "auditedAt": "2026-12-03T14:22:00.282Z",
       "totalPostsAudited": 1,

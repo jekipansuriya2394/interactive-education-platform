@@ -1,5 +1,53 @@
 [
   {
+    "id": "1796307798518_352ap",
+    "timestamp": "2026-12-03T14:23:18.518Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"content_production\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1796307798517_aal88",
+    "timestamp": "2026-12-03T14:23:18.517Z",
+    "level": "info",
+    "agentId": "contentPublisher",
+    "message": "Queued \"NEET UG Biology, Physics & Chemistry NCERT-Focused Preparation Guide\" in Approval Centre for admin review.",
+    "meta": {}
+  },
+  {
+    "id": "1796307798514_gknwz",
+    "timestamp": "2026-12-03T14:23:18.514Z",
+    "level": "info",
+    "agentId": "mediaCreator",
+    "message": "Generated educational featured image and study roadmap for \"neet-ug-ncert-biology-physics-chemistry-preparatio\".",
+    "meta": {}
+  },
+  {
+    "id": "1796307798511_j3eqn",
+    "timestamp": "2026-12-03T14:23:18.511Z",
+    "level": "info",
+    "agentId": "blogWriter",
+    "message": "Generated academic article draft: \"NEET UG Biology, Physics & Chemistry NCERT-Focused Preparation Guide\" (NEET UG).",
+    "meta": {}
+  },
+  {
+    "id": "1796307790367_tnrhq",
+    "timestamp": "2026-12-03T14:23:10.367Z",
+    "level": "info",
+    "agentId": "seoGrowth",
+    "message": "SEO audit completed across 1 articles.",
+    "meta": {}
+  },
+  {
+    "id": "1796307790364_drb9a",
+    "timestamp": "2026-12-03T14:23:10.364Z",
+    "level": "info",
+    "agentId": "marketResearch",
+    "message": "Education research completed for \"NEET UG Biology, Physics & Chemistry NCERT-Focused Preparation Guide\" (NEET UG).",
+    "meta": {}
+  },
+  {
     "id": "1796307720351_9p3t8",
     "timestamp": "2026-12-03T14:22:00.351Z",
     "level": "info",

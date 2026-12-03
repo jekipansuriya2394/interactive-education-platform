@@ -1,5 +1,59 @@
 [
   {
+    "id": "task_contentPublisher_1796307798514",
+    "agentId": "contentPublisher",
+    "name": "CMS Content Publishing",
+    "status": "Completed",
+    "createdAt": "2026-12-03T14:23:18.515Z",
+    "updatedAt": "2026-12-03T14:23:18.516Z",
+    "summary": "Queued \"NEET UG Biology, Physics & Chemistry NCERT-Focused Preparation Guide\" in Approval Centre"
+  },
+  {
+    "id": "task_mediaCreator_1796307798512",
+    "agentId": "mediaCreator",
+    "name": "AI Educational Media & Infographic Generation",
+    "status": "Completed",
+    "createdAt": "2026-12-03T14:23:18.512Z",
+    "updatedAt": "2026-12-03T14:23:18.513Z",
+    "summary": "Generated 2 educational SVGs (neet-ug-ncert-biology-physics-chemistry-preparatio-featured.svg, neet-ug-ncert-biology-physics-chemistry-preparatio-roadmap.svg)"
+  },
+  {
+    "id": "task_blogWriter_1796307790367",
+    "agentId": "blogWriter",
+    "name": "AI Academic Blog Article Generation",
+    "status": "Completed",
+    "createdAt": "2026-12-03T14:23:10.368Z",
+    "updatedAt": "2026-12-03T14:23:18.511Z",
+    "summary": "Drafted \"NEET UG Biology, Physics & Chemistry NCERT-Focused Preparation Guide\" (NEET UG · 2026)"
+  },
+  {
+    "id": "task_seoGrowth_1796307790364",
+    "agentId": "seoGrowth",
+    "name": "SEO & Growth Optimization Audit",
+    "status": "Completed",
+    "createdAt": "2026-12-03T14:23:10.365Z",
+    "updatedAt": "2026-12-03T14:23:10.366Z",
+    "summary": "Audited 1 posts (0 cannibalization alerts)"
+  },
+  {
+    "id": "task_marketResearch_1796307786643",
+    "agentId": "marketResearch",
+    "name": "Education & Exam Notification Research",
+    "status": "Completed",
+    "createdAt": "2026-12-03T14:23:06.644Z",
+    "updatedAt": "2026-12-03T14:23:10.363Z",
+    "summary": "Topic: \"NEET UG Biology, Physics & Chemistry NCERT-Focused Preparation Guide\" (6 official & news sources)"
+  },
+  {
+    "id": "task_supervisor_1796307786641",
+    "agentId": "supervisor",
+    "name": "Supervisor Pipeline (content_production)",
+    "status": "Completed",
+    "createdAt": "2026-12-03T14:23:06.642Z",
+    "updatedAt": "2026-12-03T14:23:18.518Z",
+    "summary": "Completed content_production pipeline successfully"
+  },
+  {
     "id": "task_contentPublisher_1796307720328",
     "agentId": "contentPublisher",
     "name": "CMS Content Publishing",
