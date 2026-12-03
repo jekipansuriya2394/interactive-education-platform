@@ -1,5 +1,32 @@
 [
   {
+    "id": "task_websiteManager_1796307017264",
+    "agentId": "websiteManager",
+    "name": "24/7 Website Health & Technical Audit",
+    "status": "Completed",
+    "createdAt": "2026-12-03T14:10:17.264Z",
+    "updatedAt": "2026-12-03T14:10:18.617Z",
+    "summary": "14% uptime across 7 routes (192ms avg)"
+  },
+  {
+    "id": "task_websiteAnalytics_1796307016797",
+    "agentId": "websiteAnalytics",
+    "name": "Website Analytics & Performance Report",
+    "status": "Completed",
+    "createdAt": "2026-12-03T14:10:16.798Z",
+    "updatedAt": "2026-12-03T14:10:17.263Z",
+    "summary": "GA4: Error: GA4 API error (403): {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"User does not have sufficient permissions for this property. To learn more about Property ID, see https://developers.google.com/analytics/devguides/repo · GSC: Connected · 0 articles"
+  },
+  {
+    "id": "task_supervisor_1796307016796",
+    "agentId": "supervisor",
+    "name": "Supervisor Pipeline (evening_analytics)",
+    "status": "Completed",
+    "createdAt": "2026-12-03T14:10:16.797Z",
+    "updatedAt": "2026-12-03T14:10:18.618Z",
+    "summary": "Completed evening_analytics pipeline successfully"
+  },
+  {
     "id": "task_contentPublisher_1796306223226",
     "agentId": "contentPublisher",
     "name": "CMS Content Publishing",

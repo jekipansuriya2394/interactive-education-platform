@@ -1,5 +1,29 @@
 [
   {
+    "id": "1796307018619_nasx1",
+    "timestamp": "2026-12-03T14:10:18.619Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"evening_analytics\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1796307018618_znlov",
+    "timestamp": "2026-12-03T14:10:18.618Z",
+    "level": "info",
+    "agentId": "websiteManager",
+    "message": "Health check completed: 14% uptime, 192ms avg latency.",
+    "meta": {}
+  },
+  {
+    "id": "1796307017263_wha55",
+    "timestamp": "2026-12-03T14:10:17.263Z",
+    "level": "info",
+    "agentId": "websiteAnalytics",
+    "message": "Analytics report generated (GA4: Error: GA4 API error (403): {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"User does not have sufficient permissions for this property. To learn more about Property ID, see https://developers.google.com/analytics/devguides/repo, GSC: Connected).",
+    "meta": {}
+  },
+  {
     "id": "1796306223229_w0qyi",
     "timestamp": "2026-12-03T13:57:03.229Z",
     "level": "info",
