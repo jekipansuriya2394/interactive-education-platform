@@ -39,6 +39,7 @@ const categories = ['All', 'Education Tips', 'Exam Guides', 'Results', 'Events',
 
 const BlogPage = () => {
   const [posts, setPosts] = useState(() => adminData.getData('blogPosts') || []);
+  const [loading, setLoading] = useState(false);
   const [searchQuery, setSearchQuery] = useState('');
   const [activeCategory, setActiveCategory] = useState('All');
   const [selectedPost, setSelectedPost] = useState(null);
@@ -243,7 +244,7 @@ const BlogPage = () => {
                   <div className="h-48 overflow-hidden relative">
                     {post.featuredImage ? (
                       <img 
-                        src={post.featuredImage} 
+                        src={getEmbedImageUrl(post.featuredImage)} 
                         alt={post.title} 
                         className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                       />
@@ -348,7 +349,7 @@ const BlogPage = () => {
                 <div className="relative h-56 overflow-hidden">
                   {post.featuredImage ? (
                     <img 
-                      src={post.featuredImage} 
+                      src={getEmbedImageUrl(post.featuredImage)} 
                       alt={post.title}
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-in-out"
                     />
