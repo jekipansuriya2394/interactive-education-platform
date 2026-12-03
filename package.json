@@ -8,7 +8,8 @@
     "build": "vite build",
     "preview": "vite preview",
     "predeploy": "npm run build",
-    "deploy": "gh-pages -d dist"
+    "deploy": "gh-pages -d dist",
+    "agents:run": "node agents/runner.mjs"
   },
   "homepage": "https://jekipansuriya2394.github.io/interactive-education-platform",
   "dependencies": {

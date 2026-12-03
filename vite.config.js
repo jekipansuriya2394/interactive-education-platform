@@ -3,6 +3,9 @@ import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 import fs from 'fs'
 import path from 'path'
+import { executeAgentById, handleApprovalAction } from './agents/runner.mjs'
+import { runSupervisorPipeline } from './agents/core/supervisor.mjs'
+import { getAgentStore, saveAgentStore, readJson, CONTENT_DIR, appendLog } from './agents/lib/storage.mjs'
 
 function localSyncPlugin() {
   const dataPath = path.resolve(__dirname, 'src/data/sync_data.json')
@@ -65,6 +68,87 @@ function localSyncPlugin() {
             })
             return
           }
+        }
+
+        if (normalizedUrlPath === '/api/agents/state' && req.method === 'GET') {
+          res.setHeader('Content-Type', 'application/json')
+          res.setHeader('Access-Control-Allow-Origin', '*')
+          const state = {
+            config: getAgentStore('config', {}),
+            tasks: getAgentStore('tasks', []),
+            research: getAgentStore('research', { reports: [], usedTopics: [] }),
+            approvals: getAgentStore('approvals', []),
+            seo: getAgentStore('seo', { audits: [], keywordsTracked: [] }),
+            analytics: getAgentStore('analytics', { latest: null, history: [] }),
+            health: getAgentStore('health', { latest: null, history: [] }),
+            calendar: getAgentStore('calendar', []),
+            media: getAgentStore('media', []),
+            activityLogs: getAgentStore('activityLogs', []),
+            errorLogs: getAgentStore('errorLogs', []),
+            revisions: getAgentStore('revisions', []),
+            blogPosts: readJson(path.join(CONTENT_DIR, 'blogPosts.json'), []),
+            integrations: {
+              geminiConfigured: Boolean(process.env.GEMINI_API_KEY),
+              openaiConfigured: Boolean(process.env.OPENAI_API_KEY),
+              ga4Configured: Boolean(process.env.GA4_PROPERTY_ID && process.env.GOOGLE_SERVICE_ACCOUNT_JSON),
+              gscConfigured: Boolean(process.env.GSC_SITE_URL && process.env.GOOGLE_SERVICE_ACCOUNT_JSON),
+              githubActions24x7: true,
+            },
+          }
+          res.end(JSON.stringify(state))
+          return
+        }
+
+        if (normalizedUrlPath.startsWith('/api/agents/') && req.method === 'POST') {
+          let body = ''
+          req.on('data', chunk => { body += chunk })
+          req.on('end', async () => {
+            res.setHeader('Content-Type', 'application/json')
+            res.setHeader('Access-Control-Allow-Origin', '*')
+            try {
+              const payload = body ? JSON.parse(body) : {}
+              if (normalizedUrlPath === '/api/agents/run') {
+                const out = payload.agentId
+                  ? await executeAgentById(payload.agentId)
+                  : await runSupervisorPipeline(payload.mode || 'content_production')
+                res.end(JSON.stringify({ ok: true, out }))
+                return
+              }
+              if (normalizedUrlPath === '/api/agents/config') {
+                const current = getAgentStore('config', {})
+                const next = {
+                  ...current,
+                  ...(payload.approvalRules ? { approvalRules: { ...current.approvalRules, ...payload.approvalRules } } : {}),
+                  ...(payload.niche ? { niche: { ...current.niche, ...payload.niche } } : {}),
+                  ...(payload.schedules ? { schedules: { ...current.schedules, ...payload.schedules } } : {}),
+                  ...(payload.agentToggle ? {
+                    agents: {
+                      ...current.agents,
+                      [payload.agentToggle.agentId]: {
+                        ...(current.agents?.[payload.agentToggle.agentId] || {}),
+                        enabled: Boolean(payload.agentToggle.enabled),
+                      },
+                    },
+                  } : {}),
+                }
+                saveAgentStore('config', next)
+                appendLog('info', 'supervisor', 'Updated AI Agent configuration settings.')
+                res.end(JSON.stringify({ ok: true, config: next }))
+                return
+              }
+              if (normalizedUrlPath === '/api/agents/approval') {
+                const out = await handleApprovalAction(payload.approvalId, payload.action)
+                res.end(JSON.stringify(out))
+                return
+              }
+              res.statusCode = 404
+              res.end(JSON.stringify({ error: 'Unknown agent endpoint' }))
+            } catch (err) {
+              res.statusCode = 500
+              res.end(JSON.stringify({ ok: false, error: err.message }))
+            }
+          })
+          return
         }
 
         next()

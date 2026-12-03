@@ -1,0 +1,86 @@
+name: Autonomous AI Website Agents (24/7)
+
+on:
+  schedule:
+    # 24/7 Website Health & Uptime Monitoring (every 6 hours)
+    - cron: '0 */6 * * *'
+    # Morning Research & SEO Validation (02:30 UTC = 08:00 IST)
+    - cron: '30 2 * * *'
+    # Autonomous Content Production Pipeline (04:30 UTC = 10:00 IST)
+    - cron: '30 4 * * *'
+    # Evening Analytics & Daily Report (14:30 UTC = 20:00 IST)
+    - cron: '30 14 * * *'
+    # Weekly SEO & Outdated Content Refresh (Monday 03:00 UTC)
+    - cron: '0 3 * * 1'
+    # Monthly Growth Report (1st of month 04:00 UTC)
+    - cron: '0 4 1 * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Pipeline mode or agent'
+        required: true
+        default: 'content_production'
+        type: choice
+        options:
+          - content_production
+          - monitoring_24x7
+          - morning_research
+          - evening_analytics
+          - weekly_update
+          - monthly_growth
+
+permissions:
+  contents: write
+
+jobs:
+  run-autonomous-agents:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Determine Scheduled Mode
+        id: pick_mode
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "mode=${{ github.event.inputs.mode }}" >> $GITHUB_OUTPUT
+          elif [ "${{ github.event.schedule }}" = "30 2 * * *" ]; then
+            echo "mode=morning_research" >> $GITHUB_OUTPUT
+          elif [ "${{ github.event.schedule }}" = "30 4 * * *" ]; then
+            echo "mode=content_production" >> $GITHUB_OUTPUT
+          elif [ "${{ github.event.schedule }}" = "30 14 * * *" ]; then
+            echo "mode=evening_analytics" >> $GITHUB_OUTPUT
+          elif [ "${{ github.event.schedule }}" = "0 3 * * 1" ]; then
+            echo "mode=weekly_update" >> $GITHUB_OUTPUT
+          elif [ "${{ github.event.schedule }}" = "0 4 1 * *" ]; then
+            echo "mode=monthly_growth" >> $GITHUB_OUTPUT
+          else
+            echo "mode=monitoring_24x7" >> $GITHUB_OUTPUT
+          fi
+
+      - name: Run Autonomous AI Supervisor & Agents
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          GA4_PROPERTY_ID: ${{ secrets.GA4_PROPERTY_ID }}
+          GSC_SITE_URL: ${{ secrets.GSC_SITE_URL }}
+          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+          SITE_URL: https://jekipansuriya2394.github.io/interactive-education-platform
+        run: node agents/runner.mjs --mode "${{ steps.pick_mode.outputs.mode }}"
+
+      - name: Commit & Push Agent State, Research, Media & Published Blogs
+        run: |
+          git config user.name "Noble AI Supervisor Bot"
+          git config user.email "ai-agents@nobleeducation.in"
+          git add content/ public/images/ai-blog/ src/data/sync_data.json
+          if ! git diff --staged --quiet; then
+            git commit -m "chore(ai-agents): autonomous ${{ steps.pick_mode.outputs.mode }} run"
+            git push
+          else
+            echo "No changes to commit."
+          fi

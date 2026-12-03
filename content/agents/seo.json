@@ -1,0 +1,35 @@
+{
+  "audits": [
+    {
+      "id": "seo_1796302789944",
+      "auditedAt": "2026-12-03T12:59:49.944Z",
+      "totalPostsAudited": 0,
+      "cannibalizationWarnings": [],
+      "missingMetaSlugs": [],
+      "recommendations": [
+        "Continue building topic clusters around Price Action, Risk Management, and Options Education."
+      ],
+      "latestOptimization": {
+        "optimizedTitle": "Price Action & Market Structure for Beginners",
+        "keywords": [
+          "price action trading",
+          "market structure",
+          "higher highs higher lows"
+        ],
+        "schemaMarkup": {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Price Action & Market Structure for Beginners",
+          "description": "Educational guide on Price Action & Market Structure for Beginners",
+          "author": {
+            "@type": "Organization",
+            "name": "Noble Education"
+          },
+          "datePublished": "2026-12-03T12:59:49.944Z"
+        },
+        "seoScore": 94
+      }
+    }
+  ],
+  "keywordsTracked": []
+}

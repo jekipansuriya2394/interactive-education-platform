@@ -1,0 +1,46 @@
+{
+  "latest": {
+    "id": "ana_1796302794421",
+    "generatedAt": "2026-12-03T12:59:54.421Z",
+    "period": "daily",
+    "integrations": {
+      "googleAnalytics4": "Pending Credentials",
+      "googleSearchConsole": "Pending Credentials"
+    },
+    "metrics": {
+      "publishedArticles": 0,
+      "trackedKeywords": 0,
+      "uptimePct": 100,
+      "avgLatencyMs": 0
+    },
+    "topBlogs": [],
+    "recommendations": [
+      "Connect GA4_PROPERTY_ID & GOOGLE_SERVICE_ACCOUNT_JSON in repository/worker secrets for live visitor telemetry.",
+      "Connect GSC_SITE_URL for live Search Console impressions, clicks, and CTR tracking.",
+      "Publish at least 5 cornerstone Trading Education guides to accelerate organic search indexing."
+    ]
+  },
+  "history": [
+    {
+      "id": "ana_1796302794421",
+      "generatedAt": "2026-12-03T12:59:54.421Z",
+      "period": "daily",
+      "integrations": {
+        "googleAnalytics4": "Pending Credentials",
+        "googleSearchConsole": "Pending Credentials"
+      },
+      "metrics": {
+        "publishedArticles": 0,
+        "trackedKeywords": 0,
+        "uptimePct": 100,
+        "avgLatencyMs": 0
+      },
+      "topBlogs": [],
+      "recommendations": [
+        "Connect GA4_PROPERTY_ID & GOOGLE_SERVICE_ACCOUNT_JSON in repository/worker secrets for live visitor telemetry.",
+        "Connect GSC_SITE_URL for live Search Console impressions, clicks, and CTR tracking.",
+        "Publish at least 5 cornerstone Trading Education guides to accelerate organic search indexing."
+      ]
+    }
+  ]
+}

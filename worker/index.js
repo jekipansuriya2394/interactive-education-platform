@@ -580,6 +580,27 @@ export default {
         return jsonResponse({ success: true }, 200, corsHeaders);
       }
 
+      // 6b. POST /api/agents/dispatch — Trigger 24/7 AI Agents GitHub Actions workflow from Live Admin Panel
+      if (path === '/api/agents/dispatch' && request.method === 'POST') {
+        if (user.role !== 'superadmin' && user.role !== 'admin') {
+          return errorResponse('Forbidden', 403, corsHeaders);
+        }
+        const body = await request.json().catch(() => ({}));
+        const mode = body.mode || 'content_production';
+        const dispatchRes = await githubRequest(
+          `/repos/${owner}/${repo}/actions/workflows/ai-agents-24x7.yml/dispatches`,
+          {
+            method: 'POST',
+            body: JSON.stringify({ ref: branch, inputs: { mode } })
+          },
+          env
+        );
+        if (!dispatchRes.ok && dispatchRes.status !== 204) {
+          return errorResponse('Failed to dispatch AI Agents workflow', 500, corsHeaders);
+        }
+        return jsonResponse({ success: true, mode, message: `Dispatched 24/7 AI Agents (${mode}) in cloud` }, 200, corsHeaders);
+      }
+
       // 6. GET /api/git/status
       if (path === '/api/git/status' && request.method === 'GET') {
         const runsRes = await githubRequest(`/repos/${owner}/${repo}/actions/runs?per_page=5`, {}, env);

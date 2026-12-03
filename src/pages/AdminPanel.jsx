@@ -11,6 +11,7 @@ import {
 } from 'react-icons/fi';
 import { adminData } from '../utils/adminData';
 import { syncInstagramFeed, importInstagramByUrl, DEFAULT_INSTAGRAM_CONFIG } from '../utils/instagramSync';
+import AgentsDashboard from '../components/AgentsDashboard';
 import { getFirebaseUrl, setFirebaseUrl, testFirebaseConnection } from '../utils/firebaseConfig';
 import { inquiryService } from '../utils/inquiryService';
 import { commitContent, getDeploymentStatus, getCommitLog, uploadMedia, checkWorkerHealth } from '../services/gitSyncService';
@@ -393,6 +394,7 @@ function AdminPanel({ onLogout }) {
 
   const navItems = [
     { key: 'dashboard',     label: 'Dashboard',            icon: FiGrid,         color: '#3B82F6', group: 'Overview' },
+    { key: 'aiAgents',      label: 'AI Agents (24/7)',     icon: FiCpu,          color: '#3B82F6', group: 'Overview' },
 
     { key: 'engineering',   label: 'Noble Engineering',    icon: FiCpu,          color: '#3B82F6', group: 'Academics & Content' },
     { key: 'courses',       label: 'Courses',              icon: FiBookOpen,     color: '#3B82F6', group: 'Academics & Content' },
@@ -5337,6 +5339,7 @@ function AdminPanel({ onLogout }) {
     }
     switch (activeSection) {
       case 'dashboard':     return renderDashboard();
+      case 'aiAgents':      return <AgentsDashboard showToast={showToast} />;
       case 'engineering':   return renderEngineering();
       case 'allPhotos':     return renderAllPhotos();
       case 'heroBanners':   return renderHeroBanners();

@@ -1,0 +1,142 @@
+{
+  "niche": {
+    "primary": "Trading Education & Financial Markets",
+    "topics": [
+      "Beginner trading guides",
+      "Technical analysis",
+      "Candlestick patterns",
+      "Support and resistance",
+      "Price action",
+      "Risk management",
+      "Trading psychology",
+      "Options and futures education",
+      "Stock market terminology",
+      "Trading mistakes",
+      "Educational market analysis"
+    ],
+    "region": "India & Global Financial Markets"
+  },
+  "approvalRules": {
+    "autoPublish": false,
+    "requireSupervisorVerification": true,
+    "requireDisclaimer": true,
+    "requireMedia": true,
+    "preventDuplicateTopics": true,
+    "maxRetries": 3
+  },
+  "schedules": {
+    "monitoring24x7": {
+      "enabled": true,
+      "cron": "0 */6 * * *",
+      "label": "Every 6 hours (24/7)"
+    },
+    "morningResearch": {
+      "enabled": true,
+      "cron": "30 2 * * *",
+      "label": "Daily 8:00 AM IST"
+    },
+    "contentPipeline": {
+      "enabled": true,
+      "cron": "30 4 * * *",
+      "label": "Daily 10:00 AM IST"
+    },
+    "eveningAnalytics": {
+      "enabled": true,
+      "cron": "30 14 * * *",
+      "label": "Daily 8:00 PM IST"
+    },
+    "weeklySeoUpdate": {
+      "enabled": true,
+      "cron": "0 3 * * 1",
+      "label": "Weekly Monday 8:30 AM IST"
+    },
+    "monthlyGrowth": {
+      "enabled": true,
+      "cron": "0 4 1 * *",
+      "label": "Monthly 1st at 9:30 AM IST"
+    }
+  },
+  "agents": {
+    "websiteManager": {
+      "id": "websiteManager",
+      "name": "Website Manager Agent",
+      "enabled": true,
+      "status": "Idle",
+      "lastRun": "2026-12-03T12:59:58.912Z",
+      "runsCount": 1,
+      "errorCount": 0
+    },
+    "marketResearch": {
+      "id": "marketResearch",
+      "name": "Trading Market Research Agent",
+      "enabled": true,
+      "status": "Idle",
+      "lastRun": "2026-12-03T12:59:49.844Z",
+      "runsCount": 1,
+      "errorCount": 0
+    },
+    "blogWriter": {
+      "id": "blogWriter",
+      "name": "AI Blog Writer Agent",
+      "enabled": true,
+      "status": "Idle",
+      "lastRun": "2026-12-03T12:59:49.960Z",
+      "runsCount": 1,
+      "errorCount": 0
+    },
+    "mediaCreator": {
+      "id": "mediaCreator",
+      "name": "AI Media Creation Agent",
+      "enabled": true,
+      "status": "Idle",
+      "lastRun": "2026-12-03T12:59:49.973Z",
+      "runsCount": 1,
+      "errorCount": 0
+    },
+    "seoGrowth": {
+      "id": "seoGrowth",
+      "name": "SEO & Growth Agent",
+      "enabled": true,
+      "status": "Idle",
+      "lastRun": "2026-12-03T12:59:49.945Z",
+      "runsCount": 1,
+      "errorCount": 0
+    },
+    "contentPublisher": {
+      "id": "contentPublisher",
+      "name": "Content Publishing Agent",
+      "enabled": true,
+      "status": "Idle",
+      "lastRun": "2026-12-03T12:59:49.986Z",
+      "runsCount": 1,
+      "errorCount": 0
+    },
+    "websiteAnalytics": {
+      "id": "websiteAnalytics",
+      "name": "Website Analytics Agent",
+      "enabled": true,
+      "status": "Idle",
+      "lastRun": "2026-12-03T12:59:54.422Z",
+      "runsCount": 1,
+      "errorCount": 0
+    },
+    "contentUpdater": {
+      "id": "contentUpdater",
+      "name": "Content Update Agent",
+      "enabled": true,
+      "status": "Idle",
+      "lastRun": null,
+      "runsCount": 0,
+      "errorCount": 0
+    },
+    "supervisor": {
+      "id": "supervisor",
+      "name": "AI Supervisor Agent",
+      "enabled": true,
+      "status": "Idle",
+      "lastRun": "2026-12-03T12:59:58.922Z",
+      "runsCount": 2,
+      "errorCount": 0
+    }
+  }
+}

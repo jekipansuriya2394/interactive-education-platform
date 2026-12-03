@@ -1,0 +1,228 @@
+{
+  "latest": {
+    "id": "health_1796302798910",
+    "checkedAt": "2026-12-03T12:59:58.910Z",
+    "baseUrl": "https://jekipansuriya2394.github.io/interactive-education-platform",
+    "uptimePct": 14,
+    "avgLatencyMs": 609,
+    "routesChecked": 7,
+    "routesHealthy": 1,
+    "checks": [
+      {
+        "url": "https://jekipansuriya2394.github.io/interactive-education-platform/",
+        "status": 200,
+        "ok": true,
+        "latencyMs": 872,
+        "hasViewport": true,
+        "hasTitle": true,
+        "headers": {
+          "xFrameOptions": null,
+          "contentType": "text/html; charset=utf-8",
+          "cacheControl": "max-age=600"
+        }
+      },
+      {
+        "url": "https://jekipansuriya2394.github.io/interactive-education-platform/about",
+        "status": 404,
+        "ok": false,
+        "latencyMs": 557,
+        "hasViewport": true,
+        "hasTitle": true,
+        "headers": {
+          "xFrameOptions": null,
+          "contentType": "text/html; charset=utf-8",
+          "cacheControl": null
+        }
+      },
+      {
+        "url": "https://jekipansuriya2394.github.io/interactive-education-platform/courses",
+        "status": 404,
+        "ok": false,
+        "latencyMs": 670,
+        "hasViewport": true,
+        "hasTitle": true,
+        "headers": {
+          "xFrameOptions": null,
+          "contentType": "text/html; charset=utf-8",
+          "cacheControl": null
+        }
+      },
+      {
+        "url": "https://jekipansuriya2394.github.io/interactive-education-platform/gallery",
+        "status": 404,
+        "ok": false,
+        "latencyMs": 575,
+        "hasViewport": true,
+        "hasTitle": true,
+        "headers": {
+          "xFrameOptions": null,
+          "contentType": "text/html; charset=utf-8",
+          "cacheControl": null
+        }
+      },
+      {
+        "url": "https://jekipansuriya2394.github.io/interactive-education-platform/blog",
+        "status": 404,
+        "ok": false,
+        "latencyMs": 550,
+        "hasViewport": true,
+        "hasTitle": true,
+        "headers": {
+          "xFrameOptions": null,
+          "contentType": "text/html; charset=utf-8",
+          "cacheControl": null
+        }
+      },
+      {
+        "url": "https://jekipansuriya2394.github.io/interactive-education-platform/results",
+        "status": 404,
+        "ok": false,
+        "latencyMs": 534,
+        "hasViewport": true,
+        "hasTitle": true,
+        "headers": {
+          "xFrameOptions": null,
+          "contentType": "text/html; charset=utf-8",
+          "cacheControl": null
+        }
+      },
+      {
+        "url": "https://jekipansuriya2394.github.io/interactive-education-platform/contact",
+        "status": 404,
+        "ok": false,
+        "latencyMs": 508,
+        "hasViewport": true,
+        "hasTitle": true,
+        "headers": {
+          "xFrameOptions": null,
+          "contentType": "text/html; charset=utf-8",
+          "cacheControl": null
+        }
+      }
+    ],
+    "contentHealth": {
+      "totalBlogPosts": 0,
+      "outdatedCount": 0,
+      "brokenLocalMedia": [],
+      "mobileReady": true,
+      "recommendations": []
+    },
+    "recommendations": [
+      "One or more routes returned non-200 status; inspect deployment."
+    ]
+  },
+  "history": [
+    {
+      "id": "health_1796302798910",
+      "checkedAt": "2026-12-03T12:59:58.910Z",
+      "baseUrl": "https://jekipansuriya2394.github.io/interactive-education-platform",
+      "uptimePct": 14,
+      "avgLatencyMs": 609,
+      "routesChecked": 7,
+      "routesHealthy": 1,
+      "checks": [
+        {
+          "url": "https://jekipansuriya2394.github.io/interactive-education-platform/",
+          "status": 200,
+          "ok": true,
+          "latencyMs": 872,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": "max-age=600"
+          }
+        },
+        {
+          "url": "https://jekipansuriya2394.github.io/interactive-education-platform/about",
+          "status": 404,
+          "ok": false,
+          "latencyMs": 557,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": null
+          }
+        },
+        {
+          "url": "https://jekipansuriya2394.github.io/interactive-education-platform/courses",
+          "status": 404,
+          "ok": false,
+          "latencyMs": 670,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": null
+          }
+        },
+        {
+          "url": "https://jekipansuriya2394.github.io/interactive-education-platform/gallery",
+          "status": 404,
+          "ok": false,
+          "latencyMs": 575,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": null
+          }
+        },
+        {
+          "url": "https://jekipansuriya2394.github.io/interactive-education-platform/blog",
+          "status": 404,
+          "ok": false,
+          "latencyMs": 550,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": null
+          }
+        },
+        {
+          "url": "https://jekipansuriya2394.github.io/interactive-education-platform/results",
+          "status": 404,
+          "ok": false,
+          "latencyMs": 534,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": null
+          }
+        },
+        {
+          "url": "https://jekipansuriya2394.github.io/interactive-education-platform/contact",
+          "status": 404,
+          "ok": false,
+          "latencyMs": 508,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": null
+          }
+        }
+      ],
+      "contentHealth": {
+        "totalBlogPosts": 0,
+        "outdatedCount": 0,
+        "brokenLocalMedia": [],
+        "mobileReady": true,
+        "recommendations": []
+      },
+      "recommendations": [
+        "One or more routes returned non-200 status; inspect deployment."
+      ]
+    }
+  ]
+}
