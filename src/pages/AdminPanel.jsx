@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
+import ReactDOM from 'react-dom';
 import {
   FiGrid, FiVolume2, FiAward, FiImage, FiMessageSquare, FiBookOpen,
   FiTrendingUp, FiCheckCircle, FiPhone, FiInbox, FiSettings, FiLogOut,
@@ -69,20 +70,37 @@ function Modal({ title, onClose, children, wide }) {
   useEffect(() => {
     const handler = (e) => { if (e.key === 'Escape') onClose(); };
     document.addEventListener('keydown', handler);
-    return () => document.removeEventListener('keydown', handler);
+
+    const prevBodyOverflow = document.body.style.overflow;
+    const prevHtmlOverflow = document.documentElement.style.overflow;
+    const apContent = document.querySelector('.ap-content');
+    const prevContentOverflow = apContent ? apContent.style.overflow : '';
+
+    document.body.style.overflow = 'hidden';
+    document.documentElement.style.overflow = 'hidden';
+    if (apContent) apContent.style.overflow = 'hidden';
+
+    return () => {
+      document.removeEventListener('keydown', handler);
+      document.body.style.overflow = prevBodyOverflow;
+      document.documentElement.style.overflow = prevHtmlOverflow;
+      if (apContent) apContent.style.overflow = prevContentOverflow;
+    };
   }, [onClose]);
 
-  return (
+  const modalNode = (
     <div className="ap-overlay" onClick={onClose}>
       <div className={`ap-modal ${wide ? 'ap-modal-wide' : ''}`} onClick={e => e.stopPropagation()}>
         <div className="ap-modal-head">
           <h3>{title}</h3>
-          <button onClick={onClose} className="ap-close-btn"><FiX /></button>
+          <button onClick={onClose} className="ap-close-btn" type="button"><FiX /></button>
         </div>
         <div className="ap-modal-body">{children}</div>
       </div>
     </div>
   );
+
+  return typeof document !== 'undefined' ? ReactDOM.createPortal(modalNode, document.body) : modalNode;
 }
 
 // ─── Section Header ───────────────────────────────────────────────────────────
@@ -9571,14 +9589,19 @@ const CSS = `
 
 /* ─── MODAL ──────────────────────────────────────────── */
 .ap-overlay {
-  position: fixed; inset: 0;
-  background: rgba(0, 0, 0, 0.72);
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  width: 100vw;
+  height: 100vh;
+  height: 100dvh;
+  background: rgba(0, 0, 0, 0.75);
   backdrop-filter: blur(4px);
-  z-index: 300;
+  z-index: 9999;
   display: flex;
   align-items: center;
   justify-content: center;
   padding: 20px;
+  overscroll-behavior: contain;
 }
 .ap-modal {
   background: var(--ap-surface);
