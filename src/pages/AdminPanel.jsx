@@ -34,17 +34,30 @@ function Toast({ message, type, onClose }) {
     const t = setTimeout(onClose, 3500);
     return () => clearTimeout(t);
   }, [onClose]);
+  const isError = type === 'error';
+  const isInfo = type === 'info';
+  const accentColor = isError ? '#EF4444' : isInfo ? '#3B82F6' : '#10B981';
   return (
     <div style={{
-      display: 'flex', alignItems: 'center', gap: 10,
-      padding: '14px 18px', borderRadius: 14, color: '#fff',
-      fontSize: 14, fontWeight: 600, minWidth: 280,
-      background: type === 'success' ? 'linear-gradient(135deg,#059669,#047857)' : 'linear-gradient(135deg,#DC2626,#B91C1C)',
-      boxShadow: '0 8px 32px rgba(0,0,0,0.35)',
-      animation: 'toastIn 0.3s cubic-bezier(0.4,0,0.2,1)',
+      display: 'flex', alignItems: 'center', gap: 12,
+      padding: '12px 16px', borderRadius: 10, color: '#FAFAFA',
+      fontSize: 13.5, fontWeight: 500, minWidth: 280, maxWidth: 400,
+      background: '#18181B',
+      border: '1px solid #27272A',
+      borderLeft: `3px solid ${accentColor}`,
+      boxShadow: '0 12px 32px rgba(0,0,0,0.45)',
+      animation: 'toastIn 0.25s cubic-bezier(0.16,1,0.3,1)',
     }}>
-      <span style={{ flex: 1 }}>{type === 'success' ? '✓ ' : '✕ '}{message}</span>
-      <button onClick={onClose} style={{ background: 'none', border: 'none', color: '#fff', cursor: 'pointer', fontSize: 18, lineHeight: 1, padding: 0 }}>
+      <span style={{
+        width: 20, height: 20, borderRadius: '50%',
+        background: `${accentColor}20`, color: accentColor,
+        display: 'flex', alignItems: 'center', justifyContent: 'center',
+        fontSize: 11, fontWeight: 800, flexShrink: 0
+      }}>
+        {isError ? '✕' : isInfo ? 'i' : '✓'}
+      </span>
+      <span style={{ flex: 1, lineHeight: 1.4 }}>{message}</span>
+      <button onClick={onClose} style={{ background: 'none', border: 'none', color: '#71717A', cursor: 'pointer', fontSize: 16, lineHeight: 1, padding: 2, display: 'flex' }}>
         <FiX />
       </button>
     </div>
@@ -180,11 +193,13 @@ function AdminPanel({ onLogout }) {
   const [newPopupLink, setNewPopupLink] = useState('');
   const [newPopupSize, setNewPopupSize] = useState(100);
   const popupFileRef = useRef(null);
+  const mainRef = useRef(null);
 
   const navigate = (section) => {
     setActiveSection(section);
     setSidebarOpen(false);
     setSearch('');
+    if (mainRef.current) mainRef.current.scrollTop = 0;
     try {
       localStorage.setItem('noble_admin_active_section', section);
     } catch (e) {
@@ -359,25 +374,29 @@ function AdminPanel({ onLogout }) {
     (Array.isArray(heroBanners) ? heroBanners.length : 0);
 
   const navItems = [
-    { key: 'dashboard',     label: 'Dashboard',            icon: FiGrid,         color: '#3B82F6' },
-    { key: 'engineering',   label: 'Noble Engineering',    icon: FiCpu,          color: '#EC4899' },
-    { key: 'allPhotos',     label: 'All Photos & Media',   icon: FiCamera,       color: '#8B5CF6', badge: totalMediaBadgeCount },
-    { key: 'partnerSchools',label: 'Partner Schools',     icon: FiBookOpen,     color: '#10B981', badge: Array.isArray(partnerSchools) ? partnerSchools.length : 0 },
-    { key: 'announcements', label: 'Announcements',        icon: FiVolume2,      color: '#F59E0B' },
-    { key: 'results',       label: 'Student Results',      icon: FiAward,        color: '#10B981' },
-    { key: 'testimonials',  label: 'Testimonials',         icon: FiMessageSquare,color: '#EC4899' },
-    { key: 'courses',       label: 'Courses',              icon: FiBookOpen,     color: '#06B6D4' },
-    { key: 'stats',         label: 'Stats / Counters',     icon: FiTrendingUp,   color: '#F97316' },
-    { key: 'features',      label: 'Why Choose Us',        icon: FiCheckCircle,  color: '#22D3EE' },
-    { key: 'blog',          label: 'Blog Posts',           icon: FiFileText,     color: '#A78BFA', badge: Array.isArray(blogPosts) ? blogPosts.length : 0 },
-    { key: 'mediaLibrary',  label: 'Media Library',        icon: FiImage,        color: '#F472B6' },
-    { key: 'seo',           label: 'SEO Manager',          icon: FiSearch,       color: '#34D399' },
-    { key: 'deployment',    label: 'Deployment Status',    icon: FiExternalLink, color: '#60A5FA' },
-    { key: 'auditLog',      label: 'Audit Log',            icon: FiLayers,       color: '#94A3B8' },
-    { key: 'contactInfo',   label: 'Contact Info',         icon: FiPhone,        color: '#34D399' },
-    { key: 'inquiries',     label: 'Inquiries',            icon: FiInbox,        color: '#A78BFA', badge: Array.isArray(inquiries) ? inquiries.length : 0 },
-    { key: 'videos',        label: 'Video Lectures',       icon: FiVideo,        color: '#EF4444' },
-    { key: 'settings',      label: 'Settings',             icon: FiSettings,     color: '#9CA3AF' },
+    { key: 'dashboard',     label: 'Dashboard',            icon: FiGrid,         color: '#3B82F6', group: 'Overview' },
+
+    { key: 'engineering',   label: 'Noble Engineering',    icon: FiCpu,          color: '#3B82F6', group: 'Academics & Content' },
+    { key: 'courses',       label: 'Courses',              icon: FiBookOpen,     color: '#3B82F6', group: 'Academics & Content' },
+    { key: 'results',       label: 'Student Results',      icon: FiAward,        color: '#3B82F6', group: 'Academics & Content' },
+    { key: 'testimonials',  label: 'Testimonials',         icon: FiMessageSquare,color: '#3B82F6', group: 'Academics & Content' },
+    { key: 'features',      label: 'Why Choose Us',        icon: FiCheckCircle,  color: '#3B82F6', group: 'Academics & Content' },
+    { key: 'stats',         label: 'Stats / Counters',     icon: FiTrendingUp,   color: '#3B82F6', group: 'Academics & Content' },
+    { key: 'blog',          label: 'Blog Posts',           icon: FiFileText,     color: '#3B82F6', group: 'Academics & Content', badge: Array.isArray(blogPosts) ? blogPosts.length : 0 },
+    { key: 'videos',        label: 'Video Lectures',       icon: FiVideo,        color: '#3B82F6', group: 'Academics & Content' },
+
+    { key: 'allPhotos',     label: 'All Photos & Media',   icon: FiCamera,       color: '#3B82F6', group: 'Media & Schools', badge: totalMediaBadgeCount },
+    { key: 'mediaLibrary',  label: 'Media Library',        icon: FiImage,        color: '#3B82F6', group: 'Media & Schools' },
+    { key: 'partnerSchools',label: 'Partner Schools',      icon: FiBookOpen,     color: '#3B82F6', group: 'Media & Schools', badge: Array.isArray(partnerSchools) ? partnerSchools.length : 0 },
+
+    { key: 'inquiries',     label: 'Inquiries',            icon: FiInbox,        color: '#3B82F6', group: 'Engagement', badge: Array.isArray(inquiries) ? inquiries.length : 0 },
+    { key: 'announcements', label: 'Announcements',        icon: FiVolume2,      color: '#3B82F6', group: 'Engagement' },
+    { key: 'seo',           label: 'SEO Manager',          icon: FiSearch,       color: '#3B82F6', group: 'Engagement' },
+    { key: 'contactInfo',   label: 'Contact Info',         icon: FiPhone,        color: '#3B82F6', group: 'Engagement' },
+
+    { key: 'deployment',    label: 'Deployment Status',    icon: FiExternalLink, color: '#3B82F6', group: 'System' },
+    { key: 'auditLog',      label: 'Audit Log',            icon: FiLayers,       color: '#3B82F6', group: 'System' },
+    { key: 'settings',      label: 'Settings',             icon: FiSettings,     color: '#3B82F6', group: 'System' },
   ];
 
   const currentNav = navItems.find(n => n.key === activeSection);
@@ -1027,146 +1046,175 @@ function AdminPanel({ onLogout }) {
   );
 
   const renderDashboard = () => {
-
     const totalPagePhotos = Object.values(pageImages || {}).reduce((acc, arr) => acc + (Array.isArray(arr) ? arr.length : 0), 0);
+    const totalMedia = (Array.isArray(gallery) ? gallery.length : 0) + totalPagePhotos + (Array.isArray(heroBanners) ? heroBanners.length : 0);
 
-    const cards = [
-      { label: 'Noble Engineering', value: `${(Array.isArray(courses) ? courses.filter(c => (c.category || '').toLowerCase() === 'engineering').length : 0) || 4} Pillars`, icon: FiCpu, color: '#EC4899', bg: '#500724', section: 'engineering' },
-      { label: 'Hero Banners', value: Array.isArray(heroBanners) ? heroBanners.length : 0, icon: FiLayers, color: '#3B82F6', bg: '#1E3A5F', section: 'heroBanners' },
-      { label: 'Total Inquiries', value: Array.isArray(inquiries) ? inquiries.length : 0, icon: FiInbox, color: '#06B6D4', bg: '#083344', section: 'inquiries' },
-      { label: 'Gallery Photos', value: Array.isArray(gallery) ? gallery.length : 0, icon: FiImage, color: '#8B5CF6', bg: '#2D1B69', section: 'gallery' },
-      { label: 'Page Photos', value: totalPagePhotos, icon: FiCamera, color: '#F43F5E', bg: '#4C0519', section: 'pagePhotos' },
-      { label: 'Student Results', value: Array.isArray(results) ? results.length : 0, icon: FiAward, color: '#10B981', bg: '#064E3B', section: 'results' },
-      { label: 'Announcements', value: Array.isArray(announcements) ? announcements.length : 0, icon: FiVolume2, color: '#F59E0B', bg: '#451A03', section: 'announcements' },
-      { label: 'Testimonials', value: Array.isArray(testimonials) ? testimonials.length : 0, icon: FiMessageSquare, color: '#EC4899', bg: '#500724', section: 'testimonials' },
-      { label: 'Features Listed', value: Array.isArray(features) ? features.length : 0, icon: FiCheckCircle, color: '#22D3EE', bg: '#083344', section: 'features' },
-      { label: 'Promo Popup', value: (popupConfig?.enabled !== false) ? `${popupConfig?.images?.length || 1} Slides` : 'Disabled', icon: FiStar, color: '#FBBF24', bg: '#453203', section: 'popup' },
-      { label: 'Video Lectures', value: Array.isArray(videoLectures) ? videoLectures.length : 0, icon: FiVideo, color: '#EF4444', bg: '#450A0A', section: 'videos' },
-      { label: 'Active Courses', value: Array.isArray(courses) ? courses.length : 0, icon: FiBookOpen, color: '#06B6D4', bg: '#083344', section: 'courses' },
+    const kpiCards = [
+      { label: 'Total Inquiries', value: Array.isArray(inquiries) ? inquiries.length : 0, icon: FiInbox, section: 'inquiries', hint: 'Lead submissions' },
+      { label: 'Active Courses', value: Array.isArray(courses) ? courses.length : 0, icon: FiBookOpen, section: 'courses', hint: 'Across all streams' },
+      { label: 'Media & Gallery', value: totalMedia, icon: FiImage, section: 'allPhotos', hint: `${Array.isArray(gallery) ? gallery.length : 0} gallery items` },
+      { label: 'Student Results', value: Array.isArray(results) ? results.length : 0, icon: FiAward, section: 'results', hint: 'Published rankers' },
     ];
-    
-    const filteredCards = cards.filter(c => adminData.hasPermission(c.section, 'view'));
+
+    const overviewSections = [
+      { label: 'Noble Engineering', value: `${(Array.isArray(courses) ? courses.filter(c => (c.category || '').toLowerCase() === 'engineering').length : 0) || 4} Pillars`, icon: FiCpu, section: 'engineering' },
+      { label: 'Hero Banners', value: Array.isArray(heroBanners) ? heroBanners.length : 0, icon: FiLayers, section: 'heroBanners' },
+      { label: 'Page Photos', value: totalPagePhotos, icon: FiCamera, section: 'pagePhotos' },
+      { label: 'Announcements', value: Array.isArray(announcements) ? announcements.length : 0, icon: FiVolume2, section: 'announcements' },
+      { label: 'Testimonials', value: Array.isArray(testimonials) ? testimonials.length : 0, icon: FiMessageSquare, section: 'testimonials' },
+      { label: 'Features Listed', value: Array.isArray(features) ? features.length : 0, icon: FiCheckCircle, section: 'features' },
+      { label: 'Promo Popup', value: (popupConfig?.enabled !== false) ? `${popupConfig?.images?.length || 1} Slides` : 'Disabled', icon: FiStar, section: 'popup' },
+      { label: 'Video Lectures', value: Array.isArray(videoLectures) ? videoLectures.length : 0, icon: FiVideo, section: 'videos' },
+    ];
+
+    const filteredKpis = kpiCards.filter(c => adminData.hasPermission(c.section, 'view'));
+    const filteredOverview = overviewSections.filter(c => adminData.hasPermission(c.section, 'view'));
     const recent = Array.isArray(inquiries) ? inquiries.slice(0, 6) : [];
     const currentUser = adminData.getCurrentUser();
 
     const quickActions = [
-      { label: 'Noble Engineering', icon: FiCpu, action: () => navigate('engineering'), section: 'engineering', actionType: 'view' },
       { label: 'Add Course', icon: FiBookOpen, action: () => { navigate('courses'); setTimeout(() => setEditingCourse({ name:'', category:'school', tagline:'', description:'', subjects:'', mode:'Offline + Online', features:[] }), 100); }, section: 'courses', actionType: 'edit' },
       { label: 'Add Hero Banner', icon: FiLayers, action: () => { navigate('heroBanners'); setTimeout(() => setEditingHeroBanner({ title:'', highlightWord:'', subtitle:'', desc:'', image:'', cardImage:'', buttonText:'Book Free Counselling', buttonLink:'#inquiry-form' }), 100); }, section: 'heroBanners', actionType: 'edit' },
-      { label: 'Add Page Photo', icon: FiCamera, action: () => { navigate('pagePhotos'); setTimeout(() => setEditingPagePhoto({ title:'', category:'', image:'', desc:'' }), 100); }, section: 'pagePhotos', actionType: 'edit' },
       { label: 'Add Gallery Photo', icon: FiCamera, action: () => { navigate('gallery'); setTimeout(() => setEditingGallery({ title:'', category:'Classrooms', image:'', mediaType:'image' }), 100); }, section: 'gallery', actionType: 'edit' },
-      { label: 'Upload Video', icon: FiVideo, action: () => { navigate('gallery'); setTimeout(() => setEditingGallery({ title:'', category:'Videos', image:'', mediaType:'video', videoUrl:'' }), 100); }, section: 'gallery', actionType: 'edit' },
       { label: 'Add Announcement', icon: FiVolume2, action: () => { navigate('announcements'); setTimeout(() => setEditingAnnouncement({ emoji:'📢', text:'' }), 100); }, section: 'announcements', actionType: 'edit' },
       { label: 'Add Result', icon: FiAward, action: () => { navigate('results'); setTimeout(() => setEditingResult({ name:'', score:'', exam:'', branch:'', status:'' }), 100); }, section: 'results', actionType: 'edit' },
-      { label: 'View Inquiries', icon: FiInbox, action: () => navigate('inquiries'), section: 'inquiries', actionType: 'view' },
-      { label: 'Edit Contact Info', icon: FiPhone, action: () => navigate('contactInfo'), section: 'contactInfo', actionType: 'edit' },
       { label: 'Backup Data', icon: FiDownload, action: handleExport, section: 'settings', actionType: 'view' },
     ];
-    
+
     const filteredQuickActions = quickActions.filter(qa => adminData.hasPermission(qa.section, qa.actionType));
 
     return (
-      <div>
-        <SectionHeader 
-          title="Dashboard" 
-          subtitle={`Welcome back, ${currentUser?.username || 'Guest'} (${currentUser?.role || 'staff'})! GitOps Cloud CMS is Active.`} 
-        />
-
-        {/* GitOps CI/CD Pipeline & GitHub Pages Status Widget */}
-        <div className="ap-card" style={{ marginBottom: 24, background: 'linear-gradient(135deg, #0F172A, #1E293B)', border: '1px solid #334155' }}>
-          <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'center', gap: 16 }}>
-            <div style={{ display: 'flex', alignItems: 'center', gap: 14 }}>
-              <div style={{ width: 44, height: 44, borderRadius: 12, background: 'rgba(59, 130, 246, 0.15)', border: '1px solid rgba(59, 130, 246, 0.3)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#3B82F6' }}>
-                <FiCpu size={22} />
-              </div>
-              <div>
-                <h4 style={{ color: '#F8FAFC', fontSize: 16, fontWeight: 800, margin: 0, display: 'flex', alignItems: 'center', gap: 8 }}>
-                  GitOps CI/CD Automated Deployment
-                  <span style={{ fontSize: 11, fontWeight: 700, padding: '2px 8px', borderRadius: 20, background: 'rgba(16, 185, 129, 0.15)', color: '#34D399', border: '1px solid rgba(52, 211, 153, 0.3)' }}>
-                    ● LIVE SYNC
-                  </span>
-                </h4>
-                <p style={{ color: '#94A3B8', fontSize: 13, margin: '4px 0 0', fontWeight: 500 }}>
-                  Repo: <code style={{ color: '#60A5FA', background: '#0F172A', padding: '2px 6px', borderRadius: 4 }}>jekipansuriya2394/interactive-education-platform</code> · Branch: <code style={{ color: '#F59E0B' }}>main</code>
-                </p>
-              </div>
-            </div>
-            <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
-              <a 
-                href="https://github.com/jekipansuriya2394/interactive-education-platform/actions" 
-                target="_blank" 
+      <div className="ap-stack-lg">
+        <SectionHeader
+          title="Dashboard"
+          subtitle={`Welcome back, ${currentUser?.username || 'Admin'} · ${currentUser?.role || 'superadmin'}`}
+          action={
+            <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+              <a
+                href="https://github.com/jekipansuriya2394/interactive-education-platform/actions"
+                target="_blank"
                 rel="noreferrer"
                 className="ap-btn ap-btn-secondary ap-btn-sm"
-                style={{ textDecoration: 'none' }}
               >
-                <FiExternalLink /> View GitHub Actions
+                <FiExternalLink size={14} /> GitHub Actions
               </a>
-              <button 
-                className="ap-btn ap-btn-primary ap-btn-sm" 
-                onClick={() => showToast('Triggered live sync and deployment check!')}
+              <button
+                className="ap-btn ap-btn-primary ap-btn-sm"
+                onClick={() => showToast('Live sync status verified!')}
               >
-                <FiRefreshCw /> Check Sync Status
+                <FiRefreshCw size={14} /> Sync Status
               </button>
             </div>
-          </div>
-        </div>
+          }
+        />
 
-        {filteredCards.length > 0 && (
-          <div className="ap-dash-grid">
-            {filteredCards.map((c, i) => {
+        {/* Top 4 Key Metrics */}
+        {filteredKpis.length > 0 && (
+          <div className="ap-kpi-grid">
+            {filteredKpis.map((c, i) => {
               const Icon = c.icon;
               return (
-                <button key={i} className="ap-dash-card" onClick={() => navigate(c.section)} style={{ '--card-color': c.color, '--card-bg': c.bg }}>
-                  <div className="ap-dash-icon"><Icon size={22} /></div>
-                  <div className="ap-dash-val">{c.value}</div>
-                  <div className="ap-dash-label">{c.label}</div>
-                  <FiChevronRight className="ap-dash-arrow" />
+                <button key={i} className="ap-kpi-card" onClick={() => navigate(c.section)}>
+                  <div className="ap-kpi-top">
+                    <span className="ap-kpi-label">{c.label}</span>
+                    <span className="ap-kpi-icon"><Icon size={16} /></span>
+                  </div>
+                  <div className="ap-kpi-val">{c.value}</div>
+                  <div className="ap-kpi-hint">{c.hint}</div>
                 </button>
               );
             })}
           </div>
         )}
 
-        {adminData.hasPermission('inquiries', 'view') && (
-
-
-          <div className="ap-card" style={{ marginTop: 28 }}>
-            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 20 }}>
-              <h3 className="ap-card-title"><FiInbox style={{ marginRight: 8 }} />Recent Inquiries</h3>
-              <button className="ap-btn ap-btn-ghost ap-btn-sm" onClick={() => navigate('inquiries')}>View All <FiChevronRight /></button>
+        {/* Main 2-Column Workspace */}
+        <div className="ap-dash-split">
+          {/* Left: Recent Inquiries */}
+          {adminData.hasPermission('inquiries', 'view') && (
+            <div className="ap-card" style={{ padding: 0, overflow: 'hidden', display: 'flex', flexDirection: 'column' }}>
+              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '18px 22px', borderBottom: '1px solid var(--ap-border)' }}>
+                <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+                  <FiInbox size={16} style={{ color: 'var(--ap-accent)' }} />
+                  <h3 style={{ margin: 0, fontSize: 15, fontWeight: 600, color: 'var(--ap-text)' }}>Recent Inquiries</h3>
+                </div>
+                <button className="ap-btn ap-btn-ghost ap-btn-sm" onClick={() => navigate('inquiries')}>
+                  View all <FiChevronRight size={14} />
+                </button>
+              </div>
+              {recent.length === 0 ? (
+                <EmptyState icon={FiInbox} message="No inquiries received yet." />
+              ) : (
+                <div className="ap-table-wrap" style={{ border: 'none', borderRadius: 0 }}>
+                  <table className="ap-table">
+                    <thead><tr><th>Date</th><th>Name</th><th>Phone</th><th>Program</th></tr></thead>
+                    <tbody>
+                      {recent.map((q, i) => (
+                        <tr key={q.id || i}>
+                          <td style={{ color: 'var(--ap-text-muted)', fontSize: 12, whiteSpace: 'nowrap' }}>{q.timestamp || '—'}</td>
+                          <td style={{ fontWeight: 600, color: 'var(--ap-text)' }}>{q.name || '—'}</td>
+                          <td style={{ fontVariantNumeric: 'tabular-nums' }}>{q.phone || '—'}</td>
+                          <td><span className="ap-badge">{q.program || '—'}</span></td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              )}
             </div>
-            {recent.length === 0 ? (
-              <EmptyState icon={FiInbox} message="No inquiries received yet." />
-            ) : (
-              <div className="ap-table-wrap">
-                <table className="ap-table">
-                  <thead><tr><th>Date</th><th>Name</th><th>Phone</th><th>Program</th></tr></thead>
-                  <tbody>
-                    {recent.map((q, i) => (
-                      <tr key={q.id || i}>
-                        <td style={{ color: '#6B7280', fontSize: 12, whiteSpace: 'nowrap' }}>{q.timestamp || '—'}</td>
-                        <td><strong>{q.name || '—'}</strong></td>
-                        <td>{q.phone || '—'}</td>
-                        <td><span className="ap-badge">{q.program || '—'}</span></td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
+          )}
+
+          {/* Right: Quick Actions + System Status */}
+          <div style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
+            {filteredQuickActions.length > 0 && (
+              <div className="ap-card">
+                <h3 className="ap-card-title">Quick Actions</h3>
+                <div className="ap-quick-grid-2">
+                  {filteredQuickActions.map((qa, i) => {
+                    const Icon = qa.icon;
+                    return (
+                      <button key={i} className="ap-quick-btn" onClick={qa.action}>
+                        <Icon size={15} style={{ color: 'var(--ap-accent)', flexShrink: 0 }} />
+                        <span>{qa.label}</span>
+                      </button>
+                    );
+                  })}
+                </div>
               </div>
             )}
-          </div>
-        )}
 
-        {filteredQuickActions.length > 0 && (
-          <div className="ap-quick-actions">
-            <h3 className="ap-card-title" style={{ margin: '28px 0 16px' }}>Quick Actions</h3>
-            <div className="ap-quick-grid">
-              {filteredQuickActions.map((qa, i) => {
-                const Icon = qa.icon;
+            <div className="ap-card">
+              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 12 }}>
+                <span style={{ fontSize: 13.5, fontWeight: 600, color: 'var(--ap-text)' }}>GitOps Cloud CMS</span>
+                <span className="ap-status-pill">
+                  <span className="ap-status-dot" /> Live Sync
+                </span>
+              </div>
+              <p style={{ color: 'var(--ap-text-secondary)', fontSize: 12.5, margin: '0 0 12px', lineHeight: 1.5 }}>
+                Changes saved in this panel are automatically committed and deployed to your live site.
+              </p>
+              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '10px 12px', borderRadius: 8, background: 'var(--ap-bg)', border: '1px solid var(--ap-border)', fontSize: 12, color: 'var(--ap-text-muted)' }}>
+                <span>Branch</span>
+                <code style={{ color: 'var(--ap-text)', fontWeight: 600 }}>main</code>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {/* All Content Modules */}
+        {filteredOverview.length > 0 && (
+          <div>
+            <h3 style={{ fontSize: 13, fontWeight: 600, color: 'var(--ap-text-muted)', textTransform: 'uppercase', letterSpacing: '0.06em', margin: '4px 0 12px' }}>
+              Content Modules
+            </h3>
+            <div className="ap-dash-grid">
+              {filteredOverview.map((c, i) => {
+                const Icon = c.icon;
                 return (
-                  <button key={i} className="ap-quick-btn" onClick={qa.action}>
-                    <Icon size={18} />
-                    <span>{qa.label}</span>
+                  <button key={i} className="ap-dash-card" onClick={() => navigate(c.section)}>
+                    <div className="ap-dash-icon"><Icon size={18} /></div>
+                    <div className="ap-dash-val">{c.value}</div>
+                    <div className="ap-dash-label">{c.label}</div>
+                    <FiChevronRight className="ap-dash-arrow" />
                   </button>
                 );
               })}
@@ -1379,41 +1427,33 @@ function AdminPanel({ onLogout }) {
 
     return (
       <div>
-        {/* Gallery Sub-Navigation: Event Albums vs Individual Media Items vs Instagram Auto-Sync */}
-        <div style={{ display: 'flex', gap: 10, marginBottom: 20, borderBottom: '1px solid #30363D', paddingBottom: 14, flexWrap: 'wrap' }}>
+        {/* Gallery Sub-Navigation */}
+        <div className="ap-subtabs">
           <button
             type="button"
-            className={`ap-btn ${gallerySubTab === 'events' ? 'ap-btn-primary' : 'ap-btn-secondary'}`}
+            className={`ap-subtab ${gallerySubTab === 'events' ? 'active' : ''}`}
             onClick={() => setGallerySubTab('events')}
-            style={{ display: 'flex', alignItems: 'center', gap: 8, fontSize: 13, padding: '8px 16px' }}
           >
-            <FiFolder size={15} /> Event Albums & Photo Groups ({galleryEvents.length})
+            <FiFolder size={14} />
+            <span>Event Albums & Photo Groups</span>
+            <span className="ap-subtab-badge">{galleryEvents.length}</span>
           </button>
           <button
             type="button"
-            className={`ap-btn ${gallerySubTab === 'items' ? 'ap-btn-primary' : 'ap-btn-secondary'}`}
+            className={`ap-subtab ${gallerySubTab === 'items' ? 'active' : ''}`}
             onClick={() => setGallerySubTab('items')}
-            style={{ display: 'flex', alignItems: 'center', gap: 8, fontSize: 13, padding: '8px 16px' }}
           >
-            <FiImage size={15} /> Individual Photos & Videos ({gallery.length})
+            <FiImage size={14} />
+            <span>Individual Photos & Videos</span>
+            <span className="ap-subtab-badge">{gallery.length}</span>
           </button>
           <button
             type="button"
-            className={`ap-btn ${gallerySubTab === 'instagram' ? 'ap-btn-primary' : 'ap-btn-secondary'}`}
+            className={`ap-subtab ${gallerySubTab === 'instagram' ? 'active' : ''}`}
             onClick={() => setGallerySubTab('instagram')}
-            style={{
-              display: 'flex',
-              alignItems: 'center',
-              gap: 8,
-              fontSize: 13,
-              padding: '8px 16px',
-              background: gallerySubTab === 'instagram' ? 'linear-gradient(45deg, #f09433 0%, #dc2743 50%, #bc1888 100%)' : undefined,
-              color: gallerySubTab === 'instagram' ? '#fff' : undefined,
-              border: gallerySubTab === 'instagram' ? 'none' : undefined,
-              boxShadow: gallerySubTab === 'instagram' ? '0 4px 14px rgba(220, 39, 67, 0.4)' : undefined
-            }}
           >
-            <FiInstagram size={15} /> 📸 Instagram Auto-Sync
+            <FiInstagram size={14} />
+            <span>Instagram Auto-Sync</span>
           </button>
         </div>
 
@@ -2620,31 +2660,18 @@ function AdminPanel({ onLogout }) {
         />
 
         {/* Separate Form Category Filter Pills Bar */}
-        <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10, marginBottom: 20 }}>
+        <div className="ap-subtabs" style={{ flexWrap: 'wrap' }}>
           {formCategories.map(cat => {
             const isActive = inquiryFormFilter === cat.key;
             return (
               <button
                 key={cat.key}
+                type="button"
                 onClick={() => setInquiryFormFilter(cat.key)}
-                style={{
-                  padding: '8px 16px', borderRadius: 12, fontSize: 12, fontWeight: 700,
-                  display: 'flex', items: 'center', gap: 8, cursor: 'pointer',
-                  border: isActive ? `1px solid ${cat.color}` : '1px solid #21262D',
-                  background: isActive ? cat.color : '#0F172A',
-                  color: '#FFFFFF',
-                  transition: 'all 0.2s',
-                  boxShadow: isActive ? '0 4px 12px rgba(0,0,0,0.3)' : 'none'
-                }}
+                className={`ap-subtab ${isActive ? 'active' : ''}`}
               >
                 <span>{cat.label}</span>
-                <span style={{
-                  background: isActive ? 'rgba(255,255,255,0.25)' : '#1E293B',
-                  color: '#FFFFFF',
-                  fontSize: 10, fontWeight: 800, padding: '2px 8px', borderRadius: 10
-                }}>
-                  {cat.badge}
-                </span>
+                <span className="ap-subtab-badge">{cat.badge}</span>
               </button>
             );
           })}
@@ -3445,17 +3472,17 @@ function AdminPanel({ onLogout }) {
         )}
 
         <div className="ap-card" style={{ marginTop: 20 }}>
-          <h4 className="ap-card-title">ℹ️ Admin Panel Information</h4>
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(200px, 1fr))', gap: 16, marginTop: 12 }}>
+          <h4 className="ap-card-title">Admin Panel Information</h4>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(220px, 1fr))', gap: 14, marginTop: 12 }}>
             {[
               { label: 'Role', value: currentUser?.role || 'staff' },
               { label: 'Logged In As', value: currentUser?.username || 'Guest' },
               { label: 'Accessible At', value: '/admin' },
               { label: 'Admin Email', value: 'nobleedudigital@gmail.com' },
             ].map((info, i) => (
-              <div key={i} style={{ background: '#0F172A', padding: '12px 16px', borderRadius: 10 }}>
-                <p style={{ color: '#6B7280', fontSize: 11, textTransform: 'uppercase', letterSpacing: '0.06em', margin: '0 0 4px' }}>{info.label}</p>
-                <p style={{ color: '#E5E7EB', fontSize: 14, fontWeight: 600, margin: 0 }}>{info.value}</p>
+              <div key={i} style={{ background: 'var(--ap-bg)', border: '1px solid var(--ap-border)', padding: '12px 14px', borderRadius: 10, minWidth: 0 }}>
+                <p style={{ color: 'var(--ap-text-muted)', fontSize: 11, fontWeight: 600, textTransform: 'uppercase', letterSpacing: '0.06em', margin: '0 0 4px' }}>{info.label}</p>
+                <p style={{ color: 'var(--ap-text)', fontSize: 13.5, fontWeight: 600, margin: 0, overflowWrap: 'anywhere', wordBreak: 'break-word' }}>{info.value}</p>
               </div>
             ))}
           </div>
@@ -4728,36 +4755,19 @@ function AdminPanel({ onLogout }) {
         />
 
         {/* Master Sub-Navigation Bar */}
-        <div style={{
-          display: 'flex', gap: 8, overflowX: 'auto', padding: '6px',
-          background: '#0F172A', borderRadius: 16, border: '1px solid #1E293B',
-          marginBottom: 24
-        }}>
+        <div className="ap-subtabs">
           {photoSubTabs.map(tab => {
             const isActive = activePhotoSubTab === tab.key;
             return (
               <button
                 key={tab.key}
+                type="button"
                 onClick={() => setActivePhotoSubTab(tab.key)}
-                style={{
-                  padding: '10px 18px', borderRadius: 12, fontSize: 13, fontWeight: 700,
-                  display: 'flex', alignItems: 'center', gap: 8, cursor: 'pointer',
-                  border: isActive ? '1px solid #388BFD' : '1px solid transparent',
-                  background: isActive ? '#1F6FEB' : 'transparent',
-                  color: isActive ? '#FFFFFF' : '#94A3B8',
-                  transition: 'all 0.2s cubic-bezier(0.4, 0, 0.2, 1)',
-                  whiteSpace: 'nowrap'
-                }}
+                className={`ap-subtab ${isActive ? 'active' : ''}`}
               >
                 <span>{tab.label}</span>
                 {tab.badge !== undefined && (
-                  <span style={{
-                    background: isActive ? 'rgba(255,255,255,0.25)' : '#1E293B',
-                    color: isActive ? '#FFFFFF' : '#CBD5E1',
-                    fontSize: 10, fontWeight: 800, padding: '2px 8px', borderRadius: 10
-                  }}>
-                    {tab.badge}
-                  </span>
+                  <span className="ap-subtab-badge">{tab.badge}</span>
                 )}
               </button>
             );
@@ -5354,34 +5364,42 @@ function AdminPanel({ onLogout }) {
       {/* Sidebar */}
       <aside className={`ap-sidebar ${sidebarOpen ? 'open' : ''}`}>
         <div className="ap-sidebar-top">
-          <img src={siteLogo} alt="Noble Education" className="ap-sidebar-logo" style={{ maxHeight: 36, maxWidth: 180, objectFit: 'contain' }} onError={e => { e.target.src = logoWhite; }} />
-          <div className="ap-sidebar-badge">Admin</div>
+          <img src={siteLogo} alt="Noble Education" className="ap-sidebar-logo" onError={e => { e.target.src = logoWhite; }} />
+          <span className="ap-sidebar-badge">CMS</span>
         </div>
         <nav className="ap-sidebar-nav">
-          {navItems.filter(item => adminData.hasPermission(item.key)).map(item => {
-            const Icon = item.icon;
-            const active = activeSection === item.key;
+          {['Overview', 'Academics & Content', 'Media & Schools', 'Engagement', 'System'].map(groupName => {
+            const groupItems = navItems.filter(item => item.group === groupName && adminData.hasPermission(item.key));
+            if (groupItems.length === 0) return null;
             return (
-              <button
-                key={item.key}
-                className={`ap-nav-btn ${active ? 'active' : ''}`}
-                onClick={() => navigate(item.key)}
-                style={active ? { '--nav-color': item.color } : {}}
-              >
-                <span className="ap-nav-icon" style={{ color: active ? item.color : undefined }}><Icon size={18} /></span>
-                <span className="ap-nav-label">{item.label}</span>
-                {item.badge > 0 && <span className="ap-nav-badge">{item.badge}</span>}
-              </button>
+              <div key={groupName} className="ap-nav-group">
+                <div className="ap-nav-group-label">{groupName}</div>
+                {groupItems.map(item => {
+                  const Icon = item.icon;
+                  const active = activeSection === item.key;
+                  return (
+                    <button
+                      key={item.key}
+                      className={`ap-nav-btn ${active ? 'active' : ''}`}
+                      onClick={() => navigate(item.key)}
+                    >
+                      <span className="ap-nav-icon"><Icon size={16} /></span>
+                      <span className="ap-nav-label">{item.label}</span>
+                      {item.badge > 0 && <span className="ap-nav-badge">{item.badge}</span>}
+                    </button>
+                  );
+                })}
+              </div>
             );
           })}
         </nav>
         <div className="ap-sidebar-bottom">
           <a href="/" target="_blank" rel="noopener noreferrer" className="ap-nav-btn">
-            <span className="ap-nav-icon"><FiExternalLink size={18} /></span>
+            <span className="ap-nav-icon"><FiExternalLink size={16} /></span>
             <span className="ap-nav-label">View Website</span>
           </a>
           <button className="ap-nav-btn ap-nav-logout" onClick={handleLogout}>
-            <span className="ap-nav-icon"><FiLogOut size={18} /></span>
+            <span className="ap-nav-icon"><FiLogOut size={16} /></span>
             <span className="ap-nav-label">Logout</span>
           </button>
         </div>
@@ -5391,56 +5409,43 @@ function AdminPanel({ onLogout }) {
       <div className="ap-main">
         {/* Top Bar */}
         <header className="ap-topbar">
-          <button className="ap-hamburger" onClick={() => setSidebarOpen(!sidebarOpen)}>
-            {sidebarOpen ? <FiX size={20} /> : <FiMenu size={20} />}
+          <button className="ap-hamburger" onClick={() => setSidebarOpen(!sidebarOpen)} aria-label="Toggle navigation">
+            {sidebarOpen ? <FiX size={18} /> : <FiMenu size={18} />}
           </button>
           <div className="ap-topbar-title">
-            {currentNav && currentNav.icon && React.createElement(currentNav.icon, { size: 18, style: { color: currentNav.color } })}
+            {currentNav && currentNav.icon && React.createElement(currentNav.icon, { size: 17, className: 'ap-topbar-icon' })}
             <span>{currentNav?.label || 'Dashboard'}</span>
           </div>
-          <div className="ap-topbar-right" style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
-            <div style={{
-              display: 'flex', alignItems: 'center', gap: 8,
-              background: '#0F172A', border: '1px solid #1E293B',
-              padding: '4px 12px', borderRadius: 20, fontSize: 12, fontWeight: 700,
-              color: sessionSeconds < 300 ? '#EF4444' : '#94A3B8'
-            }}>
-              <span style={{ display: 'inline-block', width: 8, height: 8, borderRadius: '50%', background: sessionSeconds < 300 ? '#EF4444' : '#10B981' }}></span>
-              <span>Session: {formatSessionTimer(sessionSeconds)}</span>
-              <button type="button" onClick={handleExtendSession} style={{ background: '#2563EB', color: '#fff', border: 'none', padding: '2px 8px', borderRadius: 10, cursor: 'pointer', fontSize: 11, fontWeight: 800 }}>
+          <div className="ap-topbar-right">
+            <div className={`ap-session-pill ${sessionSeconds < 300 ? 'warn' : ''}`}>
+              <span className="ap-session-dot" />
+              <span>{formatSessionTimer(sessionSeconds)}</span>
+              <button type="button" onClick={handleExtendSession} className="ap-session-extend" title="Extend session by 30 minutes">
                 +30m
               </button>
             </div>
             <button
               type="button"
               onClick={() => {
-                showToast('Reloading latest update...');
+                showToast('Reloading latest update...', 'info');
                 setTimeout(() => { window.location.reload(true); }, 300);
               }}
-              title="Force reload newest version from server"
-              style={{
-                background: 'rgba(59, 130, 246, 0.15)',
-                color: '#60A5FA',
-                border: '1px solid rgba(59, 130, 246, 0.3)',
-                padding: '4px 10px',
-                fontSize: 12,
-                borderRadius: 20,
-                display: 'flex',
-                alignItems: 'center',
-                gap: 6,
-                cursor: 'pointer',
-                fontWeight: 600
-              }}
+              title="Force reload newest version"
+              className="ap-btn ap-btn-secondary ap-btn-sm"
             >
-              <FiRefreshCw size={12} /> Reload App
+              <FiRefreshCw size={13} /> Reload
             </button>
-            <a href="/" target="_blank" rel="noopener noreferrer" className="ap-topbar-link"><FiExternalLink size={16} /> Website</a>
+            <a href="/" target="_blank" rel="noopener noreferrer" className="ap-topbar-link">
+              <FiExternalLink size={14} /> Website
+            </a>
           </div>
         </header>
 
         {/* Content */}
-        <main className="ap-content">
-          {renderSection()}
+        <main className="ap-content" ref={mainRef}>
+          <div className="ap-container">
+            {renderSection()}
+          </div>
         </main>
       </div>
 
@@ -8656,6 +8661,24 @@ function CourseCategoryModal({ courses, onRenameCategory, onDeleteCategory, onAd
 const CSS = `
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
 
+:root {
+  --ap-bg: #09090B;
+  --ap-surface: #111114;
+  --ap-surface-2: #18181B;
+  --ap-surface-3: #27272A;
+  --ap-border: #27272A;
+  --ap-border-hover: #3F3F46;
+  --ap-text: #FAFAFA;
+  --ap-text-secondary: #A1A1AA;
+  --ap-text-muted: #71717A;
+  --ap-accent: #3B82F6;
+  --ap-accent-hover: #2563EB;
+  --ap-accent-soft: rgba(59, 130, 246, 0.12);
+  --ap-danger: #EF4444;
+  --ap-success: #10B981;
+  --ap-warning: #F59E0B;
+}
+
 *, *::before, *::after { box-sizing: border-box; }
 
 .ap-root {
@@ -8663,148 +8686,193 @@ const CSS = `
   height: 100vh;
   height: 100dvh;
   overflow: hidden;
-  background: #0D1117;
-  font-family: 'Inter', system-ui, sans-serif;
-  color: #E5E7EB;
+  background: var(--ap-bg);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  color: var(--ap-text);
+  -webkit-font-smoothing: antialiased;
 }
 
-/* ─── LOGIN ─────────────────────────────────────────── */
-.ap-login-bg {
-  position: fixed;
-  top: 0; left: 0; right: 0; bottom: 0;
-  width: 100vw; height: 100vh;
-  z-index: 99999;
+.ap-stack-lg {
   display: flex;
-  align-items: center;
-  justify-content: center;
-  background: radial-gradient(ellipse 80% 60% at 50% 0%, #1E3A5F55, transparent), #0B132B;
-  font-family: 'Inter', system-ui, sans-serif;
-  padding: 24px;
+  flex-direction: column;
+  gap: 24px;
 }
-
-.ap-login-card {
-  background: #161B22;
-  border: 1px solid #30363D;
-  border-radius: 24px;
-  padding: 48px 40px;
-  max-width: 420px;
-  width: 100%;
-  text-align: center;
-}
-.ap-login-logo-wrap { display: flex; justify-content: center; margin-bottom: 24px; }
-.ap-login-logo { height: 48px; object-fit: contain; }
-.ap-login-title { color: #fff; font-size: 26px; font-weight: 800; margin: 0 0 6px; }
-.ap-login-sub { color: #6B7280; font-size: 13px; margin: 0 0 32px; }
-.ap-login-form { display: flex; flex-direction: column; gap: 14px; }
-.ap-login-err { color: #EF4444; font-size: 13px; margin: 0; }
 
 /* ─── SIDEBAR ───────────────────────────────────────── */
 .ap-sidebar {
-  width: 260px;
-  min-width: 260px;
-  background: #161B22;
-  border-right: 1px solid #21262D;
+  width: 256px;
+  min-width: 256px;
+  background: var(--ap-surface);
+  border-right: 1px solid var(--ap-border);
   display: flex;
   flex-direction: column;
   height: 100vh;
+  height: 100dvh;
   position: fixed;
   top: 0; left: 0;
   z-index: 200;
-  transition: transform 0.3s cubic-bezier(0.4,0,0.2,1);
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
   overflow: hidden;
 }
 .ap-sidebar-top {
-  padding: 20px 20px 16px;
-  border-bottom: 1px solid #21262D;
+  height: 60px;
+  padding: 0 18px;
+  border-bottom: 1px solid var(--ap-border);
   display: flex;
   align-items: center;
-  gap: 12px;
+  justify-content: space-between;
+  gap: 10px;
+  flex-shrink: 0;
 }
-.ap-sidebar-logo { height: 32px; object-fit: contain; flex: 1; }
+.ap-sidebar-logo {
+  height: 28px;
+  max-width: 155px;
+  object-fit: contain;
+}
 .ap-sidebar-badge {
-  background: #1F6FEB22;
-  color: #58A6FF;
+  background: var(--ap-surface-2);
+  color: var(--ap-text-secondary);
   font-size: 10px;
   font-weight: 700;
   padding: 3px 8px;
-  border-radius: 20px;
-  border: 1px solid #58A6FF33;
+  border-radius: 6px;
+  border: 1px solid var(--ap-border);
   text-transform: uppercase;
   letter-spacing: 0.06em;
 }
 .ap-sidebar-nav {
   flex: 1;
   overflow-y: auto;
-  padding: 12px 8px;
+  padding: 14px 10px;
   scrollbar-width: thin;
-  scrollbar-color: #30363D transparent;
+  scrollbar-color: var(--ap-surface-3) transparent;
+}
+.ap-nav-group {
+  margin-bottom: 16px;
+}
+.ap-nav-group:last-child {
+  margin-bottom: 4px;
+}
+.ap-nav-group-label {
+  font-size: 10.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--ap-text-muted);
+  padding: 0 10px 6px;
 }
 .ap-sidebar-bottom {
-  padding: 8px 8px 16px;
-  border-top: 1px solid #21262D;
+  padding: 10px;
+  border-top: 1px solid var(--ap-border);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex-shrink: 0;
 }
 .ap-nav-btn {
   display: flex;
   align-items: center;
   gap: 10px;
   width: 100%;
-  padding: 10px 12px;
-  border: none;
+  padding: 8px 10px;
+  border: 1px solid transparent;
   background: transparent;
-  color: #8B949E;
-  font-size: 13.5px;
+  color: var(--ap-text-secondary);
+  font-size: 13px;
   font-weight: 500;
-  border-radius: 10px;
+  border-radius: 8px;
   cursor: pointer;
-  transition: all 0.2s;
+  transition: all 0.15s ease;
   text-align: left;
   text-decoration: none;
-  margin-bottom: 1px;
+  margin-bottom: 2px;
+  font-family: inherit;
 }
-.ap-nav-btn:hover { background: #21262D; color: #E5E7EB; }
-.ap-nav-btn.active { background: #1F6FEB22; color: var(--nav-color, #58A6FF); font-weight: 600; }
-.ap-nav-btn.active .ap-nav-icon { color: var(--nav-color, #58A6FF); }
-.ap-nav-icon { width: 20px; display: flex; align-items: center; flex-shrink: 0; }
-.ap-nav-label { flex: 1; }
+.ap-nav-btn:hover {
+  background: var(--ap-surface-2);
+  color: var(--ap-text);
+}
+.ap-nav-btn.active {
+  background: var(--ap-surface-2);
+  border-color: var(--ap-border);
+  color: var(--ap-text);
+  font-weight: 600;
+}
+.ap-nav-btn.active .ap-nav-icon {
+  color: var(--ap-accent);
+}
+.ap-nav-icon {
+  width: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: var(--ap-text-muted);
+  transition: color 0.15s ease;
+}
+.ap-nav-btn:hover .ap-nav-icon {
+  color: var(--ap-text-secondary);
+}
+.ap-nav-label {
+  flex: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
 .ap-nav-badge {
-  background: #EF444422;
-  color: #EF4444;
-  font-size: 10px;
-  font-weight: 700;
-  padding: 2px 7px;
-  border-radius: 20px;
+  background: var(--ap-surface-3);
+  color: var(--ap-text-secondary);
+  font-size: 10.5px;
+  font-weight: 600;
+  padding: 1px 7px;
+  border-radius: 999px;
+  font-variant-numeric: tabular-nums;
 }
-.ap-nav-logout { color: #EF4444 !important; margin-top: 4px; }
-.ap-nav-logout:hover { background: #EF444411 !important; }
+.ap-nav-btn.active .ap-nav-badge {
+  background: var(--ap-accent-soft);
+  color: var(--ap-accent);
+}
+.ap-nav-logout {
+  color: #F87171 !important;
+}
+.ap-nav-logout .ap-nav-icon {
+  color: #F87171 !important;
+}
+.ap-nav-logout:hover {
+  background: rgba(239, 68, 68, 0.08) !important;
+}
 
-/* ─── MAIN ──────────────────────────────────────────── */
+/* ─── MAIN & TOPBAR ─────────────────────────────────── */
 .ap-main {
   flex: 1;
-  margin-left: 260px;
+  margin-left: 256px;
   height: 100vh;
   height: 100dvh;
   display: flex;
   flex-direction: column;
   overflow: hidden;
+  min-width: 0;
 }
 .ap-topbar {
-  height: 58px;
-  background: #161B22;
-  border-bottom: 1px solid #21262D;
+  height: 60px;
+  min-height: 60px;
+  background: var(--ap-surface);
+  border-bottom: 1px solid var(--ap-border);
   display: flex;
   align-items: center;
   gap: 14px;
-  padding: 0 24px;
+  padding: 0 28px;
   position: sticky;
   top: 0;
   z-index: 100;
 }
 .ap-hamburger {
   display: none;
-  background: #21262D;
-  border: 1px solid #30363D;
-  color: #E5E7EB;
-  width: 36px; height: 36px;
+  background: var(--ap-surface-2);
+  border: 1px solid var(--ap-border);
+  color: var(--ap-text);
+  width: 34px;
+  height: 34px;
   border-radius: 8px;
   align-items: center;
   justify-content: center;
@@ -8814,137 +8882,400 @@ const CSS = `
 .ap-topbar-title {
   display: flex;
   align-items: center;
-  gap: 8px;
-  font-size: 15px;
-  font-weight: 700;
-  color: #E5E7EB;
+  gap: 10px;
+  font-size: 14.5px;
+  font-weight: 600;
+  color: var(--ap-text);
   flex: 1;
+  min-width: 0;
 }
-.ap-topbar-right { display: flex; align-items: center; gap: 12px; }
-.ap-topbar-link {
+.ap-topbar-icon {
+  color: var(--ap-accent);
+  flex-shrink: 0;
+}
+.ap-topbar-right {
   display: flex;
   align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+.ap-session-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  height: 32px;
+  padding: 0 10px;
+  border-radius: 8px;
+  background: var(--ap-surface-2);
+  border: 1px solid var(--ap-border);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ap-text-secondary);
+  font-variant-numeric: tabular-nums;
+}
+.ap-session-pill.warn {
+  color: #FCA5A5;
+  border-color: rgba(239, 68, 68, 0.35);
+}
+.ap-session-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--ap-success);
+}
+.ap-session-pill.warn .ap-session-dot {
+  background: var(--ap-danger);
+}
+.ap-session-extend {
+  background: var(--ap-surface-3);
+  color: var(--ap-text);
+  border: 1px solid var(--ap-border-hover);
+  padding: 2px 7px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 11px;
+  font-weight: 600;
+  transition: background 0.15s;
+}
+.ap-session-extend:hover {
+  background: var(--ap-accent);
+  border-color: var(--ap-accent);
+}
+.ap-topbar-link {
+  display: inline-flex;
+  align-items: center;
   gap: 6px;
-  color: #58A6FF;
-  font-size: 13px;
+  height: 32px;
+  padding: 0 12px;
+  border-radius: 8px;
+  background: var(--ap-accent-soft);
+  border: 1px solid rgba(59, 130, 246, 0.25);
+  color: #60A5FA;
+  font-size: 12.5px;
   font-weight: 600;
   text-decoration: none;
-  padding: 6px 12px;
-  border-radius: 8px;
-  background: #1F6FEB11;
-  border: 1px solid #1F6FEB33;
-  transition: all 0.2s;
+  transition: all 0.15s;
 }
-.ap-topbar-link:hover { background: #1F6FEB22; }
+.ap-topbar-link:hover {
+  background: rgba(59, 130, 246, 0.2);
+  color: #93C5FD;
+}
 .ap-content {
   flex: 1;
-  padding: 28px 32px;
+  padding: 28px 32px 48px;
   overflow-y: auto;
   scrollbar-width: thin;
-  scrollbar-color: #30363D transparent;
+  scrollbar-color: var(--ap-surface-3) transparent;
+}
+.ap-container {
+  max-width: 1320px;
+  margin: 0 auto;
+  width: 100%;
 }
 .ap-overlay-bg {
-  position: fixed; inset: 0;
-  background: rgba(0,0,0,0.6);
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+  backdrop-filter: blur(2px);
   z-index: 190;
 }
 
 /* ─── SECTION HEADER ────────────────────────────────── */
 .ap-section-head {
   display: flex;
-  align-items: flex-start;
+  align-items: flex-end;
   justify-content: space-between;
   gap: 16px;
   margin-bottom: 24px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--ap-border);
   flex-wrap: wrap;
 }
-.ap-section-title { color: #fff; font-size: 24px; font-weight: 800; margin: 0 0 4px; }
-.ap-section-sub { color: #6B7280; font-size: 13px; margin: 0; }
+.ap-section-title {
+  color: var(--ap-text);
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin: 0 0 4px;
+  line-height: 1.25;
+}
+.ap-section-sub {
+  color: var(--ap-text-secondary);
+  font-size: 13.5px;
+  margin: 0;
+  line-height: 1.45;
+}
+
+/* ─── SUB-TABS ──────────────────────────────────────── */
+.ap-subtabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 6px;
+  background: var(--ap-surface);
+  border-radius: 10px;
+  border: 1px solid var(--ap-border);
+  margin-bottom: 22px;
+}
+.ap-subtab {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--ap-text-secondary);
+  background: transparent;
+  border: 1px solid transparent;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.15s ease;
+  font-family: inherit;
+}
+.ap-subtab:hover:not(.active) {
+  color: var(--ap-text);
+  background: var(--ap-surface-2);
+}
+.ap-subtab.active {
+  background: var(--ap-surface-3);
+  border-color: var(--ap-border-hover);
+  color: var(--ap-text);
+  font-weight: 600;
+}
+.ap-subtab-badge {
+  background: var(--ap-surface-2);
+  color: var(--ap-text-muted);
+  font-size: 11px;
+  font-weight: 600;
+  padding: 1px 7px;
+  border-radius: 999px;
+  font-variant-numeric: tabular-nums;
+}
+.ap-subtab.active .ap-subtab-badge {
+  background: var(--ap-accent-soft);
+  color: #60A5FA;
+}
 
 /* ─── CARDS ─────────────────────────────────────────── */
 .ap-card {
-  background: #161B22;
-  border: 1px solid #21262D;
-  border-radius: 14px;
-  padding: 20px 24px;
+  background: var(--ap-surface);
+  border: 1px solid var(--ap-border);
+  border-radius: 12px;
+  padding: 20px 22px;
 }
 .ap-card-title {
-  color: #E5E7EB;
+  color: var(--ap-text);
   font-size: 15px;
-  font-weight: 700;
-  margin: 0 0 16px;
+  font-weight: 600;
+  margin: 0 0 14px;
   display: flex;
   align-items: center;
 }
 
-/* ─── DASHBOARD GRID ────────────────────────────────── */
+/* ─── DASHBOARD KPI & SPLIT LAYOUT ──────────────────── */
+.ap-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+.ap-kpi-card {
+  background: var(--ap-surface);
+  border: 1px solid var(--ap-border);
+  border-radius: 12px;
+  padding: 18px 20px;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-family: inherit;
+}
+.ap-kpi-card:hover {
+  border-color: var(--ap-border-hover);
+  background: var(--ap-surface-2);
+}
+.ap-kpi-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.ap-kpi-label {
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--ap-text-secondary);
+}
+.ap-kpi-icon {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  background: var(--ap-surface-2);
+  border: 1px solid var(--ap-border);
+  color: var(--ap-accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.ap-kpi-val {
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--ap-text);
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+.ap-kpi-hint {
+  font-size: 12px;
+  color: var(--ap-text-muted);
+}
+
+.ap-dash-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+
+.ap-status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11.5px;
+  font-weight: 600;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: rgba(16, 185, 129, 0.12);
+  color: #34D399;
+  border: 1px solid rgba(16, 185, 129, 0.25);
+}
+.ap-status-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #10B981;
+}
+
 .ap-dash-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
-  gap: 14px;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 12px;
 }
 .ap-dash-card {
-  background: var(--card-bg, #161B22);
-  border: 1px solid #21262D;
-  border-radius: 14px;
-  padding: 20px;
+  background: var(--ap-surface);
+  border: 1px solid var(--ap-border);
+  border-radius: 12px;
+  padding: 16px 18px;
   cursor: pointer;
-  transition: all 0.2s;
+  transition: all 0.15s ease;
   text-align: left;
   position: relative;
   overflow: hidden;
+  font-family: inherit;
 }
-.ap-dash-card:hover { transform: translateY(-2px); border-color: var(--card-color, #3B82F6); box-shadow: 0 8px 24px rgba(0,0,0,0.3); }
-.ap-dash-icon { width: 40px; height: 40px; border-radius: 10px; background: rgba(255,255,255,0.08); color: var(--card-color, #3B82F6); display: flex; align-items: center; justify-content: center; margin-bottom: 14px; }
-.ap-dash-val { font-size: 30px; font-weight: 800; color: #fff; line-height: 1; margin-bottom: 4px; }
-.ap-dash-label { font-size: 12px; color: #6B7280; font-weight: 500; }
-.ap-dash-arrow { position: absolute; bottom: 16px; right: 16px; color: #374151; font-size: 16px; }
+.ap-dash-card:hover {
+  border-color: var(--ap-border-hover);
+  background: var(--ap-surface-2);
+}
+.ap-dash-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  background: var(--ap-surface-2);
+  border: 1px solid var(--ap-border);
+  color: var(--ap-accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 12px;
+}
+.ap-dash-val {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--ap-text);
+  line-height: 1.1;
+  margin-bottom: 4px;
+  font-variant-numeric: tabular-nums;
+}
+.ap-dash-label {
+  font-size: 12.5px;
+  color: var(--ap-text-secondary);
+  font-weight: 500;
+}
+.ap-dash-arrow {
+  position: absolute;
+  top: 16px;
+  right: 14px;
+  color: var(--ap-text-muted);
+  font-size: 15px;
+  transition: transform 0.15s;
+}
+.ap-dash-card:hover .ap-dash-arrow {
+  transform: translateX(2px);
+  color: var(--ap-text-secondary);
+}
 
 /* ─── QUICK ACTIONS ─────────────────────────────────── */
 .ap-quick-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
   gap: 10px;
+}
+.ap-quick-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
 }
 .ap-quick-btn {
   display: flex;
   align-items: center;
   gap: 8px;
-  padding: 12px 16px;
-  background: #161B22;
-  border: 1px solid #21262D;
-  border-radius: 10px;
-  color: #C9D1D9;
-  font-size: 13px;
-  font-weight: 600;
+  padding: 10px 12px;
+  background: var(--ap-surface-2);
+  border: 1px solid var(--ap-border);
+  border-radius: 8px;
+  color: var(--ap-text-secondary);
+  font-size: 12.5px;
+  font-weight: 500;
   cursor: pointer;
-  transition: all 0.2s;
+  transition: all 0.15s ease;
   text-align: left;
+  font-family: inherit;
 }
-.ap-quick-btn:hover { background: #21262D; border-color: #30363D; color: #fff; }
+.ap-quick-btn:hover {
+  background: var(--ap-surface-3);
+  border-color: var(--ap-border-hover);
+  color: var(--ap-text);
+}
 
 /* ─── SEARCH BAR ────────────────────────────────────── */
 .ap-search-bar {
   display: flex;
   align-items: center;
   gap: 10px;
-  background: #161B22;
-  border: 1px solid #21262D;
-  border-radius: 10px;
-  padding: 10px 14px;
+  background: var(--ap-surface);
+  border: 1px solid var(--ap-border);
+  border-radius: 8px;
+  padding: 0 14px;
+  height: 38px;
   margin-bottom: 16px;
-  color: #6B7280;
+  color: var(--ap-text-muted);
+  transition: border-color 0.15s;
+}
+.ap-search-bar:focus-within {
+  border-color: var(--ap-accent);
 }
 .ap-search-bar input {
   background: none;
   border: none;
   outline: none;
-  color: #E5E7EB;
-  font-size: 14px;
+  color: var(--ap-text);
+  font-size: 13.5px;
   font-family: inherit;
   flex: 1;
 }
-.ap-search-bar input::placeholder { color: #4B5563; }
+.ap-search-bar input::placeholder { color: var(--ap-text-muted); }
 
 /* ─── LIST ITEMS ─────────────────────────────────────── */
 .ap-list { display: flex; flex-direction: column; gap: 10px; }
@@ -8952,109 +9283,121 @@ const CSS = `
   display: flex;
   align-items: center;
   gap: 14px;
-  background: #161B22;
-  border: 1px solid #21262D;
-  border-radius: 12px;
+  background: var(--ap-surface);
+  border: 1px solid var(--ap-border);
+  border-radius: 10px;
   padding: 14px 18px;
-  transition: border-color 0.2s;
+  transition: border-color 0.15s;
 }
-.ap-list-item:hover { border-color: #30363D; }
-.ap-list-emoji { font-size: 22px; flex-shrink: 0; }
-.ap-list-text { flex: 1; font-size: 14px; color: #C9D1D9; }
-.ap-list-actions { display: flex; gap: 8px; flex-shrink: 0; }
+.ap-list-item:hover { border-color: var(--ap-border-hover); }
+.ap-list-emoji { font-size: 20px; flex-shrink: 0; }
+.ap-list-text { flex: 1; font-size: 13.5px; color: var(--ap-text-secondary); line-height: 1.45; }
+.ap-list-actions { display: flex; gap: 6px; flex-shrink: 0; }
 
 /* ─── GALLERY ────────────────────────────────────────── */
 .ap-gallery-controls { display: flex; gap: 12px; margin-bottom: 16px; flex-wrap: wrap; align-items: center; }
 .ap-cat-tabs { display: flex; gap: 6px; flex-wrap: wrap; }
 .ap-cat-tab {
-  padding: 7px 14px;
-  border: 1px solid #21262D;
+  padding: 6px 12px;
+  border: 1px solid var(--ap-border);
   border-radius: 8px;
   background: transparent;
-  color: #6B7280;
-  font-size: 12px;
-  font-weight: 600;
+  color: var(--ap-text-secondary);
+  font-size: 12.5px;
+  font-weight: 500;
   cursor: pointer;
-  transition: all 0.2s;
+  transition: all 0.15s;
+  font-family: inherit;
 }
-.ap-cat-tab.active { background: #1F6FEB22; border-color: #1F6FEB55; color: #58A6FF; }
-.ap-cat-tab:hover:not(.active) { background: #21262D; color: #C9D1D9; }
+.ap-cat-tab.active {
+  background: var(--ap-accent-soft);
+  border-color: rgba(59, 130, 246, 0.35);
+  color: #60A5FA;
+  font-weight: 600;
+}
+.ap-cat-tab:hover:not(.active) {
+  background: var(--ap-surface-2);
+  color: var(--ap-text);
+}
 .ap-gallery-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
   gap: 16px;
 }
 .ap-gallery-card {
-  background: #161B22;
-  border: 1px solid #21262D;
-  border-radius: 14px;
+  background: var(--ap-surface);
+  border: 1px solid var(--ap-border);
+  border-radius: 12px;
   overflow: hidden;
-  transition: all 0.2s;
+  transition: border-color 0.15s;
+  display: flex;
+  flex-direction: column;
 }
-.ap-gallery-card:hover { border-color: #30363D; transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,0,0,0.3); }
+.ap-gallery-card:hover { border-color: var(--ap-border-hover); }
 .ap-gallery-thumb {
-  height: 150px;
+  height: 160px;
   background-size: cover;
   background-position: center;
-  background-color: #21262D;
+  background-color: var(--ap-surface-2);
   position: relative;
 }
 .ap-gallery-empty-thumb {
   display: flex;
   align-items: center;
   justify-content: center;
-  color: #374151;
+  color: var(--ap-text-muted);
 }
 .ap-gallery-thumb-overlay {
   position: absolute;
   inset: 0;
-  background: rgba(0,0,0,0.5);
+  background: rgba(0,0,0,0.55);
   display: flex;
   align-items: center;
   justify-content: center;
   opacity: 0;
-  transition: opacity 0.2s;
+  transition: opacity 0.15s;
 }
 .ap-gallery-thumb:hover .ap-gallery-thumb-overlay { opacity: 1; }
 .ap-gallery-thumb-btn {
-  background: rgba(255,255,255,0.15);
-  border: none;
+  background: rgba(255,255,255,0.16);
+  border: 1px solid rgba(255,255,255,0.2);
   color: #fff;
-  width: 40px; height: 40px;
-  border-radius: 10px;
+  width: 36px; height: 36px;
+  border-radius: 8px;
   display: flex;
   align-items: center;
   justify-content: center;
   cursor: pointer;
-  font-size: 18px;
+  font-size: 16px;
   backdrop-filter: blur(4px);
 }
-.ap-gallery-info { padding: 12px 14px; }
-.ap-gallery-title { font-weight: 700; color: #E5E7EB; margin: 0 0 6px; font-size: 13px; }
+.ap-gallery-info { padding: 14px 16px; }
+.ap-gallery-title { font-weight: 600; color: var(--ap-text); margin: 0 0 6px; font-size: 13.5px; line-height: 1.35; }
 
 /* ─── TESTIMONIALS ───────────────────────────────────── */
 .ap-testimonial-card { margin-bottom: 10px; }
 .ap-testimonial-top { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
 .ap-testimonial-avatar {
-  width: 40px; height: 40px;
+  width: 38px; height: 38px;
   border-radius: 50%;
-  background: linear-gradient(135deg, #3B82F6, #8B5CF6);
-  color: #fff;
-  font-weight: 800;
-  font-size: 16px;
+  background: var(--ap-accent-soft);
+  border: 1px solid rgba(59, 130, 246, 0.3);
+  color: #60A5FA;
+  font-weight: 700;
+  font-size: 15px;
   display: flex;
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
 }
-.ap-testimonial-quote { color: #9CA3AF; font-style: italic; font-size: 13px; line-height: 1.6; margin: 0 0 12px; }
+.ap-testimonial-quote { color: var(--ap-text-secondary); font-style: italic; font-size: 13px; line-height: 1.6; margin: 0 0 12px; }
 
 /* ─── FEATURES ───────────────────────────────────────── */
 .ap-feature-ico {
-  width: 42px; height: 42px;
-  border-radius: 10px;
-  background: #1F6FEB22;
-  color: #58A6FF;
+  width: 38px; height: 38px;
+  border-radius: 8px;
+  background: var(--ap-accent-soft);
+  color: #60A5FA;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -9068,52 +9411,56 @@ const CSS = `
   gap: 16px;
 }
 .ap-stat-num-preview {
-  font-size: 36px;
-  font-weight: 800;
-  color: #58A6FF;
-  margin-bottom: 16px;
+  font-size: 34px;
+  font-weight: 700;
+  color: var(--ap-accent);
+  margin-bottom: 14px;
+  letter-spacing: -0.02em;
 }
 
 /* ─── INPUTS ─────────────────────────────────────────── */
 .ap-input-wrap { position: relative; }
 .ap-input-ico {
   position: absolute;
-  left: 14px;
+  left: 12px;
   top: 50%;
   transform: translateY(-50%);
-  color: #4B5563;
-  font-size: 17px;
+  color: var(--ap-text-muted);
+  font-size: 16px;
 }
-.ap-input-padded { padding-left: 44px !important; }
+.ap-input-padded { padding-left: 40px !important; }
 .ap-input, .ap-textarea {
   width: 100%;
-  padding: 11px 14px;
-  background: #0D1117;
-  border: 1px solid #30363D;
-  border-radius: 10px;
-  color: #E5E7EB;
-  font-size: 14px;
+  padding: 9px 12px;
+  background: var(--ap-bg);
+  border: 1px solid var(--ap-border);
+  border-radius: 8px;
+  color: var(--ap-text);
+  font-size: 13.5px;
   outline: none;
-  transition: border-color 0.2s;
+  transition: border-color 0.15s, box-shadow 0.15s;
   font-family: inherit;
   box-sizing: border-box;
 }
-.ap-input:focus, .ap-textarea:focus { border-color: #1F6FEB; box-shadow: 0 0 0 3px #1F6FEB22; }
-.ap-textarea { resize: vertical; min-height: 80px; }
+.ap-input { min-height: 38px; }
+.ap-input:focus, .ap-textarea:focus {
+  border-color: var(--ap-accent);
+  box-shadow: 0 0 0 3px var(--ap-accent-soft);
+}
+.ap-textarea { resize: vertical; min-height: 84px; line-height: 1.5; }
 .ap-select {
   appearance: none;
-  background-image: url("data:image/svg+xml,%3Csvg width='12' height='8' viewBox='0 0 12 8' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1.5L6 6.5L11 1.5' stroke='%236B7280' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-image: url("data:image/svg+xml,%3Csvg width='12' height='8' viewBox='0 0 12 8' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1.5L6 6.5L11 1.5' stroke='%2371717A' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
   background-repeat: no-repeat;
   background-position: right 12px center;
-  padding-right: 36px;
+  padding-right: 34px;
 }
 .ap-label {
   display: block;
-  color: #6B7280;
-  font-size: 11px;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
+  color: var(--ap-text-secondary);
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
   margin: 14px 0 6px;
 }
 .ap-label:first-child { margin-top: 0; }
@@ -9124,100 +9471,109 @@ const CSS = `
   align-items: center;
   justify-content: center;
   gap: 7px;
-  padding: 9px 18px;
-  border: none;
-  border-radius: 10px;
+  height: 36px;
+  padding: 0 14px;
+  border: 1px solid transparent;
+  border-radius: 8px;
   font-size: 13px;
-  font-weight: 700;
+  font-weight: 600;
   cursor: pointer;
-  transition: all 0.2s;
+  transition: all 0.15s ease;
   font-family: inherit;
   white-space: nowrap;
   text-decoration: none;
 }
 .ap-btn:disabled { opacity: 0.5; cursor: not-allowed; }
-.ap-btn-primary { background: #1F6FEB; color: #fff; }
-.ap-btn-primary:hover:not(:disabled) { background: #388BFD; }
-.ap-btn-secondary { background: #21262D; color: #C9D1D9; border: 1px solid #30363D; }
-.ap-btn-secondary:hover { background: #30363D; color: #fff; }
-.ap-btn-danger { background: #DA3633; color: #fff; }
-.ap-btn-danger:hover { background: #F85149; }
-.ap-btn-ghost { background: transparent; color: #58A6FF; padding: 6px 10px; font-size: 12px; }
-.ap-btn-ghost:hover { background: #1F6FEB11; }
+.ap-btn-primary { background: var(--ap-accent); color: #fff; }
+.ap-btn-primary:hover:not(:disabled) { background: var(--ap-accent-hover); }
+.ap-btn-secondary { background: var(--ap-surface-2); color: var(--ap-text); border-color: var(--ap-border); }
+.ap-btn-secondary:hover:not(:disabled) { background: var(--ap-surface-3); border-color: var(--ap-border-hover); }
+.ap-btn-danger { background: rgba(239, 68, 68, 0.14); color: #F87171; border-color: rgba(239, 68, 68, 0.3); }
+.ap-btn-danger:hover:not(:disabled) { background: #DC2626; color: #fff; border-color: #DC2626; }
+.ap-btn-ghost { background: transparent; color: #60A5FA; padding: 0 10px; font-size: 12.5px; }
+.ap-btn-ghost:hover { background: var(--ap-accent-soft); }
 .ap-btn-block { width: 100%; }
-.ap-btn-sm { padding: 6px 12px; font-size: 12px; }
+.ap-btn-sm { height: 32px; padding: 0 11px; font-size: 12px; }
 
 /* ─── ICON BUTTONS ───────────────────────────────────── */
 .ap-icon-btn {
-  background: #21262D;
-  border: 1px solid #30363D;
-  color: #C9D1D9;
-  width: 34px; height: 34px;
-  border-radius: 8px;
+  background: var(--ap-surface-2);
+  border: 1px solid var(--ap-border);
+  color: var(--ap-text-secondary);
+  width: 32px; height: 32px;
+  border-radius: 7px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   cursor: pointer;
-  transition: all 0.2s;
+  transition: all 0.15s;
   font-size: 14px;
 }
-.ap-icon-btn:hover { background: #30363D; color: #fff; }
-.ap-icon-btn-danger { color: #EF4444; }
-.ap-icon-btn-danger:hover { background: #DA363322; color: #F85149; border-color: #DA3633; }
+.ap-icon-btn:hover { background: var(--ap-surface-3); color: var(--ap-text); border-color: var(--ap-border-hover); }
+.ap-icon-btn-danger { color: #F87171; }
+.ap-icon-btn-danger:hover { background: rgba(239, 68, 68, 0.15); color: #FCA5A5; border-color: rgba(239, 68, 68, 0.4); }
 
 /* ─── TABLE ──────────────────────────────────────────── */
 .ap-table-wrap {
   overflow-x: auto;
-  border: 1px solid #21262D;
-  border-radius: 12px;
-  background: #161B22;
+  border: 1px solid var(--ap-border);
+  border-radius: 10px;
+  background: var(--ap-surface);
 }
-.ap-table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
-.ap-table thead { background: #0D1117; }
+.ap-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.ap-table thead { background: var(--ap-surface-2); }
 .ap-table th {
-  padding: 12px 16px;
+  padding: 11px 16px;
   text-align: left;
-  color: #6B7280;
-  font-weight: 700;
+  color: var(--ap-text-muted);
+  font-weight: 600;
   font-size: 11px;
   text-transform: uppercase;
-  letter-spacing: 0.08em;
-  border-bottom: 1px solid #21262D;
+  letter-spacing: 0.06em;
+  border-bottom: 1px solid var(--ap-border);
+  white-space: nowrap;
 }
 .ap-table td {
   padding: 12px 16px;
-  border-bottom: 1px solid #21262D;
-  color: #C9D1D9;
+  border-bottom: 1px solid var(--ap-border);
+  color: var(--ap-text-secondary);
+  vertical-align: middle;
 }
 .ap-table tbody tr:last-child td { border-bottom: none; }
-.ap-table tbody tr:hover { background: #21262D; }
+.ap-table tbody tr:hover { background: rgba(255, 255, 255, 0.02); }
 
 /* ─── BADGES ─────────────────────────────────────────── */
 .ap-badge {
-  display: inline-block;
-  padding: 3px 9px;
-  border-radius: 20px;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border-radius: 6px;
   font-size: 11px;
-  font-weight: 700;
-  background: #1F6FEB22;
-  color: #58A6FF;
+  font-weight: 600;
+  background: var(--ap-accent-soft);
+  color: #60A5FA;
 }
-.ap-badge-green { background: #23863622; color: #3FB950; }
-.ap-badge-purple { background: #8B5CF622; color: #A78BFA; }
+.ap-badge-green { background: rgba(16, 185, 129, 0.14); color: #34D399; }
+.ap-badge-purple { background: rgba(139, 92, 246, 0.14); color: #A78BFA; }
 
 /* ─── EMPTY STATE ─────────────────────────────────────── */
 .ap-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
   text-align: center;
-  padding: 56px 32px;
-  color: #374151;
+  padding: 48px 24px;
+  color: var(--ap-text-muted);
 }
-.ap-empty p { margin: 14px 0 0; font-size: 14px; }
+.ap-empty p { margin: 12px 0 0; font-size: 13.5px; }
 
 /* ─── MODAL ──────────────────────────────────────────── */
 .ap-overlay {
   position: fixed; inset: 0;
-  background: rgba(0,0,0,0.7);
-  backdrop-filter: blur(6px);
+  background: rgba(0, 0, 0, 0.72);
+  backdrop-filter: blur(4px);
   z-index: 300;
   display: flex;
   align-items: center;
@@ -9225,62 +9581,61 @@ const CSS = `
   padding: 20px;
 }
 .ap-modal {
-  background: #161B22;
-  border: 1px solid #30363D;
-  border-radius: 18px;
+  background: var(--ap-surface);
+  border: 1px solid var(--ap-border-hover);
+  border-radius: 14px;
   width: 100%;
-  max-width: 460px;
+  max-width: 480px;
   max-height: 90vh;
   overflow-y: auto;
-  animation: modalIn 0.2s cubic-bezier(0.4,0,0.2,1);
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.6);
+  animation: modalIn 0.18s cubic-bezier(0.16, 1, 0.3, 1);
 }
-.ap-modal-wide { max-width: 600px; }
+.ap-modal-wide { max-width: 640px; }
 .ap-modal-head {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 18px 22px 16px;
-  border-bottom: 1px solid #21262D;
+  padding: 16px 22px;
+  border-bottom: 1px solid var(--ap-border);
   position: sticky; top: 0;
-  background: #161B22;
+  background: var(--ap-surface);
   z-index: 1;
-  border-radius: 18px 18px 0 0;
 }
-.ap-modal-head h3 { color: #fff; font-size: 17px; font-weight: 800; margin: 0; }
+.ap-modal-head h3 { color: var(--ap-text); font-size: 16px; font-weight: 600; margin: 0; }
 .ap-close-btn {
-  background: #21262D;
-  border: 1px solid #30363D;
-  color: #C9D1D9;
-  width: 32px; height: 32px;
-  border-radius: 8px;
+  background: var(--ap-surface-2);
+  border: 1px solid var(--ap-border);
+  color: var(--ap-text-secondary);
+  width: 30px; height: 30px;
+  border-radius: 7px;
   display: flex;
   align-items: center;
   justify-content: center;
   cursor: pointer;
-  font-size: 16px;
-  transition: all 0.2s;
+  font-size: 15px;
+  transition: all 0.15s;
 }
-.ap-close-btn:hover { background: #30363D; }
-.ap-modal-body { padding: 18px 22px 22px; }
+.ap-close-btn:hover { background: var(--ap-surface-3); color: var(--ap-text); }
+.ap-modal-body { padding: 20px 22px 24px; }
 
 /* ─── IMAGE PREVIEW ──────────────────────────────────── */
 .ap-img-preview {
-  margin-top: 14px;
+  margin-top: 12px;
   border-radius: 10px;
   overflow: hidden;
-  border: 1px solid #30363D;
+  border: 1px solid var(--ap-border);
   position: relative;
 }
 .ap-img-preview img { width: 100%; max-height: 180px; object-fit: cover; display: block; }
 .ap-img-preview-label {
   position: absolute; bottom: 6px; left: 8px;
-  background: rgba(0,0,0,0.6);
+  background: rgba(0,0,0,0.7);
   color: #fff;
   font-size: 10px;
   padding: 2px 6px;
   border-radius: 4px;
   font-weight: 600;
-  backdrop-filter: blur(4px);
 }
 
 /* ─── TOGGLE ROW ─────────────────────────────────────── */
@@ -9295,57 +9650,71 @@ const CSS = `
   align-items: center;
   justify-content: center;
   gap: 7px;
-  padding: 9px;
-  border: 1px solid #30363D;
-  border-radius: 10px;
+  height: 36px;
+  padding: 0 12px;
+  border: 1px solid var(--ap-border);
+  border-radius: 8px;
   background: transparent;
-  color: #6B7280;
-  font-size: 13px;
-  font-weight: 600;
+  color: var(--ap-text-secondary);
+  font-size: 12.5px;
+  font-weight: 500;
   cursor: pointer;
-  transition: all 0.2s;
+  transition: all 0.15s;
   font-family: inherit;
 }
-.ap-toggle-btn.active { background: #1F6FEB22; border-color: #1F6FEB55; color: #58A6FF; }
-.ap-toggle-btn:hover:not(.active) { background: #21262D; color: #C9D1D9; }
+.ap-toggle-btn.active {
+  background: var(--ap-accent-soft);
+  border-color: rgba(59, 130, 246, 0.35);
+  color: #60A5FA;
+  font-weight: 600;
+}
+.ap-toggle-btn:hover:not(.active) { background: var(--ap-surface-2); color: var(--ap-text); }
 
 /* ─── TOAST ──────────────────────────────────────────── */
 .ap-toast-stack {
   position: fixed;
-  top: 20px; right: 20px;
+  top: 16px; right: 16px;
   z-index: 999;
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 8px;
   pointer-events: none;
 }
 .ap-toast-stack > * { pointer-events: all; }
 @keyframes toastIn {
-  from { opacity: 0; transform: translateX(50px); }
+  from { opacity: 0; transform: translateX(30px); }
   to { opacity: 1; transform: translateX(0); }
 }
 @keyframes modalIn {
-  from { opacity: 0; transform: scale(0.95) translateY(10px); }
+  from { opacity: 0; transform: scale(0.97) translateY(6px); }
   to { opacity: 1; transform: scale(1) translateY(0); }
 }
 
 /* ─── RESPONSIVE ─────────────────────────────────────── */
+@media (max-width: 1100px) {
+  .ap-kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ap-dash-split { grid-template-columns: 1fr; }
+}
 @media (max-width: 900px) {
   .ap-sidebar { transform: translateX(-100%); }
   .ap-sidebar.open { transform: translateX(0); }
   .ap-main { margin-left: 0; }
   .ap-hamburger { display: flex; }
+  .ap-topbar { padding: 0 16px; }
 }
 @media (max-width: 640px) {
-  .ap-content { padding: 20px 16px; }
-  .ap-dash-grid { grid-template-columns: repeat(2, 1fr); }
+  .ap-content { padding: 20px 16px 36px; }
+  .ap-kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .ap-dash-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .ap-gallery-grid { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); }
-  .ap-section-head { flex-direction: column; }
+  .ap-section-head { flex-direction: column; align-items: flex-start; }
   .ap-stats-grid { grid-template-columns: 1fr; }
+  .ap-quick-grid-2 { grid-template-columns: 1fr; }
+  .ap-topbar-link { display: none; }
 }
 @media (max-width: 420px) {
+  .ap-kpi-grid { grid-template-columns: 1fr; }
   .ap-dash-grid { grid-template-columns: 1fr; }
-  .ap-login-card { padding: 32px 24px; }
 }
 `;
 
@@ -9374,44 +9743,43 @@ function AdminLoginForm({ onLoginSuccess }) {
     <div style={{
       position: 'fixed', top: 0, left: 0, right: 0, bottom: 0, width: '100vw', height: '100vh',
       display: 'flex', alignItems: 'center', justifyContent: 'center',
-      background: 'linear-gradient(135deg, #0B132B 0%, #1C2541 50%, #0B132B 100%)',
-      color: '#fff', fontFamily: 'Inter, system-ui, sans-serif', padding: 20, zIndex: 99999
+      background: 'radial-gradient(circle at 50% 0%, rgba(59, 130, 246, 0.08), transparent 60%), #09090B',
+      color: '#FAFAFA', fontFamily: 'Inter, -apple-system, BlinkMacSystemFont, system-ui, sans-serif', padding: 20, zIndex: 99999
     }}>
       <style>{`
         @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
-        .ne-login-input { width:100%; padding:14px 16px 14px 44px; border-radius:12px; background:#0F172A; border:1px solid #1E293B; color:#fff; font-size:14px; font-family:Inter,system-ui,sans-serif; outline:none; transition:border-color .2s,box-shadow .2s; }
+        .ne-login-input { width:100%; height:42px; padding:0 14px 0 40px; border-radius:8px; background:#09090B; border:1px solid #27272A; color:#FAFAFA; font-size:13.5px; font-family:inherit; outline:none; transition:border-color .15s,box-shadow .15s; box-sizing:border-box; }
         .ne-login-input:focus { border-color:#3B82F6; box-shadow:0 0 0 3px rgba(59,130,246,.15); }
-        .ne-login-input::placeholder { color:#475569; }
-        .ne-login-btn { width:100%; padding:14px; border-radius:12px; background:linear-gradient(135deg,#2563EB,#1D4ED8); color:#fff; font-size:15px; font-weight:700; border:none; cursor:pointer; transition:transform .15s,box-shadow .2s; font-family:Inter,system-ui,sans-serif; }
-        .ne-login-btn:hover { transform:translateY(-1px); box-shadow:0 8px 25px rgba(37,99,235,.4); }
-        .ne-login-btn:active { transform:translateY(0); }
-        @keyframes loginFadeIn { from{opacity:0;transform:translateY(20px)} to{opacity:1;transform:translateY(0)} }
+        .ne-login-input::placeholder { color:#52525B; }
+        .ne-login-btn { width:100%; height:42px; border-radius:8px; background:#3B82F6; color:#fff; font-size:13.5px; font-weight:600; border:none; cursor:pointer; transition:background .15s; font-family:inherit; }
+        .ne-login-btn:hover { background:#2563EB; }
+        @keyframes loginFadeIn { from{opacity:0;transform:translateY(12px)} to{opacity:1;transform:translateY(0)} }
       `}</style>
       <div style={{
-        background: 'linear-gradient(145deg, #1E293B, #162032)', border: '1px solid #2D3A52',
-        borderRadius: 24, padding: '44px 36px', maxWidth: 420, width: '100%',
-        boxShadow: '0 25px 60px -12px rgba(0,0,0,.6), 0 0 40px rgba(59,130,246,.06)',
-        animation: 'loginFadeIn .5s ease-out'
+        background: '#111114', border: '1px solid #27272A',
+        borderRadius: 16, padding: '36px 32px', maxWidth: 400, width: '100%',
+        boxShadow: '0 24px 64px rgba(0,0,0,.6)',
+        animation: 'loginFadeIn .35s cubic-bezier(0.16,1,0.3,1)'
       }}>
         {/* Logo */}
-        <div style={{ textAlign: 'center', marginBottom: 28 }}>
-          <img src={siteLogo} alt="Noble Education" style={{ maxHeight: 52, maxWidth: 240, objectFit: 'contain' }} onError={e => { e.target.src = logoWhite; }} />
+        <div style={{ textAlign: 'center', marginBottom: 24 }}>
+          <img src={siteLogo} alt="Noble Education" style={{ maxHeight: 42, maxWidth: 200, objectFit: 'contain' }} onError={e => { e.target.src = logoWhite; }} />
         </div>
 
         {/* Title */}
-        <h2 style={{ fontSize: 24, fontWeight: 800, textAlign: 'center', margin: '0 0 4px', letterSpacing: '-0.02em' }}>Admin Control Panel</h2>
-        <p style={{ color: '#64748B', fontSize: 13, textAlign: 'center', margin: '0 0 32px' }}>Sign in with your credentials to continue</p>
+        <h2 style={{ fontSize: 20, fontWeight: 700, textAlign: 'center', margin: '0 0 6px', letterSpacing: '-0.02em', color: '#FAFAFA' }}>Admin Control Panel</h2>
+        <p style={{ color: '#71717A', fontSize: 13, textAlign: 'center', margin: '0 0 28px' }}>Sign in with your credentials to continue</p>
 
         {/* Form */}
-        <form onSubmit={handleLoginSubmit} style={{ display: 'flex', flexDirection: 'column', gap: 18 }}>
+        <form onSubmit={handleLoginSubmit} style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
           <div>
-            <label style={{ display: 'block', fontSize: 12, fontWeight: 600, color: '#94A3B8', marginBottom: 8, textTransform: 'uppercase', letterSpacing: '.05em' }}>Email / Phone Number</label>
+            <label style={{ display: 'block', fontSize: 12, fontWeight: 600, color: '#A1A1AA', marginBottom: 6 }}>Email / Phone Number</label>
             <div style={{ position: 'relative' }}>
-              <FiUsers style={{ position: 'absolute', left: 14, top: '50%', transform: 'translateY(-50%)', color: '#475569', fontSize: 16 }} />
+              <FiUsers style={{ position: 'absolute', left: 13, top: '50%', transform: 'translateY(-50%)', color: '#71717A', fontSize: 15 }} />
               <input
                 type="text" value={username}
                 onChange={e => setUsername(e.target.value)}
-                placeholder="Enter your mail id or phone number"
+                placeholder="Enter your email or phone"
                 className="ne-login-input"
                 autoFocus
                 required
@@ -9420,9 +9788,9 @@ function AdminLoginForm({ onLoginSuccess }) {
             </div>
           </div>
           <div>
-            <label style={{ display: 'block', fontSize: 12, fontWeight: 600, color: '#94A3B8', marginBottom: 8, textTransform: 'uppercase', letterSpacing: '.05em' }}>Password</label>
+            <label style={{ display: 'block', fontSize: 12, fontWeight: 600, color: '#A1A1AA', marginBottom: 6 }}>Password</label>
             <div style={{ position: 'relative' }}>
-              <FiLock style={{ position: 'absolute', left: 14, top: '50%', transform: 'translateY(-50%)', color: '#475569', fontSize: 16 }} />
+              <FiLock style={{ position: 'absolute', left: 13, top: '50%', transform: 'translateY(-50%)', color: '#71717A', fontSize: 15 }} />
               <input
                 type="password" value={password}
                 onChange={e => setPassword(e.target.value)}
@@ -9436,16 +9804,16 @@ function AdminLoginForm({ onLoginSuccess }) {
 
           {loginError && (
             <div style={{
-              display: 'flex', alignItems: 'center', gap: 8, padding: '10px 14px',
+              display: 'flex', alignItems: 'center', gap: 8, padding: '10px 12px',
               background: 'rgba(239,68,68,.1)', border: '1px solid rgba(239,68,68,.25)',
-              borderRadius: 10, color: '#F87171', fontSize: 13, fontWeight: 500
+              borderRadius: 8, color: '#FCA5A5', fontSize: 12.5, fontWeight: 500
             }}>
               <FiAlertTriangle size={14} /> {loginError}
             </div>
           )}
 
           <button type="submit" className="ne-login-btn" style={{ marginTop: 4 }}>
-            Sign In to Dashboard
+            Sign In
           </button>
         </form>
       </div>

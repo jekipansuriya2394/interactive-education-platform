@@ -178,16 +178,18 @@ export default function App() {
       {/* Promo Popup (Homepage Only) */}
       {(currentPath === '/' || currentPath === '') && <PromoPopup isLoading={isLoading} currentPath={currentPath} />}
 
-      {/* Floating WhatsApp Action Button (Desktop Only) */}
-      <a
-        href={`https://wa.me/${contact.whatsapp}`}
-        target="_blank"
-        rel="noopener noreferrer"
-        className="hidden md:flex fixed bottom-6 right-6 z-50 w-14 h-14 bg-green-600 hover:bg-green-700 text-white rounded-full shadow-[0_0_20px_rgba(22,163,74,0.4)] hover:shadow-[0_0_30px_rgba(22,163,74,0.6)] transition-all duration-300 text-3xl items-center justify-center hover:scale-110 active:scale-95 cursor-pointer"
-        aria-label="Chat on WhatsApp"
-      >
-        <FaWhatsapp />
-      </a>
+      {/* Floating WhatsApp Action Button (Desktop Only, hidden in Admin Panel) */}
+      {!isAdminPath && (
+        <a
+          href={`https://wa.me/${contact.whatsapp}`}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="hidden md:flex fixed bottom-6 right-6 z-50 w-14 h-14 bg-green-600 hover:bg-green-700 text-white rounded-full shadow-[0_0_20px_rgba(22,163,74,0.4)] hover:shadow-[0_0_30px_rgba(22,163,74,0.6)] transition-all duration-300 text-3xl items-center justify-center hover:scale-110 active:scale-95 cursor-pointer"
+          aria-label="Chat on WhatsApp"
+        >
+          <FaWhatsapp />
+        </a>
+      )}
 
       {/* Premium Page Transition Loader Overlay */}
       {isLoading && !isAdminPath && (
