@@ -1,5 +1,53 @@
 [
   {
+    "id": "1796304003694_eoz4l",
+    "timestamp": "2026-12-03T13:20:03.694Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"content_production\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1796304003693_5c6y4",
+    "timestamp": "2026-12-03T13:20:03.693Z",
+    "level": "info",
+    "agentId": "contentPublisher",
+    "message": "Queued \"Candlestick Patterns Explained: Pin Bar, Engulfing & Doji\" in Approval Centre for admin review.",
+    "meta": {}
+  },
+  {
+    "id": "1796304003690_ngcb4",
+    "timestamp": "2026-12-03T13:20:03.690Z",
+    "level": "info",
+    "agentId": "mediaCreator",
+    "message": "Generated educational featured image and diagram for \"candlestick-patterns-explained-pin-bar-engulfing-d\".",
+    "meta": {}
+  },
+  {
+    "id": "1796304003688_ew6do",
+    "timestamp": "2026-12-03T13:20:03.688Z",
+    "level": "info",
+    "agentId": "blogWriter",
+    "message": "Generated educational article draft: \"Candlestick Patterns Explained: Pin Bar, Engulfing & Doji\".",
+    "meta": {}
+  },
+  {
+    "id": "1796304003686_cgb5b",
+    "timestamp": "2026-12-03T13:20:03.686Z",
+    "level": "info",
+    "agentId": "seoGrowth",
+    "message": "SEO audit completed across 0 articles.",
+    "meta": {}
+  },
+  {
+    "id": "1796304003684_mdvvd",
+    "timestamp": "2026-12-03T13:20:03.684Z",
+    "level": "info",
+    "agentId": "marketResearch",
+    "message": "Research completed for \"Candlestick Patterns Explained: Pin Bar, Engulfing & Doji\" with 6 verifiable sources.",
+    "meta": {}
+  },
+  {
     "id": "1796302798930_60fqr",
     "timestamp": "2026-12-03T12:59:58.930Z",
     "level": "info",

@@ -1,6 +1,36 @@
 {
   "audits": [
     {
+      "id": "seo_1796304003685",
+      "auditedAt": "2026-12-03T13:20:03.685Z",
+      "totalPostsAudited": 0,
+      "cannibalizationWarnings": [],
+      "missingMetaSlugs": [],
+      "recommendations": [
+        "Continue building topic clusters around Price Action, Risk Management, and Options Education."
+      ],
+      "latestOptimization": {
+        "optimizedTitle": "Candlestick Patterns Explained: Pin Bar, Engulfing & Doji",
+        "keywords": [
+          "candlestick patterns",
+          "pin bar",
+          "bullish engulfing"
+        ],
+        "schemaMarkup": {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Candlestick Patterns Explained: Pin Bar, Engulfing & Doji",
+          "description": "Educational guide on Candlestick Patterns Explained: Pin Bar, Engulfing & Doji",
+          "author": {
+            "@type": "Organization",
+            "name": "Noble Education"
+          },
+          "datePublished": "2026-12-03T13:20:03.685Z"
+        },
+        "seoScore": 94
+      }
+    },
+    {
       "id": "seo_1796302789944",
       "auditedAt": "2026-12-03T12:59:49.944Z",
       "totalPostsAudited": 0,

@@ -1,6 +1,72 @@
 {
   "reports": [
     {
+      "id": "res_1796304003683",
+      "createdAt": "2026-12-03T13:20:03.683Z",
+      "recommendedTopic": "Candlestick Patterns Explained: Pin Bar, Engulfing & Doji",
+      "category": "Technical Analysis",
+      "keywords": [
+        "candlestick patterns",
+        "pin bar",
+        "bullish engulfing"
+      ],
+      "educationalAngles": [
+        "How Technical Analysis concepts apply during current Indian & global market volatility",
+        "Step-by-step educational breakdown with risk-management guardrails (no trading signals)"
+      ],
+      "sources": [
+        {
+          "headline": "",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/navneet-education-among-7-stocks-hitting-52-week-low-slipped-up-to-11-in-a-month/slideshow/136417741.cms",
+          "publishedAt": "2026-12-03T12:02:59.000Z",
+          "source": "Economic Times Markets",
+          "region": "India",
+          "fetchedAt": "2026-12-03T13:20:03.456Z"
+        },
+        {
+          "headline": "",
+          "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-ends-choppy-day-flat-all-eyes-turn-to-rbi-policy-outcome/articleshow/136414073.cms",
+          "publishedAt": "2026-12-03T10:42:57.000Z",
+          "source": "Economic Times Markets",
+          "region": "India",
+          "fetchedAt": "2026-12-03T13:20:03.456Z"
+        },
+        {
+          "headline": "",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/from-covid-era-cuts-to-inflation-battles-rbis-repo-rate-journey-since-2020/slideshow/136412448.cms",
+          "publishedAt": "2026-12-03T09:47:49.000Z",
+          "source": "Economic Times Markets",
+          "region": "India",
+          "fetchedAt": "2026-12-03T13:20:03.456Z"
+        },
+        {
+          "headline": "",
+          "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/cryptocurrency-crash-bitcoin-sinks-5-drops-below-56000-after-us-tech-companies-sound-quantum-security-alarm/articleshow/136411558.cms",
+          "publishedAt": "2026-12-03T09:24:35.000Z",
+          "source": "Economic Times Markets",
+          "region": "India",
+          "fetchedAt": "2026-12-03T13:20:03.456Z"
+        },
+        {
+          "headline": "",
+          "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-steady-before-rbi-policy-verdict/articleshow/136407421.cms",
+          "publishedAt": "2026-12-03T07:38:43.000Z",
+          "source": "Economic Times Markets",
+          "region": "India",
+          "fetchedAt": "2026-12-03T13:20:03.456Z"
+        },
+        {
+          "headline": "",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/kalyan-jewellers-godfrey-phillips-among-7-midcap-stocks-showing-consistent-sales-growth-over-5-years/slideshow/136404256.cms",
+          "publishedAt": "2026-12-03T05:44:43.000Z",
+          "source": "Economic Times Markets",
+          "region": "India",
+          "fetchedAt": "2026-12-03T13:20:03.456Z"
+        }
+      ],
+      "verifiedCount": 6
+    },
+    {
       "id": "res_1796302789843",
       "createdAt": "2026-12-03T12:59:49.843Z",
       "recommendedTopic": "Price Action & Market Structure for Beginners",
@@ -68,6 +134,7 @@
     }
   ],
   "usedTopics": [
+    "Candlestick Patterns Explained: Pin Bar, Engulfing & Doji",
     "Price Action & Market Structure for Beginners"
   ]
 }
