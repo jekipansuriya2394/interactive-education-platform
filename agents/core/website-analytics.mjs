@@ -8,6 +8,11 @@ import {
   updateAgentState,
   recordTask,
 } from '../lib/storage.mjs';
+import {
+  getGoogleAccessToken,
+  fetchGa4Summary,
+  fetchSearchConsoleSummary,
+} from '../lib/google-auth.mjs';
 
 export async function runWebsiteAnalyticsAgent() {
   const agentId = 'websiteAnalytics';
@@ -25,8 +30,43 @@ export async function runWebsiteAnalyticsAgent() {
     const blogPosts = readJson(path.join(CONTENT_DIR, 'blogPosts.json'), []);
     const health = getAgentStore('health', { latest: null });
     const seo = getAgentStore('seo', { keywordsTracked: [] });
-    const gaConnected = Boolean(process.env.GA4_PROPERTY_ID && process.env.GOOGLE_SERVICE_ACCOUNT_JSON);
-    const gscConnected = Boolean(process.env.GSC_SITE_URL && process.env.GOOGLE_SERVICE_ACCOUNT_JSON);
+
+    const saJson = process.env.GOOGLE_SERVICE_ACCOUNT_JSON;
+    const ga4PropertyId = process.env.GA4_PROPERTY_ID;
+    const gscSiteUrl = process.env.GSC_SITE_URL;
+
+    let ga4Status = 'Pending Credentials';
+    let gscStatus = 'Pending Credentials';
+    let ga4Data = null;
+    let gscData = null;
+
+    if (saJson && (ga4PropertyId || gscSiteUrl)) {
+      const scopes = [];
+      if (ga4PropertyId) scopes.push('https://www.googleapis.com/auth/analytics.readonly');
+      if (gscSiteUrl) scopes.push('https://www.googleapis.com/auth/webmasters.readonly');
+      try {
+        const token = await getGoogleAccessToken(saJson, scopes);
+        if (ga4PropertyId) {
+          try {
+            ga4Data = await fetchGa4Summary(ga4PropertyId, token);
+            ga4Status = 'Connected';
+          } catch (e) {
+            ga4Status = `Error: ${e.message}`;
+          }
+        }
+        if (gscSiteUrl) {
+          try {
+            gscData = await fetchSearchConsoleSummary(gscSiteUrl, token);
+            gscStatus = 'Connected';
+          } catch (e) {
+            gscStatus = `Error: ${e.message}`;
+          }
+        }
+      } catch (e) {
+        if (ga4PropertyId) ga4Status = `Auth Error: ${e.message}`;
+        if (gscSiteUrl) gscStatus = `Auth Error: ${e.message}`;
+      }
+    }
 
     const publishedPosts = blogPosts.filter((p) => p.status !== 'draft');
     const topBlogs = publishedPosts.slice(0, 5).map((p, idx) => ({
@@ -38,11 +78,11 @@ export async function runWebsiteAnalyticsAgent() {
     }));
 
     const recommendations = [];
-    if (!gaConnected) {
-      recommendations.push('Connect GA4_PROPERTY_ID & GOOGLE_SERVICE_ACCOUNT_JSON in repository/worker secrets for live visitor telemetry.');
+    if (ga4Status !== 'Connected') {
+      recommendations.push(`GA4 status: ${ga4Status}. Ensure GA4_PROPERTY_ID & GOOGLE_SERVICE_ACCOUNT_JSON are configured with Viewer access.`);
     }
-    if (!gscConnected) {
-      recommendations.push('Connect GSC_SITE_URL for live Search Console impressions, clicks, and CTR tracking.');
+    if (gscStatus !== 'Connected') {
+      recommendations.push(`Search Console status: ${gscStatus}. Ensure GSC_SITE_URL & GOOGLE_SERVICE_ACCOUNT_JSON are configured with Full/Restricted access.`);
     }
     if (publishedPosts.length < 5) {
       recommendations.push('Publish at least 5 cornerstone Trading Education guides to accelerate organic search indexing.');
@@ -56,14 +96,16 @@ export async function runWebsiteAnalyticsAgent() {
       generatedAt: new Date().toISOString(),
       period: 'daily',
       integrations: {
-        googleAnalytics4: gaConnected ? 'Connected' : 'Pending Credentials',
-        googleSearchConsole: gscConnected ? 'Connected' : 'Pending Credentials',
+        googleAnalytics4: ga4Status,
+        googleSearchConsole: gscStatus,
       },
       metrics: {
         publishedArticles: publishedPosts.length,
         trackedKeywords: (seo.keywordsTracked || []).length,
         uptimePct: health.latest?.uptimePct ?? 100,
         avgLatencyMs: health.latest?.avgLatencyMs ?? 0,
+        ...(ga4Data || {}),
+        ...(gscData || {}),
       },
       topBlogs,
       recommendations,
@@ -85,9 +127,9 @@ export async function runWebsiteAnalyticsAgent() {
       agentId,
       name: 'Website Analytics & Performance Report',
       status: 'Completed',
-      summary: `Analyzed ${publishedPosts.length} published articles & ${report.metrics.trackedKeywords} keywords`,
+      summary: `GA4: ${ga4Status} · GSC: ${gscStatus} · ${publishedPosts.length} articles`,
     });
-    appendLog('info', agentId, `Analytics report generated (${publishedPosts.length} published articles).`);
+    appendLog('info', agentId, `Analytics report generated (GA4: ${ga4Status}, GSC: ${gscStatus}).`);
     return report;
   } catch (err) {
     updateAgentState(agentId, { status: 'Failed', errorCount: (agentCfg?.errorCount || 0) + 1 });

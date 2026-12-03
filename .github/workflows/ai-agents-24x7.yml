@@ -32,6 +32,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: ai-agents-24x7
+  cancel-in-progress: false
+
 jobs:
   run-autonomous-agents:
     runs-on: ubuntu-latest
@@ -80,6 +84,7 @@ jobs:
           git add content/ public/images/ai-blog/ src/data/sync_data.json
           if ! git diff --staged --quiet; then
             git commit -m "chore(ai-agents): autonomous ${{ steps.pick_mode.outputs.mode }} run"
+            git pull --rebase origin main || true
             git push
           else
             echo "No changes to commit."
