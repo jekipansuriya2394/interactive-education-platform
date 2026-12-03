@@ -267,20 +267,20 @@ export default function Navbar() {
           <div className="flex items-center justify-between h-20 gap-3 xl:gap-6">
             
             {/* Left: Logo */}
-            <div className="flex items-center gap-3 flex-shrink-0 mr-3 lg:mr-5 xl:mr-8">
+            <div className="flex items-center gap-3 flex-shrink-0 mr-1 2xl:mr-5">
               <a href="/" onClick={(e) => handleNav(e, '/')} className="flex items-center gap-3">
                 <img
                   src={siteLogo || logoWhite}
                   alt="Noble Education"
-                  className="h-10 sm:h-12 w-auto object-contain transition-transform hover:scale-105"
+                  className="h-8 sm:h-9 2xl:h-11 w-auto object-contain transition-transform hover:scale-105"
                   onError={() => { setSiteLogo(logoWhite); }}
                 />
               </a>
             </div>
 
 
-            {/* Center: Desktop Menu (Clean, spacious, comfortable pill spacing) */}
-            <div className="hidden lg:flex items-center justify-center flex-1 gap-1 xl:gap-2 2xl:gap-3 h-full">
+            {/* Center: Desktop Menu (xl+ so 1024px-1279px uses clean drawer without clipping) */}
+            <div className="hidden xl:flex items-center justify-center flex-1 gap-0.5 2xl:gap-2 h-full min-w-0">
               {navStructure.map((nav) => {
                 const isActive = currentPath === nav.href || (nav.href === '/schools' && (currentPath === '/schools' || currentPath.startsWith('/school')));
                 return (
@@ -295,7 +295,7 @@ export default function Navbar() {
                       onClick={(e) => {
                         handleNav(e, nav.href);
                       }}
-                      className={`desktop-nav-link group flex items-center gap-1 font-bold text-[11px] xl:text-[11.5px] 2xl:text-xs uppercase tracking-wide transition-all duration-200 px-2.5 xl:px-3 py-1.5 rounded-xl whitespace-nowrap focus:outline-none ${
+                      className={`desktop-nav-link group flex items-center gap-0.5 2xl:gap-1 font-bold text-[10px] 2xl:text-xs uppercase tracking-normal 2xl:tracking-wide transition-all duration-200 px-1.5 2xl:px-3 py-1.5 rounded-xl whitespace-nowrap focus:outline-none ${
                         isActive
                           ? 'text-white bg-white/15 shadow-sm font-extrabold'
                           : shouldBeSolid 
@@ -398,15 +398,15 @@ export default function Navbar() {
             </div>
 
             {/* Right: Header CTA Combination */}
-            <div className="flex items-center gap-2 sm:gap-3 flex-shrink-0 ml-3 lg:ml-5 xl:ml-8 relative">
+            <div className="flex items-center gap-2 flex-shrink-0 ml-1 2xl:ml-5 relative">
               
               {/* Google Translate Hidden Element - active in DOM, hidden visually to let loader initialize it */}
               <div id="google_translate_element" style={{ opacity: 0, width: 0, height: 0, overflow: 'hidden', position: 'absolute', pointerEvents: 'none' }}></div>
 
-              <div className="hidden lg:flex items-center gap-3 flex-shrink-0">
+              <div className="hidden xl:flex items-center gap-2 flex-shrink-0">
                 <a 
                   href="#inquiry-form" 
-                  className="bg-[#DC2626] hover:bg-[#B91C1C] text-white font-bold px-3 xl:px-4 py-2.5 rounded-xl text-xs transition-all shadow-[0_0_15px_rgba(220,38,38,0.25)] hover:scale-105 flex-shrink-0 whitespace-nowrap"
+                  className="bg-[#DC2626] hover:bg-[#B91C1C] text-white font-bold px-2.5 2xl:px-4 py-2 rounded-xl text-[10.5px] 2xl:text-xs transition-all shadow-[0_0_15px_rgba(220,38,38,0.25)] hover:scale-105 flex-shrink-0 whitespace-nowrap"
                 >
                   Book Free Counselling
                 </a>
@@ -443,7 +443,7 @@ export default function Navbar() {
               </div>
 
               {/* Hamburger Mobile Icon */}
-              <div className="lg:hidden flex items-center">
+              <div className="xl:hidden flex items-center">
                 <button
                   onClick={() => setIsOpen(!isOpen)}
                   className="p-2 rounded-xl text-white hover:bg-white/5 transition-colors"
@@ -458,7 +458,7 @@ export default function Navbar() {
 
         {/* Mobile Drawer */}
         {isOpen && (
-          <div className="lg:hidden fixed inset-x-0 top-[110px] bottom-0 bg-white z-40 overflow-y-auto border-t border-slate-200 animate-fadeIn">
+          <div className="xl:hidden fixed inset-x-0 top-[110px] bottom-0 bg-white z-40 overflow-y-auto border-t border-slate-200 animate-fadeIn">
             <div className="p-6 space-y-6">
               
               {/* Mobile Header CTAs at top as requested */}

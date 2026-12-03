@@ -197,7 +197,7 @@ export default function Home() {
     <div className="bg-[#F4F6F9] text-[#5A6472] overflow-hidden">
       
       {/* 1. HERO ROTATING BANNER SLIDER */}
-      <section className="relative min-h-[640px] flex items-center text-white overflow-hidden pt-28">
+      <section className="relative min-h-[640px] flex items-center text-white overflow-hidden pt-28 bg-[#0A1E3D]" style={{ backgroundColor: '#0A1E3D' }}>
         <AnimatePresence mode="wait">
           <motion.div
             key={activeBanner}

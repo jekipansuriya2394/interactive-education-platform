@@ -1292,7 +1292,7 @@ function AdminPanel({ onLogout }) {
           title="Student Results Manager"
           subtitle="Add, edit, delete, and reorder student toppers. Top 4 results are featured live on the Homepage!"
           action={adminData.hasPermission('results', 'edit') && (
-            <div style={{ display: 'flex', gap: 10 }}>
+            <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}>
               <button className="ap-btn ap-btn-primary" onClick={() => setEditingResult({ name:'', score:'', exam:'', branch:'', school:'', status:'', image:'', mediaType:'image' })}>
                 <FiPlus /> Add Student Result
               </button>
@@ -4550,7 +4550,7 @@ function AdminPanel({ onLogout }) {
 
         {/* Filter Pills & Search */}
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: 12, alignItems: 'center', marginBottom: 20 }}>
-          <div className="ap-search-bar" style={{ flex: 1, minWidth: 260, marginBottom: 0 }}>
+          <div className="ap-search-bar" style={{ flex: '1 1 220px', minWidth: 0, marginBottom: 0 }}>
             <FiSearch />
             <input
               placeholder="Search by photo title, school name, category..."
@@ -4559,7 +4559,7 @@ function AdminPanel({ onLogout }) {
             />
           </div>
 
-          <div style={{ display: 'flex', gap: 8, overflowX: 'auto', paddingBottom: 4 }}>
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
             {schoolsList.map(sch => (
               <button
                 key={sch}
@@ -5449,7 +5449,7 @@ function AdminPanel({ onLogout }) {
                 setTimeout(() => { window.location.reload(true); }, 300);
               }}
               title="Force reload newest version"
-              className="ap-btn ap-btn-secondary ap-btn-sm"
+              className="ap-btn ap-btn-secondary ap-btn-sm ap-topbar-reload"
             >
               <FiRefreshCw size={13} /> Reload
             </button>
@@ -8900,12 +8900,18 @@ const CSS = `
 .ap-topbar-title {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
   font-size: 14.5px;
   font-weight: 600;
   color: var(--ap-text);
   flex: 1;
   min-width: 0;
+  overflow: hidden;
+}
+.ap-topbar-title span {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 .ap-topbar-icon {
   color: var(--ap-accent);
@@ -9533,26 +9539,29 @@ const CSS = `
 
 /* ─── TABLE ──────────────────────────────────────────── */
 .ap-table-wrap {
+  width: 100%;
+  max-width: 100%;
   overflow-x: auto;
   border: 1px solid var(--ap-border);
   border-radius: 10px;
   background: var(--ap-surface);
+  -webkit-overflow-scrolling: touch;
 }
-.ap-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.ap-table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
 .ap-table thead { background: var(--ap-surface-2); }
 .ap-table th {
-  padding: 11px 16px;
+  padding: 10px 12px;
   text-align: left;
   color: var(--ap-text-muted);
   font-weight: 600;
-  font-size: 11px;
+  font-size: 10.5px;
   text-transform: uppercase;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.05em;
   border-bottom: 1px solid var(--ap-border);
   white-space: nowrap;
 }
 .ap-table td {
-  padding: 12px 16px;
+  padding: 10px 12px;
   border-bottom: 1px solid var(--ap-border);
   color: var(--ap-text-secondary);
   vertical-align: middle;
@@ -9726,10 +9735,15 @@ const CSS = `
   .ap-topbar { padding: 0 16px; }
 }
 @media (max-width: 640px) {
-  .ap-content { padding: 20px 16px 36px; }
+  .ap-content { padding: 18px 14px 36px; }
+  .ap-topbar { padding: 0 12px; gap: 8px; }
+  .ap-topbar-reload { display: none; }
+  .ap-session-pill { padding: 0 7px; gap: 5px; font-size: 11px; height: 28px; }
+  .ap-session-extend { padding: 1px 6px; font-size: 10px; }
+  .ap-section-title { font-size: 19px; word-break: break-word; }
   .ap-kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
   .ap-dash-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .ap-gallery-grid { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); }
+  .ap-gallery-grid { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
   .ap-section-head { flex-direction: column; align-items: flex-start; }
   .ap-stats-grid { grid-template-columns: 1fr; }
   .ap-quick-grid-2 { grid-template-columns: 1fr; }

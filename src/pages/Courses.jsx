@@ -103,9 +103,9 @@ export default function Courses() {
       </section>
 
       {/* Category Tabs */}
-      <section className="py-6 border-b border-slate-200 bg-white sticky top-0 z-30 shadow-sm">
+      <section className="py-5 border-b border-slate-200 bg-white sticky top-0 z-30 shadow-sm">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex items-center gap-2 overflow-x-auto pb-2 scrollbar-none">
+          <div className="flex flex-wrap items-center gap-2">
             <button
               onClick={() => setActiveCategory("All")}
               className={`px-5 py-2.5 rounded-xl font-bold text-xs whitespace-nowrap transition-all ${
