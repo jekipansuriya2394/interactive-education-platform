@@ -1,34 +1,33 @@
 /**
- * Financial Education & Content Safety Guardrails
- * Enforces SEBI-aligned educational boundaries and quality-control checks.
+ * Academic & Examination Content Accuracy Guardrails
+ * Ensures zero fabricated exam dates, cutoffs, results, or trading/off-niche content.
  */
 
-export const EDUCATIONAL_DISCLAIMER_HTML = `
-<div class="blog-callout blog-callout-warning" style="background:#FEF3C7;border-left:4px solid #D97706;padding:16px 20px;border-radius:12px;margin-top:28px;color:#78350F;font-size:13.5px;line-height:1.6;">
-  <strong>Educational Disclaimer:</strong> This article is published strictly for educational and informational purposes only. It does not constitute personalised investment advice, stock tips, trading signals, or a recommendation to buy, sell, or hold any security or derivative. Trading and investing in financial markets involve substantial risk of loss. Always conduct your own research and consult a SEBI-registered financial advisor before making investment decisions.
+export const ACADEMIC_VERIFICATION_NOTICE_HTML = `
+<div class="blog-callout blog-callout-info" style="background:#EFF6FF;border-left:4px solid #1D4ED8;padding:16px 20px;border-radius:12px;margin-top:28px;color:#1E3A8A;font-size:13.5px;line-height:1.6;">
+  <strong>Official Verification Notice:</strong> Students and parents are advised to always cross-check final examination dates, registration deadlines, syllabus circulars, and counselling schedules on the respective official authority portal (NTA, GSEB, CBSE, NCERT, GTU, ACPC, or ACPDC) cited in the references above.
 </div>
 `.trim();
 
-const FORBIDDEN_PATTERNS = [
-  { regex: /guaranteed\s+(profit|returns|income)/i, reason: 'Contains prohibited guaranteed profit/return claim' },
-  { regex: /100%\s+(accurate|sure|winning|profit)/i, reason: 'Contains prohibited 100% accuracy/profit claim' },
-  { regex: /fixed\s+monthly\s+returns/i, reason: 'Contains prohibited fixed return promise' },
-  { regex: /buy\s+now\s+target\s+\d+/i, reason: 'Contains personalised buy/target trading signal' },
-  { regex: /sure\s*shot\s*(call|tip|signal)/i, reason: 'Contains prohibited sure-shot trading tip language' },
+const FORBIDDEN_OFF_NICHE_OR_UNSAFE_PATTERNS = [
+  { regex: /\b(candlestick\s+pattern|price\s+action\s+trading|forex|cryptocurrency|bitcoin|stock\s+market\s+tips|option\s+greeks)\b/i, reason: 'Contains off-niche trading/stock-market content (prohibited)' },
+  { regex: /guaranteed\s+(seat|admission|rank|100%\s+marks)/i, reason: 'Contains unrealistic/prohibited admission or rank guarantee' },
+  { regex: /leaked\s+(question\s+paper|board\s+paper|exam\s+paper)/i, reason: 'Contains prohibited leaked-paper claim' },
+  { regex: /rumour|unconfirmed\s+leak/i, reason: 'Contains unverified rumour language' },
 ];
 
-export function checkFinancialSafety(article) {
+export function checkAcademicAccuracy(article) {
   const issues = [];
   const textToScan = `${article.title || ''} ${article.excerpt || ''} ${article.content || ''}`;
 
-  for (const rule of FORBIDDEN_PATTERNS) {
+  for (const rule of FORBIDDEN_OFF_NICHE_OR_UNSAFE_PATTERNS) {
     if (rule.regex.test(textToScan)) {
       issues.push(rule.reason);
     }
   }
 
-  if (!textToScan.toLowerCase().includes('educational') && !textToScan.toLowerCase().includes('disclaimer')) {
-    issues.push('Missing educational context / risk disclaimer');
+  if (!textToScan.toLowerCase().includes('official') && !textToScan.toLowerCase().includes('verification')) {
+    issues.push('Missing official verification guidance / academic notice');
   }
 
   return {
@@ -52,6 +51,15 @@ export function validateQualityControl(article, existingPosts = []) {
   if (!/<h2/i.test(article.content || '')) {
     failures.push('Missing H2 heading structure');
   }
+  if (!article.category) {
+    failures.push('Missing Education category');
+  }
+  if (!article.contentType) {
+    failures.push('Missing Content Type');
+  }
+  if (!article.examYear) {
+    failures.push('Missing Academic / Examination Year');
+  }
   if (!article.seo?.metaTitle || !article.seo?.metaDescription) {
     failures.push('Missing SEO metaTitle or metaDescription');
   }
@@ -59,15 +67,14 @@ export function validateQualityControl(article, existingPosts = []) {
     failures.push('Missing featured image');
   }
   if (!Array.isArray(article.sources) || article.sources.length === 0) {
-    failures.push('Missing verifiable research sources');
+    failures.push('Missing verifiable official research sources');
   }
 
-  const safety = checkFinancialSafety(article);
-  if (!safety.safe) {
-    failures.push(...safety.issues);
+  const accuracy = checkAcademicAccuracy(article);
+  if (!accuracy.safe) {
+    failures.push(...accuracy.issues);
   }
 
-  // Duplicate check
   const normalizedTitle = (article.title || '').trim().toLowerCase();
   const dup = existingPosts.some(
     (p) =>

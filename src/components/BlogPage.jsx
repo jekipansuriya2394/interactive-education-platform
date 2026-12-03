@@ -35,13 +35,25 @@ const ArrowLeftIcon = () => (
   </svg>
 );
 
-const categories = ['All', 'Education Tips', 'Exam Guides', 'Results', 'Events', 'Announcements'];
+const categories = [
+  'All',
+  'School Education (Std 8-12)',
+  'JEE Main & Advanced',
+  'NEET UG',
+  'GUJCET',
+  'Diploma & DDCET',
+  'Degree Engineering',
+  'Competitive Exams',
+  'Events',
+  'Education Tips',
+];
 
 const BlogPage = () => {
   const [posts, setPosts] = useState(() => adminData.getData('blogPosts') || []);
   const [loading, setLoading] = useState(false);
   const [searchQuery, setSearchQuery] = useState('');
   const [activeCategory, setActiveCategory] = useState('All');
+  const [activeYear, setActiveYear] = useState('All');
   const [selectedPost, setSelectedPost] = useState(null);
   const [lightboxImage, setLightboxImage] = useState(null);
 
@@ -75,10 +87,11 @@ const BlogPage = () => {
         (post.excerpt || '').toLowerCase().includes(searchQuery.toLowerCase());
       
       const matchesCategory = activeCategory === 'All' || post.category === activeCategory;
+      const matchesYear = activeYear === 'All' || post.examYear === activeYear;
       
-      return matchesSearch && matchesCategory;
+      return matchesSearch && matchesCategory && matchesYear;
     });
-  }, [posts, searchQuery, activeCategory]);
+  }, [posts, searchQuery, activeCategory, activeYear]);
 
   // Related posts (same category, excluding current)
   const getRelatedPosts = (currentPost) => {
@@ -302,21 +315,39 @@ const BlogPage = () => {
         </div>
       </section>
 
-      {/* Filter Tabs */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex justify-center gap-3 flex-wrap">
-        {categories.map((cat, idx) => (
-          <button
-            key={idx}
-            onClick={() => setActiveCategory(cat)}
-            className={`px-5 py-2 rounded-full text-xs font-bold uppercase tracking-wider transition-all border ${
-              activeCategory === cat
-                ? 'bg-[#1C2E60] text-white border-[#1C2E60] shadow-md'
-                : 'bg-white text-zinc-500 border-slate-200 hover:text-[#0F172A] hover:border-slate-300'
-            }`}
-          >
-            {cat}
-          </button>
-        ))}
+      {/* Filter Tabs & Academic Year */}
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col items-center gap-4">
+        <div className="flex justify-center gap-2.5 flex-wrap">
+          {categories.map((cat, idx) => (
+            <button
+              key={idx}
+              onClick={() => setActiveCategory(cat)}
+              className={`px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wider transition-all border ${
+                activeCategory === cat
+                  ? 'bg-[#1C2E60] text-white border-[#1C2E60] shadow-md'
+                  : 'bg-white text-zinc-500 border-slate-200 hover:text-[#0F172A] hover:border-slate-300'
+              }`}
+            >
+              {cat}
+            </button>
+          ))}
+        </div>
+        <div className="flex items-center gap-2 text-xs">
+          <span className="font-bold text-slate-500 uppercase tracking-wider">Academic Year:</span>
+          {['All', '2026-27', '2025-26'].map((yr) => (
+            <button
+              key={yr}
+              onClick={() => setActiveYear(yr)}
+              className={`px-3 py-1 rounded-lg font-bold transition-all border ${
+                activeYear === yr
+                  ? 'bg-[#DC2626] text-white border-[#DC2626]'
+                  : 'bg-white text-slate-600 border-slate-200 hover:border-slate-300'
+              }`}
+            >
+              {yr === 'All' ? 'All Years' : yr}
+            </button>
+          ))}
+        </div>
       </div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">

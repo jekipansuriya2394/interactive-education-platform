@@ -9,13 +9,13 @@ import { apiPost } from '../services/apiClient';
 
 const AGENT_META = [
   { id: 'websiteManager', num: 1, role: '24/7 Uptime, Speed & Technical Health', icon: FiActivity },
-  { id: 'marketResearch', num: 2, role: 'Verifiable Financial & Market Research', icon: FiSearch },
-  { id: 'blogWriter', num: 3, role: 'SEO-Structured Trading Education Writer', icon: FiBookOpen },
-  { id: 'mediaCreator', num: 4, role: 'Educational Diagrams & Featured Media', icon: FiImage },
-  { id: 'seoGrowth', num: 5, role: 'Keywords, Schema & Cannibalization', icon: FiBarChart2 },
+  { id: 'marketResearch', num: 2, role: 'Official Exam, Board & University Research', icon: FiSearch },
+  { id: 'blogWriter', num: 3, role: 'SEO-Structured Academic & Exam Writer', icon: FiBookOpen },
+  { id: 'mediaCreator', num: 4, role: 'Educational Banners & Study Roadmaps', icon: FiImage },
+  { id: 'seoGrowth', num: 5, role: 'Exam Keywords, Schema & Cannibalization', icon: FiBarChart2 },
   { id: 'contentPublisher', num: 6, role: 'CMS Publishing & Approval Queue', icon: FiSend },
-  { id: 'websiteAnalytics', num: 7, role: 'Traffic, Engagement & Recommendations', icon: FiLayers },
-  { id: 'contentUpdater', num: 8, role: 'Outdated Article Refresh & Revisions', icon: FiRefreshCw },
+  { id: 'websiteAnalytics', num: 7, role: 'Traffic, Search Queries & Engagement', icon: FiLayers },
+  { id: 'contentUpdater', num: 8, role: 'Syllabus, Exam & Admission Refresh', icon: FiRefreshCw },
   { id: 'supervisor', num: 9, role: 'Chief Operating Coordinator & QC Gate', icon: FiShield },
 ];
 
@@ -199,7 +199,7 @@ export default function AgentsDashboard({ showToast }) {
         <div>
           <h1 className="ap-section-title">Autonomous AI Website Management (24/7)</h1>
           <p className="ap-section-sub">
-            9-Agent Trading Education Team · Research, SEO, Writing, Media, Publishing, Health &amp; Analytics
+            9-Agent Education &amp; Academic Updates Team · Std 8–12, JEE, NEET, GUJCET, Diploma, DDCET &amp; Engineering
           </p>
         </div>
         <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
@@ -475,9 +475,9 @@ export default function AgentsDashboard({ showToast }) {
         <div className="ap-stack-lg">
           <div className="ap-card" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 12 }}>
             <div>
-              <h3 style={{ margin: 0, fontSize: 15, fontWeight: 700 }}>Trading Market Research Feed</h3>
+              <h3 style={{ margin: 0, fontSize: 15, fontWeight: 700 }}>Education &amp; Exam Research Feed</h3>
               <p style={{ margin: '4px 0 0', fontSize: 12.5, color: 'var(--ap-text-secondary)' }}>
-                Verifiable Indian &amp; global financial sources with timestamps (educational topics only, zero invented data).
+                Verifiable official portals (NTA, GSEB, CBSE, NCERT, GTU, ACPC, ACPDC) &amp; education news with timestamps.
               </p>
             </div>
             <button type="button" className="ap-btn ap-btn-primary ap-btn-sm" onClick={() => runAgentOrPipeline({ agentId: 'marketResearch', label: 'Market Research Agent' })}>
@@ -559,7 +559,7 @@ export default function AgentsDashboard({ showToast }) {
             <div>
               <h3 style={{ margin: 0, fontSize: 15, fontWeight: 700 }}>AI Generated Educational Media</h3>
               <p style={{ margin: '4px 0 0', fontSize: 12.5, color: 'var(--ap-text-secondary)' }}>
-                Conceptual candlestick diagrams &amp; risk-management infographics with descriptive ALT text.
+                Academic exam banners &amp; study roadmap infographics with descriptive ALT text.
               </p>
             </div>
             <button type="button" className="ap-btn ap-btn-primary ap-btn-sm" onClick={() => runAgentOrPipeline({ agentId: 'mediaCreator', label: 'Media Creator Agent' })}>
@@ -728,12 +728,12 @@ export default function AgentsDashboard({ showToast }) {
           </div>
 
           <div className="ap-card">
-            <h3 className="ap-card-title"><FiSettings style={{ marginRight: 8 }} /> Niche &amp; Safety Guardrails</h3>
+            <h3 className="ap-card-title"><FiSettings style={{ marginRight: 8 }} /> Niche &amp; Accuracy Guardrails</h3>
             <p style={{ fontSize: 13, color: 'var(--ap-text-secondary)', margin: '0 0 8px' }}>
-              <strong>Primary Niche:</strong> {state?.config?.niche?.primary || 'Trading Education & Financial Markets'}
+              <strong>Primary Niche:</strong> {state?.config?.niche?.primary || 'Education, Academic Updates, Entrance Exams & Engineering'}
             </p>
             <p style={{ fontSize: 13, color: 'var(--ap-text-secondary)', margin: 0 }}>
-              <strong>Safety Policy:</strong> SEBI-aligned educational disclaimers enforced · No guaranteed returns · No personalised trading signals · Duplicate slug protection enabled.
+              <strong>Accuracy Policy:</strong> Official portal verification enforced · No invented exam dates, cutoffs, or results · Zero trading/financial content · Duplicate slug protection enabled.
             </p>
           </div>
         </div>

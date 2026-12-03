@@ -45,19 +45,19 @@ export async function runSeoGrowthAgent(researchOrArticle = null) {
 
     let optimizedPayload = null;
     if (researchOrArticle) {
-      const title = researchOrArticle.title || researchOrArticle.recommendedTopic || 'Trading Education Guide';
+      const title = researchOrArticle.title || researchOrArticle.recommendedTopic || 'Academic & Exam Guide';
       const primaryKeyword = researchOrArticle.keywords?.[0] || researchOrArticle.seo?.primaryKeyword || title.toLowerCase();
       const schemaMarkup = {
         '@context': 'https://schema.org',
         '@type': 'Article',
         headline: title,
-        description: researchOrArticle.seo?.metaDescription || researchOrArticle.excerpt || `Educational guide on ${title}`,
+        description: researchOrArticle.seo?.metaDescription || researchOrArticle.excerpt || `Academic guide on ${title}`,
         author: { '@type': 'Organization', name: 'Noble Education' },
         datePublished: new Date().toISOString(),
       };
       optimizedPayload = {
         optimizedTitle: title,
-        keywords: researchOrArticle.keywords || [primaryKeyword, 'stock market education', 'risk management'],
+        keywords: researchOrArticle.keywords || [primaryKeyword, 'exam preparation', 'syllabus update'],
         schemaMarkup,
         seoScore: cannibalizationWarnings.some((w) => w.keyword === primaryKeyword) ? 82 : 94,
       };
@@ -73,7 +73,7 @@ export async function runSeoGrowthAgent(researchOrArticle = null) {
       recommendations: [
         ...(missingMeta.length > 0 ? [`Add SEO meta descriptions to ${missingMeta.length} post(s).`] : []),
         ...(cannibalizationWarnings.length > 0 ? [`Review ${cannibalizationWarnings.length} overlapping keyword group(s) to consolidate authority.`] : []),
-        'Continue building topic clusters around Price Action, Risk Management, and Options Education.',
+        'Continue building topic clusters around GSEB/CBSE Std 8-12, JEE Main, NEET UG, GUJCET, DDCET, and GTU Engineering.',
       ],
       latestOptimization: optimizedPayload,
     };

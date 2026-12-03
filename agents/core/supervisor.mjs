@@ -80,6 +80,8 @@ export async function runSupervisorPipeline(mode = 'content_production') {
           date: new Date().toISOString().slice(0, 10),
           title: enrichedArticle.title,
           category: enrichedArticle.category,
+          contentType: enrichedArticle.contentType,
+          examYear: enrichedArticle.examYear,
           status: publishRes.mode === 'published' ? 'Published' : 'Pending Approval',
         },
         ...calendar,

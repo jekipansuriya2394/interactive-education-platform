@@ -1,5 +1,85 @@
 [
   {
+    "id": "1796307720351_9p3t8",
+    "timestamp": "2026-12-03T14:22:00.351Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"content_production\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1796307720343_r7jx3",
+    "timestamp": "2026-12-03T14:22:00.343Z",
+    "level": "info",
+    "agentId": "contentPublisher",
+    "message": "Queued \"JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap\" in Approval Centre for admin review.",
+    "meta": {}
+  },
+  {
+    "id": "1796307720324_81n1z",
+    "timestamp": "2026-12-03T14:22:00.324Z",
+    "level": "info",
+    "agentId": "mediaCreator",
+    "message": "Generated educational featured image and study roadmap for \"jee-main-advanced-chapter-wise-weightage-exam-patt\".",
+    "meta": {}
+  },
+  {
+    "id": "1796307720307_qlymt",
+    "timestamp": "2026-12-03T14:22:00.307Z",
+    "level": "info",
+    "agentId": "blogWriter",
+    "message": "Generated academic article draft: \"JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap\" (JEE Main & Advanced).",
+    "meta": {}
+  },
+  {
+    "id": "1796307720291_k5tvt",
+    "timestamp": "2026-12-03T14:22:00.291Z",
+    "level": "info",
+    "agentId": "seoGrowth",
+    "message": "SEO audit completed across 1 articles.",
+    "meta": {}
+  },
+  {
+    "id": "1796307720269_jb5eh",
+    "timestamp": "2026-12-03T14:22:00.269Z",
+    "level": "info",
+    "agentId": "marketResearch",
+    "message": "Education research completed for \"JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap\" (JEE Main & Advanced).",
+    "meta": {}
+  },
+  {
+    "id": "1796307690266_2i97i",
+    "timestamp": "2026-12-03T14:21:30.266Z",
+    "level": "info",
+    "agentId": "mediaCreator",
+    "message": "Generated educational featured image and study roadmap for \"gseb-cbse-class-10-and-12-board-exam-preparation-s\".",
+    "meta": {}
+  },
+  {
+    "id": "1796307690248_s85pl",
+    "timestamp": "2026-12-03T14:21:30.248Z",
+    "level": "info",
+    "agentId": "blogWriter",
+    "message": "Generated academic article draft: \"GSEB & CBSE Class 10 and 12 Board Exam Preparation Strategy & Subject-Wise Study Plan\" (School Education (Std 8-12)).",
+    "meta": {}
+  },
+  {
+    "id": "1796307690229_6tp8p",
+    "timestamp": "2026-12-03T14:21:30.229Z",
+    "level": "info",
+    "agentId": "seoGrowth",
+    "message": "SEO audit completed across 1 articles.",
+    "meta": {}
+  },
+  {
+    "id": "1796307690204_uaxp9",
+    "timestamp": "2026-12-03T14:21:30.204Z",
+    "level": "info",
+    "agentId": "marketResearch",
+    "message": "Education research completed for \"GSEB & CBSE Class 10 and 12 Board Exam Preparation Strategy & Subject-Wise Study Plan\" (School Education (Std 8-12)).",
+    "meta": {}
+  },
+  {
     "id": "1796307281616_9xhxb",
     "timestamp": "2026-12-03T14:14:41.616Z",
     "level": "info",

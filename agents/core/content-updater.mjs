@@ -10,7 +10,7 @@ import {
   updateAgentState,
   recordTask,
 } from '../lib/storage.mjs';
-import { EDUCATIONAL_DISCLAIMER_HTML } from '../lib/safety.mjs';
+import { ACADEMIC_VERIFICATION_NOTICE_HTML } from '../lib/safety.mjs';
 
 export async function runContentUpdateAgent() {
   const agentId = 'contentUpdater';
@@ -41,14 +41,26 @@ export async function runContentUpdateAgent() {
         changes.push('Added missing SEO metaDescription');
       }
 
+      if (!next.examYear) {
+        next.examYear = '2026-27';
+        modified = true;
+        changes.push('Added academic examYear 2026-27');
+      }
+
+      if (!next.contentType) {
+        next.contentType = 'Educational Explainers';
+        modified = true;
+        changes.push('Added default contentType');
+      }
+
       if (
         next.category &&
-        /price|stock|trading|options|futures|risk|technical/i.test(`${next.title} ${next.category}`) &&
-        !(next.content || '').includes('Educational Disclaimer')
+        /jee|neet|gujcet|ddcet|diploma|engineering|school|board|cbse|gseb|exam/i.test(`${next.title} ${next.category}`) &&
+        !(next.content || '').includes('Official Verification Notice')
       ) {
-        next.content = `${next.content}\n\n${EDUCATIONAL_DISCLAIMER_HTML}`;
+        next.content = `${next.content}\n\n${ACADEMIC_VERIFICATION_NOTICE_HTML}`;
         modified = true;
-        changes.push('Appended educational risk disclaimer');
+        changes.push('Appended Official Verification Notice');
       }
 
       if (modified) {

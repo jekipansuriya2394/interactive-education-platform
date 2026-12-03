@@ -1,95 +1,67 @@
 {
   "audits": [
     {
-      "id": "seo_1796306211564",
-      "auditedAt": "2026-12-03T13:56:51.564Z",
-      "totalPostsAudited": 0,
+      "id": "seo_1796307720282",
+      "auditedAt": "2026-12-03T14:22:00.282Z",
+      "totalPostsAudited": 1,
       "cannibalizationWarnings": [],
       "missingMetaSlugs": [],
       "recommendations": [
-        "Continue building topic clusters around Price Action, Risk Management, and Options Education."
+        "Continue building topic clusters around GSEB/CBSE Std 8-12, JEE Main, NEET UG, GUJCET, DDCET, and GTU Engineering."
       ],
       "latestOptimization": {
-        "optimizedTitle": "Support and Resistance Zones: How Institutional Liquidity Works",
+        "optimizedTitle": "JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap",
         "keywords": [
-          "support and resistance",
-          "supply and demand zones",
-          "breakout trading"
+          "jee main chapter weightage",
+          "jee advanced exam pattern",
+          "nta jee preparation"
         ],
         "schemaMarkup": {
           "@context": "https://schema.org",
           "@type": "Article",
-          "headline": "Support and Resistance Zones: How Institutional Liquidity Works",
-          "description": "Educational guide on Support and Resistance Zones: How Institutional Liquidity Works",
+          "headline": "JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap",
+          "description": "Academic guide on JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap",
           "author": {
             "@type": "Organization",
             "name": "Noble Education"
           },
-          "datePublished": "2026-12-03T13:56:51.564Z"
+          "datePublished": "2026-12-03T14:22:00.281Z"
         },
         "seoScore": 94
       }
     },
     {
-      "id": "seo_1796304003685",
-      "auditedAt": "2026-12-03T13:20:03.685Z",
-      "totalPostsAudited": 0,
+      "id": "seo_1796307690219",
+      "auditedAt": "2026-12-03T14:21:30.219Z",
+      "totalPostsAudited": 1,
       "cannibalizationWarnings": [],
       "missingMetaSlugs": [],
       "recommendations": [
-        "Continue building topic clusters around Price Action, Risk Management, and Options Education."
+        "Continue building topic clusters around GSEB/CBSE Std 8-12, JEE Main, NEET UG, GUJCET, DDCET, and GTU Engineering."
       ],
       "latestOptimization": {
-        "optimizedTitle": "Candlestick Patterns Explained: Pin Bar, Engulfing & Doji",
+        "optimizedTitle": "GSEB & CBSE Class 10 and 12 Board Exam Preparation Strategy & Subject-Wise Study Plan",
         "keywords": [
-          "candlestick patterns",
-          "pin bar",
-          "bullish engulfing"
+          "gseb board exam preparation",
+          "cbse class 10 12 study plan",
+          "ncert study material"
         ],
         "schemaMarkup": {
           "@context": "https://schema.org",
           "@type": "Article",
-          "headline": "Candlestick Patterns Explained: Pin Bar, Engulfing & Doji",
-          "description": "Educational guide on Candlestick Patterns Explained: Pin Bar, Engulfing & Doji",
+          "headline": "GSEB & CBSE Class 10 and 12 Board Exam Preparation Strategy & Subject-Wise Study Plan",
+          "description": "Academic guide on GSEB & CBSE Class 10 and 12 Board Exam Preparation Strategy & Subject-Wise Study Plan",
           "author": {
             "@type": "Organization",
             "name": "Noble Education"
           },
-          "datePublished": "2026-12-03T13:20:03.685Z"
-        },
-        "seoScore": 94
-      }
-    },
-    {
-      "id": "seo_1796302789944",
-      "auditedAt": "2026-12-03T12:59:49.944Z",
-      "totalPostsAudited": 0,
-      "cannibalizationWarnings": [],
-      "missingMetaSlugs": [],
-      "recommendations": [
-        "Continue building topic clusters around Price Action, Risk Management, and Options Education."
-      ],
-      "latestOptimization": {
-        "optimizedTitle": "Price Action & Market Structure for Beginners",
-        "keywords": [
-          "price action trading",
-          "market structure",
-          "higher highs higher lows"
-        ],
-        "schemaMarkup": {
-          "@context": "https://schema.org",
-          "@type": "Article",
-          "headline": "Price Action & Market Structure for Beginners",
-          "description": "Educational guide on Price Action & Market Structure for Beginners",
-          "author": {
-            "@type": "Organization",
-            "name": "Noble Education"
-          },
-          "datePublished": "2026-12-03T12:59:49.944Z"
+          "datePublished": "2026-12-03T14:21:30.218Z"
         },
         "seoScore": 94
       }
     }
   ],
-  "keywordsTracked": []
+  "keywordsTracked": [
+    "candlestick patterns"
+  ]
 }

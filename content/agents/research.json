@@ -1,209 +1,162 @@
 {
   "reports": [
     {
-      "id": "res_1796306211561",
-      "createdAt": "2026-12-03T13:56:51.561Z",
-      "recommendedTopic": "Support and Resistance Zones: How Institutional Liquidity Works",
-      "category": "Technical Analysis",
+      "id": "res_1796307720258",
+      "createdAt": "2026-12-03T14:22:00.258Z",
+      "lastVerifiedAt": "2026-12-03T14:22:00.258Z",
+      "recommendedTopic": "JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap",
+      "category": "JEE Main & Advanced",
+      "contentType": "Exam Preparation Guides",
+      "examYear": "2026-27",
       "keywords": [
-        "support and resistance",
-        "supply and demand zones",
-        "breakout trading"
+        "jee main chapter weightage",
+        "jee advanced exam pattern",
+        "nta jee preparation"
       ],
       "educationalAngles": [
-        "Identifying where large institutional orders cluster in the order book",
-        "Distinguishing between retail support/resistance and institutional liquidity pools",
-        "Understanding market microstructure around psychological price levels",
-        "Analyzing volume distribution to confirm valid institutional accumulation zones"
+        "Structured syllabus & concept breakdown for JEE Main & Advanced (2026-27)",
+        "Official verification steps, important question areas, and common student mistakes to avoid"
       ],
       "sources": [
         {
-          "headline": "",
-          "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-end-higher-as-bulls-step-in-before-rbi-policy-decision/articleshow/136420113.cms",
-          "publishedAt": "2026-12-03T13:09:34.000Z",
-          "source": "Economic Times Markets",
-          "region": "India",
-          "fetchedAt": "2026-12-03T13:56:49.997Z"
+          "source": "NTA JEE Main Portal",
+          "headline": "JEE Main Official Information Bulletins & Notices",
+          "url": "https://jeemain.nta.nic.in/",
+          "notificationDate": "2026-12-03",
+          "lastVerifiedAt": "2026-12-03T14:22:00.258Z",
+          "isOfficial": true
         },
         {
-          "headline": "",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/why-is-bitcoin-crashing-5-factors-that-sent-the-crypto-giant-into-a-tailspin/slideshow/136420070.cms",
-          "publishedAt": "2026-12-03T12:57:32.000Z",
-          "source": "Economic Times Markets",
-          "region": "India",
-          "fetchedAt": "2026-12-03T13:56:49.997Z"
+          "source": "JEE Advanced Portal",
+          "headline": "JEE Advanced Official Eligibility & Exam Portal",
+          "url": "https://jeeadv.ac.in/",
+          "notificationDate": "2026-12-03",
+          "lastVerifiedAt": "2026-12-03T14:22:00.258Z",
+          "isOfficial": true
         },
         {
-          "headline": "",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/navneet-education-among-7-stocks-hitting-52-week-low-slipped-up-to-11-in-a-month/slideshow/136417741.cms",
-          "publishedAt": "2026-12-03T12:02:59.000Z",
-          "source": "Economic Times Markets",
-          "region": "India",
-          "fetchedAt": "2026-12-03T13:56:49.998Z"
+          "source": "NTA Official",
+          "headline": "National Testing Agency Public Notices",
+          "url": "https://www.nta.ac.in/",
+          "notificationDate": "2026-12-03",
+          "lastVerifiedAt": "2026-12-03T14:22:00.258Z",
+          "isOfficial": true
         },
         {
-          "headline": "",
-          "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-ends-choppy-day-flat-all-eyes-turn-to-rbi-policy-outcome/articleshow/136414073.cms",
-          "publishedAt": "2026-12-03T10:42:57.000Z",
-          "source": "Economic Times Markets",
-          "region": "India",
-          "fetchedAt": "2026-12-03T13:56:49.998Z"
+          "headline": "US Senate votes 46–52 against taking up bid to overturn fixed-stay student visa rule: Why Indian F-1 students remain protected by a court order for now",
+          "url": "https://timesofindia.indiatimes.com/education/news/us-senate-votes-4652-against-taking-up-bid-to-overturn-fixed-stay-student-visa-rule-why-indian-f-1-students-remain-protected-by-a-court-order-for-now/articleshow/136413725.cms",
+          "notificationDate": "2026-12-03",
+          "lastVerifiedAt": "2026-12-03T14:21:58.430Z",
+          "source": "Times of India Education",
+          "region": "India"
         },
         {
-          "headline": "",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/from-covid-era-cuts-to-inflation-battles-rbis-repo-rate-journey-since-2020/slideshow/136412448.cms",
-          "publishedAt": "2026-12-03T09:47:49.000Z",
-          "source": "Economic Times Markets",
-          "region": "India",
-          "fetchedAt": "2026-12-03T13:56:49.998Z"
+          "headline": "CCL Apprentice recruitment 2026: Applications open for 1,181 trade, technician and graduate posts",
+          "url": "https://timesofindia.indiatimes.com/education/news/ccl-apprentice-recruitment-2026-applications-open-for-1181-trade-technician-and-graduate-posts/articleshow/136410543.cms",
+          "notificationDate": "2026-12-03",
+          "lastVerifiedAt": "2026-12-03T14:21:58.430Z",
+          "source": "Times of India Education",
+          "region": "India"
         },
         {
-          "headline": "",
-          "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/cryptocurrency-crash-bitcoin-sinks-5-drops-below-56000-after-us-tech-companies-sound-quantum-security-alarm/articleshow/136411558.cms",
-          "publishedAt": "2026-12-03T09:24:35.000Z",
-          "source": "Economic Times Markets",
-          "region": "India",
-          "fetchedAt": "2026-12-03T13:56:49.998Z"
+          "headline": "UIDAI offers paid internships for engineering, management graduates; apply by December 8: Check eligibility, stipend details",
+          "url": "https://timesofindia.indiatimes.com/education/news/uidai-offers-paid-internships-for-engineering-management-graduates-apply-by-december-8-check-eligibility-stipend-details/articleshow/136416254.cms",
+          "notificationDate": "2026-12-03",
+          "lastVerifiedAt": "2026-12-03T14:21:58.430Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "JKSSB recruitment 2026: Notification released for 178 driver, technician and other posts",
+          "url": "https://timesofindia.indiatimes.com/education/news/jkssb-recruitment-2026-notification-released-for-178-driver-technician-and-other-posts/articleshow/136412018.cms",
+          "notificationDate": "2026-12-03",
+          "lastVerifiedAt": "2026-12-03T14:21:58.430Z",
+          "source": "Times of India Education",
+          "region": "India"
         }
       ],
-      "verifiedCount": 6
+      "verifiedCount": 7
     },
     {
-      "id": "res_1796304003683",
-      "createdAt": "2026-12-03T13:20:03.683Z",
-      "recommendedTopic": "Candlestick Patterns Explained: Pin Bar, Engulfing & Doji",
-      "category": "Technical Analysis",
+      "id": "res_1796307690192",
+      "createdAt": "2026-12-03T14:21:30.192Z",
+      "lastVerifiedAt": "2026-12-03T14:21:30.193Z",
+      "recommendedTopic": "GSEB & CBSE Class 10 and 12 Board Exam Preparation Strategy & Subject-Wise Study Plan",
+      "category": "School Education (Std 8-12)",
+      "contentType": "Exam Preparation Guides",
+      "examYear": "2026-27",
       "keywords": [
-        "candlestick patterns",
-        "pin bar",
-        "bullish engulfing"
+        "gseb board exam preparation",
+        "cbse class 10 12 study plan",
+        "ncert study material"
       ],
       "educationalAngles": [
-        "How Technical Analysis concepts apply during current Indian & global market volatility",
-        "Step-by-step educational breakdown with risk-management guardrails (no trading signals)"
+        "Structured syllabus & concept breakdown for School Education (Std 8-12) (2026-27)",
+        "Official verification steps, important question areas, and common student mistakes to avoid"
       ],
       "sources": [
         {
-          "headline": "",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/navneet-education-among-7-stocks-hitting-52-week-low-slipped-up-to-11-in-a-month/slideshow/136417741.cms",
-          "publishedAt": "2026-12-03T12:02:59.000Z",
-          "source": "Economic Times Markets",
-          "region": "India",
-          "fetchedAt": "2026-12-03T13:20:03.456Z"
+          "source": "NCERT Official Portal",
+          "headline": "NCERT Textbooks, Syllabus & Curriculum Updates",
+          "url": "https://ncert.nic.in/",
+          "notificationDate": "2026-12-03",
+          "lastVerifiedAt": "2026-12-03T14:21:30.192Z",
+          "isOfficial": true
         },
         {
-          "headline": "",
-          "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-ends-choppy-day-flat-all-eyes-turn-to-rbi-policy-outcome/articleshow/136414073.cms",
-          "publishedAt": "2026-12-03T10:42:57.000Z",
-          "source": "Economic Times Markets",
-          "region": "India",
-          "fetchedAt": "2026-12-03T13:20:03.456Z"
+          "source": "CBSE Official Portal",
+          "headline": "CBSE Academic Circulars & Board Exam Updates",
+          "url": "https://www.cbse.gov.in/",
+          "notificationDate": "2026-12-03",
+          "lastVerifiedAt": "2026-12-03T14:21:30.192Z",
+          "isOfficial": true
         },
         {
-          "headline": "",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/from-covid-era-cuts-to-inflation-battles-rbis-repo-rate-journey-since-2020/slideshow/136412448.cms",
-          "publishedAt": "2026-12-03T09:47:49.000Z",
-          "source": "Economic Times Markets",
-          "region": "India",
-          "fetchedAt": "2026-12-03T13:20:03.456Z"
+          "source": "GSEB Official Portal",
+          "headline": "Gujarat Secondary & Higher Secondary Education Board",
+          "url": "https://www.gseb.org/",
+          "notificationDate": "2026-12-03",
+          "lastVerifiedAt": "2026-12-03T14:21:30.192Z",
+          "isOfficial": true
         },
         {
-          "headline": "",
-          "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/cryptocurrency-crash-bitcoin-sinks-5-drops-below-56000-after-us-tech-companies-sound-quantum-security-alarm/articleshow/136411558.cms",
-          "publishedAt": "2026-12-03T09:24:35.000Z",
-          "source": "Economic Times Markets",
-          "region": "India",
-          "fetchedAt": "2026-12-03T13:20:03.456Z"
+          "headline": "US Senate votes 46–52 against taking up bid to overturn fixed-stay student visa rule: Why Indian F-1 students remain protected by a court order for now",
+          "url": "https://timesofindia.indiatimes.com/education/news/us-senate-votes-4652-against-taking-up-bid-to-overturn-fixed-stay-student-visa-rule-why-indian-f-1-students-remain-protected-by-a-court-order-for-now/articleshow/136413725.cms",
+          "notificationDate": "2026-12-03",
+          "lastVerifiedAt": "2026-12-03T14:21:29.689Z",
+          "source": "Times of India Education",
+          "region": "India"
         },
         {
-          "headline": "",
-          "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-steady-before-rbi-policy-verdict/articleshow/136407421.cms",
-          "publishedAt": "2026-12-03T07:38:43.000Z",
-          "source": "Economic Times Markets",
-          "region": "India",
-          "fetchedAt": "2026-12-03T13:20:03.456Z"
+          "headline": "CCL Apprentice recruitment 2026: Applications open for 1,181 trade, technician and graduate posts",
+          "url": "https://timesofindia.indiatimes.com/education/news/ccl-apprentice-recruitment-2026-applications-open-for-1181-trade-technician-and-graduate-posts/articleshow/136410543.cms",
+          "notificationDate": "2026-12-03",
+          "lastVerifiedAt": "2026-12-03T14:21:29.689Z",
+          "source": "Times of India Education",
+          "region": "India"
         },
         {
-          "headline": "",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/kalyan-jewellers-godfrey-phillips-among-7-midcap-stocks-showing-consistent-sales-growth-over-5-years/slideshow/136404256.cms",
-          "publishedAt": "2026-12-03T05:44:43.000Z",
-          "source": "Economic Times Markets",
-          "region": "India",
-          "fetchedAt": "2026-12-03T13:20:03.456Z"
+          "headline": "UIDAI offers paid internships for engineering, management graduates; apply by December 8: Check eligibility, stipend details",
+          "url": "https://timesofindia.indiatimes.com/education/news/uidai-offers-paid-internships-for-engineering-management-graduates-apply-by-december-8-check-eligibility-stipend-details/articleshow/136416254.cms",
+          "notificationDate": "2026-12-03",
+          "lastVerifiedAt": "2026-12-03T14:21:29.689Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "JKSSB recruitment 2026: Notification released for 178 driver, technician and other posts",
+          "url": "https://timesofindia.indiatimes.com/education/news/jkssb-recruitment-2026-notification-released-for-178-driver-technician-and-other-posts/articleshow/136412018.cms",
+          "notificationDate": "2026-12-03",
+          "lastVerifiedAt": "2026-12-03T14:21:29.689Z",
+          "source": "Times of India Education",
+          "region": "India"
         }
       ],
-      "verifiedCount": 6
-    },
-    {
-      "id": "res_1796302789843",
-      "createdAt": "2026-12-03T12:59:49.843Z",
-      "recommendedTopic": "Price Action & Market Structure for Beginners",
-      "category": "Price Action",
-      "keywords": [
-        "price action trading",
-        "market structure",
-        "higher highs higher lows"
-      ],
-      "educationalAngles": [
-        "How Price Action concepts apply during current Indian & global market volatility",
-        "Step-by-step educational breakdown with risk-management guardrails (no trading signals)"
-      ],
-      "sources": [
-        {
-          "headline": "",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/navneet-education-among-7-stocks-hitting-52-week-low-slipped-up-to-11-in-a-month/slideshow/136417741.cms",
-          "publishedAt": "2026-12-03T12:02:59.000Z",
-          "source": "Economic Times Markets",
-          "region": "India",
-          "fetchedAt": "2026-12-03T12:59:48.924Z"
-        },
-        {
-          "headline": "",
-          "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-ends-choppy-day-flat-all-eyes-turn-to-rbi-policy-outcome/articleshow/136414073.cms",
-          "publishedAt": "2026-12-03T10:42:57.000Z",
-          "source": "Economic Times Markets",
-          "region": "India",
-          "fetchedAt": "2026-12-03T12:59:48.924Z"
-        },
-        {
-          "headline": "",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/from-covid-era-cuts-to-inflation-battles-rbis-repo-rate-journey-since-2020/slideshow/136412448.cms",
-          "publishedAt": "2026-12-03T09:47:49.000Z",
-          "source": "Economic Times Markets",
-          "region": "India",
-          "fetchedAt": "2026-12-03T12:59:48.924Z"
-        },
-        {
-          "headline": "",
-          "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/cryptocurrency-crash-bitcoin-sinks-5-drops-below-56000-after-us-tech-companies-sound-quantum-security-alarm/articleshow/136411558.cms",
-          "publishedAt": "2026-12-03T09:24:35.000Z",
-          "source": "Economic Times Markets",
-          "region": "India",
-          "fetchedAt": "2026-12-03T12:59:48.924Z"
-        },
-        {
-          "headline": "",
-          "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-steady-before-rbi-policy-verdict/articleshow/136407421.cms",
-          "publishedAt": "2026-12-03T07:38:43.000Z",
-          "source": "Economic Times Markets",
-          "region": "India",
-          "fetchedAt": "2026-12-03T12:59:48.924Z"
-        },
-        {
-          "headline": "",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/kalyan-jewellers-godfrey-phillips-among-7-midcap-stocks-showing-consistent-sales-growth-over-5-years/slideshow/136404256.cms",
-          "publishedAt": "2026-12-03T05:44:43.000Z",
-          "source": "Economic Times Markets",
-          "region": "India",
-          "fetchedAt": "2026-12-03T12:59:48.924Z"
-        }
-      ],
-      "verifiedCount": 6
+      "verifiedCount": 7
     }
   ],
   "usedTopics": [
-    "Support and Resistance Zones: How Institutional Liquidity Works",
-    "Candlestick Patterns Explained: Pin Bar, Engulfing & Doji",
-    "Price Action & Market Structure for Beginners"
+    "JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap",
+    "GSEB & CBSE Class 10 and 12 Board Exam Preparation Strategy & Subject-Wise Study Plan"
   ]
 }

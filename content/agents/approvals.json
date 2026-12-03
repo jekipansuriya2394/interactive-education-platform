@@ -1,255 +1,97 @@
 [
   {
-    "id": "apr_1796306223227",
+    "id": "apr_1796307720337",
     "approvalStatus": "pending",
-    "createdAt": "2026-12-03T13:57:03.227Z",
+    "createdAt": "2026-12-03T14:22:00.337Z",
     "article": {
-      "title": "Support and Resistance Zones: How Institutional Liquidity Works",
-      "slug": "support-and-resistance-zones-institutional-liquidity",
-      "excerpt": "Discover how institutional liquidity drives support and resistance, supply and demand zones, and how market participants approach breakout trading.",
-      "category": "Technical Analysis",
-      "content": "<h2>Understanding Market Structure Beyond Simple Lines</h2><p>For many retail traders, technical analysis begins with drawing neat horizontal lines across a price chart to mark peaks and valleys. However, institutional market participants—such as central banks, hedge funds, and large asset managers—do not execute orders at a single exact price point. Instead, they operate within broad price areas known as <strong>support and resistance</strong> zones. Recognizing how institutional liquidity shapes these areas is crucial for understanding overarching market mechanics, whether analyzing bonds (<a href=\"https://economictimes.indiatimes.com/markets/bonds/india-bonds-end-higher-as-bulls-step-in-before-rbi-policy-decision/articleshow/136420113.cms\">Economic Times Markets</a>), equities, or volatile crypto assets (<a href=\"https://economictimes.indiatimes.com/markets/stocks/news/why-is-bitcoin-crashing-5-factors-that-sent-the-crypto-giant-into-a-tailspin/slideshow/136420070.cms\">Economic Times Markets</a>).</p><h2>The Anatomy of Supply and Demand Zones</h2><p>Institutional accumulation and distribution create footprints on the chart that we identify as <strong>supply and demand zones</strong>. When large capital allocators need to build a significant position, they cannot buy or sell all at once without causing massive slippage against themselves. They must absorb available liquidity gradually.</p><ul><li><strong>Demand Zones (Support):</strong> Areas where large institutional buyers step in to accumulate assets quietly, often preventing further downside momentum.</li><li><strong>Supply Zones (Resistance):</strong> Regions where heavy institutional selling or profit-taking occurs, creating an invisible ceiling that halts upward price advancement.</li></ul><p>These zones often correspond with broader macroeconomic shifts, such as changing monetary policies (<a href=\"https://economictimes.indiatimes.com/markets/stocks/news/from-covid-era-cuts-to-inflation-battles-rbis-repo-rate-journey-since-2020/slideshow/136412448.cms\">Economic Times Markets</a>) or sudden sentiment shocks in currency and digital asset markets (<a href=\"https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-ends-choppy-day-flat-all-eyes-turn-to-rbi-policy-outcome/articleshow/136414073.cms\">Economic Times Markets</a>).</p><h2>The Mechanics of Institutional Liquidity</h2><p>Retail stop-loss orders and breakout entry orders cluster predictably around obvious technical levels. Smart money entities often use this trapped liquidity to fill their own large-scale orders. When an asset breaches a well-known 52-week low (<a href=\"https://economictimes.indiatimes.com/markets/stocks/news/navneet-education-among-7-stocks-hitting-52-week-low-slipped-up-to-11-in-a-month/slideshow/136417741.cms\">Economic Times Markets</a>) or a major psychological threshold (<a href=\"https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/cryptocurrency-crash-bitcoin-sinks-5-drops-below-56000-after-us-tech-companies-sound-quantum-security-alarm/articleshow/136411558.cms\">Economic Times Markets</a>), it triggers a cascade of automated orders. Institutions harness this sudden surge in volume to execute massive block trades.</p><h2>Approaching Breakout Trading Educatedly</h2><p>Many beginners view <strong>breakout trading</strong> as a simple matter of entering a trade the moment price crosses a resistance line. However, false breakouts are common precisely because institutions manipulate these boundaries to harvest liquidity. To study breakout dynamics safely:</p><ol><li>Look for volume confirmation to ensure real institutional participation rather than algorithmic noise.</li><li>Wait for retests of the broken zone to see if former resistance flips into new support.</li><li>Maintain strict risk management parameters, acknowledging that no technical pattern offers a guaranteed outcome.</li></ol>\n\n<div class=\"blog-callout blog-callout-warning\" style=\"background:#FEF3C7;border-left:4px solid #D97706;padding:16px 20px;border-radius:12px;margin-top:28px;color:#78350F;font-size:13.5px;line-height:1.6;\">\n  <strong>Educational Disclaimer:</strong> This article is published strictly for educational and informational purposes only. It does not constitute personalised investment advice, stock tips, trading signals, or a recommendation to buy, sell, or hold any security or derivative. Trading and investing in financial markets involve substantial risk of loss. Always conduct your own research and consult a SEBI-registered financial advisor before making investment decisions.\n</div>\n<figure class=\"blog-figure\"><img src=\"/images/ai-blog/support-and-resistance-zones-institutional-liquidi-diagram.svg\" alt=\"Step-by-step risk management and concept diagram for Support and Resistance Zones: How Institutional Liquidity Works\" /><figcaption>Step-by-step risk management and concept diagram for Support and Resistance Zones: How Institutional Liquidity Works</figcaption></figure>",
-      "readTimeMinutes": 5,
-      "tags": [
-        "Support and Resistance",
-        "Supply and Demand",
-        "Breakout Trading",
-        "Institutional Liquidity",
-        "Technical Analysis"
-      ],
-      "seo": {
-        "metaTitle": "Support and Resistance Zones & Institutional Liquidity Guide",
-        "metaDescription": "Learn how institutional liquidity drives support and resistance zones, supply and demand dynamics, and the complexities of breakout trading.",
-        "primaryKeyword": "support and resistance",
-        "searchIntent": "Educational guidance on technical analysis, market structure, and institutional order flow."
-      },
-      "author": "Noble AI Editorial Team",
-      "authorAvatar": "",
-      "sources": [
-        {
-          "headline": "",
-          "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-end-higher-as-bulls-step-in-before-rbi-policy-decision/articleshow/136420113.cms",
-          "publishedAt": "2026-12-03T13:09:34.000Z",
-          "source": "Economic Times Markets",
-          "region": "India",
-          "fetchedAt": "2026-12-03T13:56:49.997Z"
-        },
-        {
-          "headline": "",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/why-is-bitcoin-crashing-5-factors-that-sent-the-crypto-giant-into-a-tailspin/slideshow/136420070.cms",
-          "publishedAt": "2026-12-03T12:57:32.000Z",
-          "source": "Economic Times Markets",
-          "region": "India",
-          "fetchedAt": "2026-12-03T13:56:49.997Z"
-        },
-        {
-          "headline": "",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/navneet-education-among-7-stocks-hitting-52-week-low-slipped-up-to-11-in-a-month/slideshow/136417741.cms",
-          "publishedAt": "2026-12-03T12:02:59.000Z",
-          "source": "Economic Times Markets",
-          "region": "India",
-          "fetchedAt": "2026-12-03T13:56:49.998Z"
-        },
-        {
-          "headline": "",
-          "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-ends-choppy-day-flat-all-eyes-turn-to-rbi-policy-outcome/articleshow/136414073.cms",
-          "publishedAt": "2026-12-03T10:42:57.000Z",
-          "source": "Economic Times Markets",
-          "region": "India",
-          "fetchedAt": "2026-12-03T13:56:49.998Z"
-        },
-        {
-          "headline": "",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/from-covid-era-cuts-to-inflation-battles-rbis-repo-rate-journey-since-2020/slideshow/136412448.cms",
-          "publishedAt": "2026-12-03T09:47:49.000Z",
-          "source": "Economic Times Markets",
-          "region": "India",
-          "fetchedAt": "2026-12-03T13:56:49.998Z"
-        },
-        {
-          "headline": "",
-          "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/cryptocurrency-crash-bitcoin-sinks-5-drops-below-56000-after-us-tech-companies-sound-quantum-security-alarm/articleshow/136411558.cms",
-          "publishedAt": "2026-12-03T09:24:35.000Z",
-          "source": "Economic Times Markets",
-          "region": "India",
-          "fetchedAt": "2026-12-03T13:56:49.998Z"
-        }
-      ],
-      "status": "draft",
-      "generatedBy": "AI Blog Writer Agent",
-      "createdAt": "2026-12-03T13:57:03.222Z",
-      "updatedAt": "2026-12-03T13:57:03.222Z",
-      "publishedAt": "2026-12-03T13:57:03.222Z",
-      "featuredImage": "/images/ai-blog/support-and-resistance-zones-institutional-liquidi-featured.svg",
-      "featuredAlt": "Educational illustration for Support and Resistance Zones: How Institutional Liquidity Works"
-    },
-    "qcPassed": true
-  },
-  {
-    "id": "apr_1796304003692",
-    "approvalStatus": "pending",
-    "createdAt": "2026-12-03T13:20:03.692Z",
-    "article": {
-      "title": "Candlestick Patterns Explained: Pin Bar, Engulfing & Doji",
-      "slug": "candlestick-patterns-explained-pin-bar-engulfing-doji-3687",
-      "category": "Technical Analysis",
-      "excerpt": "A complete educational guide to Candlestick Patterns Explained: Pin Bar, Engulfing & Doji covering core principles, practical examples, common mistakes, FAQs, and risk management.",
-      "content": "<p>Understanding <strong>Candlestick Patterns Explained: Pin Bar, Engulfing & Doji</strong> is an essential milestone for anyone learning how Indian and global financial markets operate. Rather than chasing short-term tips, disciplined market participants study structure, probability, and risk control first.</p>\n\n<h2>What Is Candlestick Patterns Explained: Pin Bar, Engulfing & Doji?</h2>\n<p>In financial market education, <strong>candlestick patterns</strong> refers to the systematic study of how buyers and sellers interact through price, volume, and time. By observing repeatable market behaviour, learners can build objective frameworks instead of emotional reactions.</p>\n\n<h3>Core Principles Every Trader Should Study</h3>\n<ul>\n  <li><strong>Context Before Execution:</strong> Always identify whether the broader market environment is trending, ranging, or transitioning before analysing individual setups.</li>\n  <li><strong>Defined Invalidation:</strong> Every educational chart study starts by defining where the hypothesis is proven wrong—this forms the basis of a stop-loss level.</li>\n  <li><strong>Consistent Position Sizing:</strong> Risking a small, fixed percentage of capital per trade protects longevity during inevitable losing streaks.</li>\n</ul>\n\n<h2>Illustrative Educational Example</h2>\n<p>Suppose a learner is studying a hypothetical NIFTY or equity chart in a classroom simulation. Instead of guessing direction, they mark a clear historical support zone, wait for price reaction confirmation, and calculate a minimum 1:2 risk-to-reward ratio before evaluating the setup. Notice that this is purely an educational framework—never a guaranteed outcome.</p>\n\n<h3>Common Mistakes to Avoid</h3>\n<ol>\n  <li>Over-leveraging positions without calculating maximum acceptable drawdown.</li>\n  <li>Moving stop-losses further away out of hope when a market moves against a thesis.</li>\n  <li>Confusing recent market news headlines with a complete trading plan.</li>\n</ol>\n\n<h2>Frequently Asked Questions (FAQs)</h2>\n<h3>Is Candlestick Patterns Explained: Pin Bar, Engulfing & Doji suitable for beginners?</h3>\n<p>Yes. Beginners benefit most from practicing these concepts on historical charts and paper-trading journals before committing real capital.</p>\n\n<h3>Does mastering candlestick patterns guarantee profits?</h3>\n<p>No. Financial markets carry inherent uncertainty and risk. Education improves decision-making discipline and risk management, never certainty of returns.</p>\n\n\n\n<h2>Verified Research &amp; Educational References</h2>\n<ul>\n<li><a href=\"https://economictimes.indiatimes.com/markets/stocks/news/navneet-education-among-7-stocks-hitting-52-week-low-slipped-up-to-11-in-a-month/slideshow/136417741.cms\" target=\"_blank\" rel=\"noopener noreferrer\">Economic Times Markets: </a></li>\n<li><a href=\"https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-ends-choppy-day-flat-all-eyes-turn-to-rbi-policy-outcome/articleshow/136414073.cms\" target=\"_blank\" rel=\"noopener noreferrer\">Economic Times Markets: </a></li>\n<li><a href=\"https://economictimes.indiatimes.com/markets/stocks/news/from-covid-era-cuts-to-inflation-battles-rbis-repo-rate-journey-since-2020/slideshow/136412448.cms\" target=\"_blank\" rel=\"noopener noreferrer\">Economic Times Markets: </a></li>\n<li><a href=\"https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/cryptocurrency-crash-bitcoin-sinks-5-drops-below-56000-after-us-tech-companies-sound-quantum-security-alarm/articleshow/136411558.cms\" target=\"_blank\" rel=\"noopener noreferrer\">Economic Times Markets: </a></li>\n</ul>\n\n<h2>Conclusion</h2>\n<p>Long-term growth in trading education comes from patience, journaling, and strict risk management. Keep refining your process and reviewing verified market literature.</p>\n\n<div class=\"blog-callout blog-callout-warning\" style=\"background:#FEF3C7;border-left:4px solid #D97706;padding:16px 20px;border-radius:12px;margin-top:28px;color:#78350F;font-size:13.5px;line-height:1.6;\">\n  <strong>Educational Disclaimer:</strong> This article is published strictly for educational and informational purposes only. It does not constitute personalised investment advice, stock tips, trading signals, or a recommendation to buy, sell, or hold any security or derivative. Trading and investing in financial markets involve substantial risk of loss. Always conduct your own research and consult a SEBI-registered financial advisor before making investment decisions.\n</div>\n<figure class=\"blog-figure\"><img src=\"/images/ai-blog/candlestick-patterns-explained-pin-bar-engulfing-d-diagram.svg\" alt=\"Step-by-step risk management and concept diagram for Candlestick Patterns Explained: Pin Bar, Engulfing & Doji\" /><figcaption>Step-by-step risk management and concept diagram for Candlestick Patterns Explained: Pin Bar, Engulfing & Doji</figcaption></figure>",
+      "title": "JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap",
+      "slug": "jee-main-advanced-chapter-wise-weightage-exam-pattern-preparation-roadmap-0301",
+      "category": "JEE Main & Advanced",
+      "contentType": "Exam Preparation Guides",
+      "examYear": "2026-27",
+      "excerpt": "Complete 2026-27 academic guide on JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap covering syllabus strategy, preparation tips, FAQs, and official portal references.",
+      "content": "<p>Preparing effectively for <strong>JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap</strong> (2026-27) requires clear conceptual understanding, alignment with the official syllabus, and consistent practice. This guide provides students and parents with a structured academic roadmap based on verified official portals.</p>\n\n<h2>Overview &amp; Academic Scope (2026-27)</h2>\n<p>Under <strong>JEE Main & Advanced</strong> (Exam Preparation Guides), students should always start by downloading the latest official syllabus and information bulletin from the conducting authority. Focusing on <strong>jee main chapter weightage</strong> early in the academic year helps build strong fundamentals and reduces last-minute exam stress.</p>\n\n<h3>Key Preparation Pillars for Students</h3>\n<ul>\n  <li><strong>Syllabus &amp; NCERT/Textbook Mastery:</strong> Complete foundational chapters thoroughly before moving to advanced reference problems.</li>\n  <li><strong>Previous Year Question Papers (PYQs):</strong> Solving past 5–10 years of board or entrance papers reveals recurring question patterns and chapter weightage.</li>\n  <li><strong>Timed Mock Tests &amp; Error Log:</strong> Practice under real exam time limits and maintain a dedicated notebook for formulas, diagrams, and mistakes.</li>\n</ul>\n\n<h2>Important Guidelines on Dates, Cutoffs &amp; Official Circulars</h2>\n<p>Note that tentative timelines may be revised by examination boards or admission committees. Students must never rely on unverified claims or social media forwards—always confirm registration windows, admit card releases, answer keys, and counselling rounds directly on the official websites listed below.</p>\n\n<h3>Common Mistakes Students Should Avoid</h3>\n<ol>\n  <li>Skipping foundational NCERT/GSEB textbook concepts in favour of unverified shortcuts.</li>\n  <li>Ignoring practical exams, internal assessments, or document verification checklists during ACPC/ACPDC/NTA counselling.</li>\n  <li>Waiting until the final week to practice full-length mock tests.</li>\n</ol>\n\n<h2>Frequently Asked Questions (FAQs)</h2>\n<h3>Where should students check official notifications for JEE Main & Advanced?</h3>\n<p>Always check the official portal links listed in the Verified Official References section below before submitting forms or planning exam schedules.</p>\n\n<h3>How can I get personal guidance for JEE Main & Advanced in Vadodara?</h3>\n<p>Students can book a free academic counseling session at Noble Education (Waghodia Road, Vadodara) for structured coaching, mock tests, and admission guidance.</p>\n\n<h2>Related Academic Articles</h2><ul><li><a href=\"/blog\">Candlestick Patterns Explained: Pin Bar, Engulfing & Doji</a></li></ul>\n\n<h2>Verified Official &amp; Education References</h2>\n<ul>\n<li><a href=\"https://jeemain.nta.nic.in/\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>NTA JEE Main Portal:</strong> JEE Main Official Information Bulletins & Notices</a> (Notification Date: 2026-12-03 · Verified: 2026-12-03)</li>\n<li><a href=\"https://jeeadv.ac.in/\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>JEE Advanced Portal:</strong> JEE Advanced Official Eligibility & Exam Portal</a> (Notification Date: 2026-12-03 · Verified: 2026-12-03)</li>\n<li><a href=\"https://www.nta.ac.in/\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>NTA Official:</strong> National Testing Agency Public Notices</a> (Notification Date: 2026-12-03 · Verified: 2026-12-03)</li>\n<li><a href=\"https://timesofindia.indiatimes.com/education/news/us-senate-votes-4652-against-taking-up-bid-to-overturn-fixed-stay-student-visa-rule-why-indian-f-1-students-remain-protected-by-a-court-order-for-now/articleshow/136413725.cms\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>Times of India Education:</strong> US Senate votes 46–52 against taking up bid to overturn fixed-stay student visa rule: Why Indian F-1 students remain protected by a court order for now</a> (Notification Date: 2026-12-03 · Verified: 2026-12-03)</li>\n<li><a href=\"https://timesofindia.indiatimes.com/education/news/ccl-apprentice-recruitment-2026-applications-open-for-1181-trade-technician-and-graduate-posts/articleshow/136410543.cms\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>Times of India Education:</strong> CCL Apprentice recruitment 2026: Applications open for 1,181 trade, technician and graduate posts</a> (Notification Date: 2026-12-03 · Verified: 2026-12-03)</li>\n</ul>\n\n<h2>Conclusion</h2>\n<p>Consistent daily study, regular revision, and reliance on official notifications are the keys to success in <strong>JEE Main & Advanced</strong>. Stay focused and verify all updates from official portals.</p>\n\n<div class=\"blog-callout blog-callout-info\" style=\"background:#EFF6FF;border-left:4px solid #1D4ED8;padding:16px 20px;border-radius:12px;margin-top:28px;color:#1E3A8A;font-size:13.5px;line-height:1.6;\">\n  <strong>Official Verification Notice:</strong> Students and parents are advised to always cross-check final examination dates, registration deadlines, syllabus circulars, and counselling schedules on the respective official authority portal (NTA, GSEB, CBSE, NCERT, GTU, ACPC, or ACPDC) cited in the references above.\n</div>\n<figure class=\"blog-figure\"><img src=\"/images/ai-blog/jee-main-advanced-chapter-wise-weightage-exam-patt-roadmap.svg\" alt=\"Study roadmap infographic for JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap\" /><figcaption>Study roadmap infographic for JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap</figcaption></figure>",
       "readTimeMinutes": 6,
       "tags": [
-        "candlestick patterns",
-        "pin bar",
-        "bullish engulfing"
+        "jee main chapter weightage",
+        "jee advanced exam pattern",
+        "nta jee preparation",
+        "JEE Main & Advanced",
+        "2026-27"
       ],
       "seo": {
-        "metaTitle": "Candlestick Patterns Explained: Pin Bar, Engulfing & Doji | Trading Education Guide",
-        "metaDescription": "Learn Candlestick Patterns Explained: Pin Bar, Engulfing & Doji with clear examples, FAQs, and risk management principles for Indian and global stock markets.",
-        "primaryKeyword": "candlestick patterns",
-        "searchIntent": "Informational / Educational"
+        "metaTitle": "JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap (2026-27) | Noble Education",
+        "metaDescription": "Verified 2026-27 academic guide for JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap — syllabus strategy, study tips, FAQs, and official source links.",
+        "primaryKeyword": "jee main chapter weightage",
+        "searchIntent": "Informational / Student Academic Guidance"
       },
-      "author": "Noble AI Editorial Team",
+      "author": "Noble Academic Editorial Team",
       "authorAvatar": "",
       "sources": [
         {
-          "headline": "",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/navneet-education-among-7-stocks-hitting-52-week-low-slipped-up-to-11-in-a-month/slideshow/136417741.cms",
-          "publishedAt": "2026-12-03T12:02:59.000Z",
-          "source": "Economic Times Markets",
-          "region": "India",
-          "fetchedAt": "2026-12-03T13:20:03.456Z"
+          "source": "NTA JEE Main Portal",
+          "headline": "JEE Main Official Information Bulletins & Notices",
+          "url": "https://jeemain.nta.nic.in/",
+          "notificationDate": "2026-12-03",
+          "lastVerifiedAt": "2026-12-03T14:22:00.258Z",
+          "isOfficial": true
         },
         {
-          "headline": "",
-          "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-ends-choppy-day-flat-all-eyes-turn-to-rbi-policy-outcome/articleshow/136414073.cms",
-          "publishedAt": "2026-12-03T10:42:57.000Z",
-          "source": "Economic Times Markets",
-          "region": "India",
-          "fetchedAt": "2026-12-03T13:20:03.456Z"
+          "source": "JEE Advanced Portal",
+          "headline": "JEE Advanced Official Eligibility & Exam Portal",
+          "url": "https://jeeadv.ac.in/",
+          "notificationDate": "2026-12-03",
+          "lastVerifiedAt": "2026-12-03T14:22:00.258Z",
+          "isOfficial": true
         },
         {
-          "headline": "",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/from-covid-era-cuts-to-inflation-battles-rbis-repo-rate-journey-since-2020/slideshow/136412448.cms",
-          "publishedAt": "2026-12-03T09:47:49.000Z",
-          "source": "Economic Times Markets",
-          "region": "India",
-          "fetchedAt": "2026-12-03T13:20:03.456Z"
+          "source": "NTA Official",
+          "headline": "National Testing Agency Public Notices",
+          "url": "https://www.nta.ac.in/",
+          "notificationDate": "2026-12-03",
+          "lastVerifiedAt": "2026-12-03T14:22:00.258Z",
+          "isOfficial": true
         },
         {
-          "headline": "",
-          "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/cryptocurrency-crash-bitcoin-sinks-5-drops-below-56000-after-us-tech-companies-sound-quantum-security-alarm/articleshow/136411558.cms",
-          "publishedAt": "2026-12-03T09:24:35.000Z",
-          "source": "Economic Times Markets",
-          "region": "India",
-          "fetchedAt": "2026-12-03T13:20:03.456Z"
+          "headline": "US Senate votes 46–52 against taking up bid to overturn fixed-stay student visa rule: Why Indian F-1 students remain protected by a court order for now",
+          "url": "https://timesofindia.indiatimes.com/education/news/us-senate-votes-4652-against-taking-up-bid-to-overturn-fixed-stay-student-visa-rule-why-indian-f-1-students-remain-protected-by-a-court-order-for-now/articleshow/136413725.cms",
+          "notificationDate": "2026-12-03",
+          "lastVerifiedAt": "2026-12-03T14:21:58.430Z",
+          "source": "Times of India Education",
+          "region": "India"
         },
         {
-          "headline": "",
-          "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-steady-before-rbi-policy-verdict/articleshow/136407421.cms",
-          "publishedAt": "2026-12-03T07:38:43.000Z",
-          "source": "Economic Times Markets",
-          "region": "India",
-          "fetchedAt": "2026-12-03T13:20:03.456Z"
+          "headline": "CCL Apprentice recruitment 2026: Applications open for 1,181 trade, technician and graduate posts",
+          "url": "https://timesofindia.indiatimes.com/education/news/ccl-apprentice-recruitment-2026-applications-open-for-1181-trade-technician-and-graduate-posts/articleshow/136410543.cms",
+          "notificationDate": "2026-12-03",
+          "lastVerifiedAt": "2026-12-03T14:21:58.430Z",
+          "source": "Times of India Education",
+          "region": "India"
         },
         {
-          "headline": "",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/kalyan-jewellers-godfrey-phillips-among-7-midcap-stocks-showing-consistent-sales-growth-over-5-years/slideshow/136404256.cms",
-          "publishedAt": "2026-12-03T05:44:43.000Z",
-          "source": "Economic Times Markets",
-          "region": "India",
-          "fetchedAt": "2026-12-03T13:20:03.456Z"
+          "headline": "UIDAI offers paid internships for engineering, management graduates; apply by December 8: Check eligibility, stipend details",
+          "url": "https://timesofindia.indiatimes.com/education/news/uidai-offers-paid-internships-for-engineering-management-graduates-apply-by-december-8-check-eligibility-stipend-details/articleshow/136416254.cms",
+          "notificationDate": "2026-12-03",
+          "lastVerifiedAt": "2026-12-03T14:21:58.430Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "JKSSB recruitment 2026: Notification released for 178 driver, technician and other posts",
+          "url": "https://timesofindia.indiatimes.com/education/news/jkssb-recruitment-2026-notification-released-for-178-driver-technician-and-other-posts/articleshow/136412018.cms",
+          "notificationDate": "2026-12-03",
+          "lastVerifiedAt": "2026-12-03T14:21:58.430Z",
+          "source": "Times of India Education",
+          "region": "India"
         }
       ],
       "status": "draft",
-      "generatedBy": "AI Blog Writer Agent",
-      "createdAt": "2026-12-03T13:20:03.687Z",
-      "updatedAt": "2026-12-03T13:20:03.687Z",
-      "publishedAt": "2026-12-03T13:20:03.687Z",
-      "featuredImage": "/images/ai-blog/candlestick-patterns-explained-pin-bar-engulfing-d-featured.svg",
-      "featuredAlt": "Educational illustration for Candlestick Patterns Explained: Pin Bar, Engulfing & Doji"
-    },
-    "qcPassed": true
-  },
-  {
-    "id": "apr_1796302789985",
-    "approvalStatus": "pending",
-    "createdAt": "2026-12-03T12:59:49.985Z",
-    "article": {
-      "title": "Price Action & Market Structure for Beginners",
-      "slug": "price-action-market-structure-for-beginners-9960",
-      "category": "Price Action",
-      "excerpt": "A complete educational guide to Price Action & Market Structure for Beginners covering core principles, practical examples, common mistakes, FAQs, and risk management.",
-      "content": "<p>Understanding <strong>Price Action & Market Structure for Beginners</strong> is an essential milestone for anyone learning how Indian and global financial markets operate. Rather than chasing short-term tips, disciplined market participants study structure, probability, and risk control first.</p>\n\n<h2>What Is Price Action & Market Structure for Beginners?</h2>\n<p>In financial market education, <strong>price action trading</strong> refers to the systematic study of how buyers and sellers interact through price, volume, and time. By observing repeatable market behaviour, learners can build objective frameworks instead of emotional reactions.</p>\n\n<h3>Core Principles Every Trader Should Study</h3>\n<ul>\n  <li><strong>Context Before Execution:</strong> Always identify whether the broader market environment is trending, ranging, or transitioning before analysing individual setups.</li>\n  <li><strong>Defined Invalidation:</strong> Every educational chart study starts by defining where the hypothesis is proven wrong—this forms the basis of a stop-loss level.</li>\n  <li><strong>Consistent Position Sizing:</strong> Risking a small, fixed percentage of capital per trade protects longevity during inevitable losing streaks.</li>\n</ul>\n\n<h2>Illustrative Educational Example</h2>\n<p>Suppose a learner is studying a hypothetical NIFTY or equity chart in a classroom simulation. Instead of guessing direction, they mark a clear historical support zone, wait for price reaction confirmation, and calculate a minimum 1:2 risk-to-reward ratio before evaluating the setup. Notice that this is purely an educational framework—never a guaranteed outcome.</p>\n\n<h3>Common Mistakes to Avoid</h3>\n<ol>\n  <li>Over-leveraging positions without calculating maximum acceptable drawdown.</li>\n  <li>Moving stop-losses further away out of hope when a market moves against a thesis.</li>\n  <li>Confusing recent market news headlines with a complete trading plan.</li>\n</ol>\n\n<h2>Frequently Asked Questions (FAQs)</h2>\n<h3>Is Price Action & Market Structure for Beginners suitable for beginners?</h3>\n<p>Yes. Beginners benefit most from practicing these concepts on historical charts and paper-trading journals before committing real capital.</p>\n\n<h3>Does mastering price action trading guarantee profits?</h3>\n<p>No. Financial markets carry inherent uncertainty and risk. Education improves decision-making discipline and risk management, never certainty of returns.</p>\n\n\n\n<h2>Verified Research &amp; Educational References</h2>\n<ul>\n<li><a href=\"https://economictimes.indiatimes.com/markets/stocks/news/navneet-education-among-7-stocks-hitting-52-week-low-slipped-up-to-11-in-a-month/slideshow/136417741.cms\" target=\"_blank\" rel=\"noopener noreferrer\">Economic Times Markets: </a></li>\n<li><a href=\"https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-ends-choppy-day-flat-all-eyes-turn-to-rbi-policy-outcome/articleshow/136414073.cms\" target=\"_blank\" rel=\"noopener noreferrer\">Economic Times Markets: </a></li>\n<li><a href=\"https://economictimes.indiatimes.com/markets/stocks/news/from-covid-era-cuts-to-inflation-battles-rbis-repo-rate-journey-since-2020/slideshow/136412448.cms\" target=\"_blank\" rel=\"noopener noreferrer\">Economic Times Markets: </a></li>\n<li><a href=\"https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/cryptocurrency-crash-bitcoin-sinks-5-drops-below-56000-after-us-tech-companies-sound-quantum-security-alarm/articleshow/136411558.cms\" target=\"_blank\" rel=\"noopener noreferrer\">Economic Times Markets: </a></li>\n</ul>\n\n<h2>Conclusion</h2>\n<p>Long-term growth in trading education comes from patience, journaling, and strict risk management. Keep refining your process and reviewing verified market literature.</p>\n\n<div class=\"blog-callout blog-callout-warning\" style=\"background:#FEF3C7;border-left:4px solid #D97706;padding:16px 20px;border-radius:12px;margin-top:28px;color:#78350F;font-size:13.5px;line-height:1.6;\">\n  <strong>Educational Disclaimer:</strong> This article is published strictly for educational and informational purposes only. It does not constitute personalised investment advice, stock tips, trading signals, or a recommendation to buy, sell, or hold any security or derivative. Trading and investing in financial markets involve substantial risk of loss. Always conduct your own research and consult a SEBI-registered financial advisor before making investment decisions.\n</div>\n<figure class=\"blog-figure\"><img src=\"/images/ai-blog/price-action-market-structure-for-beginners-9960-diagram.svg\" alt=\"Step-by-step risk management and concept diagram for Price Action & Market Structure for Beginners\" /><figcaption>Step-by-step risk management and concept diagram for Price Action & Market Structure for Beginners</figcaption></figure>",
-      "readTimeMinutes": 6,
-      "tags": [
-        "price action trading",
-        "market structure",
-        "higher highs higher lows"
-      ],
-      "seo": {
-        "metaTitle": "Price Action & Market Structure for Beginners | Trading Education Guide",
-        "metaDescription": "Learn Price Action & Market Structure for Beginners with clear examples, FAQs, and risk management principles for Indian and global stock markets.",
-        "primaryKeyword": "price action trading",
-        "searchIntent": "Informational / Educational"
-      },
-      "author": "Noble AI Editorial Team",
-      "authorAvatar": "",
-      "sources": [
-        {
-          "headline": "",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/navneet-education-among-7-stocks-hitting-52-week-low-slipped-up-to-11-in-a-month/slideshow/136417741.cms",
-          "publishedAt": "2026-12-03T12:02:59.000Z",
-          "source": "Economic Times Markets",
-          "region": "India",
-          "fetchedAt": "2026-12-03T12:59:48.924Z"
-        },
-        {
-          "headline": "",
-          "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-ends-choppy-day-flat-all-eyes-turn-to-rbi-policy-outcome/articleshow/136414073.cms",
-          "publishedAt": "2026-12-03T10:42:57.000Z",
-          "source": "Economic Times Markets",
-          "region": "India",
-          "fetchedAt": "2026-12-03T12:59:48.924Z"
-        },
-        {
-          "headline": "",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/from-covid-era-cuts-to-inflation-battles-rbis-repo-rate-journey-since-2020/slideshow/136412448.cms",
-          "publishedAt": "2026-12-03T09:47:49.000Z",
-          "source": "Economic Times Markets",
-          "region": "India",
-          "fetchedAt": "2026-12-03T12:59:48.924Z"
-        },
-        {
-          "headline": "",
-          "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/cryptocurrency-crash-bitcoin-sinks-5-drops-below-56000-after-us-tech-companies-sound-quantum-security-alarm/articleshow/136411558.cms",
-          "publishedAt": "2026-12-03T09:24:35.000Z",
-          "source": "Economic Times Markets",
-          "region": "India",
-          "fetchedAt": "2026-12-03T12:59:48.924Z"
-        },
-        {
-          "headline": "",
-          "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-steady-before-rbi-policy-verdict/articleshow/136407421.cms",
-          "publishedAt": "2026-12-03T07:38:43.000Z",
-          "source": "Economic Times Markets",
-          "region": "India",
-          "fetchedAt": "2026-12-03T12:59:48.924Z"
-        },
-        {
-          "headline": "",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/kalyan-jewellers-godfrey-phillips-among-7-midcap-stocks-showing-consistent-sales-growth-over-5-years/slideshow/136404256.cms",
-          "publishedAt": "2026-12-03T05:44:43.000Z",
-          "source": "Economic Times Markets",
-          "region": "India",
-          "fetchedAt": "2026-12-03T12:59:48.924Z"
-        }
-      ],
-      "status": "draft",
-      "generatedBy": "AI Blog Writer Agent",
-      "createdAt": "2026-12-03T12:59:49.960Z",
-      "updatedAt": "2026-12-03T12:59:49.960Z",
-      "publishedAt": "2026-12-03T12:59:49.960Z",
-      "featuredImage": "/images/ai-blog/price-action-market-structure-for-beginners-9960-featured.svg",
-      "featuredAlt": "Educational illustration for Price Action & Market Structure for Beginners"
+      "generatedBy": "AI Academic Blog Writer Agent",
+      "createdAt": "2026-12-03T14:22:00.301Z",
+      "updatedAt": "2026-12-03T14:22:00.301Z",
+      "publishedAt": "2026-12-03T14:22:00.301Z",
+      "featuredImage": "/images/ai-blog/jee-main-advanced-chapter-wise-weightage-exam-patt-featured.svg",
+      "featuredAlt": "Educational banner for JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap"
     },
     "qcPassed": true
   }

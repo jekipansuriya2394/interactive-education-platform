@@ -85,7 +85,7 @@ export async function runWebsiteAnalyticsAgent() {
       recommendations.push(`Search Console status: ${gscStatus}. Ensure GSC_SITE_URL & GOOGLE_SERVICE_ACCOUNT_JSON are configured with Full/Restricted access.`);
     }
     if (publishedPosts.length < 5) {
-      recommendations.push('Publish at least 5 cornerstone Trading Education guides to accelerate organic search indexing.');
+      recommendations.push('Publish cornerstone Education & Exam Guides (Std 8-12, JEE, NEET, GUJCET, DDCET, GTU) to grow organic student traffic.');
     }
     if (health.latest?.avgLatencyMs > 1200) {
       recommendations.push(`Reduce page latency (${health.latest.avgLatencyMs}ms avg) by keeping SVG/image payloads lightweight.`);

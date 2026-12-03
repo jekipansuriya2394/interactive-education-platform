@@ -1,20 +1,49 @@
 {
   "niche": {
-    "primary": "Trading Education & Financial Markets",
-    "topics": [
-      "Beginner trading guides",
-      "Technical analysis",
-      "Candlestick patterns",
-      "Support and resistance",
-      "Price action",
-      "Risk management",
-      "Trading psychology",
-      "Options and futures education",
-      "Stock market terminology",
-      "Trading mistakes",
-      "Educational market analysis"
+    "primary": "Education, Academic Updates, Entrance Exams & Engineering",
+    "categories": [
+      "School Education (Std 8-12)",
+      "JEE Main & Advanced",
+      "NEET UG",
+      "GUJCET",
+      "Diploma & DDCET",
+      "Degree Engineering",
+      "Competitive Exams"
     ],
-    "region": "India & Global Financial Markets"
+    "contentTypes": [
+      "Breaking Education News",
+      "Official Notifications",
+      "Syllabus Updates",
+      "Admission Updates",
+      "Exam Date Announcements",
+      "Registration & Application Updates",
+      "Admit Card Updates",
+      "Answer Key Updates",
+      "Result Announcements",
+      "Counselling Updates",
+      "Study Materials",
+      "Important Questions",
+      "Exam Preparation Guides",
+      "Previous Year Papers",
+      "Educational Explainers",
+      "Engineering Academic Updates"
+    ],
+    "officialSources": [
+      "nta.ac.in",
+      "jeemain.nta.nic.in",
+      "jeeadv.ac.in",
+      "neet.nta.nic.in",
+      "gseb.org",
+      "gujcet.gseb.org",
+      "acpc.gujarat.gov.in",
+      "acpdc.gujarat.gov.in",
+      "gtu.ac.in",
+      "cbse.gov.in",
+      "ncert.nic.in",
+      "education.gov.in"
+    ],
+    "academicYear": "2026-27",
+    "region": "Gujarat & All-India Academic Examinations"
   },
   "approvalRules": {
     "autoPublish": false,
@@ -22,6 +51,8 @@
     "requireDisclaimer": true,
     "requireMedia": true,
     "preventDuplicateTopics": true,
+    "dailyMinArticles": 2,
+    "dailyMaxArticles": 4,
     "maxRetries": 3
   },
   "schedules": {
@@ -62,44 +93,44 @@
       "name": "Website Manager Agent",
       "enabled": true,
       "status": "Idle",
-      "lastRun": "2026-12-03T14:14:41.614Z",
-      "runsCount": 3,
+      "lastRun": null,
+      "runsCount": 0,
       "errorCount": 0
     },
     "marketResearch": {
       "id": "marketResearch",
-      "name": "Trading Market Research Agent",
+      "name": "Education & Exam Research Agent",
       "enabled": true,
       "status": "Idle",
-      "lastRun": "2026-12-03T13:56:51.561Z",
-      "runsCount": 3,
+      "lastRun": "2026-12-03T14:22:00.260Z",
+      "runsCount": 2,
       "errorCount": 0
     },
     "blogWriter": {
       "id": "blogWriter",
-      "name": "AI Blog Writer Agent",
+      "name": "AI Academic Blog Writer Agent",
       "enabled": true,
       "status": "Idle",
-      "lastRun": "2026-12-03T13:57:03.222Z",
-      "runsCount": 3,
+      "lastRun": "2026-12-03T14:22:00.301Z",
+      "runsCount": 2,
       "errorCount": 0
     },
     "mediaCreator": {
       "id": "mediaCreator",
-      "name": "AI Media Creation Agent",
+      "name": "AI Educational Media Agent",
       "enabled": true,
       "status": "Idle",
-      "lastRun": "2026-12-03T13:57:03.225Z",
-      "runsCount": 3,
+      "lastRun": "2026-12-03T14:22:00.319Z",
+      "runsCount": 2,
       "errorCount": 0
     },
     "seoGrowth": {
       "id": "seoGrowth",
-      "name": "SEO & Growth Agent",
+      "name": "Education SEO & Growth Agent",
       "enabled": true,
       "status": "Idle",
-      "lastRun": "2026-12-03T13:56:51.564Z",
-      "runsCount": 3,
+      "lastRun": "2026-12-03T14:22:00.284Z",
+      "runsCount": 2,
       "errorCount": 0
     },
     "contentPublisher": {
@@ -107,8 +138,8 @@
       "name": "Content Publishing Agent",
       "enabled": true,
       "status": "Idle",
-      "lastRun": "2026-12-03T13:57:03.227Z",
-      "runsCount": 3,
+      "lastRun": "2026-12-03T14:22:00.338Z",
+      "runsCount": 1,
       "errorCount": 0
     },
     "websiteAnalytics": {
@@ -116,13 +147,13 @@
       "name": "Website Analytics Agent",
       "enabled": true,
       "status": "Idle",
-      "lastRun": "2026-12-03T14:14:40.882Z",
-      "runsCount": 3,
+      "lastRun": null,
+      "runsCount": 0,
       "errorCount": 0
     },
     "contentUpdater": {
       "id": "contentUpdater",
-      "name": "Content Update Agent",
+      "name": "Academic Content Update Agent",
       "enabled": true,
       "status": "Idle",
       "lastRun": null,
@@ -134,9 +165,9 @@
       "name": "AI Supervisor Agent",
       "enabled": true,
       "status": "Idle",
-      "lastRun": "2026-12-03T14:14:41.615Z",
-      "runsCount": 6,
-      "errorCount": 0
+      "lastRun": "2026-12-03T14:22:00.346Z",
+      "runsCount": 1,
+      "errorCount": 1
     }
   }
 }
