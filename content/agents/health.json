@@ -1,10 +1,10 @@
 {
   "latest": {
-    "id": "health_1796415375198",
-    "checkedAt": "2026-12-04T20:16:15.198Z",
+    "id": "health_1796422017249",
+    "checkedAt": "2026-12-04T22:06:57.249Z",
     "baseUrl": "https://jekipansuriya2394.github.io/interactive-education-platform",
     "uptimePct": 14,
-    "avgLatencyMs": 232,
+    "avgLatencyMs": 115,
     "routesChecked": 7,
     "routesHealthy": 1,
     "checks": [
@@ -12,7 +12,7 @@
         "url": "https://jekipansuriya2394.github.io/interactive-education-platform/",
         "status": 200,
         "ok": true,
-        "latencyMs": 426,
+        "latencyMs": 278,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
@@ -25,7 +25,7 @@
         "url": "https://jekipansuriya2394.github.io/interactive-education-platform/about",
         "status": 404,
         "ok": false,
-        "latencyMs": 190,
+        "latencyMs": 106,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
@@ -38,7 +38,7 @@
         "url": "https://jekipansuriya2394.github.io/interactive-education-platform/courses",
         "status": 404,
         "ok": false,
-        "latencyMs": 240,
+        "latencyMs": 70,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
@@ -51,7 +51,7 @@
         "url": "https://jekipansuriya2394.github.io/interactive-education-platform/gallery",
         "status": 404,
         "ok": false,
-        "latencyMs": 189,
+        "latencyMs": 91,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
@@ -64,7 +64,7 @@
         "url": "https://jekipansuriya2394.github.io/interactive-education-platform/blog",
         "status": 404,
         "ok": false,
-        "latencyMs": 178,
+        "latencyMs": 87,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
@@ -77,7 +77,7 @@
         "url": "https://jekipansuriya2394.github.io/interactive-education-platform/results",
         "status": 404,
         "ok": false,
-        "latencyMs": 192,
+        "latencyMs": 77,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
@@ -90,7 +90,7 @@
         "url": "https://jekipansuriya2394.github.io/interactive-education-platform/contact",
         "status": 404,
         "ok": false,
-        "latencyMs": 207,
+        "latencyMs": 96,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
@@ -120,6 +120,126 @@
     ]
   },
   "history": [
+    {
+      "id": "health_1796422017249",
+      "checkedAt": "2026-12-04T22:06:57.249Z",
+      "baseUrl": "https://jekipansuriya2394.github.io/interactive-education-platform",
+      "uptimePct": 14,
+      "avgLatencyMs": 115,
+      "routesChecked": 7,
+      "routesHealthy": 1,
+      "checks": [
+        {
+          "url": "https://jekipansuriya2394.github.io/interactive-education-platform/",
+          "status": 200,
+          "ok": true,
+          "latencyMs": 278,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": "max-age=600"
+          }
+        },
+        {
+          "url": "https://jekipansuriya2394.github.io/interactive-education-platform/about",
+          "status": 404,
+          "ok": false,
+          "latencyMs": 106,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": null
+          }
+        },
+        {
+          "url": "https://jekipansuriya2394.github.io/interactive-education-platform/courses",
+          "status": 404,
+          "ok": false,
+          "latencyMs": 70,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": null
+          }
+        },
+        {
+          "url": "https://jekipansuriya2394.github.io/interactive-education-platform/gallery",
+          "status": 404,
+          "ok": false,
+          "latencyMs": 91,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": null
+          }
+        },
+        {
+          "url": "https://jekipansuriya2394.github.io/interactive-education-platform/blog",
+          "status": 404,
+          "ok": false,
+          "latencyMs": 87,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": null
+          }
+        },
+        {
+          "url": "https://jekipansuriya2394.github.io/interactive-education-platform/results",
+          "status": 404,
+          "ok": false,
+          "latencyMs": 77,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": null
+          }
+        },
+        {
+          "url": "https://jekipansuriya2394.github.io/interactive-education-platform/contact",
+          "status": 404,
+          "ok": false,
+          "latencyMs": 96,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": null
+          }
+        }
+      ],
+      "contentHealth": {
+        "totalBlogPosts": 1,
+        "outdatedCount": 0,
+        "brokenLocalMedia": [
+          {
+            "slug": "candlestick-patterns-explained-pin-bar-engulfing-doji-2744",
+            "image": "/images/ai-blog/candlestick-patterns-explained-pin-bar-engulfing-d-featured.svg"
+          }
+        ],
+        "mobileReady": true,
+        "recommendations": [
+          "Detected 1 missing local blog image(s); trigger Media Creation Agent."
+        ]
+      },
+      "recommendations": [
+        "Detected 1 missing local blog image(s); trigger Media Creation Agent.",
+        "One or more routes returned non-200 status; inspect deployment."
+      ]
+    },
     {
       "id": "health_1796415375198",
       "checkedAt": "2026-12-04T20:16:15.198Z",

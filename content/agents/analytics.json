@@ -1,7 +1,7 @@
 {
   "latest": {
-    "id": "ana_1796373617610",
-    "generatedAt": "2026-12-04T08:40:17.610Z",
+    "id": "ana_1796422016435",
+    "generatedAt": "2026-12-04T22:06:56.435Z",
     "period": "daily",
     "integrations": {
       "googleAnalytics4": "Connected",
@@ -11,11 +11,11 @@
       "publishedArticles": 1,
       "trackedKeywords": 1,
       "uptimePct": 14,
-      "avgLatencyMs": 103,
-      "activeUsers28d": 16,
-      "pageViews28d": 55,
-      "bounceRate": 0.29411764705882354,
-      "avgSessionDurationSec": 282,
+      "avgLatencyMs": 232,
+      "activeUsers28d": 27,
+      "pageViews28d": 129,
+      "bounceRate": 0.42424242424242425,
+      "avgSessionDurationSec": 203,
       "clicks28d": 2,
       "impressions28d": 15,
       "ctrPct": 13.33,
@@ -66,6 +66,72 @@
     ]
   },
   "history": [
+    {
+      "id": "ana_1796422016435",
+      "generatedAt": "2026-12-04T22:06:56.435Z",
+      "period": "daily",
+      "integrations": {
+        "googleAnalytics4": "Connected",
+        "googleSearchConsole": "Connected"
+      },
+      "metrics": {
+        "publishedArticles": 1,
+        "trackedKeywords": 1,
+        "uptimePct": 14,
+        "avgLatencyMs": 232,
+        "activeUsers28d": 27,
+        "pageViews28d": 129,
+        "bounceRate": 0.42424242424242425,
+        "avgSessionDurationSec": 203,
+        "clicks28d": 2,
+        "impressions28d": 15,
+        "ctrPct": 13.33,
+        "topQueries": [
+          {
+            "query": "noble education vadodara",
+            "clicks": 2,
+            "impressions": 3,
+            "position": 1
+          },
+          {
+            "query": "coaching classes in vadodara",
+            "clicks": 0,
+            "impressions": 1,
+            "position": 121
+          },
+          {
+            "query": "ddcet",
+            "clicks": 0,
+            "impressions": 1,
+            "position": 13
+          },
+          {
+            "query": "diploma",
+            "clicks": 0,
+            "impressions": 2,
+            "position": 6
+          },
+          {
+            "query": "education",
+            "clicks": 0,
+            "impressions": 1,
+            "position": 5
+          }
+        ]
+      },
+      "topBlogs": [
+        {
+          "title": "Candlestick Patterns Explained: Pin Bar, Engulfing & Doji",
+          "slug": "candlestick-patterns-explained-pin-bar-engulfing-doji-2744",
+          "category": "Technical Analysis",
+          "readTimeMinutes": 6,
+          "seoScore": 92
+        }
+      ],
+      "recommendations": [
+        "Publish cornerstone Education & Exam Guides (Std 8-12, JEE, NEET, GUJCET, DDCET, GTU) to grow organic student traffic."
+      ]
+    },
     {
       "id": "ana_1796373617610",
       "generatedAt": "2026-12-04T08:40:17.610Z",
