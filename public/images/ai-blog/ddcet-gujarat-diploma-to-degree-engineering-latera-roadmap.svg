@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480">
+  <rect width="960" height="480" rx="20" fill="#0F172A"/>
+  <text x="48" y="58" fill="#F8FAFC" font-family="Arial, sans-serif" font-size="22" font-weight="bold">Study Roadmap: DDCET &amp; Gujarat Diploma-to-Degree Engineering Latera</text>
+  <rect x="48" y="96" width="270" height="320" rx="16" fill="#1E293B" stroke="#334155"/>
+  <text x="72" y="138" fill="#60A5FA" font-family="Arial, sans-serif" font-size="16" font-weight="bold">1. OFFICIAL SYLLABUS</text>
+  <text x="72" y="178" fill="#CBD5E1" font-family="Arial, sans-serif" font-size="14">• Check Official Circulars</text>
+  <text x="72" y="210" fill="#CBD5E1" font-family="Arial, sans-serif" font-size="14">• NCERT / GSEB Textbooks</text>
+  <text x="72" y="242" fill="#CBD5E1" font-family="Arial, sans-serif" font-size="14">• Chapter-Wise Weightage</text>
+  <rect x="345" y="96" width="270" height="320" rx="16" fill="#1E293B" stroke="#334155"/>
+  <text x="369" y="138" fill="#34D399" font-family="Arial, sans-serif" font-size="16" font-weight="bold">2. CONCEPT &amp; PYQs</text>
+  <text x="369" y="178" fill="#CBD5E1" font-family="Arial, sans-serif" font-size="14">• Daily Practice Problems</text>
+  <text x="369" y="210" fill="#CBD5E1" font-family="Arial, sans-serif" font-size="14">• Past 10 Years Papers</text>
+  <text x="369" y="242" fill="#CBD5E1" font-family="Arial, sans-serif" font-size="14">• Doubt Resolution Desk</text>
+  <rect x="642" y="96" width="270" height="320" rx="16" fill="#1E293B" stroke="#334155"/>
+  <text x="666" y="138" fill="#FBBF24" font-family="Arial, sans-serif" font-size="16" font-weight="bold">3. MOCKS &amp; COUNSELLING</text>
+  <text x="666" y="178" fill="#CBD5E1" font-family="Arial, sans-serif" font-size="14">• Timed Mock Exams</text>
+  <text x="666" y="210" fill="#CBD5E1" font-family="Arial, sans-serif" font-size="14">• Revision Formula Sheets</text>
+  <text x="666" y="242" fill="#CBD5E1" font-family="Arial, sans-serif" font-size="14">• Official Admission Portal</text>
+</svg>

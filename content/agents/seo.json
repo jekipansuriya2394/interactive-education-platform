@@ -1,6 +1,36 @@
 {
   "audits": [
     {
+      "id": "seo_1796392554472",
+      "auditedAt": "2026-12-04T13:55:54.472Z",
+      "totalPostsAudited": 1,
+      "cannibalizationWarnings": [],
+      "missingMetaSlugs": [],
+      "recommendations": [
+        "Continue building topic clusters around GSEB/CBSE Std 8-12, JEE Main, NEET UG, GUJCET, DDCET, and GTU Engineering."
+      ],
+      "latestOptimization": {
+        "optimizedTitle": "DDCET & Gujarat Diploma-to-Degree Engineering Lateral Entry: Syllabus & Preparation Guide",
+        "keywords": [
+          "ddcet syllabus pattern",
+          "diploma to degree admission gujarat",
+          "acpdc ddcet guide"
+        ],
+        "schemaMarkup": {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "DDCET & Gujarat Diploma-to-Degree Engineering Lateral Entry: Syllabus & Preparation Guide",
+          "description": "Academic guide on DDCET & Gujarat Diploma-to-Degree Engineering Lateral Entry: Syllabus & Preparation Guide",
+          "author": {
+            "@type": "Organization",
+            "name": "Noble Education"
+          },
+          "datePublished": "2026-12-04T13:55:54.472Z"
+        },
+        "seoScore": 94
+      }
+    },
+    {
       "id": "seo_1796391791658",
       "auditedAt": "2026-12-04T13:43:11.658Z",
       "totalPostsAudited": 1,

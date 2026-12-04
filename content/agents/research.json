@@ -1,6 +1,84 @@
 {
   "reports": [
     {
+      "id": "res_1796392554468",
+      "createdAt": "2026-12-04T13:55:54.468Z",
+      "lastVerifiedAt": "2026-12-04T13:55:54.468Z",
+      "recommendedTopic": "DDCET & Gujarat Diploma-to-Degree Engineering Lateral Entry: Syllabus & Preparation Guide",
+      "category": "Diploma & DDCET",
+      "contentType": "Exam Preparation Guides",
+      "examYear": "2026-27",
+      "keywords": [
+        "ddcet syllabus pattern",
+        "diploma to degree admission gujarat",
+        "acpdc ddcet guide"
+      ],
+      "educationalAngles": [
+        "Navigating DDCET lateral entry eligibility criteria and mapping diploma branch specializations to appropriate degree engineering branches in Gujarat for the 2026-27 academic session.",
+        "Designing a structured bridge-course preparation strategy for second-year diploma students aiming to clear the DDCET entrance exam without affecting their current semester academics.",
+        "Understanding the ACPC Gujarat counseling process, seat matrix distribution, and merit calculation rules for diploma-to-degree lateral entry admissions."
+      ],
+      "sources": [
+        {
+          "source": "ACPDC Gujarat",
+          "headline": "ACPDC Gujarat Diploma Admission Notifications",
+          "url": "https://acpdc.gujarat.gov.in/",
+          "notificationDate": "2026-12-04",
+          "lastVerifiedAt": "2026-12-04T13:55:50.420Z",
+          "isOfficial": true
+        },
+        {
+          "source": "ACPC DDCET Portal",
+          "headline": "DDCET Diploma-to-Degree Entrance & Counselling",
+          "url": "https://acpc.gujarat.gov.in/",
+          "notificationDate": "2026-12-04",
+          "lastVerifiedAt": "2026-12-04T13:55:50.420Z",
+          "isOfficial": true
+        },
+        {
+          "source": "GTU Official",
+          "headline": "Gujarat Technological University Diploma Circulars",
+          "url": "https://www.gtu.ac.in/",
+          "notificationDate": "2026-12-04",
+          "lastVerifiedAt": "2026-12-04T13:55:50.420Z",
+          "isOfficial": true
+        },
+        {
+          "headline": "Allahabad HC seeks clarity on migration of reserved candidates to unreserved category in UP Assistant Professor exam 2026",
+          "url": "https://timesofindia.indiatimes.com/education/news/allahabad-hc-seeks-clarity-on-migration-of-reserved-candidates-to-unreserved-category-in-up-assistant-professor-exam-2026/articleshow/136446096.cms",
+          "notificationDate": "2026-12-04",
+          "lastVerifiedAt": "2026-12-04T13:55:50.163Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "RBI Grade A recruitment 2026: Registration begins for 40 Officer posts; check eligibility, exam date and how to apply",
+          "url": "https://timesofindia.indiatimes.com/education/news/rbi-grade-a-recruitment-2026-registration-begins-for-40-officer-posts-check-eligibility-exam-date-and-how-to-apply/articleshow/136445411.cms",
+          "notificationDate": "2026-12-04",
+          "lastVerifiedAt": "2026-12-04T13:55:50.163Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "SSC CHSL Tier 1 admit card 2026 released at ssc.gov.in: Check steps to download and exam day instructions",
+          "url": "https://timesofindia.indiatimes.com/education/news/ssc-chsl-tier-1-admit-card-2026-released-at-ssc-gov-in-check-steps-to-download-and-exam-day-instructions/articleshow/136441746.cms",
+          "notificationDate": "2026-12-04",
+          "lastVerifiedAt": "2026-12-04T13:55:50.163Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "MBOSE HSSLC 2027 date sheet released: Class 12 theory exams to begin from February 19; check complete schedule",
+          "url": "https://timesofindia.indiatimes.com/education/news/mbose-hsslc-2027-date-sheet-released-class-12-theory-exams-to-begin-from-february-19-check-complete-schedule/articleshow/136440770.cms",
+          "notificationDate": "2026-12-04",
+          "lastVerifiedAt": "2026-12-04T13:55:50.163Z",
+          "source": "Times of India Education",
+          "region": "India"
+        }
+      ],
+      "verifiedCount": 7
+    },
+    {
       "id": "res_1796391791505",
       "createdAt": "2026-12-04T13:43:11.505Z",
       "lastVerifiedAt": "2026-12-04T13:43:11.505Z",
@@ -296,6 +374,7 @@
     }
   ],
   "usedTopics": [
+    "DDCET & Gujarat Diploma-to-Degree Engineering Lateral Entry: Syllabus & Preparation Guide",
     "GUJCET & ACPC Engineering Admission Process: Syllabus, Pattern & Counselling Guide",
     "NEET UG Biology, Physics & Chemistry NCERT-Focused Preparation Guide",
     "JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap",
