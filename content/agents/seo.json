@@ -1,6 +1,36 @@
 {
   "audits": [
     {
+      "id": "seo_1796391791658",
+      "auditedAt": "2026-12-04T13:43:11.658Z",
+      "totalPostsAudited": 1,
+      "cannibalizationWarnings": [],
+      "missingMetaSlugs": [],
+      "recommendations": [
+        "Continue building topic clusters around GSEB/CBSE Std 8-12, JEE Main, NEET UG, GUJCET, DDCET, and GTU Engineering."
+      ],
+      "latestOptimization": {
+        "optimizedTitle": "GUJCET & ACPC Engineering Admission Process: Syllabus, Pattern & Counselling Guide",
+        "keywords": [
+          "gujcet exam pattern syllabus",
+          "acpc gujarat counselling",
+          "gujarat engineering admission"
+        ],
+        "schemaMarkup": {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "GUJCET & ACPC Engineering Admission Process: Syllabus, Pattern & Counselling Guide",
+          "description": "Academic guide on GUJCET & ACPC Engineering Admission Process: Syllabus, Pattern & Counselling Guide",
+          "author": {
+            "@type": "Organization",
+            "name": "Noble Education"
+          },
+          "datePublished": "2026-12-04T13:43:11.658Z"
+        },
+        "seoScore": 94
+      }
+    },
+    {
       "id": "seo_1796307790365",
       "auditedAt": "2026-12-03T14:23:10.365Z",
       "totalPostsAudited": 1,

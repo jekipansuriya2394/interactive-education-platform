@@ -1,6 +1,76 @@
 {
   "reports": [
     {
+      "id": "res_1796391791505",
+      "createdAt": "2026-12-04T13:43:11.505Z",
+      "lastVerifiedAt": "2026-12-04T13:43:11.505Z",
+      "recommendedTopic": "GUJCET & ACPC Engineering Admission Process: Syllabus, Pattern & Counselling Guide",
+      "category": "GUJCET",
+      "contentType": "Admission Updates",
+      "examYear": "2026-27",
+      "keywords": [
+        "gujcet exam pattern syllabus",
+        "acpc gujarat counselling",
+        "gujarat engineering admission"
+      ],
+      "educationalAngles": [
+        "Understanding the GUJCET 2026 syllabus weightage and exam pattern for Physics, Chemistry, and Mathematics/Biology to maximize percentile scores.",
+        "Step-by-step ACPC counselling guide for 2026-27 admissions, including choice filling strategies, merit rank calculation, and document verification.",
+        "Navigating institutional versus state-level engineering seat allocations in Gujarat colleges through previous year cutoff trends."
+      ],
+      "sources": [
+        {
+          "source": "GUJCET GSEB Portal",
+          "headline": "GUJCET Official Registration & Exam Updates",
+          "url": "https://gujcet.gseb.org/",
+          "notificationDate": "2026-12-04",
+          "lastVerifiedAt": "2026-12-04T13:43:10.545Z",
+          "isOfficial": true
+        },
+        {
+          "source": "ACPC Gujarat",
+          "headline": "ACPC Degree Engineering & Pharmacy Admissions",
+          "url": "https://acpc.gujarat.gov.in/",
+          "notificationDate": "2026-12-04",
+          "lastVerifiedAt": "2026-12-04T13:43:10.545Z",
+          "isOfficial": true
+        },
+        {
+          "headline": "Allahabad HC seeks clarity on migration of reserved candidates to unreserved category in UP Assistant Professor exam 2026",
+          "url": "https://timesofindia.indiatimes.com/education/news/allahabad-hc-seeks-clarity-on-migration-of-reserved-candidates-to-unreserved-category-in-up-assistant-professor-exam-2026/articleshow/136446096.cms",
+          "notificationDate": "2026-12-04",
+          "lastVerifiedAt": "2026-12-04T13:43:10.298Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "RBI Grade A recruitment 2026: Registration begins for 40 Officer posts; check eligibility, exam date and how to apply",
+          "url": "https://timesofindia.indiatimes.com/education/news/rbi-grade-a-recruitment-2026-registration-begins-for-40-officer-posts-check-eligibility-exam-date-and-how-to-apply/articleshow/136445411.cms",
+          "notificationDate": "2026-12-04",
+          "lastVerifiedAt": "2026-12-04T13:43:10.298Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "SSC CHSL Tier 1 admit card 2026 released at ssc.gov.in: Check steps to download and exam day instructions",
+          "url": "https://timesofindia.indiatimes.com/education/news/ssc-chsl-tier-1-admit-card-2026-released-at-ssc-gov-in-check-steps-to-download-and-exam-day-instructions/articleshow/136441746.cms",
+          "notificationDate": "2026-12-04",
+          "lastVerifiedAt": "2026-12-04T13:43:10.298Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "MBOSE HSSLC 2027 date sheet released: Class 12 theory exams to begin from February 19; check complete schedule",
+          "url": "https://timesofindia.indiatimes.com/education/news/mbose-hsslc-2027-date-sheet-released-class-12-theory-exams-to-begin-from-february-19-check-complete-schedule/articleshow/136440770.cms",
+          "notificationDate": "2026-12-04",
+          "lastVerifiedAt": "2026-12-04T13:43:10.298Z",
+          "source": "Times of India Education",
+          "region": "India"
+        }
+      ],
+      "verifiedCount": 6
+    },
+    {
       "id": "res_1796307790362",
       "createdAt": "2026-12-03T14:23:10.362Z",
       "lastVerifiedAt": "2026-12-03T14:23:10.362Z",
@@ -226,6 +296,7 @@
     }
   ],
   "usedTopics": [
+    "GUJCET & ACPC Engineering Admission Process: Syllabus, Pattern & Counselling Guide",
     "NEET UG Biology, Physics & Chemistry NCERT-Focused Preparation Guide",
     "JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap",
     "GSEB & CBSE Class 10 and 12 Board Exam Preparation Strategy & Subject-Wise Study Plan"
