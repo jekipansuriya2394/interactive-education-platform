@@ -1,10 +1,10 @@
 {
   "latest": {
-    "id": "health_1796307281613",
-    "checkedAt": "2026-12-03T14:14:41.613Z",
+    "id": "health_1796373618130",
+    "checkedAt": "2026-12-04T08:40:18.130Z",
     "baseUrl": "https://jekipansuriya2394.github.io/interactive-education-platform",
     "uptimePct": 14,
-    "avgLatencyMs": 103,
+    "avgLatencyMs": 73,
     "routesChecked": 7,
     "routesHealthy": 1,
     "checks": [
@@ -12,7 +12,7 @@
         "url": "https://jekipansuriya2394.github.io/interactive-education-platform/",
         "status": 200,
         "ok": true,
-        "latencyMs": 270,
+        "latencyMs": 115,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
@@ -25,7 +25,7 @@
         "url": "https://jekipansuriya2394.github.io/interactive-education-platform/about",
         "status": 404,
         "ok": false,
-        "latencyMs": 84,
+        "latencyMs": 139,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
@@ -38,7 +38,7 @@
         "url": "https://jekipansuriya2394.github.io/interactive-education-platform/courses",
         "status": 404,
         "ok": false,
-        "latencyMs": 87,
+        "latencyMs": 55,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
@@ -51,7 +51,7 @@
         "url": "https://jekipansuriya2394.github.io/interactive-education-platform/gallery",
         "status": 404,
         "ok": false,
-        "latencyMs": 70,
+        "latencyMs": 32,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
@@ -64,7 +64,7 @@
         "url": "https://jekipansuriya2394.github.io/interactive-education-platform/blog",
         "status": 404,
         "ok": false,
-        "latencyMs": 72,
+        "latencyMs": 65,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
@@ -77,7 +77,7 @@
         "url": "https://jekipansuriya2394.github.io/interactive-education-platform/results",
         "status": 404,
         "ok": false,
-        "latencyMs": 75,
+        "latencyMs": 62,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
@@ -90,7 +90,7 @@
         "url": "https://jekipansuriya2394.github.io/interactive-education-platform/contact",
         "status": 404,
         "ok": false,
-        "latencyMs": 65,
+        "latencyMs": 46,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
@@ -101,17 +101,145 @@
       }
     ],
     "contentHealth": {
-      "totalBlogPosts": 0,
+      "totalBlogPosts": 1,
       "outdatedCount": 0,
-      "brokenLocalMedia": [],
+      "brokenLocalMedia": [
+        {
+          "slug": "candlestick-patterns-explained-pin-bar-engulfing-doji-2744",
+          "image": "/images/ai-blog/candlestick-patterns-explained-pin-bar-engulfing-d-featured.svg"
+        }
+      ],
       "mobileReady": true,
-      "recommendations": []
+      "recommendations": [
+        "Detected 1 missing local blog image(s); trigger Media Creation Agent."
+      ]
     },
     "recommendations": [
+      "Detected 1 missing local blog image(s); trigger Media Creation Agent.",
       "One or more routes returned non-200 status; inspect deployment."
     ]
   },
   "history": [
+    {
+      "id": "health_1796373618130",
+      "checkedAt": "2026-12-04T08:40:18.130Z",
+      "baseUrl": "https://jekipansuriya2394.github.io/interactive-education-platform",
+      "uptimePct": 14,
+      "avgLatencyMs": 73,
+      "routesChecked": 7,
+      "routesHealthy": 1,
+      "checks": [
+        {
+          "url": "https://jekipansuriya2394.github.io/interactive-education-platform/",
+          "status": 200,
+          "ok": true,
+          "latencyMs": 115,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": "max-age=600"
+          }
+        },
+        {
+          "url": "https://jekipansuriya2394.github.io/interactive-education-platform/about",
+          "status": 404,
+          "ok": false,
+          "latencyMs": 139,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": null
+          }
+        },
+        {
+          "url": "https://jekipansuriya2394.github.io/interactive-education-platform/courses",
+          "status": 404,
+          "ok": false,
+          "latencyMs": 55,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": null
+          }
+        },
+        {
+          "url": "https://jekipansuriya2394.github.io/interactive-education-platform/gallery",
+          "status": 404,
+          "ok": false,
+          "latencyMs": 32,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": null
+          }
+        },
+        {
+          "url": "https://jekipansuriya2394.github.io/interactive-education-platform/blog",
+          "status": 404,
+          "ok": false,
+          "latencyMs": 65,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": null
+          }
+        },
+        {
+          "url": "https://jekipansuriya2394.github.io/interactive-education-platform/results",
+          "status": 404,
+          "ok": false,
+          "latencyMs": 62,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": null
+          }
+        },
+        {
+          "url": "https://jekipansuriya2394.github.io/interactive-education-platform/contact",
+          "status": 404,
+          "ok": false,
+          "latencyMs": 46,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": null
+          }
+        }
+      ],
+      "contentHealth": {
+        "totalBlogPosts": 1,
+        "outdatedCount": 0,
+        "brokenLocalMedia": [
+          {
+            "slug": "candlestick-patterns-explained-pin-bar-engulfing-doji-2744",
+            "image": "/images/ai-blog/candlestick-patterns-explained-pin-bar-engulfing-d-featured.svg"
+          }
+        ],
+        "mobileReady": true,
+        "recommendations": [
+          "Detected 1 missing local blog image(s); trigger Media Creation Agent."
+        ]
+      },
+      "recommendations": [
+        "Detected 1 missing local blog image(s); trigger Media Creation Agent.",
+        "One or more routes returned non-200 status; inspect deployment."
+      ]
+    },
     {
       "id": "health_1796307281613",
       "checkedAt": "2026-12-03T14:14:41.613Z",
