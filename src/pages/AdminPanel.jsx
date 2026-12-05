@@ -15,7 +15,8 @@ import AgentsDashboard from '../components/AgentsDashboard';
 import { getFirebaseUrl, setFirebaseUrl, testFirebaseConnection } from '../utils/firebaseConfig';
 import { inquiryService } from '../utils/inquiryService';
 import { commitContent, getDeploymentStatus, getCommitLog, uploadMedia, checkWorkerHealth } from '../services/gitSyncService';
-import { apiPost, getWorkerUrl, setWorkerUrl } from '../services/apiClient';
+import { apiPost, getWorkerUrl, setWorkerUrl, removeAuthToken } from '../services/apiClient';
+import { login as cloudLogin, logout as cloudLogout } from '../services/authService';
 import { getEmbedImageUrl, detectImageUrlSource, handleImageError, FALLBACK_SLIDE_SVG, getYouTubeEmbedUrl, isVideoMedia, isActualImage } from '../utils/imageUrl';
 import { logoWhite, getLogoUrl } from '../utils/logo';
 import { jagannathPosterB64 } from '../data/jagannathB64';
@@ -411,6 +412,8 @@ function AdminPanel({ onLogout }) {
 
   const handleLogout = () => {
     adminData.logout();
+    removeAuthToken();
+    try { cloudLogout(); } catch {}
     if (onLogout) {
       onLogout();
     } else {
@@ -10229,14 +10232,28 @@ function AdminLoginForm({ onLoginSuccess }) {
   const [loginError, setLoginError] = useState('');
   const siteLogo = getLogoUrl(true);
 
-  const handleLoginSubmit = (e) => {
+  const handleLoginSubmit = async (e) => {
     e.preventDefault();
     const targetUser = username.trim();
     const targetPass = password;
     const res = adminData.login(targetUser, targetPass);
     if (res.success) {
+      // Also obtain Cloudflare Worker JWT token for online GitHub/Agent commits
+      try {
+        await cloudLogin(targetUser, targetPass);
+      } catch {
+        // Local session still works even if Worker is unreachable
+      }
       if (onLoginSuccess) onLoginSuccess();
     } else {
+      // Fallback: check Cloudflare Worker auth directly
+      try {
+        const cloudRes = await cloudLogin(targetUser, targetPass);
+        if (cloudRes?.success) {
+          if (onLoginSuccess) onLoginSuccess();
+          return;
+        }
+      } catch { /* ignore */ }
       setLoginError(res.error || 'Invalid username or password');
     }
   };
@@ -10333,6 +10350,8 @@ function AdminPanelContainer() {
 
   const handleLogout = () => {
     adminData.logout();
+    removeAuthToken();
+    try { cloudLogout(); } catch {}
     setIsLoggedIn(false);
     try {
       const baseUrl = import.meta.env.BASE_URL || '/';
