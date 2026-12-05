@@ -407,7 +407,7 @@ export default {
 
       // Authentication Middleware for protected routes
       let user = null;
-      if (path.startsWith('/api/auth/verify') || path.startsWith('/api/git/') || path.startsWith('/api/media/')) {
+      if (path.startsWith('/api/auth/verify') || path.startsWith('/api/git/') || path.startsWith('/api/media/') || path.startsWith('/api/agents/')) {
         const authHeader = request.headers.get('Authorization');
         if (!authHeader || !authHeader.startsWith('Bearer ')) {
           return errorResponse('Missing or invalid Authorization header', 401, corsHeaders);
@@ -587,18 +587,116 @@ export default {
         }
         const body = await request.json().catch(() => ({}));
         const mode = body.mode || 'content_production';
+        const agent = body.agentId || '';
         const dispatchRes = await githubRequest(
           `/repos/${owner}/${repo}/actions/workflows/ai-agents-24x7.yml/dispatches`,
           {
             method: 'POST',
-            body: JSON.stringify({ ref: branch, inputs: { mode } })
+            body: JSON.stringify({ ref: branch, inputs: { mode, agent } })
           },
           env
         );
         if (!dispatchRes.ok && dispatchRes.status !== 204) {
           return errorResponse('Failed to dispatch AI Agents workflow', 500, corsHeaders);
         }
-        return jsonResponse({ success: true, mode, message: `Dispatched 24/7 AI Agents (${mode}) in cloud` }, 200, corsHeaders);
+        return jsonResponse({ success: true, mode, agent, message: `Dispatched 24/7 AI Agents (${agent || mode}) in cloud` }, 200, corsHeaders);
+      }
+
+      // 6c. POST /api/agents/config — Toggle agents ON/OFF or update approvalRules directly on GitHub
+      if (path === '/api/agents/config' && request.method === 'POST') {
+        if (user.role !== 'superadmin' && user.role !== 'admin') {
+          return errorResponse('Forbidden', 403, corsHeaders);
+        }
+        const payload = await request.json().catch(() => ({}));
+        const cfgPath = 'content/agents/config.json';
+        const getRes = await githubRequest(`/repos/${owner}/${repo}/contents/${cfgPath}`, {}, env);
+        if (!getRes.ok) return errorResponse('Failed to read agent config', 500, corsHeaders);
+        const getData = await getRes.json();
+        const current = JSON.parse(decodeURIComponent(escape(atob(getData.content.replace(/\s/g, '')))));
+        const next = {
+          ...current,
+          ...(payload.approvalRules ? { approvalRules: { ...current.approvalRules, ...payload.approvalRules } } : {}),
+          ...(payload.agentToggle ? {
+            agents: {
+              ...current.agents,
+              [payload.agentToggle.agentId]: {
+                ...(current.agents?.[payload.agentToggle.agentId] || {}),
+                enabled: Boolean(payload.agentToggle.enabled),
+              },
+            },
+          } : {}),
+        };
+        const putRes = await githubRequest(`/repos/${owner}/${repo}/contents/${cfgPath}`, {
+          method: 'PUT',
+          body: JSON.stringify({
+            message: 'chore(ai-agents): update agent config via Online Admin Panel',
+            content: toBase64(JSON.stringify(next, null, 2)),
+            sha: getData.sha,
+            branch,
+          }),
+        }, env);
+        if (!putRes.ok) return errorResponse('Failed to save agent config', 500, corsHeaders);
+        return jsonResponse({ ok: true, config: next }, 200, corsHeaders);
+      }
+
+      // 6d. POST /api/agents/approval — Approve & publish or reject articles online
+      if (path === '/api/agents/approval' && request.method === 'POST') {
+        if (user.role !== 'superadmin' && user.role !== 'admin') {
+          return errorResponse('Forbidden', 403, corsHeaders);
+        }
+        const { approvalId, action } = await request.json().catch(() => ({}));
+        const aprPath = 'content/agents/approvals.json';
+        const getApr = await githubRequest(`/repos/${owner}/${repo}/contents/${aprPath}`, {}, env);
+        if (!getApr.ok) return errorResponse('Failed to read approvals', 500, corsHeaders);
+        const aprData = await getApr.json();
+        const approvals = JSON.parse(decodeURIComponent(escape(atob(aprData.content.replace(/\s/g, '')))));
+        const target = approvals.find((a) => a.id === approvalId);
+        if (!target) return errorResponse('Approval item not found', 404, corsHeaders);
+
+        if (action === 'approve') {
+          const blogPath = 'content/blogPosts.json';
+          const getBlog = await githubRequest(`/repos/${owner}/${repo}/contents/${blogPath}`, {}, env);
+          let posts = [];
+          let blogSha = undefined;
+          if (getBlog.ok) {
+            const bData = await getBlog.json();
+            blogSha = bData.sha;
+            posts = JSON.parse(decodeURIComponent(escape(atob(bData.content.replace(/\s/g, '')))));
+          }
+          const published = {
+            ...target.article,
+            status: 'published',
+            publishedAt: target.article.publishedAt || new Date().toISOString(),
+            updatedAt: new Date().toISOString(),
+          };
+          const updatedPosts = [published, ...posts.filter((p) => p.slug !== published.slug)];
+          await githubRequest(`/repos/${owner}/${repo}/contents/${blogPath}`, {
+            method: 'PUT',
+            body: JSON.stringify({
+              message: `chore(ai-agents): publish approved article "${published.title}"`,
+              content: toBase64(JSON.stringify(updatedPosts, null, 2)),
+              ...(blogSha ? { sha: blogSha } : {}),
+              branch,
+            }),
+          }, env);
+        }
+
+        const updatedApprovals = approvals.map((a) =>
+          a.id === approvalId
+            ? { ...a, approvalStatus: action === 'approve' ? 'published' : 'rejected', updatedAt: new Date().toISOString() }
+            : a
+        );
+        await githubRequest(`/repos/${owner}/${repo}/contents/${aprPath}`, {
+          method: 'PUT',
+          body: JSON.stringify({
+            message: `chore(ai-agents): ${action} article ${approvalId}`,
+            content: toBase64(JSON.stringify(updatedApprovals, null, 2)),
+            sha: aprData.sha,
+            branch,
+          }),
+        }, env);
+
+        return jsonResponse({ success: true }, 200, corsHeaders);
       }
 
       // 6. GET /api/git/status

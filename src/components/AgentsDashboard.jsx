@@ -56,16 +56,19 @@ export default function AgentsDashboard({ showToast }) {
           return;
         }
       }
-      // Production fallback: read live committed agent JSONs from GitHub main
+      // Production fallback: read live committed agent JSONs and blogPosts from GitHub main
       const keys = ['config', 'tasks', 'research', 'approvals', 'seo', 'analytics', 'health', 'calendar', 'media', 'activityLogs', 'errorLogs'];
-      const results = await Promise.all(
-        keys.map((k) =>
+      const results = await Promise.all([
+        ...keys.map((k) =>
           fetch(`${GH_RAW_BASE}/${k}.json?t=${Date.now()}`)
             .then((r) => (r.ok ? r.json() : null))
             .catch(() => null)
-        )
-      );
-      const [config, tasks, research, approvals, seo, analytics, health, calendar, media, activityLogs, errorLogs] = results;
+        ),
+        fetch(`https://raw.githubusercontent.com/jekipansuriya2394/interactive-education-platform/main/content/blogPosts.json?t=${Date.now()}`)
+          .then((r) => (r.ok ? r.json() : null))
+          .catch(() => null),
+      ]);
+      const [config, tasks, research, approvals, seo, analytics, health, calendar, media, activityLogs, errorLogs, blogPosts] = results;
       setState({
         config: config || { agents: {}, approvalRules: {}, schedules: {}, niche: {} },
         tasks: tasks || [],
@@ -78,7 +81,7 @@ export default function AgentsDashboard({ showToast }) {
         media: media || [],
         activityLogs: activityLogs || [],
         errorLogs: errorLogs || [],
-        blogPosts: [],
+        blogPosts: Array.isArray(blogPosts) ? blogPosts : [],
         integrations: { githubActions24x7: true },
       });
     } catch (err) {
@@ -107,8 +110,8 @@ export default function AgentsDashboard({ showToast }) {
         if (showToast) showToast(`Completed: ${label || key}`);
         await fetchState();
       } else {
-        await apiPost('/api/agents/dispatch', { mode: mode || 'content_production' });
-        if (showToast) showToast(`Dispatched 24/7 Cloud Workflow (${mode || 'content_production'})`);
+        await apiPost('/api/agents/dispatch', { mode: mode || 'content_production', agentId });
+        if (showToast) showToast(`Dispatched ${label || agentId || mode || 'content_production'} in 24/7 Cloud`);
       }
     } catch (err) {
       if (showToast) showToast(`Error: ${err.message}`, 'error');
@@ -119,19 +122,20 @@ export default function AgentsDashboard({ showToast }) {
 
   const toggleAgent = async (agentId, nextEnabled) => {
     try {
-      if (!isLocal) {
-        if (showToast) showToast('Config changes require local CMS or GitHub repo update.', 'info');
-        return;
+      let data;
+      if (isLocal) {
+        const res = await fetch('/api/agents/config', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ agentToggle: { agentId, enabled: nextEnabled } }),
+        });
+        data = await res.json();
+      } else {
+        data = await apiPost('/api/agents/config', { agentToggle: { agentId, enabled: nextEnabled } });
       }
-      const res = await fetch('/api/agents/config', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ agentToggle: { agentId, enabled: nextEnabled } }),
-      });
-      const data = await res.json();
-      if (data.ok) {
+      if (data?.ok) {
         setState((prev) => ({ ...prev, config: data.config }));
-        if (showToast) showToast(`${agentId} ${nextEnabled ? 'enabled' : 'disabled'}`);
+        if (showToast) showToast(`${agentId} ${nextEnabled ? 'enabled' : 'disabled'} online`);
       }
     } catch (err) {
       if (showToast) showToast(err.message, 'error');
@@ -140,16 +144,20 @@ export default function AgentsDashboard({ showToast }) {
 
   const updateApprovalRule = async (patch) => {
     try {
-      if (!isLocal) return;
-      const res = await fetch('/api/agents/config', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ approvalRules: patch }),
-      });
-      const data = await res.json();
-      if (data.ok) {
+      let data;
+      if (isLocal) {
+        const res = await fetch('/api/agents/config', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ approvalRules: patch }),
+        });
+        data = await res.json();
+      } else {
+        data = await apiPost('/api/agents/config', { approvalRules: patch });
+      }
+      if (data?.ok) {
         setState((prev) => ({ ...prev, config: data.config }));
-        if (showToast) showToast('Updated automation settings');
+        if (showToast) showToast('Updated automation settings online');
       }
     } catch (err) {
       if (showToast) showToast(err.message, 'error');
@@ -158,17 +166,19 @@ export default function AgentsDashboard({ showToast }) {
 
   const handleApproval = async (approvalId, action) => {
     try {
-      if (!isLocal) {
-        if (showToast) showToast('Run approvals in local dev or via CLI runner.', 'info');
-        return;
+      let data;
+      if (isLocal) {
+        const res = await fetch('/api/agents/approval', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ approvalId, action }),
+        });
+        data = await res.json();
+        if (!res.ok || !data.success) throw new Error(data.error || 'Action failed');
+      } else {
+        data = await apiPost('/api/agents/approval', { approvalId, action });
+        if (!data?.success) throw new Error(data?.error || 'Action failed');
       }
-      const res = await fetch('/api/agents/approval', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ approvalId, action }),
-      });
-      const data = await res.json();
-      if (!res.ok || !data.success) throw new Error(data.error || 'Action failed');
       if (showToast) showToast(action === 'approve' ? 'Article approved & published to /blog!' : 'Draft rejected.');
       await fetchState();
     } catch (err) {

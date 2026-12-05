@@ -17,8 +17,8 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: 'Pipeline mode or agent'
-        required: true
+        description: 'Pipeline mode'
+        required: false
         default: 'content_production'
         type: choice
         options:
@@ -28,6 +28,11 @@ on:
           - evening_analytics
           - weekly_update
           - monthly_growth
+      agent:
+        description: 'Optional single agent ID to run'
+        required: false
+        default: ''
+        type: string
 
 permissions:
   contents: write
@@ -75,7 +80,12 @@ jobs:
           GSC_SITE_URL: ${{ secrets.GSC_SITE_URL }}
           GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
           SITE_URL: https://jekipansuriya2394.github.io/interactive-education-platform
-        run: node agents/runner.mjs --mode "${{ steps.pick_mode.outputs.mode }}"
+        run: |
+          if [ -n "${{ github.event.inputs.agent }}" ]; then
+            node agents/runner.mjs --agent "${{ github.event.inputs.agent }}"
+          else
+            node agents/runner.mjs --mode "${{ steps.pick_mode.outputs.mode }}"
+          fi
 
       - name: Commit & Push Agent State, Research, Media & Published Blogs
         run: |
