@@ -1013,9 +1013,9 @@ export const adminData = {
       }
     }
 
-    // 2. Sync to Firebase Cloud if configured
+    // 2. Sync to Firebase Cloud if configured (skip if unreachable in this session)
     const firebaseUrl = getFirebaseUrl();
-    if (firebaseUrl && firebaseUrl.trim()) {
+    if (firebaseUrl && firebaseUrl.trim() && !this._firebaseUnreachable) {
       try {
         const url = `${firebaseUrl}/data/${key}.json`;
         const res = await fetch(url, {
@@ -1026,12 +1026,14 @@ export const adminData = {
         if (res.ok) {
           this._lastSyncSuccess = Date.now();
           anyOk = true;
-          console.log(`[CloudSync] Section "${key}" saved live to cloud database.`);
         } else {
-          console.error(`[CloudSync] HTTP ${res.status} saving "${key}".`);
+          console.warn(`[CloudSync] HTTP ${res.status} saving "${key}".`);
         }
-      } catch (err) {
-        console.error(`[CloudSync] Network error saving "${key}":`, err);
+      } catch {
+        this._firebaseUnreachable = true;
+        if (!anyOk) {
+          console.warn(`[CloudSync] Firebase unreachable for "${key}", using local/GitHub sync.`);
+        }
       }
     }
 

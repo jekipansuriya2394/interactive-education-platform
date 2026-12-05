@@ -366,9 +366,11 @@ function AdminPanel({ onLogout }) {
         seen.add(key);
         merged.push(p);
       }
-      if (merged.length > 0) {
+      if (merged.length > 0 && JSON.stringify(merged) !== JSON.stringify(existing)) {
         setBlogPosts(merged);
         adminData.setData('blogPosts', merged);
+      } else if (merged.length > 0) {
+        setBlogPosts(merged);
       }
     });
 
