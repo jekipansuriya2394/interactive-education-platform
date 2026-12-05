@@ -72,9 +72,10 @@ const BlogPage = () => {
   const [selectedPost, setSelectedPost] = useState(null);
   const [lightboxImage, setLightboxImage] = useState(null);
 
-  // Fetch posts and sync with live database + GitHub content/blogPosts.json
+  // Fetch posts and sync with local agent state + live database + GitHub content/blogPosts.json
   useEffect(() => {
     let cancelled = false;
+    const isLocal = typeof window !== 'undefined' && (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1');
     const initial = adminData.getData('blogPosts') || [];
     setPosts(initial);
 
@@ -85,14 +86,20 @@ const BlogPage = () => {
     });
 
     Promise.all([
-      fetch(`${GH_BLOG_POSTS_URL}?t=${Date.now()}`)
+      isLocal
+        ? fetch('/api/agents/state', { cache: 'no-store' })
+            .then((r) => (r.ok ? r.json() : null))
+            .then((d) => (Array.isArray(d?.blogPosts) ? d.blogPosts : []))
+            .catch(() => [])
+        : Promise.resolve([]),
+      fetch(`${GH_BLOG_POSTS_URL}?t=${Date.now()}`, { cache: 'no-store' })
         .then((r) => (r.ok ? r.json() : []))
         .catch(() => []),
       adminData.fetchKeyFromServer('blogPosts').catch(() => []),
-    ]).then(([ghPosts, serverPosts]) => {
+    ]).then(([localPosts, ghPosts, serverPosts]) => {
       if (cancelled) return;
       const merged = mergeBlogPosts(
-        Array.isArray(ghPosts) ? ghPosts : [],
+        mergeBlogPosts(localPosts, ghPosts),
         Array.isArray(serverPosts) && serverPosts.length > 0 ? serverPosts : initial
       );
       if (merged.length > 0) {

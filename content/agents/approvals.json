@@ -1,7 +1,7 @@
 [
   {
     "id": "apr_1796392557073",
-    "approvalStatus": "pending",
+    "approvalStatus": "published",
     "createdAt": "2026-12-04T13:55:57.073Z",
     "article": {
       "title": "DDCET & Gujarat Diploma-to-Degree Engineering Lateral Entry: Syllabus & Preparation Guide",
@@ -93,11 +93,12 @@
       "featuredImage": "/images/ai-blog/ddcet-gujarat-diploma-to-degree-engineering-latera-featured.svg",
       "featuredAlt": "Educational banner for DDCET & Gujarat Diploma-to-Degree Engineering Lateral Entry: Syllabus & Preparation Guide"
     },
-    "qcPassed": true
+    "qcPassed": true,
+    "publishedAt": "2026-12-04T13:55:57.066Z"
   },
   {
     "id": "apr_1796307798516",
-    "approvalStatus": "pending",
+    "approvalStatus": "published",
     "createdAt": "2026-12-03T14:23:18.516Z",
     "article": {
       "title": "NEET UG Biology, Physics & Chemistry NCERT-Focused Preparation Guide",
@@ -182,7 +183,8 @@
       "featuredImage": "/images/ai-blog/neet-ug-ncert-biology-physics-chemistry-preparatio-featured.svg",
       "featuredAlt": "Educational banner for NEET UG Biology, Physics & Chemistry NCERT-Focused Preparation Guide"
     },
-    "qcPassed": true
+    "qcPassed": true,
+    "publishedAt": "2026-12-03T14:23:18.510Z"
   },
   {
     "id": "apr_1796307720337",

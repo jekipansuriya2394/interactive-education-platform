@@ -221,14 +221,32 @@ export default function AgentsDashboard({ showToast }) {
         });
         const data = await res.json();
         if (!res.ok || !data.success) throw new Error(data.error || 'Action failed');
+        if (action === 'approve') {
+          try {
+            const stateRes = await fetch('/api/agents/state', { cache: 'no-store' });
+            const freshState = stateRes.ok ? await stateRes.json() : null;
+            const diskPosts = Array.isArray(freshState?.blogPosts) ? freshState.blogPosts : [];
+            const existingAdminPosts = adminData.getData('blogPosts') || [];
+            const seen = new Set();
+            const syncedPosts = [];
+            for (const p of [...diskPosts, ...existingAdminPosts]) {
+              const key = p?.slug || p?.id || p?.title;
+              if (!key || seen.has(key)) continue;
+              seen.add(key);
+              syncedPosts.push(p);
+            }
+            adminData.setData('blogPosts', syncedPosts);
+            adminData.syncToServer().catch(() => {});
+          } catch { /* ignore */ }
+        }
         if (showToast) showToast(action === 'approve' ? 'Article approved & published to /blog!' : 'Draft rejected.');
         await fetchState();
       } else {
         const [freshApprovals, freshPosts] = await Promise.all([
-          fetch(`${GH_RAW_BASE}/approvals.json?t=${Date.now()}`)
+          fetch(`${GH_RAW_BASE}/approvals.json?t=${Date.now()}`, { cache: 'no-store' })
             .then((r) => (r.ok ? r.json() : state?.approvals || []))
             .catch(() => state?.approvals || []),
-          fetch(`https://raw.githubusercontent.com/jekipansuriya2394/interactive-education-platform/main/content/blogPosts.json?t=${Date.now()}`)
+          fetch(`https://raw.githubusercontent.com/jekipansuriya2394/interactive-education-platform/main/content/blogPosts.json?t=${Date.now()}`, { cache: 'no-store' })
             .then((r) => (r.ok ? r.json() : state?.blogPosts || []))
             .catch(() => state?.blogPosts || []),
         ]);
@@ -264,6 +282,7 @@ export default function AgentsDashboard({ showToast }) {
             const existingAdminPosts = adminData.getData('blogPosts') || [];
             const syncedPosts = [published, ...existingAdminPosts.filter((p) => p.slug !== published.slug && p.id !== published.id)];
             adminData.setData('blogPosts', syncedPosts);
+            adminData.syncToServer().catch(() => {});
           } catch { /* ignore */ }
         }
 
