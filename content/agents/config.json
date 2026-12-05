@@ -93,8 +93,8 @@
       "name": "Website Manager Agent",
       "enabled": true,
       "status": "Idle",
-      "lastRun": "2026-12-05T05:53:24.363Z",
-      "runsCount": 5,
+      "lastRun": "2026-12-05T11:34:24.270Z",
+      "runsCount": 6,
       "errorCount": 0
     },
     "marketResearch": {
