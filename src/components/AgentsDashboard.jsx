@@ -122,19 +122,37 @@ export default function AgentsDashboard({ showToast }) {
 
   const toggleAgent = async (agentId, nextEnabled) => {
     try {
-      let data;
       if (isLocal) {
         const res = await fetch('/api/agents/config', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ agentToggle: { agentId, enabled: nextEnabled } }),
         });
-        data = await res.json();
+        const data = await res.json();
+        if (data?.ok) {
+          setState((prev) => ({ ...prev, config: data.config }));
+          if (showToast) showToast(`${agentId} ${nextEnabled ? 'enabled' : 'disabled'}`);
+        }
       } else {
-        data = await apiPost('/api/agents/config', { agentToggle: { agentId, enabled: nextEnabled } });
-      }
-      if (data?.ok) {
-        setState((prev) => ({ ...prev, config: data.config }));
+        const freshCfg = await fetch(`${GH_RAW_BASE}/config.json?t=${Date.now()}`)
+          .then((r) => (r.ok ? r.json() : state?.config))
+          .catch(() => state?.config);
+        const baseCfg = freshCfg || state?.config || { agents: {}, approvalRules: {} };
+        const nextCfg = {
+          ...baseCfg,
+          agents: {
+            ...(baseCfg.agents || {}),
+            [agentId]: {
+              ...(baseCfg.agents?.[agentId] || {}),
+              enabled: Boolean(nextEnabled),
+            },
+          },
+        };
+        await apiPost('/api/git/batch-commit', {
+          files: [{ path: 'content/agents/config.json', content: JSON.stringify(nextCfg, null, 2) }],
+          commitMessage: `chore(ai-agents): ${nextEnabled ? 'enable' : 'disable'} ${agentId} via Admin Panel`,
+        });
+        setState((prev) => ({ ...prev, config: nextCfg }));
         if (showToast) showToast(`${agentId} ${nextEnabled ? 'enabled' : 'disabled'} online`);
       }
     } catch (err) {
@@ -144,19 +162,31 @@ export default function AgentsDashboard({ showToast }) {
 
   const updateApprovalRule = async (patch) => {
     try {
-      let data;
       if (isLocal) {
         const res = await fetch('/api/agents/config', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ approvalRules: patch }),
         });
-        data = await res.json();
+        const data = await res.json();
+        if (data?.ok) {
+          setState((prev) => ({ ...prev, config: data.config }));
+          if (showToast) showToast('Updated automation settings');
+        }
       } else {
-        data = await apiPost('/api/agents/config', { approvalRules: patch });
-      }
-      if (data?.ok) {
-        setState((prev) => ({ ...prev, config: data.config }));
+        const freshCfg = await fetch(`${GH_RAW_BASE}/config.json?t=${Date.now()}`)
+          .then((r) => (r.ok ? r.json() : state?.config))
+          .catch(() => state?.config);
+        const baseCfg = freshCfg || state?.config || { agents: {}, approvalRules: {} };
+        const nextCfg = {
+          ...baseCfg,
+          approvalRules: { ...(baseCfg.approvalRules || {}), ...patch },
+        };
+        await apiPost('/api/git/batch-commit', {
+          files: [{ path: 'content/agents/config.json', content: JSON.stringify(nextCfg, null, 2) }],
+          commitMessage: 'chore(ai-agents): update automation rules via Admin Panel',
+        });
+        setState((prev) => ({ ...prev, config: nextCfg }));
         if (showToast) showToast('Updated automation settings online');
       }
     } catch (err) {
@@ -166,21 +196,69 @@ export default function AgentsDashboard({ showToast }) {
 
   const handleApproval = async (approvalId, action) => {
     try {
-      let data;
       if (isLocal) {
         const res = await fetch('/api/agents/approval', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ approvalId, action }),
         });
-        data = await res.json();
+        const data = await res.json();
         if (!res.ok || !data.success) throw new Error(data.error || 'Action failed');
+        if (showToast) showToast(action === 'approve' ? 'Article approved & published to /blog!' : 'Draft rejected.');
+        await fetchState();
       } else {
-        data = await apiPost('/api/agents/approval', { approvalId, action });
-        if (!data?.success) throw new Error(data?.error || 'Action failed');
+        const [freshApprovals, freshPosts] = await Promise.all([
+          fetch(`${GH_RAW_BASE}/approvals.json?t=${Date.now()}`)
+            .then((r) => (r.ok ? r.json() : state?.approvals || []))
+            .catch(() => state?.approvals || []),
+          fetch(`https://raw.githubusercontent.com/jekipansuriya2394/interactive-education-platform/main/content/blogPosts.json?t=${Date.now()}`)
+            .then((r) => (r.ok ? r.json() : state?.blogPosts || []))
+            .catch(() => state?.blogPosts || []),
+        ]);
+        const approvalsList = Array.isArray(freshApprovals) ? freshApprovals : (state?.approvals || []);
+        const target = approvalsList.find((a) => a.id === approvalId);
+        if (!target) throw new Error('Approval item not found');
+
+        const nowIso = new Date().toISOString();
+        const updatedApprovals = approvalsList.map((a) =>
+          a.id === approvalId
+            ? { ...a, approvalStatus: action === 'approve' ? 'approved' : 'rejected', reviewedAt: nowIso }
+            : a
+        );
+
+        const filesToCommit = [
+          { path: 'content/agents/approvals.json', content: JSON.stringify(updatedApprovals, null, 2) },
+        ];
+        let nextPosts = Array.isArray(freshPosts) ? freshPosts : [];
+
+        if (action === 'approve' && target.article) {
+          const published = {
+            ...target.article,
+            status: 'published',
+            publishedAt: target.article.publishedAt || nowIso,
+            updatedAt: nowIso,
+          };
+          nextPosts = [published, ...nextPosts.filter((p) => p.slug !== published.slug)];
+          filesToCommit.push({
+            path: 'content/blogPosts.json',
+            content: JSON.stringify(nextPosts, null, 2),
+          });
+        }
+
+        await apiPost('/api/git/batch-commit', {
+          files: filesToCommit,
+          commitMessage: action === 'approve'
+            ? `chore(ai-agents): approve & publish "${target.article?.title || approvalId}"`
+            : `chore(ai-agents): reject draft "${target.article?.title || approvalId}"`,
+        });
+
+        setState((prev) => ({
+          ...prev,
+          approvals: updatedApprovals,
+          blogPosts: nextPosts,
+        }));
+        if (showToast) showToast(action === 'approve' ? 'Article approved & published to /blog! Site will rebuild in ~1 min.' : 'Draft rejected.');
       }
-      if (showToast) showToast(action === 'approve' ? 'Article approved & published to /blog!' : 'Draft rejected.');
-      await fetchState();
     } catch (err) {
       if (showToast) showToast(err.message, 'error');
     }
