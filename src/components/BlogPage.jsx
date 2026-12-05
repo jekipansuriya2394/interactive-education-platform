@@ -295,6 +295,7 @@ const BlogPage = () => {
                       <img 
                         src={getEmbedImageUrl(post.featuredImage)} 
                         alt={post.title} 
+                        onError={(e) => { e.currentTarget.style.display = 'none'; }}
                         className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                       />
                     ) : (
@@ -418,6 +419,7 @@ const BlogPage = () => {
                     <img 
                       src={getEmbedImageUrl(post.featuredImage)} 
                       alt={post.title}
+                      onError={(e) => { e.currentTarget.style.display = 'none'; }}
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-in-out"
                     />
                   ) : (

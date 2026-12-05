@@ -1046,8 +1046,7 @@ export const adminData = {
     try {
       const url = `${firebaseUrl}/data/${key}.json?_t=${Date.now()}`;
       const res = await fetch(url, {
-        cache: 'no-store',
-        headers: { 'Cache-Control': 'no-cache', 'Pragma': 'no-cache' }
+        cache: 'no-store'
       });
       if (res.ok) {
         const json = await res.json();
@@ -1137,8 +1136,7 @@ export const adminData = {
           const sep = url.includes('?') ? '&' : '?';
           const freshUrl = `${url}${sep}_t=${now}`;
           const res = await fetch(freshUrl, {
-            cache: 'no-store',
-            headers: { 'Cache-Control': 'no-cache', 'Pragma': 'no-cache' }
+            cache: 'no-store'
           });
           if (res.ok) {
             this._lastFetchSuccess = Date.now();
