@@ -7172,54 +7172,69 @@ function BlogContentEditor({ initialContent, onChange }) {
     }, 50);
   };
 
+  const [viewMode, setViewMode] = useState('split'); // 'write' | 'split' | 'preview'
+  const wordCount = (content || '').replace(/<[^>]+>/g, ' ').trim().split(/\s+/).filter(Boolean).length;
+  const charCount = (content || '').replace(/<[^>]+>/g, '').length;
+
   return (
-    <div style={{ marginTop: 8 }}>
-      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 8, flexWrap: 'wrap', gap: 8 }}>
-        <div style={{ display: 'flex', gap: 6 }}>
-          <button
-            type="button"
-            className={`ap-btn ${activeTab === 'write' ? 'ap-btn-primary' : 'ap-btn-secondary'}`}
-            onClick={() => setActiveTab('write')}
-            style={{ fontSize: 12, padding: '6px 14px' }}
-          >
-            ✏️ Write & Insert
-          </button>
-          <button
-            type="button"
-            className={`ap-btn ${activeTab === 'preview' ? 'ap-btn-primary' : 'ap-btn-secondary'}`}
-            onClick={() => {
-              const t = document.getElementById('bp-content');
-              if (t) setContent(t.value);
-              setActiveTab('preview');
-            }}
-            style={{ fontSize: 12, padding: '6px 14px' }}
-          >
-            👁️ Live Preview
-          </button>
+    <div style={{ marginTop: 4, border: '1px solid #30363D', borderRadius: 14, overflow: 'hidden', background: '#0D1117' }}>
+      {/* Studio Toolbar */}
+      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '10px 14px', background: '#161B22', borderBottom: '1px solid #30363D', flexWrap: 'wrap', gap: 10 }}>
+        {/* View Mode Switcher */}
+        <div style={{ display: 'inline-flex', background: '#0D1117', padding: 3, borderRadius: 9, border: '1px solid #30363D' }}>
+          {[
+            { id: 'write', label: '✏️ Write' },
+            { id: 'split', label: '◫ Split Preview' },
+            { id: 'preview', label: '👁️ Preview' },
+          ].map((tab) => (
+            <button
+              key={tab.id}
+              type="button"
+              onClick={() => {
+                const t = document.getElementById('bp-content');
+                if (t) setContent(t.value);
+                setViewMode(tab.id);
+              }}
+              style={{
+                fontSize: 12,
+                fontWeight: 600,
+                padding: '5px 12px',
+                borderRadius: 7,
+                border: 'none',
+                cursor: 'pointer',
+                background: viewMode === tab.id ? '#2563EB' : 'transparent',
+                color: viewMode === tab.id ? '#fff' : '#9CA3AF',
+                transition: 'all 0.15s',
+              }}
+            >
+              {tab.label}
+            </button>
+          ))}
         </div>
 
-        {activeTab === 'write' && (
+        {/* Media Insert Actions */}
+        {viewMode !== 'preview' && (
           <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
             <button
               type="button"
               className="ap-btn"
-              style={{ background: '#2563EB', color: '#fff', border: 'none', fontSize: 12, padding: '5px 12px', display: 'flex', alignItems: 'center', gap: 5 }}
+              style={{ background: 'rgba(37,99,235,0.16)', color: '#60A5FA', border: '1px solid rgba(59,130,246,0.35)', borderRadius: 8, fontSize: 12, fontWeight: 600, padding: '6px 11px', display: 'flex', alignItems: 'center', gap: 5, cursor: 'pointer' }}
               onClick={() => setActiveModal('image')}
             >
-              <FiCamera size={13} /> + Photo Anywhere
+              <FiCamera size={13} /> + Photo
             </button>
             <button
               type="button"
               className="ap-btn"
-              style={{ background: '#DC2626', color: '#fff', border: 'none', fontSize: 12, padding: '5px 12px', display: 'flex', alignItems: 'center', gap: 5 }}
+              style={{ background: 'rgba(220,38,38,0.15)', color: '#F87171', border: '1px solid rgba(239,68,68,0.35)', borderRadius: 8, fontSize: 12, fontWeight: 600, padding: '6px 11px', display: 'flex', alignItems: 'center', gap: 5, cursor: 'pointer' }}
               onClick={() => setActiveModal('video')}
             >
-              <FiVideo size={13} /> + Video Anywhere
+              <FiVideo size={13} /> + Video
             </button>
             <button
               type="button"
               className="ap-btn"
-              style={{ background: '#7C3AED', color: '#fff', border: 'none', fontSize: 12, padding: '5px 12px', display: 'flex', alignItems: 'center', gap: 5 }}
+              style={{ background: 'rgba(124,58,237,0.16)', color: '#C084FC', border: '1px solid rgba(168,85,247,0.35)', borderRadius: 8, fontSize: 12, fontWeight: 600, padding: '6px 11px', display: 'flex', alignItems: 'center', gap: 5, cursor: 'pointer' }}
               onClick={() => setActiveModal('grid')}
             >
               <FiLayers size={13} /> + Photo Grid
@@ -7228,35 +7243,75 @@ function BlogContentEditor({ initialContent, onChange }) {
         )}
       </div>
 
-      {activeTab === 'write' ? (
-        <div>
-          <div style={{ display: 'flex', gap: 4, background: '#161B22', padding: '6px 8px', borderRadius: '8px 8px 0 0', border: '1px solid #30363D', borderBottom: 'none', flexWrap: 'wrap' }}>
-            <button type="button" onClick={() => wrapSelection('<h2>', '</h2>', 'Heading 2')} className="ap-btn-secondary" style={{ padding: '3px 8px', fontSize: 11 }}>H2</button>
-            <button type="button" onClick={() => wrapSelection('<h3>', '</h3>', 'Heading 3')} className="ap-btn-secondary" style={{ padding: '3px 8px', fontSize: 11 }}>H3</button>
-            <button type="button" onClick={() => wrapSelection('<strong>', '</strong>', 'bold text')} className="ap-btn-secondary" style={{ padding: '3px 8px', fontSize: 11, fontWeight: 'bold' }}>B</button>
-            <button type="button" onClick={() => wrapSelection('<em>', '</em>', 'italic text')} className="ap-btn-secondary" style={{ padding: '3px 8px', fontSize: 11, fontStyle: 'italic' }}>I</button>
-            <button type="button" onClick={() => wrapSelection('<p>', '</p>', 'Paragraph text')} className="ap-btn-secondary" style={{ padding: '3px 8px', fontSize: 11 }}>P</button>
-            <button type="button" onClick={() => insertAtCursor('<ul>\n  <li>Item 1</li>\n  <li>Item 2</li>\n</ul>')} className="ap-btn-secondary" style={{ padding: '3px 8px', fontSize: 11 }}>• List</button>
-            <button type="button" onClick={() => insertAtCursor('<div class="blog-callout blog-callout-tip">\n  <strong>Tip:</strong> Callout information box\n</div>')} className="ap-btn-secondary" style={{ padding: '3px 8px', fontSize: 11 }}>💡 Tip Box</button>
-            <button type="button" onClick={() => insertAtCursor('<blockquote>Quote or testimonial snippet</blockquote>')} className="ap-btn-secondary" style={{ padding: '3px 8px', fontSize: 11 }}>“ Quote</button>
-          </div>
-
-          <textarea
-            ref={textareaRef}
-            id="bp-content"
-            className="ap-input"
-            rows={14}
-            value={content}
-            onChange={(e) => setContent(e.target.value)}
-            placeholder="Type your blog post content here... Use '+ Photo Anywhere' or '+ Video Anywhere' above to embed media right into the text!"
-            style={{ fontFamily: 'monospace', fontSize: 13, borderRadius: '0 0 8px 8px' }}
-          />
-        </div>
-      ) : (
-        <div style={{ background: '#FFFFFF', color: '#334155', borderRadius: 8, padding: 24, minHeight: 320, border: '1px solid #CBD5E1', maxHeight: '520px', overflowY: 'auto' }}>
-          <div className="blog-post-content prose prose-slate max-w-none" dangerouslySetInnerHTML={{ __html: content || '<p style="color:#94a3b8; font-style:italic;">No content written yet. Switch to "Write & Insert" to add text, photos, and videos!</p>' }} />
+      {/* Formatting Ribbon */}
+      {viewMode !== 'preview' && (
+        <div style={{ display: 'flex', gap: 5, background: '#11161F', padding: '8px 14px', borderBottom: '1px solid #21262D', flexWrap: 'wrap', alignItems: 'center' }}>
+          <button type="button" onClick={() => wrapSelection('<h2>', '</h2>', 'Heading 2')} className="ap-btn-secondary" style={{ padding: '4px 9px', fontSize: 11, fontWeight: 700 }}>H2</button>
+          <button type="button" onClick={() => wrapSelection('<h3>', '</h3>', 'Heading 3')} className="ap-btn-secondary" style={{ padding: '4px 9px', fontSize: 11, fontWeight: 700 }}>H3</button>
+          <button type="button" onClick={() => wrapSelection('<strong>', '</strong>', 'bold text')} className="ap-btn-secondary" style={{ padding: '4px 9px', fontSize: 11, fontWeight: 800 }}>B</button>
+          <button type="button" onClick={() => wrapSelection('<em>', '</em>', 'italic text')} className="ap-btn-secondary" style={{ padding: '4px 9px', fontSize: 11, fontStyle: 'italic' }}>I</button>
+          <button type="button" onClick={() => wrapSelection('<p>', '</p>', 'Paragraph text')} className="ap-btn-secondary" style={{ padding: '4px 9px', fontSize: 11 }}>P</button>
+          <span style={{ width: 1, height: 18, background: '#30363D', margin: '0 2px' }} />
+          <button type="button" onClick={() => insertAtCursor('<ul>\n  <li>Key point 1</li>\n  <li>Key point 2</li>\n</ul>')} className="ap-btn-secondary" style={{ padding: '4px 9px', fontSize: 11 }}>• Bullet List</button>
+          <button type="button" onClick={() => insertAtCursor('<ol>\n  <li>Step 1</li>\n  <li>Step 2</li>\n</ol>')} className="ap-btn-secondary" style={{ padding: '4px 9px', fontSize: 11 }}>1. Numbered</button>
+          <button type="button" onClick={() => wrapSelection('<a href="https://" target="_blank" rel="noopener noreferrer">', '</a>', 'Link text')} className="ap-btn-secondary" style={{ padding: '4px 9px', fontSize: 11 }}>🔗 Link</button>
+          <button type="button" onClick={() => insertAtCursor('<div class="blog-callout blog-callout-tip">\n  <strong>Exam Tip:</strong> Key takeaway for students\n</div>')} className="ap-btn-secondary" style={{ padding: '4px 9px', fontSize: 11 }}>💡 Tip Box</button>
+          <button type="button" onClick={() => insertAtCursor('<blockquote>Important quote or key highlight</blockquote>')} className="ap-btn-secondary" style={{ padding: '4px 9px', fontSize: 11 }}>“ Quote</button>
         </div>
       )}
+
+      {/* Main Writing / Split / Preview Canvas */}
+      <div style={{
+        display: 'grid',
+        gridTemplateColumns: viewMode === 'split' ? 'minmax(0, 1fr) minmax(0, 1fr)' : '1fr',
+        minHeight: 520,
+      }}>
+        {viewMode !== 'preview' && (
+          <div style={{ display: 'flex', flexDirection: 'column', borderRight: viewMode === 'split' ? '1px solid #30363D' : 'none' }}>
+            <textarea
+              ref={textareaRef}
+              id="bp-content"
+              value={content}
+              onChange={(e) => setContent(e.target.value)}
+              placeholder="Write your article content here... Use H2/H3, Bullet Lists, Tip Boxes, or '+ Photo' / '+ Video' to build rich educational guides."
+              style={{
+                width: '100%',
+                flex: 1,
+                minHeight: 520,
+                padding: '18px 20px',
+                background: '#0D1117',
+                color: '#E6EDF3',
+                border: 'none',
+                outline: 'none',
+                resize: 'vertical',
+                fontFamily: "'Inter', system-ui, -apple-system, sans-serif",
+                fontSize: 14.5,
+                lineHeight: 1.75,
+              }}
+            />
+          </div>
+        )}
+
+        {viewMode !== 'write' && (
+          <div style={{ background: '#FFFFFF', color: '#1E293B', padding: '24px 28px', minHeight: 520, maxHeight: 680, overflowY: 'auto' }}>
+            <div style={{ fontSize: 11, fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.06em', color: '#64748B', marginBottom: 12, paddingBottom: 8, borderBottom: '1px solid #E2E8F0' }}>
+              Live Article Preview
+            </div>
+            <div
+              className="blog-post-content prose prose-slate max-w-none"
+              dangerouslySetInnerHTML={{
+                __html: content || '<p style="color:#94a3b8; font-style:italic;">Start writing on the left to see your live formatted article here...</p>',
+              }}
+            />
+          </div>
+        )}
+      </div>
+
+      {/* Footer Status Bar */}
+      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '8px 14px', background: '#161B22', borderTop: '1px solid #30363D', fontSize: 11.5, color: '#8B949E' }}>
+        <span>{wordCount} words • {charCount} characters • ~{Math.max(1, Math.ceil(wordCount / 200))} min read</span>
+        <span>Supports HTML, headings, callout boxes, responsive images & YouTube embeds</span>
+      </div>
 
       {/* Modal: Insert Photo Anywhere */}
       {activeModal === 'image' && (
@@ -7424,14 +7479,26 @@ function BlogContentEditor({ initialContent, onChange }) {
 }
 
 function BlogPostEditForm({ post, isNew, onSave, onCancel }) {
-  const BLOG_CATS = ['General', 'Education Tips', 'Exam Guides', 'Results', 'Events', 'Announcements'];
+  const BLOG_CATS = [
+    'School Education (Std 8-12)',
+    'JEE Main & Advanced',
+    'NEET UG',
+    'GUJCET',
+    'Diploma & DDCET',
+    'Degree Engineering',
+    'Competitive Exams',
+    'Education Tips',
+    'Events',
+    'General',
+  ];
   const [title, setTitle] = useState(post.title || '');
   const [slug, setSlug] = useState(post.slug || '');
-  const [category, setCategory] = useState(post.category || 'General');
+  const [category, setCategory] = useState(post.category || 'School Education (Std 8-12)');
   const [status, setStatus] = useState(post.status || 'draft');
   const [featuredImage, setFeaturedImage] = useState(post.featuredImage || '');
   const [author, setAuthor] = useState(post.author || 'Noble Education');
-  const [readTimeMinutes, setReadTimeMinutes] = useState(post.readTimeMinutes || 3);
+  const [readTimeMinutes, setReadTimeMinutes] = useState(post.readTimeMinutes || 5);
+  const [tagsText, setTagsText] = useState(Array.isArray(post.tags) ? post.tags.join(', ') : '');
   const [excerpt, setExcerpt] = useState(post.excerpt || '');
   const [content, setContent] = useState(post.content || '');
   const [seoTitle, setSeoTitle] = useState(post.seo?.metaTitle || '');
@@ -7449,7 +7516,7 @@ function BlogPostEditForm({ post, isNew, onSave, onCancel }) {
         try {
           const canvas = document.createElement('canvas');
           let w = img.width, h = img.height;
-          const MAX = 800;
+          const MAX = 1200;
           if (w > h ? w > MAX : h > MAX) {
             if (w > h) { h = Math.round(h * MAX / w); w = MAX; }
             else { w = Math.round(w * MAX / h); h = MAX; }
@@ -7459,7 +7526,7 @@ function BlogPostEditForm({ post, isNew, onSave, onCancel }) {
           ctx.fillStyle = '#FFFFFF';
           ctx.fillRect(0, 0, w, h);
           ctx.drawImage(img, 0, 0, w, h);
-          setFeaturedImage(canvas.toDataURL('image/jpeg', 0.70));
+          setFeaturedImage(canvas.toDataURL('image/jpeg', 0.80));
         } catch (err) { console.error(err); }
       };
       img.src = ev.target.result;
@@ -7467,129 +7534,344 @@ function BlogPostEditForm({ post, isNew, onSave, onCancel }) {
     reader.readAsDataURL(file);
   };
 
-  const handleSave = () => {
+  const handleSave = (overrideStatus = null) => {
     if (!title.trim()) {
       alert('Title is required');
       return;
     }
     const finalContent = document.getElementById('bp-content')?.value || content;
+    const finalStatus = overrideStatus || status;
+    const parsedTags = tagsText.split(',').map(t => t.trim()).filter(Boolean);
     const draft = {
       ...post,
       _index: isNew ? undefined : post._index,
       title: title.trim(),
       slug: slug.trim() || slugify(title.trim()),
       category,
-      status,
+      status: finalStatus,
       featuredImage: featuredImage.trim(),
-      author: author.trim(),
-      readTimeMinutes: parseInt(readTimeMinutes) || 3,
+      author: author.trim() || 'Noble Education',
+      readTimeMinutes: parseInt(readTimeMinutes, 10) || 5,
+      tags: parsedTags,
       excerpt: excerpt.trim(),
       content: finalContent,
       seo: {
         metaTitle: seoTitle.trim() || title.trim(),
-        metaDescription: seoDesc.trim()
+        metaDescription: seoDesc.trim() || excerpt.trim(),
       }
     };
     onSave(draft);
   };
 
+  const computedWordCount = (content || '').replace(/<[^>]+>/g, ' ').trim().split(/\s+/).filter(Boolean).length;
+
   return (
-    <div style={{ maxWidth: 880, padding: '0 0 40px' }}>
-      <button onClick={onCancel} className="ap-btn-secondary" style={{ marginBottom: 16, display: 'flex', alignItems: 'center', gap: 6 }}>
-        <FiArrowLeft size={14} /> Back to Posts
-      </button>
-      <SectionHeader
-        title={isNew ? 'New Blog Post' : `Edit: ${title || 'Post'}`}
-        subtitle="Write articles with embedded photos and videos anywhere in the content."
-      />
-      <div className="ap-card" style={{ marginTop: 16 }}>
-        <div className="ap-form-grid">
-          <div className="ap-form-col">
-            <label className="ap-label">Title *</label>
-            <input className="ap-input" value={title} onChange={e => setTitle(e.target.value)} placeholder="Post title..." />
+    <div style={{ maxWidth: 1360, margin: '0 auto', padding: '0 0 48px' }}>
+      {/* Top Sticky Studio Header */}
+      <div style={{
+        position: 'sticky',
+        top: 0,
+        zIndex: 20,
+        display: 'flex',
+        justifyContent: 'space-between',
+        alignItems: 'center',
+        flexWrap: 'wrap',
+        gap: 12,
+        padding: '14px 20px',
+        marginBottom: 20,
+        background: 'rgba(13, 17, 23, 0.92)',
+        backdropFilter: 'blur(12px)',
+        border: '1px solid #30363D',
+        borderRadius: 14,
+      }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: 12, minWidth: 0 }}>
+          <button onClick={onCancel} className="ap-btn-secondary" style={{ display: 'flex', alignItems: 'center', gap: 6, padding: '8px 14px' }}>
+            <FiArrowLeft size={14} /> Back
+          </button>
+          <div style={{ minWidth: 0 }}>
+            <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+              <span style={{ fontWeight: 700, fontSize: 16, color: '#F0F6FC', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis', maxWidth: 420 }}>
+                {isNew ? 'New Article Studio' : (title || 'Untitled Post')}
+              </span>
+              <span style={{
+                fontSize: 10.5,
+                fontWeight: 700,
+                textTransform: 'uppercase',
+                padding: '3px 8px',
+                borderRadius: 99,
+                background: status === 'published' ? 'rgba(34,197,94,0.16)' : 'rgba(245,158,11,0.16)',
+                color: status === 'published' ? '#4ADE80' : '#FBBF24',
+                border: `1px solid ${status === 'published' ? 'rgba(34,197,94,0.35)' : 'rgba(245,158,11,0.35)'}`,
+              }}>
+                {status}
+              </span>
+            </div>
+            <div style={{ fontSize: 12, color: '#8B949E', marginTop: 2 }}>
+              {computedWordCount} words • /blog/{slug || slugify(title || 'untitled')}
+            </div>
           </div>
-          <div className="ap-form-col">
-            <label className="ap-label">Slug (URL)</label>
-            <input className="ap-input" value={slug} onChange={e => setSlug(e.target.value)} placeholder="auto-generated-from-title" />
+        </div>
+
+        <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+          <button type="button" className="ap-btn-secondary" onClick={onCancel}>Cancel</button>
+          <button
+            type="button"
+            className="ap-btn-secondary"
+            onClick={() => handleSave('draft')}
+            style={{ borderColor: '#30363D' }}
+          >
+            Save Draft
+          </button>
+          <button
+            type="button"
+            className="ap-btn-primary"
+            onClick={() => handleSave('published')}
+            style={{ background: 'linear-gradient(135deg, #2563EB, #1D4ED8)', display: 'flex', alignItems: 'center', gap: 6 }}
+          >
+            <FiSave size={14} /> {status === 'published' ? 'Update & Publish' : 'Publish Live'}
+          </button>
+        </div>
+      </div>
+
+      {/* 2-Column Editorial Workspace */}
+      <div style={{
+        display: 'grid',
+        gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))',
+        gap: 20,
+        alignItems: 'start',
+      }}>
+        {/* Left Main Writing Canvas (takes wider space via flex/grid style override on desktop) */}
+        <div style={{ gridColumn: 'span 2', display: 'flex', flexDirection: 'column', gap: 16, minWidth: 0 }}>
+          {/* Title & Excerpt Card */}
+          <div className="ap-card" style={{ padding: '20px 22px', borderRadius: 14 }}>
+            <input
+              value={title}
+              onChange={e => {
+                setTitle(e.target.value);
+                if (isNew && !slug) setSlug(slugify(e.target.value));
+              }}
+              placeholder="Enter an engaging article headline..."
+              style={{
+                width: '100%',
+                background: 'transparent',
+                border: 'none',
+                outline: 'none',
+                fontSize: 24,
+                fontWeight: 800,
+                color: '#F8FAFC',
+                letterSpacing: '-0.02em',
+                marginBottom: 10,
+              }}
+            />
+            <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 14, paddingBottom: 14, borderBottom: '1px solid #21262D' }}>
+              <span style={{ fontSize: 12, color: '#8B949E', whiteSpace: 'nowrap' }}>URL Slug:</span>
+              <input
+                className="ap-input"
+                value={slug}
+                onChange={e => setSlug(e.target.value)}
+                placeholder="auto-generated-from-title"
+                style={{ fontSize: 12.5, padding: '6px 10px', flex: 1 }}
+              />
+              <button
+                type="button"
+                className="ap-btn-secondary"
+                style={{ fontSize: 11, padding: '6px 10px', whiteSpace: 'nowrap' }}
+                onClick={() => setSlug(slugify(title))}
+              >
+                Auto Slug
+              </button>
+            </div>
+            <div>
+              <label className="ap-label" style={{ marginBottom: 6 }}>Article Summary / Excerpt</label>
+              <textarea
+                className="ap-input"
+                rows={2}
+                value={excerpt}
+                onChange={e => setExcerpt(e.target.value)}
+                placeholder="Write a concise 1–2 sentence summary shown on blog cards and search results..."
+                style={{ fontSize: 13.5, lineHeight: 1.5 }}
+              />
+            </div>
           </div>
-          <div className="ap-form-col">
-            <label className="ap-label">Category</label>
-            <select className="ap-input" value={category} onChange={e => setCategory(e.target.value)}>
-              {BLOG_CATS.map(c => <option key={c}>{c}</option>)}
-            </select>
+
+          {/* Split-Screen Writing Studio */}
+          <BlogContentEditor initialContent={content} onChange={setContent} />
+        </div>
+
+        {/* Right Sidebar: Publishing, Cover Image, SEO */}
+        <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
+          {/* Publishing Settings Card */}
+          <div className="ap-card" style={{ padding: 18, borderRadius: 14 }}>
+            <div style={{ fontSize: 13, fontWeight: 700, color: '#F0F6FC', marginBottom: 14, display: 'flex', alignItems: 'center', gap: 8 }}>
+              <FiSettings size={14} style={{ color: '#60A5FA' }} /> Publishing Settings
+            </div>
+
+            <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
+              <div>
+                <label className="ap-label">Visibility Status</label>
+                <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 6, marginTop: 4 }}>
+                  {[
+                    { val: 'draft', label: 'Draft' },
+                    { val: 'published', label: 'Published' },
+                  ].map(opt => (
+                    <button
+                      key={opt.val}
+                      type="button"
+                      onClick={() => setStatus(opt.val)}
+                      style={{
+                        padding: '8px 10px',
+                        borderRadius: 8,
+                        fontSize: 12.5,
+                        fontWeight: 600,
+                        cursor: 'pointer',
+                        border: status === opt.val ? '1px solid #3B82F6' : '1px solid #30363D',
+                        background: status === opt.val ? 'rgba(59,130,246,0.16)' : '#0D1117',
+                        color: status === opt.val ? '#93C5FD' : '#9CA3AF',
+                      }}
+                    >
+                      {opt.label}
+                    </button>
+                  ))}
+                </div>
+              </div>
+
+              <div>
+                <label className="ap-label">Category</label>
+                <select className="ap-input" value={category} onChange={e => setCategory(e.target.value)}>
+                  {!BLOG_CATS.includes(category) && category && <option value={category}>{category}</option>}
+                  {BLOG_CATS.map(c => <option key={c} value={c}>{c}</option>)}
+                </select>
+              </div>
+
+              <div style={{ display: 'grid', gridTemplateColumns: '1fr 90px', gap: 8 }}>
+                <div>
+                  <label className="ap-label">Author</label>
+                  <input className="ap-input" value={author} onChange={e => setAuthor(e.target.value)} />
+                </div>
+                <div>
+                  <label className="ap-label">Read (min)</label>
+                  <input className="ap-input" type="number" min="1" max="60" value={readTimeMinutes} onChange={e => setReadTimeMinutes(e.target.value)} />
+                </div>
+              </div>
+
+              <div>
+                <label className="ap-label">Tags (comma-separated)</label>
+                <input
+                  className="ap-input"
+                  value={tagsText}
+                  onChange={e => setTagsText(e.target.value)}
+                  placeholder="NEET, NCERT, Biology, 2026"
+                />
+              </div>
+            </div>
           </div>
-          <div className="ap-form-col">
-            <label className="ap-label">Status</label>
-            <select className="ap-input" value={status} onChange={e => setStatus(e.target.value)}>
-              <option value="draft">Draft</option>
-              <option value="published">Published</option>
-            </select>
-          </div>
-          <div className="ap-form-col" style={{ gridColumn: '1/-1' }}>
-            <label className="ap-label">Featured Header Image</label>
+
+          {/* Featured Cover Image Card */}
+          <div className="ap-card" style={{ padding: 18, borderRadius: 14 }}>
+            <div style={{ fontSize: 13, fontWeight: 700, color: '#F0F6FC', marginBottom: 12, display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
+              <span style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+                <FiImage size={14} style={{ color: '#A78BFA' }} /> Cover Image
+              </span>
+              {featuredImage && (
+                <button
+                  type="button"
+                  onClick={() => setFeaturedImage('')}
+                  style={{ background: 'none', border: 'none', color: '#F87171', fontSize: 11.5, cursor: 'pointer' }}
+                >
+                  Remove
+                </button>
+              )}
+            </div>
+
+            {featuredImage ? (
+              <div style={{ marginBottom: 12, height: 150, borderRadius: 10, overflow: 'hidden', background: '#0D1117', border: '1px solid #30363D' }}>
+                <img
+                  src={getEmbedImageUrl(featuredImage)}
+                  alt="Featured"
+                  onError={(e) => { e.currentTarget.style.display = 'none'; }}
+                  style={{ width: '100%', height: '100%', objectFit: 'cover' }}
+                />
+              </div>
+            ) : (
+              <div
+                onClick={() => featImgFileRef.current?.click()}
+                style={{
+                  marginBottom: 12,
+                  height: 110,
+                  borderRadius: 10,
+                  border: '1.5px dashed #30363D',
+                  display: 'flex',
+                  flexDirection: 'column',
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                  gap: 6,
+                  color: '#8B949E',
+                  fontSize: 12.5,
+                  cursor: 'pointer',
+                  background: '#0D1117',
+                }}
+              >
+                <FiUpload size={18} />
+                <span>Click to upload cover image</span>
+              </div>
+            )}
+
             <div style={{ display: 'flex', gap: 8 }}>
               <input
                 className="ap-input"
                 value={featuredImage}
                 onChange={e => setFeaturedImage(e.target.value)}
                 placeholder="https://... or /images/..."
-                style={{ flex: 1 }}
+                style={{ flex: 1, fontSize: 12.5 }}
               />
               <button
                 type="button"
                 className="ap-btn-secondary"
                 onClick={() => featImgFileRef.current?.click()}
-                style={{ whiteSpace: 'nowrap' }}
+                style={{ whiteSpace: 'nowrap', fontSize: 12 }}
               >
-                📁 Upload Header
+                Upload
               </button>
               <input ref={featImgFileRef} type="file" accept="image/*" style={{ display: 'none' }} onChange={handleFeatImgUpload} />
             </div>
-            {featuredImage && (
-              <div style={{ marginTop: 8, height: 120, borderRadius: 8, overflow: 'hidden', background: '#000' }}>
-                <img src={getEmbedImageUrl(featuredImage)} alt="Featured" style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+          </div>
+
+          {/* SEO & Search Snippet Preview Card */}
+          <div className="ap-card" style={{ padding: 18, borderRadius: 14 }}>
+            <div style={{ fontSize: 13, fontWeight: 700, color: '#F0F6FC', marginBottom: 12, display: 'flex', alignItems: 'center', gap: 8 }}>
+              <FiSearch size={14} style={{ color: '#34D399' }} /> SEO & Google Preview
+            </div>
+
+            <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
+              <div>
+                <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 11.5, color: '#8B949E', marginBottom: 4 }}>
+                  <label>Meta Title</label>
+                  <span>{(seoTitle || title).length}/60</span>
+                </div>
+                <input className="ap-input" value={seoTitle} onChange={e => setSeoTitle(e.target.value)} placeholder={title || 'SEO Title'} style={{ fontSize: 12.5 }} />
               </div>
-            )}
-          </div>
-          <div className="ap-form-col">
-            <label className="ap-label">Author</label>
-            <input className="ap-input" value={author} onChange={e => setAuthor(e.target.value)} />
-          </div>
-          <div className="ap-form-col">
-            <label className="ap-label">Read Time (minutes)</label>
-            <input className="ap-input" type="number" min="1" max="60" value={readTimeMinutes} onChange={e => setReadTimeMinutes(e.target.value)} />
-          </div>
-          <div className="ap-form-col" style={{ gridColumn: '1/-1' }}>
-            <label className="ap-label">Excerpt (shown in card listing)</label>
-            <textarea className="ap-input" rows={2} value={excerpt} onChange={e => setExcerpt(e.target.value)} placeholder="Short summary of the post..." />
-          </div>
+              <div>
+                <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 11.5, color: '#8B949E', marginBottom: 4 }}>
+                  <label>Meta Description</label>
+                  <span>{(seoDesc || excerpt).length}/160</span>
+                </div>
+                <textarea className="ap-input" rows={3} value={seoDesc} onChange={e => setSeoDesc(e.target.value)} placeholder={excerpt || 'Meta description for search engines...'} style={{ fontSize: 12.5 }} />
+              </div>
 
-          {/* Full Rich Media Blog Content Editor */}
-          <div className="ap-form-col" style={{ gridColumn: '1/-1' }}>
-            <label className="ap-label" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-              <span>Post Content (Insert Photos & Videos Anywhere)</span>
-              <span style={{ fontSize: 11, color: '#9CA3AF', fontWeight: 'normal' }}>
-                Use + Photo and + Video buttons below to position media between paragraphs
-              </span>
-            </label>
-            <BlogContentEditor initialContent={content} onChange={setContent} />
+              {/* Mini Google Search Preview */}
+              <div style={{ marginTop: 4, padding: 12, borderRadius: 10, background: '#FFFFFF', border: '1px solid #E2E8F0' }}>
+                <div style={{ fontSize: 11, color: '#475569', marginBottom: 2 }}>
+                  nobleedu.in › blog › {slug || slugify(title || 'article')}
+                </div>
+                <div style={{ fontSize: 14, fontWeight: 600, color: '#1A0DAB', lineHeight: 1.3, marginBottom: 3 }}>
+                  {(seoTitle || title || 'Article Title Preview').slice(0, 65)}
+                </div>
+                <div style={{ fontSize: 12, color: '#4D5156', lineHeight: 1.4 }}>
+                  {(seoDesc || excerpt || 'Your SEO meta description will appear here in Google Search results.').slice(0, 155)}
+                </div>
+              </div>
+            </div>
           </div>
-
-          <div className="ap-form-col">
-            <label className="ap-label">SEO Meta Title</label>
-            <input className="ap-input" value={seoTitle} onChange={e => setSeoTitle(e.target.value)} />
-          </div>
-          <div className="ap-form-col">
-            <label className="ap-label">SEO Meta Description</label>
-            <input className="ap-input" value={seoDesc} onChange={e => setSeoDesc(e.target.value)} />
-          </div>
-        </div>
-
-        <div style={{ display: 'flex', gap: 12, marginTop: 24, borderTop: '1px solid #30363D', paddingTop: 16 }}>
-          <button className="ap-btn-primary" onClick={handleSave}>
-            <FiSave size={14} /> Save Post
-          </button>
-          <button className="ap-btn-secondary" onClick={onCancel}>Cancel</button>
         </div>
       </div>
     </div>
