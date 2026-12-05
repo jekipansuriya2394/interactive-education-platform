@@ -1,18 +1,18 @@
 {
   "latest": {
-    "id": "health_1796471493391",
-    "checkedAt": "2026-12-05T11:51:33.391Z",
+    "id": "health_1796483403363",
+    "checkedAt": "2026-12-05T15:10:03.363Z",
     "baseUrl": "https://jekipansuriya2394.github.io/interactive-education-platform",
-    "uptimePct": 14,
-    "avgLatencyMs": 115,
+    "uptimePct": 100,
+    "avgLatencyMs": 93,
     "routesChecked": 7,
-    "routesHealthy": 1,
+    "routesHealthy": 7,
     "checks": [
       {
         "url": "https://jekipansuriya2394.github.io/interactive-education-platform/",
         "status": 200,
         "ok": true,
-        "latencyMs": 277,
+        "latencyMs": 199,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
@@ -23,103 +23,203 @@
       },
       {
         "url": "https://jekipansuriya2394.github.io/interactive-education-platform/about",
-        "status": 404,
-        "ok": false,
-        "latencyMs": 73,
+        "status": 200,
+        "ok": true,
+        "latencyMs": 110,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
           "xFrameOptions": null,
           "contentType": "text/html; charset=utf-8",
-          "cacheControl": null
+          "cacheControl": "max-age=600"
         }
       },
       {
         "url": "https://jekipansuriya2394.github.io/interactive-education-platform/courses",
-        "status": 404,
-        "ok": false,
-        "latencyMs": 67,
+        "status": 200,
+        "ok": true,
+        "latencyMs": 86,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
           "xFrameOptions": null,
           "contentType": "text/html; charset=utf-8",
-          "cacheControl": null
+          "cacheControl": "max-age=600"
         }
       },
       {
         "url": "https://jekipansuriya2394.github.io/interactive-education-platform/gallery",
-        "status": 404,
-        "ok": false,
-        "latencyMs": 65,
+        "status": 200,
+        "ok": true,
+        "latencyMs": 74,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
           "xFrameOptions": null,
           "contentType": "text/html; charset=utf-8",
-          "cacheControl": null
+          "cacheControl": "max-age=600"
         }
       },
       {
         "url": "https://jekipansuriya2394.github.io/interactive-education-platform/blog",
-        "status": 404,
-        "ok": false,
-        "latencyMs": 120,
+        "status": 200,
+        "ok": true,
+        "latencyMs": 48,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
           "xFrameOptions": null,
           "contentType": "text/html; charset=utf-8",
-          "cacheControl": null
+          "cacheControl": "max-age=600"
         }
       },
       {
         "url": "https://jekipansuriya2394.github.io/interactive-education-platform/results",
-        "status": 404,
-        "ok": false,
-        "latencyMs": 72,
+        "status": 200,
+        "ok": true,
+        "latencyMs": 74,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
           "xFrameOptions": null,
           "contentType": "text/html; charset=utf-8",
-          "cacheControl": null
+          "cacheControl": "max-age=600"
         }
       },
       {
         "url": "https://jekipansuriya2394.github.io/interactive-education-platform/contact",
-        "status": 404,
-        "ok": false,
-        "latencyMs": 130,
+        "status": 200,
+        "ok": true,
+        "latencyMs": 59,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
           "xFrameOptions": null,
           "contentType": "text/html; charset=utf-8",
-          "cacheControl": null
+          "cacheControl": "max-age=600"
         }
       }
     ],
     "contentHealth": {
-      "totalBlogPosts": 1,
+      "totalBlogPosts": 2,
       "outdatedCount": 0,
-      "brokenLocalMedia": [
-        {
-          "slug": "candlestick-patterns-explained-pin-bar-engulfing-doji-2744",
-          "image": "/images/ai-blog/candlestick-patterns-explained-pin-bar-engulfing-d-featured.svg"
-        }
-      ],
+      "brokenLocalMedia": [],
       "mobileReady": true,
-      "recommendations": [
-        "Detected 1 missing local blog image(s); trigger Media Creation Agent."
-      ]
+      "recommendations": []
     },
-    "recommendations": [
-      "Detected 1 missing local blog image(s); trigger Media Creation Agent.",
-      "One or more routes returned non-200 status; inspect deployment."
-    ]
+    "recommendations": []
   },
   "history": [
+    {
+      "id": "health_1796483403363",
+      "checkedAt": "2026-12-05T15:10:03.363Z",
+      "baseUrl": "https://jekipansuriya2394.github.io/interactive-education-platform",
+      "uptimePct": 100,
+      "avgLatencyMs": 93,
+      "routesChecked": 7,
+      "routesHealthy": 7,
+      "checks": [
+        {
+          "url": "https://jekipansuriya2394.github.io/interactive-education-platform/",
+          "status": 200,
+          "ok": true,
+          "latencyMs": 199,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": "max-age=600"
+          }
+        },
+        {
+          "url": "https://jekipansuriya2394.github.io/interactive-education-platform/about",
+          "status": 200,
+          "ok": true,
+          "latencyMs": 110,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": "max-age=600"
+          }
+        },
+        {
+          "url": "https://jekipansuriya2394.github.io/interactive-education-platform/courses",
+          "status": 200,
+          "ok": true,
+          "latencyMs": 86,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": "max-age=600"
+          }
+        },
+        {
+          "url": "https://jekipansuriya2394.github.io/interactive-education-platform/gallery",
+          "status": 200,
+          "ok": true,
+          "latencyMs": 74,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": "max-age=600"
+          }
+        },
+        {
+          "url": "https://jekipansuriya2394.github.io/interactive-education-platform/blog",
+          "status": 200,
+          "ok": true,
+          "latencyMs": 48,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": "max-age=600"
+          }
+        },
+        {
+          "url": "https://jekipansuriya2394.github.io/interactive-education-platform/results",
+          "status": 200,
+          "ok": true,
+          "latencyMs": 74,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": "max-age=600"
+          }
+        },
+        {
+          "url": "https://jekipansuriya2394.github.io/interactive-education-platform/contact",
+          "status": 200,
+          "ok": true,
+          "latencyMs": 59,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": "max-age=600"
+          }
+        }
+      ],
+      "contentHealth": {
+        "totalBlogPosts": 2,
+        "outdatedCount": 0,
+        "brokenLocalMedia": [],
+        "mobileReady": true,
+        "recommendations": []
+      },
+      "recommendations": []
+    },
     {
       "id": "health_1796471493391",
       "checkedAt": "2026-12-05T11:51:33.391Z",
