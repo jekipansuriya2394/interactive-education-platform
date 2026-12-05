@@ -1,5 +1,53 @@
 [
   {
+    "id": "1796477844373_28hu0",
+    "timestamp": "2026-12-05T13:37:24.373Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"content_production\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1796477844371_xs9es",
+    "timestamp": "2026-12-05T13:37:24.371Z",
+    "level": "info",
+    "agentId": "contentPublisher",
+    "message": "Queued \"CUET UG, BITSAT, VITEEE & IISER Aptitude Test: Complete Guide to Major Indian Entrance Exams\" in Approval Centre for admin review.",
+    "meta": {}
+  },
+  {
+    "id": "1796477844368_9expz",
+    "timestamp": "2026-12-05T13:37:24.368Z",
+    "level": "info",
+    "agentId": "mediaCreator",
+    "message": "Generated educational featured image and study roadmap for \"cuet-ug-bitsat-viteee-iiser-complete-guide-indian-\".",
+    "meta": {}
+  },
+  {
+    "id": "1796477844365_0kgca",
+    "timestamp": "2026-12-05T13:37:24.365Z",
+    "level": "info",
+    "agentId": "blogWriter",
+    "message": "Generated academic article draft: \"CUET UG, BITSAT, VITEEE & IISER Aptitude Test: Complete Guide to Major Indian Entrance Exams\" (Competitive Exams).",
+    "meta": {}
+  },
+  {
+    "id": "1796477839133_k2zey",
+    "timestamp": "2026-12-05T13:37:19.133Z",
+    "level": "info",
+    "agentId": "seoGrowth",
+    "message": "SEO audit completed across 2 articles.",
+    "meta": {}
+  },
+  {
+    "id": "1796477839130_j9wzy",
+    "timestamp": "2026-12-05T13:37:19.130Z",
+    "level": "info",
+    "agentId": "marketResearch",
+    "message": "Education research completed for \"CUET UG, BITSAT, VITEEE & IISER Aptitude Test: Complete Guide to Major Indian Entrance Exams\" (Competitive Exams).",
+    "meta": {}
+  },
+  {
     "id": "1796471493395_geyeg",
     "timestamp": "2026-12-05T11:51:33.395Z",
     "level": "info",

@@ -1,6 +1,76 @@
 {
   "reports": [
     {
+      "id": "res_1796477839129",
+      "createdAt": "2026-12-05T13:37:19.129Z",
+      "lastVerifiedAt": "2026-12-05T13:37:19.129Z",
+      "recommendedTopic": "CUET UG, BITSAT, VITEEE & IISER Aptitude Test: Complete Guide to Major Indian Entrance Exams",
+      "category": "Competitive Exams",
+      "contentType": "Educational Explainers",
+      "examYear": "2026-27",
+      "keywords": [
+        "cuet ug bitsat viteee guide",
+        "indian competitive exams after 12th",
+        "iiser nda entrance"
+      ],
+      "educationalAngles": [
+        "Comprehensive preparation strategies for CUET UG, BITSAT, VITEEE, and IISER Aptitude Test targeting the 2026-27 academic cycles.",
+        "Balancing diverse national entrance exam syllabi (NCERT/CBSE) for multidisciplinary career pathways in science, engineering, and central universities.",
+        "Leveraging foundational Indian education systems and standardized testing to unlock global higher education and domestic professional opportunities."
+      ],
+      "sources": [
+        {
+          "source": "NTA CUET Portal",
+          "headline": "CUET UG & PG Official Entrance Updates",
+          "url": "https://www.nta.ac.in/",
+          "notificationDate": "2026-12-05",
+          "lastVerifiedAt": "2026-12-05T13:37:17.954Z",
+          "isOfficial": true
+        },
+        {
+          "source": "Ministry of Education",
+          "headline": "Ministry of Education National Exam & Scholarship Notices",
+          "url": "https://www.education.gov.in/",
+          "notificationDate": "2026-12-05",
+          "lastVerifiedAt": "2026-12-05T13:37:17.954Z",
+          "isOfficial": true
+        },
+        {
+          "headline": "No elite school or fancy campus: University of Houston president Renu Khator reveals how her modest Indian education prepared her to thrive at Purdue University and beyond",
+          "url": "https://timesofindia.indiatimes.com/education/news/no-elite-school-or-fancy-campus-university-of-houston-president-renu-khator-reveals-how-her-modest-indian-education-prepared-her-to-thrive-at-purdue-university-and-beyond/articleshow/136475481.cms",
+          "notificationDate": "2026-12-05",
+          "lastVerifiedAt": "2026-12-05T13:37:17.724Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "MPESB Exam Calendar 2027 released: 19 exams and 27,943 vacancies, check complete schedule",
+          "url": "https://timesofindia.indiatimes.com/education/news/mpesb-exam-calendar-2027-released-19-exams-and-27943-vacancies-check-complete-schedule/articleshow/136478292.cms",
+          "notificationDate": "2026-12-05",
+          "lastVerifiedAt": "2026-12-05T13:37:17.725Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "IOCL Panipat Refinery Apprentice Recruitment 2026: Notification released for 324 posts, apply online",
+          "url": "https://timesofindia.indiatimes.com/education/news/iocl-panipat-refinery-apprentice-recruitment-2026-notification-released-for-324-posts-apply-online/articleshow/136478000.cms",
+          "notificationDate": "2026-12-05",
+          "lastVerifiedAt": "2026-12-05T13:37:17.725Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "US judge orders release of Princeton researcher detained by ICE: What the ruling means for international students, immigration paperwork and winter travel plans in the United States",
+          "url": "https://timesofindia.indiatimes.com/education/news/us-judge-orders-release-of-princeton-researcher-detained-by-ice-what-the-ruling-means-for-international-students-immigration-paperwork-and-winter-travel-plans-in-the-united-states/articleshow/136475081.cms",
+          "notificationDate": "2026-12-05",
+          "lastVerifiedAt": "2026-12-05T13:37:17.725Z",
+          "source": "Times of India Education",
+          "region": "India"
+        }
+      ],
+      "verifiedCount": 6
+    },
+    {
       "id": "res_1796468416850",
       "createdAt": "2026-12-05T11:00:16.850Z",
       "lastVerifiedAt": "2026-12-05T11:00:16.850Z",
@@ -444,6 +514,7 @@
     }
   ],
   "usedTopics": [
+    "CUET UG, BITSAT, VITEEE & IISER Aptitude Test: Complete Guide to Major Indian Entrance Exams",
     "GTU Degree Engineering Semester Study Guide: Computer, IT, Mechanical & Civil Core Tips",
     "DDCET & Gujarat Diploma-to-Degree Engineering Lateral Entry: Syllabus & Preparation Guide",
     "GUJCET & ACPC Engineering Admission Process: Syllabus, Pattern & Counselling Guide",
