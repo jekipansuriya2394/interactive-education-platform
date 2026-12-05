@@ -1,10 +1,10 @@
 {
   "latest": {
-    "id": "health_1796470464269",
-    "checkedAt": "2026-12-05T11:34:24.269Z",
+    "id": "health_1796471493391",
+    "checkedAt": "2026-12-05T11:51:33.391Z",
     "baseUrl": "https://jekipansuriya2394.github.io/interactive-education-platform",
     "uptimePct": 14,
-    "avgLatencyMs": 191,
+    "avgLatencyMs": 115,
     "routesChecked": 7,
     "routesHealthy": 1,
     "checks": [
@@ -25,7 +25,7 @@
         "url": "https://jekipansuriya2394.github.io/interactive-education-platform/about",
         "status": 404,
         "ok": false,
-        "latencyMs": 183,
+        "latencyMs": 73,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
@@ -38,7 +38,7 @@
         "url": "https://jekipansuriya2394.github.io/interactive-education-platform/courses",
         "status": 404,
         "ok": false,
-        "latencyMs": 200,
+        "latencyMs": 67,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
@@ -51,7 +51,7 @@
         "url": "https://jekipansuriya2394.github.io/interactive-education-platform/gallery",
         "status": 404,
         "ok": false,
-        "latencyMs": 170,
+        "latencyMs": 65,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
@@ -64,7 +64,7 @@
         "url": "https://jekipansuriya2394.github.io/interactive-education-platform/blog",
         "status": 404,
         "ok": false,
-        "latencyMs": 173,
+        "latencyMs": 120,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
@@ -77,7 +77,7 @@
         "url": "https://jekipansuriya2394.github.io/interactive-education-platform/results",
         "status": 404,
         "ok": false,
-        "latencyMs": 156,
+        "latencyMs": 72,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
@@ -90,7 +90,7 @@
         "url": "https://jekipansuriya2394.github.io/interactive-education-platform/contact",
         "status": 404,
         "ok": false,
-        "latencyMs": 178,
+        "latencyMs": 130,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
@@ -120,6 +120,126 @@
     ]
   },
   "history": [
+    {
+      "id": "health_1796471493391",
+      "checkedAt": "2026-12-05T11:51:33.391Z",
+      "baseUrl": "https://jekipansuriya2394.github.io/interactive-education-platform",
+      "uptimePct": 14,
+      "avgLatencyMs": 115,
+      "routesChecked": 7,
+      "routesHealthy": 1,
+      "checks": [
+        {
+          "url": "https://jekipansuriya2394.github.io/interactive-education-platform/",
+          "status": 200,
+          "ok": true,
+          "latencyMs": 277,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": "max-age=600"
+          }
+        },
+        {
+          "url": "https://jekipansuriya2394.github.io/interactive-education-platform/about",
+          "status": 404,
+          "ok": false,
+          "latencyMs": 73,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": null
+          }
+        },
+        {
+          "url": "https://jekipansuriya2394.github.io/interactive-education-platform/courses",
+          "status": 404,
+          "ok": false,
+          "latencyMs": 67,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": null
+          }
+        },
+        {
+          "url": "https://jekipansuriya2394.github.io/interactive-education-platform/gallery",
+          "status": 404,
+          "ok": false,
+          "latencyMs": 65,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": null
+          }
+        },
+        {
+          "url": "https://jekipansuriya2394.github.io/interactive-education-platform/blog",
+          "status": 404,
+          "ok": false,
+          "latencyMs": 120,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": null
+          }
+        },
+        {
+          "url": "https://jekipansuriya2394.github.io/interactive-education-platform/results",
+          "status": 404,
+          "ok": false,
+          "latencyMs": 72,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": null
+          }
+        },
+        {
+          "url": "https://jekipansuriya2394.github.io/interactive-education-platform/contact",
+          "status": 404,
+          "ok": false,
+          "latencyMs": 130,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": null
+          }
+        }
+      ],
+      "contentHealth": {
+        "totalBlogPosts": 1,
+        "outdatedCount": 0,
+        "brokenLocalMedia": [
+          {
+            "slug": "candlestick-patterns-explained-pin-bar-engulfing-doji-2744",
+            "image": "/images/ai-blog/candlestick-patterns-explained-pin-bar-engulfing-d-featured.svg"
+          }
+        ],
+        "mobileReady": true,
+        "recommendations": [
+          "Detected 1 missing local blog image(s); trigger Media Creation Agent."
+        ]
+      },
+      "recommendations": [
+        "Detected 1 missing local blog image(s); trigger Media Creation Agent.",
+        "One or more routes returned non-200 status; inspect deployment."
+      ]
+    },
     {
       "id": "health_1796470464269",
       "checkedAt": "2026-12-05T11:34:24.269Z",
