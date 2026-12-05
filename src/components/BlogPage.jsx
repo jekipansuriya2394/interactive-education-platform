@@ -48,6 +48,21 @@ const categories = [
   'Education Tips',
 ];
 
+const GH_BLOG_POSTS_URL = 'https://raw.githubusercontent.com/jekipansuriya2394/interactive-education-platform/main/content/blogPosts.json';
+
+function mergeBlogPosts(primaryList = [], secondaryList = []) {
+  const merged = [];
+  const seen = new Set();
+  for (const post of [...(Array.isArray(primaryList) ? primaryList : []), ...(Array.isArray(secondaryList) ? secondaryList : [])]) {
+    if (!post) continue;
+    const key = post.slug || post.id || post.title;
+    if (!key || seen.has(key)) continue;
+    seen.add(key);
+    merged.push(post);
+  }
+  return merged;
+}
+
 const BlogPage = () => {
   const [posts, setPosts] = useState(() => adminData.getData('blogPosts') || []);
   const [loading, setLoading] = useState(false);
@@ -57,24 +72,38 @@ const BlogPage = () => {
   const [selectedPost, setSelectedPost] = useState(null);
   const [lightboxImage, setLightboxImage] = useState(null);
 
-  // Fetch posts and sync with live database
+  // Fetch posts and sync with live database + GitHub content/blogPosts.json
   useEffect(() => {
+    let cancelled = false;
     const initial = adminData.getData('blogPosts') || [];
     setPosts(initial);
 
     const unsub = adminData.subscribe('blogPosts', (fresh) => {
-      if (Array.isArray(fresh)) {
-        setPosts(fresh);
+      if (!cancelled && Array.isArray(fresh)) {
+        setPosts((prev) => mergeBlogPosts(fresh, prev));
       }
     });
 
-    adminData.fetchKeyFromServer('blogPosts').then(fresh => {
-      if (Array.isArray(fresh) && fresh.length > 0) {
-        setPosts(fresh);
+    Promise.all([
+      fetch(`${GH_BLOG_POSTS_URL}?t=${Date.now()}`)
+        .then((r) => (r.ok ? r.json() : []))
+        .catch(() => []),
+      adminData.fetchKeyFromServer('blogPosts').catch(() => []),
+    ]).then(([ghPosts, serverPosts]) => {
+      if (cancelled) return;
+      const merged = mergeBlogPosts(
+        Array.isArray(ghPosts) ? ghPosts : [],
+        Array.isArray(serverPosts) && serverPosts.length > 0 ? serverPosts : initial
+      );
+      if (merged.length > 0) {
+        setPosts(merged);
       }
     });
 
-    return unsub;
+    return () => {
+      cancelled = true;
+      unsub();
+    };
   }, []);
 
   // Filter posts based on search, category and published status

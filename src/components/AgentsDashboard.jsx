@@ -6,6 +6,7 @@ import {
   FiExternalLink, FiCheck, FiX, FiLayers, FiTerminal
 } from 'react-icons/fi';
 import { apiPost } from '../services/apiClient';
+import { adminData } from '../utils/adminData';
 
 const AGENT_META = [
   { id: 'websiteManager', num: 1, role: '24/7 Uptime, Speed & Technical Health', icon: FiActivity },
@@ -110,8 +111,24 @@ export default function AgentsDashboard({ showToast }) {
         if (showToast) showToast(`Completed: ${label || key}`);
         await fetchState();
       } else {
-        await apiPost('/api/agents/dispatch', { mode: mode || 'content_production', agentId });
-        if (showToast) showToast(`Dispatched ${label || agentId || mode || 'content_production'} in 24/7 Cloud`);
+        await apiPost('/api/git/batch-commit', {
+          files: [
+            {
+              path: 'content/agents/trigger.json',
+              content: JSON.stringify(
+                {
+                  mode: mode || 'content_production',
+                  agentId: agentId || null,
+                  requestedAt: new Date().toISOString(),
+                },
+                null,
+                2
+              ),
+            },
+          ],
+          commitMessage: `chore(ai-agents): trigger ${agentId || mode || 'content_production'} online`,
+        });
+        if (showToast) showToast(`Triggered ${label || agentId || mode || 'content_production'} in 24/7 Cloud! Refresh in ~30-60s for results.`);
       }
     } catch (err) {
       if (showToast) showToast(`Error: ${err.message}`, 'error');
@@ -243,6 +260,11 @@ export default function AgentsDashboard({ showToast }) {
             path: 'content/blogPosts.json',
             content: JSON.stringify(nextPosts, null, 2),
           });
+          try {
+            const existingAdminPosts = adminData.getData('blogPosts') || [];
+            const syncedPosts = [published, ...existingAdminPosts.filter((p) => p.slug !== published.slug && p.id !== published.id)];
+            adminData.setData('blogPosts', syncedPosts);
+          } catch { /* ignore */ }
         }
 
         await apiPost('/api/git/batch-commit', {
