@@ -7028,31 +7028,100 @@ function EventPhotosModal({ event, onSavePhotos, onClose }) {
 
 // ─── Blog Rich Content Editor with Media Anywhere ────────────────────────────
 function BlogContentEditor({ initialContent, onChange }) {
-  const [content, setContent] = useState(initialContent || '');
-  const [activeTab, setActiveTab] = useState('write');
+  const [content, setContent] = useState(initialContent || '<p><br></p>');
+  const [editorMode, setEditorMode] = useState('visual'); // 'visual' | 'source'
   const [activeModal, setActiveModal] = useState(null);
-  const textareaRef = useRef(null);
+  const editorRef = useRef(null);
+  const savedRangeRef = useRef(null);
 
   useEffect(() => {
     if (onChange) onChange(content);
   }, [content, onChange]);
 
+  // Populate visual canvas on mount or when switching back from source mode
+  useEffect(() => {
+    if (editorMode === 'visual' && editorRef.current) {
+      if (editorRef.current.innerHTML !== content) {
+        editorRef.current.innerHTML = content || '<p><br></p>';
+      }
+    }
+  }, [editorMode]);
+
+  const syncFromEditor = () => {
+    if (editorRef.current) {
+      setContent(editorRef.current.innerHTML);
+    }
+  };
+
+  const saveSelection = () => {
+    const sel = window.getSelection();
+    if (sel && sel.rangeCount > 0 && editorRef.current && editorRef.current.contains(sel.anchorNode)) {
+      savedRangeRef.current = sel.getRangeAt(0).cloneRange();
+    }
+  };
+
+  const restoreSelection = () => {
+    if (editorRef.current) editorRef.current.focus();
+    const sel = window.getSelection();
+    if (savedRangeRef.current && sel) {
+      sel.removeAllRanges();
+      sel.addRange(savedRangeRef.current);
+    }
+  };
+
+  const execVisualCmd = (cmd, value = null) => {
+    if (editorMode !== 'visual' || !editorRef.current) return;
+    restoreSelection();
+    document.execCommand(cmd, false, value);
+    syncFromEditor();
+    saveSelection();
+  };
+
   const insertAtCursor = (html) => {
-    const textarea = document.getElementById('bp-content') || textareaRef.current;
-    if (!textarea) {
-      setContent(prev => (prev ? prev + '\n\n' + html : html));
+    if (editorMode === 'source') {
+      const textarea = document.getElementById('bp-content');
+      if (!textarea) {
+        setContent(prev => (prev ? prev + '\n\n' + html : html));
+        return;
+      }
+      const start = textarea.selectionStart || 0;
+      const end = textarea.selectionEnd || 0;
+      const current = textarea.value;
+      const updated = current.substring(0, start) + '\n\n' + html + '\n\n' + current.substring(end);
+      setContent(updated);
       return;
     }
-    const start = textarea.selectionStart || 0;
-    const end = textarea.selectionEnd || 0;
-    const current = textarea.value;
-    const updated = current.substring(0, start) + '\n\n' + html + '\n\n' + current.substring(end);
-    setContent(updated);
-    textarea.value = updated;
-    setTimeout(() => {
-      textarea.focus();
-      textarea.setSelectionRange(start + html.length + 4, start + html.length + 4);
-    }, 50);
+
+    if (!editorRef.current) return;
+    restoreSelection();
+    const sel = window.getSelection();
+    const isInside = sel && sel.rangeCount > 0 && editorRef.current.contains(sel.anchorNode);
+    if (!isInside) {
+      const range = document.createRange();
+      range.selectNodeContents(editorRef.current);
+      range.collapse(false);
+      if (sel) {
+        sel.removeAllRanges();
+        sel.addRange(range);
+      }
+    }
+    document.execCommand('insertHTML', false, `${html}<p><br></p>`);
+    syncFromEditor();
+    saveSelection();
+  };
+
+  const handleInsertLink = () => {
+    saveSelection();
+    const url = window.prompt('Enter URL (e.g. https://nobleedu.in):', 'https://');
+    if (!url || !url.trim()) return;
+    restoreSelection();
+    const sel = window.getSelection();
+    if (sel && sel.toString().trim()) {
+      document.execCommand('createLink', false, url.trim());
+    } else {
+      document.execCommand('insertHTML', false, `<a href="${url.trim()}" target="_blank" rel="noopener noreferrer">${url.trim()}</a>`);
+    }
+    syncFromEditor();
   };
 
   // Image insertion
@@ -7156,161 +7225,213 @@ function BlogContentEditor({ initialContent, onChange }) {
     setActiveModal(null);
   };
 
-  const wrapSelection = (prefix, suffix, defaultText = 'text') => {
-    const textarea = document.getElementById('bp-content') || textareaRef.current;
-    if (!textarea) return;
-    const start = textarea.selectionStart || 0;
-    const end = textarea.selectionEnd || 0;
-    const current = textarea.value;
-    const selected = current.substring(start, end) || defaultText;
-    const updated = current.substring(0, start) + prefix + selected + suffix + current.substring(end);
-    setContent(updated);
-    textarea.value = updated;
-    setTimeout(() => {
-      textarea.focus();
-      textarea.setSelectionRange(start + prefix.length, start + prefix.length + selected.length);
-    }, 50);
-  };
-
-  const [viewMode, setViewMode] = useState('split'); // 'write' | 'split' | 'preview'
   const wordCount = (content || '').replace(/<[^>]+>/g, ' ').trim().split(/\s+/).filter(Boolean).length;
   const charCount = (content || '').replace(/<[^>]+>/g, '').length;
 
   return (
-    <div style={{ marginTop: 4, border: '1px solid #30363D', borderRadius: 14, overflow: 'hidden', background: '#0D1117' }}>
-      {/* Studio Toolbar */}
-      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '10px 14px', background: '#161B22', borderBottom: '1px solid #30363D', flexWrap: 'wrap', gap: 10 }}>
-        {/* View Mode Switcher */}
-        <div style={{ display: 'inline-flex', background: '#0D1117', padding: 3, borderRadius: 9, border: '1px solid #30363D' }}>
-          {[
-            { id: 'write', label: '✏️ Write' },
-            { id: 'split', label: '◫ Split Preview' },
-            { id: 'preview', label: '👁️ Preview' },
-          ].map((tab) => (
+    <div style={{ marginTop: 4, border: '1px solid #30363D', borderRadius: 16, overflow: 'hidden', background: '#0D1117', boxShadow: '0 12px 32px rgba(0,0,0,0.28)' }}>
+      <style>{`
+        .ng-wysiwyg-canvas {
+          min-height: 540px;
+          padding: 32px 38px;
+          background: #FFFFFF;
+          color: #1E293B;
+          outline: none;
+          font-family: 'Inter', system-ui, -apple-system, sans-serif;
+          font-size: 16px;
+          line-height: 1.8;
+          cursor: text;
+        }
+        .ng-wysiwyg-canvas:empty:before {
+          content: 'Start writing your article directly here... Highlight text to format as Heading, Bold, List, or insert Photos & Videos!';
+          color: #94A3B8;
+          pointer-events: none;
+        }
+        .ng-wysiwyg-canvas h1 { font-size: 2rem; font-weight: 800; color: #0F172A; margin: 1.2em 0 0.5em; line-height: 1.25; }
+        .ng-wysiwyg-canvas h2 { font-size: 1.5rem; font-weight: 700; color: #0E2146; margin: 1.2em 0 0.45em; line-height: 1.3; border-bottom: 1px solid #F1F5F9; padding-bottom: 6px; }
+        .ng-wysiwyg-canvas h3 { font-size: 1.2rem; font-weight: 700; color: #1E293B; margin: 1em 0 0.4em; line-height: 1.35; }
+        .ng-wysiwyg-canvas p { margin: 0.7em 0; }
+        .ng-wysiwyg-canvas ul { list-style: disc; padding-left: 1.6em; margin: 0.75em 0; }
+        .ng-wysiwyg-canvas ol { list-style: decimal; padding-left: 1.6em; margin: 0.75em 0; }
+        .ng-wysiwyg-canvas li { margin: 0.35em 0; }
+        .ng-wysiwyg-canvas blockquote { border-left: 4px solid #3B82F6; background: #F8FAFC; padding: 12px 18px; margin: 1em 0; color: #334155; font-style: italic; border-radius: 0 10px 10px 0; }
+        .ng-wysiwyg-canvas a { color: #2563EB; text-decoration: underline; }
+        .ng-wysiwyg-canvas figure { margin: 1.2em 0; }
+        .ng-wysiwyg-canvas img { max-width: 100%; border-radius: 10px; box-shadow: 0 4px 14px rgba(0,0,0,0.08); }
+        .ng-wysiwyg-canvas figcaption { font-size: 13px; color: #64748B; text-align: center; margin-top: 6px; font-style: italic; }
+        .ng-wysiwyg-canvas .blog-callout { padding: 14px 18px; border-radius: 10px; margin: 1em 0; }
+        .ng-wysiwyg-canvas .blog-callout-tip { background: #EFF6FF; border-left: 4px solid #2563EB; color: #1E3A8A; }
+        .ng-wysiwyg-canvas .blog-callout-warning { background: #FEF3C7; border-left: 4px solid #D97706; color: #78350F; }
+        .ng-wysiwyg-canvas .blog-gallery-grid { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); margin: 1em 0; }
+        .ng-wysiwyg-canvas .blog-video-wrap { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 12px; margin: 1.2em 0; background: #000; }
+        .ng-wysiwyg-canvas .blog-video-wrap iframe, .ng-wysiwyg-canvas .blog-video-wrap video { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
+        .ng-tool-btn { background: transparent; color: #E6EDF3; border: 1px solid transparent; border-radius: 7px; padding: 5px 9px; font-size: 12.5px; font-weight: 600; cursor: pointer; transition: all 0.15s; display: inline-flex; align-items: center; gap: 4px; }
+        .ng-tool-btn:hover { background: #21262D; border-color: #30363D; color: #fff; }
+      `}</style>
+
+      {/* Top Studio Bar: Mode + Rich Media Inserts */}
+      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '10px 16px', background: '#161B22', borderBottom: '1px solid #30363D', flexWrap: 'wrap', gap: 10 }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+          <div style={{ display: 'inline-flex', background: '#0D1117', padding: 3, borderRadius: 9, border: '1px solid #30363D' }}>
             <button
-              key={tab.id}
+              type="button"
+              onClick={() => setEditorMode('visual')}
+              style={{
+                fontSize: 12,
+                fontWeight: 700,
+                padding: '6px 13px',
+                borderRadius: 7,
+                border: 'none',
+                cursor: 'pointer',
+                background: editorMode === 'visual' ? 'linear-gradient(135deg, #2563EB, #1D4ED8)' : 'transparent',
+                color: editorMode === 'visual' ? '#fff' : '#9CA3AF',
+              }}
+            >
+              ✨ Visual Editor
+            </button>
+            <button
               type="button"
               onClick={() => {
-                const t = document.getElementById('bp-content');
-                if (t) setContent(t.value);
-                setViewMode(tab.id);
+                syncFromEditor();
+                setEditorMode('source');
               }}
               style={{
                 fontSize: 12,
                 fontWeight: 600,
-                padding: '5px 12px',
+                padding: '6px 12px',
                 borderRadius: 7,
                 border: 'none',
                 cursor: 'pointer',
-                background: viewMode === tab.id ? '#2563EB' : 'transparent',
-                color: viewMode === tab.id ? '#fff' : '#9CA3AF',
-                transition: 'all 0.15s',
+                background: editorMode === 'source' ? '#30363D' : 'transparent',
+                color: editorMode === 'source' ? '#fff' : '#9CA3AF',
               }}
             >
-              {tab.label}
+              {'</>'} HTML
             </button>
-          ))}
+          </div>
+          <span style={{ fontSize: 12, color: '#8B949E' }}>
+            {editorMode === 'visual' ? 'Direct rich-text editing — no code tags needed' : 'Raw HTML view'}
+          </span>
         </div>
 
         {/* Media Insert Actions */}
-        {viewMode !== 'preview' && (
-          <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
-            <button
-              type="button"
-              className="ap-btn"
-              style={{ background: 'rgba(37,99,235,0.16)', color: '#60A5FA', border: '1px solid rgba(59,130,246,0.35)', borderRadius: 8, fontSize: 12, fontWeight: 600, padding: '6px 11px', display: 'flex', alignItems: 'center', gap: 5, cursor: 'pointer' }}
-              onClick={() => setActiveModal('image')}
-            >
-              <FiCamera size={13} /> + Photo
-            </button>
-            <button
-              type="button"
-              className="ap-btn"
-              style={{ background: 'rgba(220,38,38,0.15)', color: '#F87171', border: '1px solid rgba(239,68,68,0.35)', borderRadius: 8, fontSize: 12, fontWeight: 600, padding: '6px 11px', display: 'flex', alignItems: 'center', gap: 5, cursor: 'pointer' }}
-              onClick={() => setActiveModal('video')}
-            >
-              <FiVideo size={13} /> + Video
-            </button>
-            <button
-              type="button"
-              className="ap-btn"
-              style={{ background: 'rgba(124,58,237,0.16)', color: '#C084FC', border: '1px solid rgba(168,85,247,0.35)', borderRadius: 8, fontSize: 12, fontWeight: 600, padding: '6px 11px', display: 'flex', alignItems: 'center', gap: 5, cursor: 'pointer' }}
-              onClick={() => setActiveModal('grid')}
-            >
-              <FiLayers size={13} /> + Photo Grid
-            </button>
-          </div>
-        )}
+        <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
+          <button
+            type="button"
+            onMouseDown={(e) => { e.preventDefault(); saveSelection(); }}
+            onClick={() => { saveSelection(); setActiveModal('image'); }}
+            style={{ background: 'rgba(37,99,235,0.16)', color: '#60A5FA', border: '1px solid rgba(59,130,246,0.35)', borderRadius: 8, fontSize: 12, fontWeight: 600, padding: '6px 12px', display: 'flex', alignItems: 'center', gap: 5, cursor: 'pointer' }}
+          >
+            <FiCamera size={13} /> + Photo
+          </button>
+          <button
+            type="button"
+            onMouseDown={(e) => { e.preventDefault(); saveSelection(); }}
+            onClick={() => { saveSelection(); setActiveModal('video'); }}
+            style={{ background: 'rgba(220,38,38,0.15)', color: '#F87171', border: '1px solid rgba(239,68,68,0.35)', borderRadius: 8, fontSize: 12, fontWeight: 600, padding: '6px 12px', display: 'flex', alignItems: 'center', gap: 5, cursor: 'pointer' }}
+          >
+            <FiVideo size={13} /> + Video
+          </button>
+          <button
+            type="button"
+            onMouseDown={(e) => { e.preventDefault(); saveSelection(); }}
+            onClick={() => { saveSelection(); setActiveModal('grid'); }}
+            style={{ background: 'rgba(124,58,237,0.16)', color: '#C084FC', border: '1px solid rgba(168,85,247,0.35)', borderRadius: 8, fontSize: 12, fontWeight: 600, padding: '6px 12px', display: 'flex', alignItems: 'center', gap: 5, cursor: 'pointer' }}
+          >
+            <FiLayers size={13} /> + Photo Grid
+          </button>
+        </div>
       </div>
 
-      {/* Formatting Ribbon */}
-      {viewMode !== 'preview' && (
-        <div style={{ display: 'flex', gap: 5, background: '#11161F', padding: '8px 14px', borderBottom: '1px solid #21262D', flexWrap: 'wrap', alignItems: 'center' }}>
-          <button type="button" onClick={() => wrapSelection('<h2>', '</h2>', 'Heading 2')} className="ap-btn-secondary" style={{ padding: '4px 9px', fontSize: 11, fontWeight: 700 }}>H2</button>
-          <button type="button" onClick={() => wrapSelection('<h3>', '</h3>', 'Heading 3')} className="ap-btn-secondary" style={{ padding: '4px 9px', fontSize: 11, fontWeight: 700 }}>H3</button>
-          <button type="button" onClick={() => wrapSelection('<strong>', '</strong>', 'bold text')} className="ap-btn-secondary" style={{ padding: '4px 9px', fontSize: 11, fontWeight: 800 }}>B</button>
-          <button type="button" onClick={() => wrapSelection('<em>', '</em>', 'italic text')} className="ap-btn-secondary" style={{ padding: '4px 9px', fontSize: 11, fontStyle: 'italic' }}>I</button>
-          <button type="button" onClick={() => wrapSelection('<p>', '</p>', 'Paragraph text')} className="ap-btn-secondary" style={{ padding: '4px 9px', fontSize: 11 }}>P</button>
-          <span style={{ width: 1, height: 18, background: '#30363D', margin: '0 2px' }} />
-          <button type="button" onClick={() => insertAtCursor('<ul>\n  <li>Key point 1</li>\n  <li>Key point 2</li>\n</ul>')} className="ap-btn-secondary" style={{ padding: '4px 9px', fontSize: 11 }}>• Bullet List</button>
-          <button type="button" onClick={() => insertAtCursor('<ol>\n  <li>Step 1</li>\n  <li>Step 2</li>\n</ol>')} className="ap-btn-secondary" style={{ padding: '4px 9px', fontSize: 11 }}>1. Numbered</button>
-          <button type="button" onClick={() => wrapSelection('<a href="https://" target="_blank" rel="noopener noreferrer">', '</a>', 'Link text')} className="ap-btn-secondary" style={{ padding: '4px 9px', fontSize: 11 }}>🔗 Link</button>
-          <button type="button" onClick={() => insertAtCursor('<div class="blog-callout blog-callout-tip">\n  <strong>Exam Tip:</strong> Key takeaway for students\n</div>')} className="ap-btn-secondary" style={{ padding: '4px 9px', fontSize: 11 }}>💡 Tip Box</button>
-          <button type="button" onClick={() => insertAtCursor('<blockquote>Important quote or key highlight</blockquote>')} className="ap-btn-secondary" style={{ padding: '4px 9px', fontSize: 11 }}>“ Quote</button>
+      {/* Next-Gen WYSIWYG Formatting Ribbon */}
+      {editorMode === 'visual' && (
+        <div style={{ display: 'flex', gap: 4, background: '#11161F', padding: '8px 14px', borderBottom: '1px solid #21262D', flexWrap: 'wrap', alignItems: 'center' }}>
+          <select
+            defaultValue="P"
+            onChange={(e) => {
+              execVisualCmd('formatBlock', e.target.value);
+              e.target.value = 'P';
+            }}
+            style={{ background: '#0D1117', color: '#E6EDF3', border: '1px solid #30363D', borderRadius: 7, padding: '5px 8px', fontSize: 12, fontWeight: 600, cursor: 'pointer' }}
+          >
+            <option value="P">Normal Text</option>
+            <option value="H1">Heading 1 (Title)</option>
+            <option value="H2">Heading 2 (Section)</option>
+            <option value="H3">Heading 3 (Sub-section)</option>
+            <option value="BLOCKQUOTE">Quote Block</option>
+          </select>
+
+          <span style={{ width: 1, height: 18, background: '#30363D', margin: '0 4px' }} />
+
+          <button type="button" onMouseDown={(e) => { e.preventDefault(); execVisualCmd('bold'); }} className="ng-tool-btn" style={{ fontWeight: 800 }} title="Bold">B</button>
+          <button type="button" onMouseDown={(e) => { e.preventDefault(); execVisualCmd('italic'); }} className="ng-tool-btn" style={{ fontStyle: 'italic' }} title="Italic">I</button>
+          <button type="button" onMouseDown={(e) => { e.preventDefault(); execVisualCmd('underline'); }} className="ng-tool-btn" style={{ textDecoration: 'underline' }} title="Underline">U</button>
+          <button type="button" onMouseDown={(e) => { e.preventDefault(); execVisualCmd('strikeThrough'); }} className="ng-tool-btn" style={{ textDecoration: 'line-through' }} title="Strikethrough">S</button>
+
+          <span style={{ width: 1, height: 18, background: '#30363D', margin: '0 4px' }} />
+
+          <button type="button" onMouseDown={(e) => { e.preventDefault(); execVisualCmd('insertUnorderedList'); }} className="ng-tool-btn" title="Bullet List">• Bullets</button>
+          <button type="button" onMouseDown={(e) => { e.preventDefault(); execVisualCmd('insertOrderedList'); }} className="ng-tool-btn" title="Numbered List">1. Numbered</button>
+
+          <span style={{ width: 1, height: 18, background: '#30363D', margin: '0 4px' }} />
+
+          <button type="button" onMouseDown={(e) => { e.preventDefault(); execVisualCmd('justifyLeft'); }} className="ng-tool-btn" title="Align Left">⫷ Left</button>
+          <button type="button" onMouseDown={(e) => { e.preventDefault(); execVisualCmd('justifyCenter'); }} className="ng-tool-btn" title="Align Center">⫸ Center</button>
+
+          <span style={{ width: 1, height: 18, background: '#30363D', margin: '0 4px' }} />
+
+          <button type="button" onMouseDown={(e) => { e.preventDefault(); handleInsertLink(); }} className="ng-tool-btn">🔗 Link</button>
+          <button type="button" onMouseDown={(e) => { e.preventDefault(); saveSelection(); insertAtCursor('<div class="blog-callout blog-callout-tip"><p><strong>Exam Tip:</strong> Write your helpful tip here...</p></div>'); }} className="ng-tool-btn">💡 Tip Box</button>
+          <button type="button" onMouseDown={(e) => { e.preventDefault(); saveSelection(); insertAtCursor('<div class="blog-callout blog-callout-warning"><p><strong>Important Note:</strong> Write key notice here...</p></div>'); }} className="ng-tool-btn">⚠️ Note Box</button>
+
+          <span style={{ width: 1, height: 18, background: '#30363D', margin: '0 4px' }} />
+
+          <button type="button" onMouseDown={(e) => { e.preventDefault(); execVisualCmd('undo'); }} className="ng-tool-btn" title="Undo">↩ Undo</button>
+          <button type="button" onMouseDown={(e) => { e.preventDefault(); execVisualCmd('redo'); }} className="ng-tool-btn" title="Redo">↪ Redo</button>
+          <button type="button" onMouseDown={(e) => { e.preventDefault(); execVisualCmd('removeFormat'); }} className="ng-tool-btn" title="Clear Formatting">✕ Clear</button>
         </div>
       )}
 
-      {/* Main Writing / Split / Preview Canvas */}
-      <div style={{
-        display: 'grid',
-        gridTemplateColumns: viewMode === 'split' ? 'minmax(0, 1fr) minmax(0, 1fr)' : '1fr',
-        minHeight: 520,
-      }}>
-        {viewMode !== 'preview' && (
-          <div style={{ display: 'flex', flexDirection: 'column', borderRight: viewMode === 'split' ? '1px solid #30363D' : 'none' }}>
-            <textarea
-              ref={textareaRef}
-              id="bp-content"
-              value={content}
-              onChange={(e) => setContent(e.target.value)}
-              placeholder="Write your article content here... Use H2/H3, Bullet Lists, Tip Boxes, or '+ Photo' / '+ Video' to build rich educational guides."
-              style={{
-                width: '100%',
-                flex: 1,
-                minHeight: 520,
-                padding: '18px 20px',
-                background: '#0D1117',
-                color: '#E6EDF3',
-                border: 'none',
-                outline: 'none',
-                resize: 'vertical',
-                fontFamily: "'Inter', system-ui, -apple-system, sans-serif",
-                fontSize: 14.5,
-                lineHeight: 1.75,
-              }}
-            />
-          </div>
-        )}
-
-        {viewMode !== 'write' && (
-          <div style={{ background: '#FFFFFF', color: '#1E293B', padding: '24px 28px', minHeight: 520, maxHeight: 680, overflowY: 'auto' }}>
-            <div style={{ fontSize: 11, fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.06em', color: '#64748B', marginBottom: 12, paddingBottom: 8, borderBottom: '1px solid #E2E8F0' }}>
-              Live Article Preview
-            </div>
-            <div
-              className="blog-post-content prose prose-slate max-w-none"
-              dangerouslySetInnerHTML={{
-                __html: content || '<p style="color:#94a3b8; font-style:italic;">Start writing on the left to see your live formatted article here...</p>',
-              }}
-            />
-          </div>
-        )}
-      </div>
+      {/* Visual Document Canvas OR Raw HTML Source */}
+      {editorMode === 'visual' ? (
+        <div style={{ maxHeight: 680, overflowY: 'auto', background: '#FFFFFF' }}>
+          <div
+            ref={editorRef}
+            id="bp-visual-editor"
+            className="ng-wysiwyg-canvas"
+            contentEditable
+            suppressContentEditableWarning
+            onInput={syncFromEditor}
+            onBlur={() => { syncFromEditor(); saveSelection(); }}
+            onKeyUp={saveSelection}
+            onMouseUp={saveSelection}
+          />
+        </div>
+      ) : (
+        <textarea
+          id="bp-content"
+          value={content}
+          onChange={(e) => setContent(e.target.value)}
+          style={{
+            width: '100%',
+            minHeight: 540,
+            padding: '18px 20px',
+            background: '#0D1117',
+            color: '#E6EDF3',
+            border: 'none',
+            outline: 'none',
+            resize: 'vertical',
+            fontFamily: 'monospace',
+            fontSize: 13.5,
+            lineHeight: 1.65,
+          }}
+        />
+      )}
 
       {/* Footer Status Bar */}
-      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '8px 14px', background: '#161B22', borderTop: '1px solid #30363D', fontSize: 11.5, color: '#8B949E' }}>
+      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '8px 16px', background: '#161B22', borderTop: '1px solid #30363D', fontSize: 11.5, color: '#8B949E' }}>
         <span>{wordCount} words • {charCount} characters • ~{Math.max(1, Math.ceil(wordCount / 200))} min read</span>
-        <span>Supports HTML, headings, callout boxes, responsive images & YouTube embeds</span>
+        <span>WYSIWYG Visual Studio — what you see here is how it appears on /blog</span>
       </div>
 
       {/* Modal: Insert Photo Anywhere */}
@@ -7539,7 +7660,9 @@ function BlogPostEditForm({ post, isNew, onSave, onCancel }) {
       alert('Title is required');
       return;
     }
-    const finalContent = document.getElementById('bp-content')?.value || content;
+    const visualEl = document.getElementById('bp-visual-editor');
+    const sourceEl = document.getElementById('bp-content');
+    const finalContent = visualEl ? visualEl.innerHTML : (sourceEl ? sourceEl.value : content);
     const finalStatus = overrideStatus || status;
     const parsedTags = tagsText.split(',').map(t => t.trim()).filter(Boolean);
     const draft = {
