@@ -15,7 +15,7 @@ import AgentsDashboard from '../components/AgentsDashboard';
 import { getFirebaseUrl, setFirebaseUrl, testFirebaseConnection } from '../utils/firebaseConfig';
 import { inquiryService } from '../utils/inquiryService';
 import { commitContent, getDeploymentStatus, getCommitLog, uploadMedia, checkWorkerHealth } from '../services/gitSyncService';
-import { getWorkerUrl, setWorkerUrl } from '../services/apiClient';
+import { apiPost, getWorkerUrl, setWorkerUrl } from '../services/apiClient';
 import { getEmbedImageUrl, detectImageUrlSource, handleImageError, FALLBACK_SLIDE_SVG, getYouTubeEmbedUrl, isVideoMedia, isActualImage } from '../utils/imageUrl';
 import { logoWhite, getLogoUrl } from '../utils/logo';
 import { jagannathPosterB64 } from '../data/jagannathB64';
@@ -338,9 +338,40 @@ function AdminPanel({ onLogout }) {
   useEffect(() => {
     loadAll();
     const cleanupSync = adminData.initSync(loadAll);
+    const unsubBlog = adminData.subscribe('blogPosts', (fresh) => {
+      if (Array.isArray(fresh)) setBlogPosts(fresh);
+    });
     adminData.syncFromServer().then(changed => {
       if (changed) loadAll();
     });
+
+    const isLocalHost = typeof window !== 'undefined' && (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1');
+    Promise.all([
+      isLocalHost
+        ? fetch('/api/agents/state', { cache: 'no-store' })
+            .then((r) => (r.ok ? r.json() : null))
+            .then((d) => (Array.isArray(d?.blogPosts) ? d.blogPosts : []))
+            .catch(() => [])
+        : Promise.resolve([]),
+      fetch(`https://raw.githubusercontent.com/jekipansuriya2394/interactive-education-platform/main/content/blogPosts.json?t=${Date.now()}`, { cache: 'no-store' })
+        .then((r) => (r.ok ? r.json() : []))
+        .catch(() => []),
+    ]).then(([localPosts, ghPosts]) => {
+      const existing = adminData.getData('blogPosts') || [];
+      const seen = new Set();
+      const merged = [];
+      for (const p of [...localPosts, ...(Array.isArray(ghPosts) ? ghPosts : []), ...existing]) {
+        const key = p?.slug || p?.id || p?.title;
+        if (!key || seen.has(key)) continue;
+        seen.add(key);
+        merged.push(p);
+      }
+      if (merged.length > 0) {
+        setBlogPosts(merged);
+        adminData.setData('blogPosts', merged);
+      }
+    });
+
     const currentRem = adminData.getSessionRemainingSeconds();
     setSessionSeconds(currentRem > 0 ? currentRem : 1800);
 
@@ -356,7 +387,11 @@ function AdminPanel({ onLogout }) {
       } catch(e) {}
     }, 1000);
 
-    return () => clearInterval(timer);
+    return () => {
+      clearInterval(timer);
+      if (typeof cleanupSync === 'function') cleanupSync();
+      if (typeof unsubBlog === 'function') unsubBlog();
+    };
   }, []);
 
   const handleExtendSession = () => {
@@ -2780,6 +2815,24 @@ function AdminPanel({ onLogout }) {
   // ─── BLOG POSTS ──────────────────────────────────────────────────────────
   const slugify = (text) => text.toLowerCase().replace(/\s+/g, '-').replace(/[^a-z0-9-]/g, '').substring(0, 60);
 
+  const persistBlogPostsToRepo = async (updated) => {
+    const isLocalHost = typeof window !== 'undefined' && (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1');
+    try {
+      if (isLocalHost) {
+        await fetch('/api/agents/blogPosts', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ blogPosts: updated }),
+        });
+      } else {
+        await apiPost('/api/git/batch-commit', {
+          files: [{ path: 'content/blogPosts.json', content: JSON.stringify(updated, null, 2) }],
+          commitMessage: 'chore(blog): update blogPosts via Admin Panel',
+        });
+      }
+    } catch { /* fallback to adminData/Firebase */ }
+  };
+
   const saveBlogPost = (post) => {
     const isEdit = post._index !== undefined && post._index >= 0;
     const slug = post.slug || slugify(post.title);
@@ -2795,6 +2848,7 @@ function AdminPanel({ onLogout }) {
       ? blogPosts.map((p, i) => i === post._index ? clean : p)
       : [...blogPosts, clean];
     adminData.setData('blogPosts', updated);
+    persistBlogPostsToRepo(updated);
     setBlogPosts(updated);
     setEditingBlogPost(null);
     showToast(`Blog post "${clean.title}" ${clean.status === 'published' ? 'published' : 'saved as draft'}!`);
@@ -2804,6 +2858,7 @@ function AdminPanel({ onLogout }) {
     if (!window.confirm('Delete this blog post?')) return;
     const updated = blogPosts.filter((_, x) => x !== i);
     adminData.setData('blogPosts', updated);
+    persistBlogPostsToRepo(updated);
     setBlogPosts(updated);
     showToast('Blog post deleted.', 'error');
   };

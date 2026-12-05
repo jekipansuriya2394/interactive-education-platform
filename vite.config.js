@@ -141,6 +141,12 @@ function localSyncPlugin() {
                 res.end(JSON.stringify(out))
                 return
               }
+              if (normalizedUrlPath === '/api/agents/blogPosts') {
+                const posts = Array.isArray(payload.blogPosts) ? payload.blogPosts : []
+                fs.writeFileSync(path.join(CONTENT_DIR, 'blogPosts.json'), JSON.stringify(posts, null, 2), 'utf-8')
+                res.end(JSON.stringify({ ok: true, count: posts.length }))
+                return
+              }
               res.statusCode = 404
               res.end(JSON.stringify({ error: 'Unknown agent endpoint' }))
             } catch (err) {
