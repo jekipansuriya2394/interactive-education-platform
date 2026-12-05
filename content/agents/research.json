@@ -1,6 +1,76 @@
 {
   "reports": [
     {
+      "id": "res_1796468416850",
+      "createdAt": "2026-12-05T11:00:16.850Z",
+      "lastVerifiedAt": "2026-12-05T11:00:16.850Z",
+      "recommendedTopic": "GTU Degree Engineering Semester Study Guide: Computer, IT, Mechanical & Civil Core Tips",
+      "category": "Degree Engineering",
+      "contentType": "Engineering Academic Updates",
+      "examYear": "2026-27",
+      "keywords": [
+        "gtu degree engineering study guide",
+        "gtu computer it mechanical civil",
+        "gtu exam tips"
+      ],
+      "educationalAngles": [
+        "Bridging GTU engineering core fundamentals with top-tier product company placement standards inspired by 2026 IIT recruitment benchmarks.",
+        "Strategic semester study planning for Computer, IT, Mechanical, and Civil branches to maximize CGPA for higher studies and global career pathways.",
+        "Adapting to evolving international STEM employment frameworks by building rigorous practical project portfolios during undergraduate engineering years."
+      ],
+      "sources": [
+        {
+          "source": "GTU Official Portal",
+          "headline": "GTU Academic Calendar, Syllabus & Exam Circulars",
+          "url": "https://www.gtu.ac.in/",
+          "notificationDate": "2026-12-05",
+          "lastVerifiedAt": "2026-12-05T11:00:15.616Z",
+          "isOfficial": true
+        },
+        {
+          "source": "ACPC Gujarat",
+          "headline": "Gujarat Degree Engineering Admission & Merit Process",
+          "url": "https://acpc.gujarat.gov.in/",
+          "notificationDate": "2026-12-05",
+          "lastVerifiedAt": "2026-12-05T11:00:15.616Z",
+          "isOfficial": true
+        },
+        {
+          "headline": "IIT Kharagpur placements 2026: Student bags Rs 9 crore annual package from Hudson River Trading; four receive over Rs 2 crore",
+          "url": "https://timesofindia.indiatimes.com/education/news/iit-kharagpur-placements-2026-student-bags-rs-9-crore-annual-package-from-hudson-river-trading-four-receive-over-rs-2-crore/articleshow/136477120.cms",
+          "notificationDate": "2026-12-05",
+          "lastVerifiedAt": "2026-12-05T11:00:15.425Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "NVS Final Result 2026 released for seven PGT language subjects; check selected candidates' list",
+          "url": "https://timesofindia.indiatimes.com/education/news/nvs-final-result-2026-released-for-seven-pgt-language-subjects-check-selected-candidates-list/articleshow/136474424.cms",
+          "notificationDate": "2026-12-05",
+          "lastVerifiedAt": "2026-12-05T11:00:15.425Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "H-1B, OPT and STEM OPT processing timelines may change as White House clears USCIS proposal: How the proposed immigration revisions could affect Indian students and graduates seeking employment",
+          "url": "https://timesofindia.indiatimes.com/education/news/h-1b-opt-and-stem-opt-processing-timelines-may-change-as-white-house-clears-uscis-proposal-how-the-proposed-immigration-revisions-could-affect-indian-students-and-graduates-seeking-employment/articleshow/136471125.cms",
+          "notificationDate": "2026-12-05",
+          "lastVerifiedAt": "2026-12-05T11:00:15.425Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "IIT Roorkee placements 2026-27: 607 offers recorded by Day 3, Microsoft, Amazon among recruiters",
+          "url": "https://timesofindia.indiatimes.com/education/news/iit-roorkee-placements-2026-27-607-offers-recorded-by-day-3-microsoft-amazon-among-recruiters/articleshow/136470681.cms",
+          "notificationDate": "2026-12-05",
+          "lastVerifiedAt": "2026-12-05T11:00:15.425Z",
+          "source": "Times of India Education",
+          "region": "India"
+        }
+      ],
+      "verifiedCount": 6
+    },
+    {
       "id": "res_1796392554468",
       "createdAt": "2026-12-04T13:55:54.468Z",
       "lastVerifiedAt": "2026-12-04T13:55:54.468Z",
@@ -374,6 +444,7 @@
     }
   ],
   "usedTopics": [
+    "GTU Degree Engineering Semester Study Guide: Computer, IT, Mechanical & Civil Core Tips",
     "DDCET & Gujarat Diploma-to-Degree Engineering Lateral Entry: Syllabus & Preparation Guide",
     "GUJCET & ACPC Engineering Admission Process: Syllabus, Pattern & Counselling Guide",
     "NEET UG Biology, Physics & Chemistry NCERT-Focused Preparation Guide",
