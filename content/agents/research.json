@@ -1,6 +1,84 @@
 {
   "reports": [
     {
+      "id": "res_1796565008534",
+      "createdAt": "2026-12-06T13:50:08.534Z",
+      "lastVerifiedAt": "2026-12-06T13:50:08.534Z",
+      "recommendedTopic": "JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap",
+      "category": "JEE Main & Advanced",
+      "contentType": "Exam Preparation Guides",
+      "examYear": "2026-27",
+      "keywords": [
+        "jee main chapter weightage",
+        "jee advanced exam pattern",
+        "nta jee preparation"
+      ],
+      "educationalAngles": [
+        "Analyzing the JEE Main & Advanced chapter-wise weightage for 2026-27 to prioritize high-scoring topics in Physics, Chemistry, and Mathematics.",
+        "Designing a structured 2-year preparation roadmap for Std 11 and 12 aspirants balancing school boards and competitive exam rigor.",
+        "Decoding the latest JEE exam pattern changes, negative marking schemes, and time-management strategies for computer-based testing."
+      ],
+      "sources": [
+        {
+          "source": "NTA JEE Main Portal",
+          "headline": "JEE Main Official Information Bulletins & Notices",
+          "url": "https://jeemain.nta.nic.in/",
+          "notificationDate": "2026-12-06",
+          "lastVerifiedAt": "2026-12-06T13:50:07.345Z",
+          "isOfficial": true
+        },
+        {
+          "source": "JEE Advanced Portal",
+          "headline": "JEE Advanced Official Eligibility & Exam Portal",
+          "url": "https://jeeadv.ac.in/",
+          "notificationDate": "2026-12-06",
+          "lastVerifiedAt": "2026-12-06T13:50:07.345Z",
+          "isOfficial": true
+        },
+        {
+          "source": "NTA Official",
+          "headline": "National Testing Agency Public Notices",
+          "url": "https://www.nta.ac.in/",
+          "notificationDate": "2026-12-06",
+          "lastVerifiedAt": "2026-12-06T13:50:07.345Z",
+          "isOfficial": true
+        },
+        {
+          "headline": "US launches nationwide audit of H-1B and green card programmes to weed out fraud: What Indian students and tech workers need to know",
+          "url": "https://timesofindia.indiatimes.com/education/news/us-launches-nationwide-audit-of-h-1b-and-green-card-programmes-to-weed-out-fraud-what-indian-students-and-tech-workers-need-to-know/articleshow/136498400.cms",
+          "notificationDate": "2026-12-06",
+          "lastVerifiedAt": "2026-12-06T13:50:07.006Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "CTET December 2026: CBSE releases important instructions for December 12 and 13 examinations",
+          "url": "https://timesofindia.indiatimes.com/education/news/ctet-december-2026-cbse-releases-important-instructions-for-december-12-and-13-examinations/articleshow/136496064.cms",
+          "notificationDate": "2026-12-06",
+          "lastVerifiedAt": "2026-12-06T13:50:07.006Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "From high school science fairs to governing US science: Indian-origin Harvard physician Vamsi Mootha joins Society for Science board",
+          "url": "https://timesofindia.indiatimes.com/education/news/from-high-school-science-fairs-to-governing-us-science-indian-origin-harvard-physician-vamsi-mootha-joins-society-for-science-board/articleshow/136495897.cms",
+          "notificationDate": "2026-12-06",
+          "lastVerifiedAt": "2026-12-06T13:50:07.006Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "IBPS Clerk Result 2026 still awaited: No official announcement yet, Mains scheduled for December 27",
+          "url": "https://timesofindia.indiatimes.com/education/news/ibps-clerk-result-2026-still-awaited-no-official-announcement-yet-mains-scheduled-for-december-27/articleshow/136495783.cms",
+          "notificationDate": "2026-12-06",
+          "lastVerifiedAt": "2026-12-06T13:50:07.006Z",
+          "source": "Times of India Education",
+          "region": "India"
+        }
+      ],
+      "verifiedCount": 7
+    },
+    {
       "id": "res_1796553691743",
       "createdAt": "2026-12-06T10:41:31.743Z",
       "lastVerifiedAt": "2026-12-06T10:41:31.743Z",
@@ -592,13 +670,13 @@
     }
   ],
   "usedTopics": [
+    "JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap",
     "NCERT Class 8, 9 & 10 Science and Mathematics Foundation Guide for Board & Olympiad Success",
     "CUET UG, BITSAT, VITEEE & IISER Aptitude Test: Complete Guide to Major Indian Entrance Exams",
     "GTU Degree Engineering Semester Study Guide: Computer, IT, Mechanical & Civil Core Tips",
     "DDCET & Gujarat Diploma-to-Degree Engineering Lateral Entry: Syllabus & Preparation Guide",
     "GUJCET & ACPC Engineering Admission Process: Syllabus, Pattern & Counselling Guide",
     "NEET UG Biology, Physics & Chemistry NCERT-Focused Preparation Guide",
-    "JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap",
     "GSEB & CBSE Class 10 and 12 Board Exam Preparation Strategy & Subject-Wise Study Plan"
   ]
 }

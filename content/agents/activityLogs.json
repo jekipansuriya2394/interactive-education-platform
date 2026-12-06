@@ -1,5 +1,53 @@
 [
   {
+    "id": "1796565014169_n65ve",
+    "timestamp": "2026-12-06T13:50:14.169Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"content_production\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1796565014167_tkuo0",
+    "timestamp": "2026-12-06T13:50:14.168Z",
+    "level": "info",
+    "agentId": "contentPublisher",
+    "message": "Queued \"JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap\" in Approval Centre for admin review.",
+    "meta": {}
+  },
+  {
+    "id": "1796565014164_2jvr7",
+    "timestamp": "2026-12-06T13:50:14.164Z",
+    "level": "info",
+    "agentId": "mediaCreator",
+    "message": "Generated educational featured image and study roadmap for \"jee-main-advanced-chapter-wise-weightage-exam-patt\".",
+    "meta": {}
+  },
+  {
+    "id": "1796565014162_ofysm",
+    "timestamp": "2026-12-06T13:50:14.162Z",
+    "level": "info",
+    "agentId": "blogWriter",
+    "message": "Generated academic article draft: \"JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap\" (JEE Main & Advanced).",
+    "meta": {}
+  },
+  {
+    "id": "1796565008537_8uooa",
+    "timestamp": "2026-12-06T13:50:08.537Z",
+    "level": "info",
+    "agentId": "seoGrowth",
+    "message": "SEO audit completed across 2 articles.",
+    "meta": {}
+  },
+  {
+    "id": "1796565008535_c6541",
+    "timestamp": "2026-12-06T13:50:08.535Z",
+    "level": "info",
+    "agentId": "marketResearch",
+    "message": "Education research completed for \"JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap\" (JEE Main & Advanced).",
+    "meta": {}
+  },
+  {
     "id": "1796553691749_stadq",
     "timestamp": "2026-12-06T10:41:31.749Z",
     "level": "info",

@@ -1,6 +1,36 @@
 {
   "audits": [
     {
+      "id": "seo_1796565008537",
+      "auditedAt": "2026-12-06T13:50:08.537Z",
+      "totalPostsAudited": 2,
+      "cannibalizationWarnings": [],
+      "missingMetaSlugs": [],
+      "recommendations": [
+        "Continue building topic clusters around GSEB/CBSE Std 8-12, JEE Main, NEET UG, GUJCET, DDCET, and GTU Engineering."
+      ],
+      "latestOptimization": {
+        "optimizedTitle": "JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap",
+        "keywords": [
+          "jee main chapter weightage",
+          "jee advanced exam pattern",
+          "nta jee preparation"
+        ],
+        "schemaMarkup": {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap",
+          "description": "Academic guide on JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap",
+          "author": {
+            "@type": "Organization",
+            "name": "Noble Education"
+          },
+          "datePublished": "2026-12-06T13:50:08.536Z"
+        },
+        "seoScore": 94
+      }
+    },
+    {
       "id": "seo_1796553691746",
       "auditedAt": "2026-12-06T10:41:31.746Z",
       "totalPostsAudited": 2,
