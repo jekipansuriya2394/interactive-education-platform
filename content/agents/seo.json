@@ -1,6 +1,36 @@
 {
   "audits": [
     {
+      "id": "seo_1796553691746",
+      "auditedAt": "2026-12-06T10:41:31.746Z",
+      "totalPostsAudited": 2,
+      "cannibalizationWarnings": [],
+      "missingMetaSlugs": [],
+      "recommendations": [
+        "Continue building topic clusters around GSEB/CBSE Std 8-12, JEE Main, NEET UG, GUJCET, DDCET, and GTU Engineering."
+      ],
+      "latestOptimization": {
+        "optimizedTitle": "NCERT Class 8, 9 & 10 Science and Mathematics Foundation Guide for Board & Olympiad Success",
+        "keywords": [
+          "ncert class 8 9 10 foundation",
+          "science maths important questions",
+          "olympiad preparation"
+        ],
+        "schemaMarkup": {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "NCERT Class 8, 9 & 10 Science and Mathematics Foundation Guide for Board & Olympiad Success",
+          "description": "Academic guide on NCERT Class 8, 9 & 10 Science and Mathematics Foundation Guide for Board & Olympiad Success",
+          "author": {
+            "@type": "Organization",
+            "name": "Noble Education"
+          },
+          "datePublished": "2026-12-06T10:41:31.746Z"
+        },
+        "seoScore": 94
+      }
+    },
+    {
       "id": "seo_1796477839133",
       "auditedAt": "2026-12-05T13:37:19.133Z",
       "totalPostsAudited": 2,

@@ -1,6 +1,84 @@
 {
   "reports": [
     {
+      "id": "res_1796553691743",
+      "createdAt": "2026-12-06T10:41:31.743Z",
+      "lastVerifiedAt": "2026-12-06T10:41:31.743Z",
+      "recommendedTopic": "NCERT Class 8, 9 & 10 Science and Mathematics Foundation Guide for Board & Olympiad Success",
+      "category": "School Education (Std 8-12)",
+      "contentType": "Study Materials",
+      "examYear": "2026-27",
+      "keywords": [
+        "ncert class 8 9 10 foundation",
+        "science maths important questions",
+        "olympiad preparation"
+      ],
+      "educationalAngles": [
+        "Building robust conceptual foundations in Mathematics and Science during Classes 8 to 10 to prepare early for competitive entrances like JEE, NEET, and Olympiads",
+        "Adopting NCERT-centric learning strategies to bridge school board exams with higher-order thinking skills required for national level tests",
+        "Developing disciplined self-study and analytical problem-solving habits early to transition smoothly into advanced professional degree tracks"
+      ],
+      "sources": [
+        {
+          "source": "NCERT Official Portal",
+          "headline": "NCERT Textbooks, Syllabus & Curriculum Updates",
+          "url": "https://ncert.nic.in/",
+          "notificationDate": "2026-12-06",
+          "lastVerifiedAt": "2026-12-06T10:41:28.528Z",
+          "isOfficial": true
+        },
+        {
+          "source": "CBSE Official Portal",
+          "headline": "CBSE Academic Circulars & Board Exam Updates",
+          "url": "https://www.cbse.gov.in/",
+          "notificationDate": "2026-12-06",
+          "lastVerifiedAt": "2026-12-06T10:41:28.528Z",
+          "isOfficial": true
+        },
+        {
+          "source": "GSEB Official Portal",
+          "headline": "Gujarat Secondary & Higher Secondary Education Board",
+          "url": "https://www.gseb.org/",
+          "notificationDate": "2026-12-06",
+          "lastVerifiedAt": "2026-12-06T10:41:28.528Z",
+          "isOfficial": true
+        },
+        {
+          "headline": "IBPS Clerk Result 2026 still awaited: No official announcement yet, Mains scheduled for December 27",
+          "url": "https://timesofindia.indiatimes.com/education/news/ibps-clerk-result-2026-still-awaited-no-official-announcement-yet-mains-scheduled-for-december-27/articleshow/136495783.cms",
+          "notificationDate": "2026-12-06",
+          "lastVerifiedAt": "2026-12-06T10:41:28.263Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "JKBOSE 10th, 12th winter zone results: Check expected dates and online marksheet download process",
+          "url": "https://timesofindia.indiatimes.com/education/news/jkbose-10th-12th-winter-zone-results-check-expected-dates-and-online-marksheet-download-process/articleshow/136495642.cms",
+          "notificationDate": "2026-12-06",
+          "lastVerifiedAt": "2026-12-06T10:41:28.263Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "He left home at 15 to study at IIT Delhi, arrived in the US with $200 and a one-way ticket, and went on to build a Rs 615-crore AI startup",
+          "url": "https://timesofindia.indiatimes.com/education/news/he-left-home-at-15-to-study-at-iit-delhi-arrived-in-the-us-with-200-and-a-one-way-ticket-and-went-on-to-build-a-rs-615-crore-ai-startup/articleshow/136495050.cms",
+          "notificationDate": "2026-12-06",
+          "lastVerifiedAt": "2026-12-06T10:41:28.263Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "CLAT 2027 paper leak claims: Consortium dismisses viral Telegram offers, warns candidates against fraud",
+          "url": "https://timesofindia.indiatimes.com/education/news/clat-2027-paper-leak-claims-consortium-dismisses-viral-telegram-offers-warns-candidates-against-fraud/articleshow/136495525.cms",
+          "notificationDate": "2026-12-06",
+          "lastVerifiedAt": "2026-12-06T10:41:28.263Z",
+          "source": "Times of India Education",
+          "region": "India"
+        }
+      ],
+      "verifiedCount": 7
+    },
+    {
       "id": "res_1796477839129",
       "createdAt": "2026-12-05T13:37:19.129Z",
       "lastVerifiedAt": "2026-12-05T13:37:19.129Z",
@@ -514,6 +592,7 @@
     }
   ],
   "usedTopics": [
+    "NCERT Class 8, 9 & 10 Science and Mathematics Foundation Guide for Board & Olympiad Success",
     "CUET UG, BITSAT, VITEEE & IISER Aptitude Test: Complete Guide to Major Indian Entrance Exams",
     "GTU Degree Engineering Semester Study Guide: Computer, IT, Mechanical & Civil Core Tips",
     "DDCET & Gujarat Diploma-to-Degree Engineering Lateral Entry: Syllabus & Preparation Guide",
