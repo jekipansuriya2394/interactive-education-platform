@@ -1,5 +1,59 @@
 [
   {
+    "id": "task_contentPublisher_1796659073854",
+    "agentId": "contentPublisher",
+    "name": "CMS Content Publishing",
+    "status": "Completed",
+    "createdAt": "2026-12-07T15:57:53.855Z",
+    "updatedAt": "2026-12-07T15:57:53.859Z",
+    "summary": "Queued \"CUET UG, BITSAT, VITEEE & IISER Aptitude Test: Complete Guide to Major Indian Entrance Exams\" in Approval Centre"
+  },
+  {
+    "id": "task_mediaCreator_1796659073849",
+    "agentId": "mediaCreator",
+    "name": "AI Educational Media & Infographic Generation",
+    "status": "Completed",
+    "createdAt": "2026-12-07T15:57:53.850Z",
+    "updatedAt": "2026-12-07T15:57:53.852Z",
+    "summary": "Generated 2 educational SVGs (cuet-ug-bitsat-viteee-iiser-aptitude-test-complete-featured.svg, cuet-ug-bitsat-viteee-iiser-aptitude-test-complete-roadmap.svg)"
+  },
+  {
+    "id": "task_blogWriter_1796659065355",
+    "agentId": "blogWriter",
+    "name": "AI Academic Blog Article Generation",
+    "status": "Completed",
+    "createdAt": "2026-12-07T15:57:45.356Z",
+    "updatedAt": "2026-12-07T15:57:53.847Z",
+    "summary": "Drafted \"CUET UG, BITSAT, VITEEE & IISER Aptitude Test: Complete Guide to Major Indian Entrance Exams\" (Competitive Exams · 2026-27)"
+  },
+  {
+    "id": "task_seoGrowth_1796659065351",
+    "agentId": "seoGrowth",
+    "name": "SEO & Growth Optimization Audit",
+    "status": "Completed",
+    "createdAt": "2026-12-07T15:57:45.351Z",
+    "updatedAt": "2026-12-07T15:57:45.353Z",
+    "summary": "Audited 2 posts (0 cannibalization alerts)"
+  },
+  {
+    "id": "task_marketResearch_1796659064293",
+    "agentId": "marketResearch",
+    "name": "Education & Exam Notification Research",
+    "status": "Completed",
+    "createdAt": "2026-12-07T15:57:44.294Z",
+    "updatedAt": "2026-12-07T15:57:45.349Z",
+    "summary": "Topic: \"CUET UG, BITSAT, VITEEE & IISER Aptitude Test: Complete Guide to Major Indian Entrance Exams\" (6 official & news sources)"
+  },
+  {
+    "id": "task_supervisor_1796659064290",
+    "agentId": "supervisor",
+    "name": "Supervisor Pipeline (content_production)",
+    "status": "Completed",
+    "createdAt": "2026-12-07T15:57:44.291Z",
+    "updatedAt": "2026-12-07T15:57:53.860Z",
+    "summary": "Completed content_production pipeline successfully"
+  },
+  {
     "id": "task_contentUpdater_1796647302048",
     "agentId": "contentUpdater",
     "name": "Outdated Content Review & Refresh",

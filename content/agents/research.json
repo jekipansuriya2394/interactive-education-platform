@@ -1,6 +1,75 @@
 {
   "reports": [
     {
+      "id": "res_1796659065348",
+      "createdAt": "2026-12-07T15:57:45.348Z",
+      "lastVerifiedAt": "2026-12-07T15:57:45.348Z",
+      "recommendedTopic": "CUET UG, BITSAT, VITEEE & IISER Aptitude Test: Complete Guide to Major Indian Entrance Exams",
+      "category": "Competitive Exams",
+      "contentType": "Educational Explainers",
+      "examYear": "2026-27",
+      "keywords": [
+        "cuet ug bitsat viteee guide",
+        "indian competitive exams after 12th",
+        "iiser nda entrance"
+      ],
+      "educationalAngles": [
+        "Structured syllabus & concept breakdown for Competitive Exams (2026-27)",
+        "Official verification steps, important question areas, and common student mistakes to avoid"
+      ],
+      "sources": [
+        {
+          "source": "NTA CUET Portal",
+          "headline": "CUET UG & PG Official Entrance Updates",
+          "url": "https://www.nta.ac.in/",
+          "notificationDate": "2026-12-07",
+          "lastVerifiedAt": "2026-12-07T15:57:44.643Z",
+          "isOfficial": true
+        },
+        {
+          "source": "Ministry of Education",
+          "headline": "Ministry of Education National Exam & Scholarship Notices",
+          "url": "https://www.education.gov.in/",
+          "notificationDate": "2026-12-07",
+          "lastVerifiedAt": "2026-12-07T15:57:44.643Z",
+          "isOfficial": true
+        },
+        {
+          "headline": "CAT 2026 answer key objection window opens tomorrow at iimcat.ac.in: Check steps to raise objections",
+          "url": "https://timesofindia.indiatimes.com/education/news/cat-2026-answer-key-objection-window-opens-tomorrow-at-iimcat-ac-in-check-steps-to-raise-objections/articleshow/136523228.cms",
+          "notificationDate": "2026-12-07",
+          "lastVerifiedAt": "2026-12-07T15:57:44.459Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "BSF Constable Tradesman answer key 2026 out at rectt.bsf.gov.in: Direct link to download here",
+          "url": "https://timesofindia.indiatimes.com/education/news/bsf-constable-tradesman-answer-key-2026-out-at-rectt-bsf-gov-in-direct-link-to-download-here/articleshow/136522928.cms",
+          "notificationDate": "2026-12-07",
+          "lastVerifiedAt": "2026-12-07T15:57:44.459Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "CTET 2026: CBSE issues exam-day guidelines; check reporting time, documents required and barred items",
+          "url": "https://timesofindia.indiatimes.com/education/news/ctet-2026-cbse-issues-exam-day-guidelines-check-reporting-time-documents-required-and-barred-items/articleshow/136518552.cms",
+          "notificationDate": "2026-12-07",
+          "lastVerifiedAt": "2026-12-07T15:57:44.459Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "GATE 2027 branch-wise exam dates: When will IIT Madras release the detailed schedule?",
+          "url": "https://timesofindia.indiatimes.com/education/news/gate-2027-branch-wise-exam-dates-when-will-iit-madras-release-the-detailed-schedule/articleshow/136518194.cms",
+          "notificationDate": "2026-12-07",
+          "lastVerifiedAt": "2026-12-07T15:57:44.459Z",
+          "source": "Times of India Education",
+          "region": "India"
+        }
+      ],
+      "verifiedCount": 6
+    },
+    {
       "id": "res_1796644424105",
       "createdAt": "2026-12-07T11:53:44.105Z",
       "lastVerifiedAt": "2026-12-07T11:53:44.105Z",
@@ -748,9 +817,9 @@
     }
   ],
   "usedTopics": [
+    "CUET UG, BITSAT, VITEEE & IISER Aptitude Test: Complete Guide to Major Indian Entrance Exams",
     "NCERT Class 8, 9 & 10 Science and Mathematics Foundation Guide for Board & Olympiad Success",
     "JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap",
-    "CUET UG, BITSAT, VITEEE & IISER Aptitude Test: Complete Guide to Major Indian Entrance Exams",
     "GTU Degree Engineering Semester Study Guide: Computer, IT, Mechanical & Civil Core Tips",
     "DDCET & Gujarat Diploma-to-Degree Engineering Lateral Entry: Syllabus & Preparation Guide",
     "GUJCET & ACPC Engineering Admission Process: Syllabus, Pattern & Counselling Guide",
