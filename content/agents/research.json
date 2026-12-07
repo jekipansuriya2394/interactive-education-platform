@@ -1,6 +1,84 @@
 {
   "reports": [
     {
+      "id": "res_1796644424105",
+      "createdAt": "2026-12-07T11:53:44.105Z",
+      "lastVerifiedAt": "2026-12-07T11:53:44.105Z",
+      "recommendedTopic": "NCERT Class 8, 9 & 10 Science and Mathematics Foundation Guide for Board & Olympiad Success",
+      "category": "School Education (Std 8-12)",
+      "contentType": "Study Materials",
+      "examYear": "2026-27",
+      "keywords": [
+        "ncert class 8 9 10 foundation",
+        "science maths important questions",
+        "olympiad preparation"
+      ],
+      "educationalAngles": [
+        "Building a strong conceptual foundation in NCERT Class 8, 9, and 10 Science and Mathematics to seamlessly transition into advanced JEE, NEET, and Olympiad problem-solving tracks.",
+        "Adopting structured time-management and rigorous practice routines early to handle school board examinations alongside competitive aptitude tests without burnout.",
+        "Mastering analytical thinking and application-based learning through NCERT exemplar problems to excel in national-level competitive benchmarks."
+      ],
+      "sources": [
+        {
+          "source": "NCERT Official Portal",
+          "headline": "NCERT Textbooks, Syllabus & Curriculum Updates",
+          "url": "https://ncert.nic.in/",
+          "notificationDate": "2026-12-07",
+          "lastVerifiedAt": "2026-12-07T11:53:43.046Z",
+          "isOfficial": true
+        },
+        {
+          "source": "CBSE Official Portal",
+          "headline": "CBSE Academic Circulars & Board Exam Updates",
+          "url": "https://www.cbse.gov.in/",
+          "notificationDate": "2026-12-07",
+          "lastVerifiedAt": "2026-12-07T11:53:43.046Z",
+          "isOfficial": true
+        },
+        {
+          "source": "GSEB Official Portal",
+          "headline": "Gujarat Secondary & Higher Secondary Education Board",
+          "url": "https://www.gseb.org/",
+          "notificationDate": "2026-12-07",
+          "lastVerifiedAt": "2026-12-07T11:53:43.046Z",
+          "isOfficial": true
+        },
+        {
+          "headline": "BSF Constable Tradesman answer key 2026 out at rectt.bsf.gov.in: Direct link to download here",
+          "url": "https://timesofindia.indiatimes.com/education/news/bsf-constable-tradesman-answer-key-2026-out-at-rectt-bsf-gov-in-direct-link-to-download-here/articleshow/136522928.cms",
+          "notificationDate": "2026-12-07",
+          "lastVerifiedAt": "2026-12-07T11:53:42.812Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "CTET 2026: CBSE issues exam-day guidelines; check reporting time, documents required and barred items",
+          "url": "https://timesofindia.indiatimes.com/education/news/ctet-2026-cbse-issues-exam-day-guidelines-check-reporting-time-documents-required-and-barred-items/articleshow/136518552.cms",
+          "notificationDate": "2026-12-07",
+          "lastVerifiedAt": "2026-12-07T11:53:42.812Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "GATE 2027 branch-wise exam dates: When will IIT Madras release the detailed schedule?",
+          "url": "https://timesofindia.indiatimes.com/education/news/gate-2027-branch-wise-exam-dates-when-will-iit-madras-release-the-detailed-schedule/articleshow/136518194.cms",
+          "notificationDate": "2026-12-07",
+          "lastVerifiedAt": "2026-12-07T11:53:42.812Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "NEET SS 2026 admit card released at natboard.edu.in: Direct link to download hall ticket here",
+          "url": "https://timesofindia.indiatimes.com/education/news/neet-ss-2026-admit-card-released-at-natboard-edu-in-direct-link-to-download-hall-ticket-here/articleshow/136516944.cms",
+          "notificationDate": "2026-12-07",
+          "lastVerifiedAt": "2026-12-07T11:53:42.812Z",
+          "source": "Times of India Education",
+          "region": "India"
+        }
+      ],
+      "verifiedCount": 7
+    },
+    {
       "id": "res_1796565008534",
       "createdAt": "2026-12-06T13:50:08.534Z",
       "lastVerifiedAt": "2026-12-06T13:50:08.534Z",
@@ -670,8 +748,8 @@
     }
   ],
   "usedTopics": [
-    "JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap",
     "NCERT Class 8, 9 & 10 Science and Mathematics Foundation Guide for Board & Olympiad Success",
+    "JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap",
     "CUET UG, BITSAT, VITEEE & IISER Aptitude Test: Complete Guide to Major Indian Entrance Exams",
     "GTU Degree Engineering Semester Study Guide: Computer, IT, Mechanical & Civil Core Tips",
     "DDCET & Gujarat Diploma-to-Degree Engineering Lateral Entry: Syllabus & Preparation Guide",
