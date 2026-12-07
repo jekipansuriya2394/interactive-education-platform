@@ -1,6 +1,17 @@
 {
   "audits": [
     {
+      "id": "seo_1796647302047",
+      "auditedAt": "2026-12-07T12:41:42.047Z",
+      "totalPostsAudited": 2,
+      "cannibalizationWarnings": [],
+      "missingMetaSlugs": [],
+      "recommendations": [
+        "Continue building topic clusters around GSEB/CBSE Std 8-12, JEE Main, NEET UG, GUJCET, DDCET, and GTU Engineering."
+      ],
+      "latestOptimization": null
+    },
+    {
       "id": "seo_1796644424115",
       "auditedAt": "2026-12-07T11:53:44.115Z",
       "totalPostsAudited": 2,

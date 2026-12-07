@@ -1,5 +1,32 @@
 [
   {
+    "id": "task_contentUpdater_1796647302048",
+    "agentId": "contentUpdater",
+    "name": "Outdated Content Review & Refresh",
+    "status": "Completed",
+    "createdAt": "2026-12-07T12:41:42.049Z",
+    "updatedAt": "2026-12-07T12:41:42.051Z",
+    "summary": "Reviewed 2 articles, updated 0"
+  },
+  {
+    "id": "task_seoGrowth_1796647302045",
+    "agentId": "seoGrowth",
+    "name": "SEO & Growth Optimization Audit",
+    "status": "Completed",
+    "createdAt": "2026-12-07T12:41:42.046Z",
+    "updatedAt": "2026-12-07T12:41:42.047Z",
+    "summary": "Audited 2 posts (0 cannibalization alerts)"
+  },
+  {
+    "id": "task_supervisor_1796647302042",
+    "agentId": "supervisor",
+    "name": "Supervisor Pipeline (weekly_update)",
+    "status": "Completed",
+    "createdAt": "2026-12-07T12:41:42.044Z",
+    "updatedAt": "2026-12-07T12:41:42.053Z",
+    "summary": "Completed weekly_update pipeline successfully"
+  },
+  {
     "id": "task_seoGrowth_1796644424107",
     "agentId": "seoGrowth",
     "name": "SEO & Growth Optimization Audit",

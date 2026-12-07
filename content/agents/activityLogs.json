@@ -1,5 +1,29 @@
 [
   {
+    "id": "1796647302053_5v8wm",
+    "timestamp": "2026-12-07T12:41:42.053Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"weekly_update\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1796647302051_o07eg",
+    "timestamp": "2026-12-07T12:41:42.051Z",
+    "level": "info",
+    "agentId": "contentUpdater",
+    "message": "Content Update Agent reviewed 2 articles (0 updated).",
+    "meta": {}
+  },
+  {
+    "id": "1796647302048_off7b",
+    "timestamp": "2026-12-07T12:41:42.048Z",
+    "level": "info",
+    "agentId": "seoGrowth",
+    "message": "SEO audit completed across 2 articles.",
+    "meta": {}
+  },
+  {
     "id": "1796644424117_gomkl",
     "timestamp": "2026-12-07T11:53:44.117Z",
     "level": "info",
