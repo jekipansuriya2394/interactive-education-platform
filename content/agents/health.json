@@ -1,10 +1,10 @@
 {
   "latest": {
-    "id": "health_1796601205077",
-    "checkedAt": "2026-12-06T23:53:25.077Z",
+    "id": "health_1796623248159",
+    "checkedAt": "2026-12-07T06:00:48.159Z",
     "baseUrl": "https://jekipansuriya2394.github.io/interactive-education-platform",
     "uptimePct": 100,
-    "avgLatencyMs": 598,
+    "avgLatencyMs": 656,
     "routesChecked": 7,
     "routesHealthy": 7,
     "checks": [
@@ -12,7 +12,7 @@
         "url": "https://jekipansuriya2394.github.io/interactive-education-platform/",
         "status": 200,
         "ok": true,
-        "latencyMs": 706,
+        "latencyMs": 668,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
@@ -25,7 +25,7 @@
         "url": "https://jekipansuriya2394.github.io/interactive-education-platform/about",
         "status": 200,
         "ok": true,
-        "latencyMs": 594,
+        "latencyMs": 608,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
@@ -38,7 +38,7 @@
         "url": "https://jekipansuriya2394.github.io/interactive-education-platform/courses",
         "status": 200,
         "ok": true,
-        "latencyMs": 577,
+        "latencyMs": 592,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
@@ -51,7 +51,7 @@
         "url": "https://jekipansuriya2394.github.io/interactive-education-platform/gallery",
         "status": 200,
         "ok": true,
-        "latencyMs": 578,
+        "latencyMs": 570,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
@@ -64,7 +64,7 @@
         "url": "https://jekipansuriya2394.github.io/interactive-education-platform/blog",
         "status": 200,
         "ok": true,
-        "latencyMs": 577,
+        "latencyMs": 586,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
@@ -77,7 +77,7 @@
         "url": "https://jekipansuriya2394.github.io/interactive-education-platform/results",
         "status": 200,
         "ok": true,
-        "latencyMs": 578,
+        "latencyMs": 980,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
@@ -90,7 +90,7 @@
         "url": "https://jekipansuriya2394.github.io/interactive-education-platform/contact",
         "status": 200,
         "ok": true,
-        "latencyMs": 577,
+        "latencyMs": 587,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
@@ -110,6 +110,116 @@
     "recommendations": []
   },
   "history": [
+    {
+      "id": "health_1796623248159",
+      "checkedAt": "2026-12-07T06:00:48.159Z",
+      "baseUrl": "https://jekipansuriya2394.github.io/interactive-education-platform",
+      "uptimePct": 100,
+      "avgLatencyMs": 656,
+      "routesChecked": 7,
+      "routesHealthy": 7,
+      "checks": [
+        {
+          "url": "https://jekipansuriya2394.github.io/interactive-education-platform/",
+          "status": 200,
+          "ok": true,
+          "latencyMs": 668,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": "max-age=600"
+          }
+        },
+        {
+          "url": "https://jekipansuriya2394.github.io/interactive-education-platform/about",
+          "status": 200,
+          "ok": true,
+          "latencyMs": 608,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": "max-age=600"
+          }
+        },
+        {
+          "url": "https://jekipansuriya2394.github.io/interactive-education-platform/courses",
+          "status": 200,
+          "ok": true,
+          "latencyMs": 592,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": "max-age=600"
+          }
+        },
+        {
+          "url": "https://jekipansuriya2394.github.io/interactive-education-platform/gallery",
+          "status": 200,
+          "ok": true,
+          "latencyMs": 570,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": "max-age=600"
+          }
+        },
+        {
+          "url": "https://jekipansuriya2394.github.io/interactive-education-platform/blog",
+          "status": 200,
+          "ok": true,
+          "latencyMs": 586,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": "max-age=600"
+          }
+        },
+        {
+          "url": "https://jekipansuriya2394.github.io/interactive-education-platform/results",
+          "status": 200,
+          "ok": true,
+          "latencyMs": 980,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": "max-age=600"
+          }
+        },
+        {
+          "url": "https://jekipansuriya2394.github.io/interactive-education-platform/contact",
+          "status": 200,
+          "ok": true,
+          "latencyMs": 587,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": "max-age=600"
+          }
+        }
+      ],
+      "contentHealth": {
+        "totalBlogPosts": 2,
+        "outdatedCount": 0,
+        "brokenLocalMedia": [],
+        "mobileReady": true,
+        "recommendations": []
+      },
+      "recommendations": []
+    },
     {
       "id": "health_1796601205077",
       "checkedAt": "2026-12-06T23:53:25.077Z",
