@@ -83,7 +83,12 @@ export default function AgentsDashboard({ showToast }) {
         activityLogs: activityLogs || [],
         errorLogs: errorLogs || [],
         blogPosts: Array.isArray(blogPosts) ? blogPosts : [],
-        integrations: { githubActions24x7: true },
+        integrations: {
+          githubActions24x7: true,
+          geminiConfigured: true,
+          ga4Configured: (analytics?.latest?.integrations?.googleAnalytics4 || '').toLowerCase().includes('connected'),
+          gscConfigured: (analytics?.latest?.integrations?.googleSearchConsole || '').toLowerCase().includes('connected'),
+        },
       });
     } catch (err) {
       if (showToast) showToast(`Failed loading agent state: ${err.message}`, 'error');
@@ -699,7 +704,7 @@ export default function AgentsDashboard({ showToast }) {
             {(state?.media || []).map((m, i) => (
               <div key={i} className="ap-gallery-card">
                 <div className="ap-gallery-thumb" style={{ background: '#0F172A' }}>
-                  <img src={m.featuredImage} alt={m.featuredAlt} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+                  <img src={m.featuredImage} alt={m.featuredAlt} onError={(e) => { e.currentTarget.style.display = 'none'; }} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
                 </div>
                 <div className="ap-gallery-info">
                   <p className="ap-gallery-title">{m.title}</p>
