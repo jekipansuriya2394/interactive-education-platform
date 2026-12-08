@@ -1,7 +1,7 @@
 [
   {
     "id": "apr_1796659073857",
-    "approvalStatus": "pending",
+    "approvalStatus": "approved",
     "createdAt": "2026-12-07T15:57:53.857Z",
     "article": {
       "title": "CUET UG, BITSAT, VITEEE & IISER Aptitude Test: Complete Guide to Major Indian Entrance Exams",
@@ -85,7 +85,8 @@
       "featuredImage": "/images/ai-blog/cuet-ug-bitsat-viteee-iiser-aptitude-test-complete-featured.svg",
       "featuredAlt": "Educational banner for CUET UG, BITSAT, VITEEE & IISER Aptitude Test: Complete Guide to Major Indian Entrance Exams"
     },
-    "qcPassed": true
+    "qcPassed": true,
+    "reviewedAt": "2026-12-08T12:54:01.940Z"
   },
   {
     "id": "apr_1796565014166",
