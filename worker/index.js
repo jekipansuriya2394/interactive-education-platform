@@ -302,7 +302,7 @@ export default {
           sub: user.username,
           role: user.role,
           iat: now,
-          exp: now + (30 * 60) // 30 mins
+          exp: now + (24 * 60 * 60) // 24 hours
         };
         
         const token = await signJWT(payload, env.JWT_SECRET);

@@ -5,7 +5,7 @@ import {
   FiAlertTriangle, FiSettings, FiPlay, FiPower, FiClock,
   FiExternalLink, FiCheck, FiX, FiLayers, FiTerminal
 } from 'react-icons/fi';
-import { apiPost } from '../services/apiClient';
+import { apiPost, getAuthToken, isTokenExpired } from '../services/apiClient';
 import { adminData } from '../utils/adminData';
 
 const AGENT_META = [
@@ -36,7 +36,7 @@ const SUB_VIEWS = [
 
 const GH_RAW_BASE = 'https://raw.githubusercontent.com/jekipansuriya2394/interactive-education-platform/main/content/agents';
 
-export default function AgentsDashboard({ showToast }) {
+export default function AgentsDashboard({ showToast, onRequireReauth }) {
   const [subView, setSubView] = useState('overview');
   const [state, setState] = useState(null);
   const [loading, setLoading] = useState(true);
@@ -102,6 +102,10 @@ export default function AgentsDashboard({ showToast }) {
   }, [fetchState]);
 
   const runAgentOrPipeline = async ({ agentId = null, mode = null, label = '' }) => {
+    if (!isLocal && (!getAuthToken() || isTokenExpired())) {
+      if (showToast) showToast('Cloud session expired — click "Activate Cloud Session" at the top to log in once.', 'error');
+      return;
+    }
     const key = agentId || mode;
     setRunningKey(key);
     try {
@@ -143,6 +147,10 @@ export default function AgentsDashboard({ showToast }) {
   };
 
   const toggleAgent = async (agentId, nextEnabled) => {
+    if (!isLocal && (!getAuthToken() || isTokenExpired())) {
+      if (showToast) showToast('Cloud session expired — click "Activate Cloud Session" at the top to log in once.', 'error');
+      return;
+    }
     try {
       if (isLocal) {
         const res = await fetch('/api/agents/config', {
@@ -183,6 +191,10 @@ export default function AgentsDashboard({ showToast }) {
   };
 
   const updateApprovalRule = async (patch) => {
+    if (!isLocal && (!getAuthToken() || isTokenExpired())) {
+      if (showToast) showToast('Cloud session expired — click "Activate Cloud Session" at the top to log in once.', 'error');
+      return;
+    }
     try {
       if (isLocal) {
         const res = await fetch('/api/agents/config', {
@@ -217,6 +229,10 @@ export default function AgentsDashboard({ showToast }) {
   };
 
   const handleApproval = async (approvalId, action) => {
+    if (!isLocal && (!getAuthToken() || isTokenExpired())) {
+      if (showToast) showToast('Cloud session expired — click "Activate Cloud Session" at the top to log in once.', 'error');
+      return;
+    }
     try {
       if (isLocal) {
         const res = await fetch('/api/agents/approval', {
@@ -326,8 +342,38 @@ export default function AgentsDashboard({ showToast }) {
   const latestSeo = state?.seo?.audits?.[0];
   const latestAnalytics = state?.analytics?.latest;
 
+  const needsCloudReauth = !isLocal && (!getAuthToken() || isTokenExpired());
+
   return (
     <div className="ap-stack-lg">
+      {needsCloudReauth && (
+        <div style={{
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between',
+          gap: 12,
+          flexWrap: 'wrap',
+          padding: '12px 16px',
+          borderRadius: 12,
+          background: 'rgba(245, 158, 11, 0.12)',
+          border: '1px solid rgba(245, 158, 11, 0.4)',
+          color: '#FDE68A',
+          fontSize: 13,
+        }}>
+          <span>
+            <strong>Cloud Auth Required:</strong> Your online Cloud Token is missing or expired. Re-login once to enable online Approve, Auto-Publish, and Agent triggers.
+          </span>
+          {onRequireReauth && (
+            <button
+              type="button"
+              className="ap-btn ap-btn-primary ap-btn-sm"
+              onClick={onRequireReauth}
+            >
+              Activate Cloud Session
+            </button>
+          )}
+        </div>
+      )}
       {/* Header */}
       <div className="ap-section-head">
         <div>

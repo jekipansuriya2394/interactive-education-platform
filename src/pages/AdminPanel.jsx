@@ -5399,7 +5399,7 @@ function AdminPanel({ onLogout }) {
     }
     switch (activeSection) {
       case 'dashboard':     return renderDashboard();
-      case 'aiAgents':      return <AgentsDashboard showToast={showToast} />;
+      case 'aiAgents':      return <AgentsDashboard showToast={showToast} onRequireReauth={handleLogout} />;
       case 'engineering':   return renderEngineering();
       case 'allPhotos':     return renderAllPhotos();
       case 'heroBanners':   return renderHeroBanners();
