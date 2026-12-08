@@ -1,6 +1,36 @@
 {
   "audits": [
     {
+      "id": "seo_1796736817008",
+      "auditedAt": "2026-12-08T13:33:37.008Z",
+      "totalPostsAudited": 4,
+      "cannibalizationWarnings": [],
+      "missingMetaSlugs": [],
+      "recommendations": [
+        "Continue building topic clusters around GSEB/CBSE Std 8-12, JEE Main, NEET UG, GUJCET, DDCET, and GTU Engineering."
+      ],
+      "latestOptimization": {
+        "optimizedTitle": "Class 11 & 12 Chemistry: Organic Mechanisms, Named Reactions & Inorganic Revision Plan",
+        "keywords": [
+          "class 12 organic chemistry",
+          "named reactions chemistry",
+          "ncert chemistry revision"
+        ],
+        "schemaMarkup": {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Class 11 & 12 Chemistry: Organic Mechanisms, Named Reactions & Inorganic Revision Plan",
+          "description": "Academic guide on Class 11 & 12 Chemistry: Organic Mechanisms, Named Reactions & Inorganic Revision Plan",
+          "author": {
+            "@type": "Organization",
+            "name": "Noble Education"
+          },
+          "datePublished": "2026-12-08T13:33:37.008Z"
+        },
+        "seoScore": 94
+      }
+    },
+    {
       "id": "seo_1796734950395",
       "auditedAt": "2026-12-08T13:02:30.395Z",
       "totalPostsAudited": 3,
@@ -375,6 +405,7 @@
   "keywordsTracked": [
     "jee main chapter weightage",
     "neet ug ncert biology",
-    "ddcet syllabus pattern"
+    "ddcet syllabus pattern",
+    "class 12 physics derivations"
   ]
 }

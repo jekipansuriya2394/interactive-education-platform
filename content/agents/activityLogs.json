@@ -1,5 +1,29 @@
 [
   {
+    "id": "1796736817011_ec2kt",
+    "timestamp": "2026-12-08T13:33:37.011Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"morning_research\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1796736817009_r389f",
+    "timestamp": "2026-12-08T13:33:37.010Z",
+    "level": "info",
+    "agentId": "seoGrowth",
+    "message": "SEO audit completed across 4 articles.",
+    "meta": {}
+  },
+  {
+    "id": "1796736817001_x0psz",
+    "timestamp": "2026-12-08T13:33:37.001Z",
+    "level": "info",
+    "agentId": "marketResearch",
+    "message": "Education research completed for \"Class 11 & 12 Chemistry: Organic Mechanisms, Named Reactions & Inorganic Revision Plan\" (School Education (Std 8-12)).",
+    "meta": {}
+  },
+  {
     "id": "1796734950478_heovr",
     "timestamp": "2026-12-08T13:02:30.478Z",
     "level": "info",

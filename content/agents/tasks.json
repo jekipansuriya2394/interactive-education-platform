@@ -1,5 +1,32 @@
 [
   {
+    "id": "task_seoGrowth_1796736817002",
+    "agentId": "seoGrowth",
+    "name": "SEO & Growth Optimization Audit",
+    "status": "Completed",
+    "createdAt": "2026-12-08T13:33:37.007Z",
+    "updatedAt": "2026-12-08T13:33:37.008Z",
+    "summary": "Audited 4 posts (0 cannibalization alerts)"
+  },
+  {
+    "id": "task_marketResearch_1796736816209",
+    "agentId": "marketResearch",
+    "name": "Education & Exam Notification Research",
+    "status": "Completed",
+    "createdAt": "2026-12-08T13:33:36.214Z",
+    "updatedAt": "2026-12-08T13:33:37.001Z",
+    "summary": "Topic: \"Class 11 & 12 Chemistry: Organic Mechanisms, Named Reactions & Inorganic Revision Plan\" (7 official & news sources)"
+  },
+  {
+    "id": "task_supervisor_1796736816207",
+    "agentId": "supervisor",
+    "name": "Supervisor Pipeline (morning_research)",
+    "status": "Completed",
+    "createdAt": "2026-12-08T13:33:36.208Z",
+    "updatedAt": "2026-12-08T13:33:37.010Z",
+    "summary": "Completed morning_research pipeline successfully"
+  },
+  {
     "id": "task_contentPublisher_1796734950474",
     "agentId": "contentPublisher",
     "name": "CMS Content Publishing",
