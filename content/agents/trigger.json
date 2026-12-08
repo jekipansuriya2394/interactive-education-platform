@@ -1,5 +1,5 @@
 {
-  "mode": "monitoring_24x7",
-  "agentId": null,
-  "requestedAt": "2026-12-08T13:38:43.373Z"
+  "mode": "content_production",
+  "agentId": "marketResearch",
+  "requestedAt": "2026-12-08T13:40:15.116Z"
 }
