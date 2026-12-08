@@ -1,18 +1,18 @@
 {
   "latest": {
-    "id": "health_1796734780188",
-    "checkedAt": "2026-12-08T12:59:40.188Z",
-    "baseUrl": "https://jekipansuriya2394.github.io/interactive-education-platform",
+    "id": "health_1796737249490",
+    "checkedAt": "2026-12-08T13:40:49.490Z",
+    "baseUrl": "https://nobleedu.in",
     "uptimePct": 100,
-    "avgLatencyMs": 219,
+    "avgLatencyMs": 95,
     "routesChecked": 7,
     "routesHealthy": 7,
     "checks": [
       {
-        "url": "https://jekipansuriya2394.github.io/interactive-education-platform/",
+        "url": "https://nobleedu.in/",
         "status": 200,
         "ok": true,
-        "latencyMs": 629,
+        "latencyMs": 248,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
@@ -22,10 +22,10 @@
         }
       },
       {
-        "url": "https://jekipansuriya2394.github.io/interactive-education-platform/about",
+        "url": "https://nobleedu.in/about",
         "status": 200,
         "ok": true,
-        "latencyMs": 160,
+        "latencyMs": 64,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
@@ -35,10 +35,10 @@
         }
       },
       {
-        "url": "https://jekipansuriya2394.github.io/interactive-education-platform/courses",
+        "url": "https://nobleedu.in/courses",
         "status": 200,
         "ok": true,
-        "latencyMs": 160,
+        "latencyMs": 64,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
@@ -48,10 +48,10 @@
         }
       },
       {
-        "url": "https://jekipansuriya2394.github.io/interactive-education-platform/gallery",
+        "url": "https://nobleedu.in/gallery",
         "status": 200,
         "ok": true,
-        "latencyMs": 222,
+        "latencyMs": 82,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
@@ -61,10 +61,10 @@
         }
       },
       {
-        "url": "https://jekipansuriya2394.github.io/interactive-education-platform/blog",
+        "url": "https://nobleedu.in/blog",
         "status": 200,
         "ok": true,
-        "latencyMs": 134,
+        "latencyMs": 74,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
@@ -74,10 +74,10 @@
         }
       },
       {
-        "url": "https://jekipansuriya2394.github.io/interactive-education-platform/results",
+        "url": "https://nobleedu.in/results",
         "status": 200,
         "ok": true,
-        "latencyMs": 106,
+        "latencyMs": 64,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
@@ -87,10 +87,10 @@
         }
       },
       {
-        "url": "https://jekipansuriya2394.github.io/interactive-education-platform/contact",
+        "url": "https://nobleedu.in/contact",
         "status": 200,
         "ok": true,
-        "latencyMs": 124,
+        "latencyMs": 68,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
@@ -101,7 +101,7 @@
       }
     ],
     "contentHealth": {
-      "totalBlogPosts": 3,
+      "totalBlogPosts": 4,
       "outdatedCount": 0,
       "brokenLocalMedia": [],
       "mobileReady": true,
@@ -110,6 +110,116 @@
     "recommendations": []
   },
   "history": [
+    {
+      "id": "health_1796737249490",
+      "checkedAt": "2026-12-08T13:40:49.490Z",
+      "baseUrl": "https://nobleedu.in",
+      "uptimePct": 100,
+      "avgLatencyMs": 95,
+      "routesChecked": 7,
+      "routesHealthy": 7,
+      "checks": [
+        {
+          "url": "https://nobleedu.in/",
+          "status": 200,
+          "ok": true,
+          "latencyMs": 248,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": "max-age=600"
+          }
+        },
+        {
+          "url": "https://nobleedu.in/about",
+          "status": 200,
+          "ok": true,
+          "latencyMs": 64,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": "max-age=600"
+          }
+        },
+        {
+          "url": "https://nobleedu.in/courses",
+          "status": 200,
+          "ok": true,
+          "latencyMs": 64,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": "max-age=600"
+          }
+        },
+        {
+          "url": "https://nobleedu.in/gallery",
+          "status": 200,
+          "ok": true,
+          "latencyMs": 82,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": "max-age=600"
+          }
+        },
+        {
+          "url": "https://nobleedu.in/blog",
+          "status": 200,
+          "ok": true,
+          "latencyMs": 74,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": "max-age=600"
+          }
+        },
+        {
+          "url": "https://nobleedu.in/results",
+          "status": 200,
+          "ok": true,
+          "latencyMs": 64,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": "max-age=600"
+          }
+        },
+        {
+          "url": "https://nobleedu.in/contact",
+          "status": 200,
+          "ok": true,
+          "latencyMs": 68,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": "max-age=600"
+          }
+        }
+      ],
+      "contentHealth": {
+        "totalBlogPosts": 4,
+        "outdatedCount": 0,
+        "brokenLocalMedia": [],
+        "mobileReady": true,
+        "recommendations": []
+      },
+      "recommendations": []
+    },
     {
       "id": "health_1796734780188",
       "checkedAt": "2026-12-08T12:59:40.188Z",
