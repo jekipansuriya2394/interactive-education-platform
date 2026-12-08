@@ -1,6 +1,36 @@
 {
   "audits": [
     {
+      "id": "seo_1796744846638",
+      "auditedAt": "2026-12-08T15:47:26.638Z",
+      "totalPostsAudited": 4,
+      "cannibalizationWarnings": [],
+      "missingMetaSlugs": [],
+      "recommendations": [
+        "Continue building topic clusters around GSEB/CBSE Std 8-12, JEE Main, NEET UG, GUJCET, DDCET, and GTU Engineering."
+      ],
+      "latestOptimization": {
+        "optimizedTitle": "JEE Main Mathematics: Calculus, Coordinate Geometry & Algebra Scoring Strategy",
+        "keywords": [
+          "jee main maths calculus",
+          "coordinate geometry jee",
+          "jee scoring chapters"
+        ],
+        "schemaMarkup": {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "JEE Main Mathematics: Calculus, Coordinate Geometry & Algebra Scoring Strategy",
+          "description": "Academic guide on JEE Main Mathematics: Calculus, Coordinate Geometry & Algebra Scoring Strategy",
+          "author": {
+            "@type": "Organization",
+            "name": "Noble Education"
+          },
+          "datePublished": "2026-12-08T15:47:26.638Z"
+        },
+        "seoScore": 94
+      }
+    },
+    {
       "id": "seo_1796736817008",
       "auditedAt": "2026-12-08T13:33:37.008Z",
       "totalPostsAudited": 4,
