@@ -1,6 +1,83 @@
 {
   "reports": [
     {
+      "id": "res_1796734950391",
+      "createdAt": "2026-12-08T13:02:30.391Z",
+      "lastVerifiedAt": "2026-12-08T13:02:30.391Z",
+      "recommendedTopic": "CBSE & GSEB Class 12 Physics High-Weightage Chapters, Derivations & Numericals Strategy",
+      "category": "School Education (Std 8-12)",
+      "contentType": "Study Materials",
+      "examYear": "2026-27",
+      "keywords": [
+        "class 12 physics derivations",
+        "gseb physics blueprint",
+        "cbse class 12 physics"
+      ],
+      "educationalAngles": [
+        "Structured syllabus & concept breakdown for School Education (Std 8-12) (2026-27)",
+        "Official verification steps, important question areas, and common student mistakes to avoid"
+      ],
+      "sources": [
+        {
+          "source": "NCERT Official Portal",
+          "headline": "NCERT Textbooks, Syllabus & Curriculum Updates",
+          "url": "https://ncert.nic.in/",
+          "notificationDate": "2026-12-08",
+          "lastVerifiedAt": "2026-12-08T13:02:30.270Z",
+          "isOfficial": true
+        },
+        {
+          "source": "CBSE Official Portal",
+          "headline": "CBSE Academic Circulars & Board Exam Updates",
+          "url": "https://www.cbse.gov.in/",
+          "notificationDate": "2026-12-08",
+          "lastVerifiedAt": "2026-12-08T13:02:30.270Z",
+          "isOfficial": true
+        },
+        {
+          "source": "GSEB Official Portal",
+          "headline": "Gujarat Secondary & Higher Secondary Education Board",
+          "url": "https://www.gseb.org/",
+          "notificationDate": "2026-12-08",
+          "lastVerifiedAt": "2026-12-08T13:02:30.270Z",
+          "isOfficial": true
+        },
+        {
+          "headline": "UK visa shock: Buckinghamshire New University international students lose Graduate Route eligibility after Home Office revokes sponsor licence, leaving final-year graduates facing uncertainty over post-study work opportunities",
+          "url": "https://timesofindia.indiatimes.com/education/news/uk-visa-shock-buckinghamshire-new-university-international-students-lose-graduate-route-eligibility-after-home-office-revokes-sponsor-licence-leaving-final-year-graduates-facing-uncertainty-over-post-study-work-opportunities/articleshow/136558153.cms",
+          "notificationDate": "2026-12-08",
+          "lastVerifiedAt": "2026-12-08T13:02:29.899Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "From India to US academic leadership: Meet Beena Sukumaran, the Indian-origin Miami University dean recognised among Ohio's AI25 leaders for introducing UG programmes in artificial intelligence and quantum computing",
+          "url": "https://timesofindia.indiatimes.com/education/news/from-india-to-us-academic-leadership-meet-beena-sukumaran-the-indian-origin-miami-university-dean-recognised-among-ohios-ai25-leaders-for-introducing-ug-programmes-in-artificial-intelligence-and-quantum-computing/articleshow/136552872.cms",
+          "notificationDate": "2026-12-08",
+          "lastVerifiedAt": "2026-12-08T13:02:29.899Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "Tamil Nadu abolishes Class 11 arrear exams from March 2027; students with pending papers to get relief, check complete details here",
+          "url": "https://timesofindia.indiatimes.com/education/news/tamil-nadu-abolishes-class-11-arrear-exams-from-march-2027-students-with-pending-papers-to-get-relief-check-complete-details-here/articleshow/136556531.cms",
+          "notificationDate": "2026-12-08",
+          "lastVerifiedAt": "2026-12-08T13:02:29.899Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "CBSE OHAM 2026: Board introduces single-window system for affiliation issues; first meeting on December 22",
+          "url": "https://timesofindia.indiatimes.com/education/news/cbse-oham-2026-board-introduces-single-window-system-for-affiliation-issues-first-meeting-on-december-22/articleshow/136554429.cms",
+          "notificationDate": "2026-12-08",
+          "lastVerifiedAt": "2026-12-08T13:02:29.899Z",
+          "source": "Times of India Education",
+          "region": "India"
+        }
+      ],
+      "verifiedCount": 7
+    },
+    {
       "id": "res_1796659065348",
       "createdAt": "2026-12-07T15:57:45.348Z",
       "lastVerifiedAt": "2026-12-07T15:57:45.348Z",
@@ -817,6 +894,7 @@
     }
   ],
   "usedTopics": [
+    "CBSE & GSEB Class 12 Physics High-Weightage Chapters, Derivations & Numericals Strategy",
     "CUET UG, BITSAT, VITEEE & IISER Aptitude Test: Complete Guide to Major Indian Entrance Exams",
     "NCERT Class 8, 9 & 10 Science and Mathematics Foundation Guide for Board & Olympiad Success",
     "JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap",

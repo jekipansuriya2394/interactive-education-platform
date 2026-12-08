@@ -1,6 +1,36 @@
 {
   "audits": [
     {
+      "id": "seo_1796734950395",
+      "auditedAt": "2026-12-08T13:02:30.395Z",
+      "totalPostsAudited": 3,
+      "cannibalizationWarnings": [],
+      "missingMetaSlugs": [],
+      "recommendations": [
+        "Continue building topic clusters around GSEB/CBSE Std 8-12, JEE Main, NEET UG, GUJCET, DDCET, and GTU Engineering."
+      ],
+      "latestOptimization": {
+        "optimizedTitle": "CBSE & GSEB Class 12 Physics High-Weightage Chapters, Derivations & Numericals Strategy",
+        "keywords": [
+          "class 12 physics derivations",
+          "gseb physics blueprint",
+          "cbse class 12 physics"
+        ],
+        "schemaMarkup": {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "CBSE & GSEB Class 12 Physics High-Weightage Chapters, Derivations & Numericals Strategy",
+          "description": "Academic guide on CBSE & GSEB Class 12 Physics High-Weightage Chapters, Derivations & Numericals Strategy",
+          "author": {
+            "@type": "Organization",
+            "name": "Noble Education"
+          },
+          "datePublished": "2026-12-08T13:02:30.395Z"
+        },
+        "seoScore": 94
+      }
+    },
+    {
       "id": "seo_1796659065352",
       "auditedAt": "2026-12-07T15:57:45.352Z",
       "totalPostsAudited": 2,
@@ -343,6 +373,7 @@
     }
   ],
   "keywordsTracked": [
+    "jee main chapter weightage",
     "neet ug ncert biology",
     "ddcet syllabus pattern"
   ]
