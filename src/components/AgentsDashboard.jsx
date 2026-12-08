@@ -896,7 +896,33 @@ export default function AgentsDashboard({ showToast, onRequireReauth }) {
             </div>
           </div>
           <div className="ap-card">
-            <h3 className="ap-card-title" style={{ color: '#F87171' }}><FiAlertTriangle style={{ marginRight: 8 }} /> Error Logs</h3>
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 12 }}>
+              <h3 className="ap-card-title" style={{ color: '#F87171', margin: 0 }}><FiAlertTriangle style={{ marginRight: 8 }} /> Error Logs</h3>
+              {(state?.errorLogs || []).length > 0 && !isLocal && (
+                <button
+                  type="button"
+                  className="ap-btn ap-btn-secondary ap-btn-sm"
+                  onClick={async () => {
+                    if (!getAuthToken() || isTokenExpired()) {
+                      if (showToast) showToast('Cloud session expired — click "Activate Cloud Session" at the top.', 'error');
+                      return;
+                    }
+                    try {
+                      await apiPost('/api/git/batch-commit', {
+                        files: [{ path: 'content/agents/errorLogs.json', content: '[]\n' }],
+                        commitMessage: 'chore(ai-agents): clear resolved error logs',
+                      });
+                      setState((prev) => ({ ...prev, errorLogs: [] }));
+                      if (showToast) showToast('Error logs cleared.');
+                    } catch (err) {
+                      if (showToast) showToast(err.message, 'error');
+                    }
+                  }}
+                >
+                  Clear Logs
+                </button>
+              )}
+            </div>
             <div style={{ display: 'flex', flexDirection: 'column', gap: 8, maxHeight: 420, overflowY: 'auto' }}>
               {(state?.errorLogs || []).length === 0 ? <p style={{ color: 'var(--ap-text-muted)', fontSize: 13 }}>0 errors recorded.</p> : (state?.errorLogs || []).slice(0, 25).map((l) => (
                 <div key={l.id} style={{ padding: '10px 12px', borderRadius: 8, background: 'rgba(239,68,68,0.06)', border: '1px solid rgba(239,68,68,0.25)', fontSize: 12.5 }}>

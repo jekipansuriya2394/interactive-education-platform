@@ -1,10 +1,1 @@
-[
-  {
-    "id": "1796307690277_0cr5m",
-    "timestamp": "2026-12-03T14:21:30.277Z",
-    "level": "error",
-    "agentId": "supervisor",
-    "message": "Supervisor \"content_production\" failed: Supervisor QC failed: Contains unverified rumour language",
-    "meta": {}
-  }
-]
+[]
