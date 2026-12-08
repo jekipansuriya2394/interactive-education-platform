@@ -1,7 +1,7 @@
 [
   {
     "id": "apr_1796734950476",
-    "approvalStatus": "pending",
+    "approvalStatus": "rejected",
     "createdAt": "2026-12-08T13:02:30.476Z",
     "article": {
       "title": "CBSE & GSEB Class 12 Physics High-Weightage Chapters, Derivations & Numericals Strategy",
@@ -93,7 +93,8 @@
       "featuredImage": "/images/ai-blog/cbse-gseb-class-12-physics-high-weightage-chapters-featured.svg",
       "featuredAlt": "Educational banner for CBSE & GSEB Class 12 Physics High-Weightage Chapters, Derivations & Numericals Strategy"
     },
-    "qcPassed": true
+    "qcPassed": true,
+    "reviewedAt": "2026-12-08T13:05:07.615Z"
   },
   {
     "id": "apr_1796659073857",
