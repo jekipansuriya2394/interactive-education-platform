@@ -186,7 +186,7 @@
   },
   {
     "id": "apr_1796565014166",
-    "approvalStatus": "pending",
+    "approvalStatus": "approved",
     "createdAt": "2026-12-06T13:50:14.166Z",
     "article": {
       "title": "JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap",
@@ -278,7 +278,8 @@
       "featuredImage": "/images/ai-blog/jee-main-advanced-chapter-wise-weightage-exam-patt-featured.svg",
       "featuredAlt": "Educational banner for JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap"
     },
-    "qcPassed": true
+    "qcPassed": true,
+    "reviewedAt": "2026-12-08T13:17:18.584Z"
   },
   {
     "id": "apr_1796392557073",
