@@ -1,5 +1,14 @@
 [
   {
+    "id": "task_marketResearch_1796737225644",
+    "agentId": "marketResearch",
+    "name": "Education & Exam Notification Research",
+    "status": "Completed",
+    "createdAt": "2026-12-08T13:40:25.645Z",
+    "updatedAt": "2026-12-08T13:40:26.277Z",
+    "summary": "Topic: \"GSEB SSC Class 10 Science & Maths Model Paper Practice and Time Management Tips\" (7 official & news sources)"
+  },
+  {
     "id": "task_seoGrowth_1796736817002",
     "agentId": "seoGrowth",
     "name": "SEO & Growth Optimization Audit",
