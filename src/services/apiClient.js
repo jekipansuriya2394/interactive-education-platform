@@ -77,7 +77,8 @@ export function isTokenExpired() {
   if (!token) return true;
   const payload = decodeTokenPayload(token);
   if (!payload || !payload.exp) return true;
-  return Date.now() > payload.exp;
+  const expMs = payload.exp < 1e12 ? payload.exp * 1000 : payload.exp;
+  return Date.now() > expMs;
 }
 
 // ─── Core fetch wrapper ───────────────────────────────────────────────────────

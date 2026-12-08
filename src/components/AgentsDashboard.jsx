@@ -61,11 +61,11 @@ export default function AgentsDashboard({ showToast }) {
       const keys = ['config', 'tasks', 'research', 'approvals', 'seo', 'analytics', 'health', 'calendar', 'media', 'activityLogs', 'errorLogs'];
       const results = await Promise.all([
         ...keys.map((k) =>
-          fetch(`${GH_RAW_BASE}/${k}.json?t=${Date.now()}`)
+          fetch(`${GH_RAW_BASE}/${k}.json?t=${Date.now()}`, { cache: 'no-store' })
             .then((r) => (r.ok ? r.json() : null))
             .catch(() => null)
         ),
-        fetch(`https://raw.githubusercontent.com/jekipansuriya2394/interactive-education-platform/main/content/blogPosts.json?t=${Date.now()}`)
+        fetch(`https://raw.githubusercontent.com/jekipansuriya2394/interactive-education-platform/main/content/blogPosts.json?t=${Date.now()}`, { cache: 'no-store' })
           .then((r) => (r.ok ? r.json() : null))
           .catch(() => null),
       ]);
@@ -156,7 +156,7 @@ export default function AgentsDashboard({ showToast }) {
           if (showToast) showToast(`${agentId} ${nextEnabled ? 'enabled' : 'disabled'}`);
         }
       } else {
-        const freshCfg = await fetch(`${GH_RAW_BASE}/config.json?t=${Date.now()}`)
+        const freshCfg = await fetch(`${GH_RAW_BASE}/config.json?t=${Date.now()}`, { cache: 'no-store' })
           .then((r) => (r.ok ? r.json() : state?.config))
           .catch(() => state?.config);
         const baseCfg = freshCfg || state?.config || { agents: {}, approvalRules: {} };
@@ -196,7 +196,7 @@ export default function AgentsDashboard({ showToast }) {
           if (showToast) showToast('Updated automation settings');
         }
       } else {
-        const freshCfg = await fetch(`${GH_RAW_BASE}/config.json?t=${Date.now()}`)
+        const freshCfg = await fetch(`${GH_RAW_BASE}/config.json?t=${Date.now()}`, { cache: 'no-store' })
           .then((r) => (r.ok ? r.json() : state?.config))
           .catch(() => state?.config);
         const baseCfg = freshCfg || state?.config || { agents: {}, approvalRules: {} };
