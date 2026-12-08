@@ -1,7 +1,7 @@
 [
   {
     "id": "apr_1796659073857",
-    "approvalStatus": "approved",
+    "approvalStatus": "pending",
     "createdAt": "2026-12-07T15:57:53.857Z",
     "article": {
       "title": "CUET UG, BITSAT, VITEEE & IISER Aptitude Test: Complete Guide to Major Indian Entrance Exams",
@@ -85,8 +85,7 @@
       "featuredImage": "/images/ai-blog/cuet-ug-bitsat-viteee-iiser-aptitude-test-complete-featured.svg",
       "featuredAlt": "Educational banner for CUET UG, BITSAT, VITEEE & IISER Aptitude Test: Complete Guide to Major Indian Entrance Exams"
     },
-    "qcPassed": true,
-    "reviewedAt": "2026-12-08T12:54:01.940Z"
+    "qcPassed": true
   },
   {
     "id": "apr_1796565014166",
@@ -463,7 +462,7 @@
   },
   {
     "id": "apr_1796307720337",
-    "approvalStatus": "pending",
+    "approvalStatus": "approved",
     "createdAt": "2026-12-03T14:22:00.337Z",
     "article": {
       "title": "JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap",
@@ -555,6 +554,7 @@
       "featuredImage": "/images/ai-blog/jee-main-advanced-chapter-wise-weightage-exam-patt-featured.svg",
       "featuredAlt": "Educational banner for JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap"
     },
-    "qcPassed": true
+    "qcPassed": true,
+    "reviewedAt": "2026-12-08T12:54:47.047Z"
   }
 ]
