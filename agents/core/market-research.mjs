@@ -1,4 +1,7 @@
+import path from 'path';
 import {
+  CONTENT_DIR,
+  readJson,
   getAgentStore,
   saveAgentStore,
   appendLog,
@@ -116,7 +119,128 @@ const CURATED_ACADEMIC_CURRICULUM = [
     examYear: '2026-27',
     keywords: ['ncert class 8 9 10 foundation', 'science maths important questions', 'olympiad preparation'],
   },
+  {
+    topic: 'CBSE & GSEB Class 12 Physics High-Weightage Chapters, Derivations & Numericals Strategy',
+    category: 'School Education (Std 8-12)',
+    contentType: 'Study Materials',
+    examYear: '2026-27',
+    keywords: ['class 12 physics derivations', 'gseb physics blueprint', 'cbse class 12 physics'],
+  },
+  {
+    topic: 'Class 11 & 12 Chemistry: Organic Mechanisms, Named Reactions & Inorganic Revision Plan',
+    category: 'School Education (Std 8-12)',
+    contentType: 'Study Materials',
+    examYear: '2026-27',
+    keywords: ['class 12 organic chemistry', 'named reactions chemistry', 'ncert chemistry revision'],
+  },
+  {
+    topic: 'GSEB SSC Class 10 Science & Maths Model Paper Practice and Time Management Tips',
+    category: 'School Education (Std 8-12)',
+    contentType: 'Exam Preparation Guides',
+    examYear: '2026-27',
+    keywords: ['gseb ssc class 10 maths', 'class 10 science model paper', 'board time management'],
+  },
+  {
+    topic: 'JEE Main Mathematics: Calculus, Coordinate Geometry & Algebra Scoring Strategy',
+    category: 'JEE Main & Advanced',
+    contentType: 'Study Materials',
+    examYear: '2026-27',
+    keywords: ['jee main maths calculus', 'coordinate geometry jee', 'jee scoring chapters'],
+  },
+  {
+    topic: 'JEE Main Physics & Chemistry: How to Avoid Negative Marking and Boost Accuracy',
+    category: 'JEE Main & Advanced',
+    contentType: 'Exam Preparation Guides',
+    examYear: '2026-27',
+    keywords: ['jee negative marking strategy', 'jee mock test analysis', 'jee accuracy tips'],
+  },
+  {
+    topic: 'NEET UG Biology Line-by-Line NCERT Mastery: Botany & Zoology High-Yield Topics',
+    category: 'NEET UG',
+    contentType: 'Study Materials',
+    examYear: '2026-27',
+    keywords: ['neet biology ncert line by line', 'neet botany zoology weightage', 'neet 340+ biology'],
+  },
+  {
+    topic: 'MBBS & BDS Admission Counselling Guide: All India Quota vs Gujarat State Quota Process',
+    category: 'NEET UG',
+    contentType: 'Admission Updates',
+    examYear: '2026-27',
+    keywords: ['mbbs counselling gujarat', 'mcc neet counselling', 'medical admission documents'],
+  },
+  {
+    topic: 'GUJCET Physics, Chemistry & Maths/Biology MCQ Speed and Accuracy Blueprint',
+    category: 'GUJCET',
+    contentType: 'Exam Preparation Guides',
+    examYear: '2026-27',
+    keywords: ['gujcet mcq practice', 'gujcet board percentage weightage', 'gujcet score booster'],
+  },
+  {
+    topic: 'ACPDC Gujarat Diploma Engineering Admission: Merit List, Choice Filling & College Selection',
+    category: 'Diploma & DDCET',
+    contentType: 'Admission Updates',
+    examYear: '2026-27',
+    keywords: ['acpdc diploma admission', 'gujarat polytechnic choice filling', 'diploma merit list'],
+  },
+  {
+    topic: 'GTU Diploma Engineering Semester Exams: Backlogs Prevention, Practicals & Study Notes',
+    category: 'Diploma & DDCET',
+    contentType: 'Study Materials',
+    examYear: '2026-27',
+    keywords: ['gtu diploma semester exam', 'gtu practical viva tips', 'diploma engineering study'],
+  },
+  {
+    topic: 'Computer & IT Engineering Career Roadmap: DSA, Web Development, AI/ML & Campus Placements',
+    category: 'Degree Engineering',
+    contentType: 'Engineering Academic Updates',
+    examYear: '2026-27',
+    keywords: ['computer engineering roadmap', 'dsa placement preparation', 'gtu computer engineering'],
+  },
+  {
+    topic: 'Mechanical, Civil & Electrical Engineering: Core Subjects, GATE Foundation & PSU Scope',
+    category: 'Degree Engineering',
+    contentType: 'Engineering Academic Updates',
+    examYear: '2026-27',
+    keywords: ['mechanical civil electrical scope', 'gate foundation engineering', 'core engineering careers'],
+  },
+  {
+    topic: 'NDA, NTSE & Science Olympiads: Early Competitive Exam Foundation for School Students',
+    category: 'Competitive Exams',
+    contentType: 'Educational Explainers',
+    examYear: '2026-27',
+    keywords: ['nda exam preparation after 12th', 'science olympiad foundation', 'competitive exams school'],
+  },
 ];
+
+function tokenizeTopic(str) {
+  return new Set(
+    (str || '')
+      .toLowerCase()
+      .replace(/[^a-z0-9\s]/g, ' ')
+      .split(/\s+/)
+      .filter((w) => w.length > 2 && !['and', 'the', 'for', 'with', 'guide', 'complete', 'preparation', 'exam', 'study', '2026', '2027'].includes(w))
+  );
+}
+
+function isTopicAlreadyCovered(candidate, existingTitles) {
+  const normCandidate = (candidate || '').trim().toLowerCase();
+  const candTokens = tokenizeTopic(candidate);
+  for (const existing of existingTitles) {
+    const normExisting = (existing || '').trim().toLowerCase();
+    if (!normExisting) continue;
+    if (normExisting === normCandidate) return true;
+    const existTokens = tokenizeTopic(existing);
+    if (candTokens.size >= 3 && existTokens.size >= 3) {
+      let overlap = 0;
+      for (const t of candTokens) {
+        if (existTokens.has(t)) overlap++;
+      }
+      const jaccard = overlap / (candTokens.size + existTokens.size - overlap);
+      if (jaccard >= 0.55) return true;
+    }
+  }
+  return false;
+}
 
 function parseRssItems(xmlText, sourceName, region) {
   const items = [];
@@ -175,10 +299,46 @@ export async function runMarketResearchAgent() {
     }
 
     const researchStore = getAgentStore('research', { reports: [], usedTopics: [] });
-    const usedSet = new Set((researchStore.usedTopics || []).map((t) => t.toLowerCase()));
-    const selectedCurriculum =
-      CURATED_ACADEMIC_CURRICULUM.find((c) => !usedSet.has(c.topic.toLowerCase())) ||
-      CURATED_ACADEMIC_CURRICULUM[Math.floor(Math.random() * CURATED_ACADEMIC_CURRICULUM.length)];
+    const existingBlogPosts = readJson(path.join(CONTENT_DIR, 'blogPosts.json'), []);
+    const existingApprovals = getAgentStore('approvals', []).filter((a) => a.approvalStatus !== 'rejected');
+    const existingTitles = Array.from(
+      new Set([
+        ...(researchStore.usedTopics || []),
+        ...(researchStore.reports || []).map((r) => r.recommendedTopic),
+        ...existingBlogPosts.map((p) => p.title),
+        ...existingApprovals.map((a) => a.article?.title),
+      ].filter(Boolean))
+    );
+
+    let selectedCurriculum = CURATED_ACADEMIC_CURRICULUM.find(
+      (c) => !isTopicAlreadyCovered(c.topic, existingTitles)
+    );
+
+    if (!selectedCurriculum && hasLlmCredentials()) {
+      try {
+        const recentHeadlines = liveNews.slice(0, 5).map((n) => `- ${n.headline}`).join('\n');
+        const llmTopic = await generateWithLLM({
+          systemPrompt:
+            'You are an Indian Academic Content Strategist. Suggest ONE completely new, unique educational blog topic (Std 8-12, JEE, NEET, GUJCET, Diploma/DDCET, Degree Engineering, or CUET) that does NOT overlap with any existing topics. Return JSON: {"topic": string, "category": "School Education (Std 8-12)"|"JEE Main & Advanced"|"NEET UG"|"GUJCET"|"Diploma & DDCET"|"Degree Engineering"|"Competitive Exams", "contentType": string, "keywords": string[]}',
+          userPrompt: `Avoid all of these already covered topics:\n${existingTitles.slice(0, 25).map((t) => `- ${t}`).join('\n')}\nRecent education headlines:\n${recentHeadlines || 'None'}`,
+          jsonMode: true,
+          temperature: 0.7,
+        });
+        if (llmTopic?.topic && !isTopicAlreadyCovered(llmTopic.topic, existingTitles)) {
+          selectedCurriculum = {
+            topic: llmTopic.topic,
+            category: llmTopic.category || 'School Education (Std 8-12)',
+            contentType: llmTopic.contentType || 'Exam Preparation Guides',
+            examYear: '2026-27',
+            keywords: Array.isArray(llmTopic.keywords) ? llmTopic.keywords : ['education guide'],
+          };
+        }
+      } catch { /* fallback below */ }
+    }
+
+    if (!selectedCurriculum) {
+      selectedCurriculum = CURATED_ACADEMIC_CURRICULUM[Math.floor(Math.random() * CURATED_ACADEMIC_CURRICULUM.length)];
+    }
 
     const officialSources = (OFFICIAL_PORTALS[selectedCurriculum.category] || OFFICIAL_PORTALS['School Education (Std 8-12)']).map((s) => ({
       ...s,

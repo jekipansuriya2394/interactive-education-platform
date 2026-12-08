@@ -75,14 +75,35 @@ export function validateQualityControl(article, existingPosts = []) {
     failures.push(...accuracy.issues);
   }
 
+  const tokenize = (str) =>
+    new Set(
+      (str || '')
+        .toLowerCase()
+        .replace(/[^a-z0-9\s]/g, ' ')
+        .split(/\s+/)
+        .filter((w) => w.length > 2 && !['and', 'the', 'for', 'with', 'guide', 'complete', 'preparation', 'exam'].includes(w))
+    );
+
   const normalizedTitle = (article.title || '').trim().toLowerCase();
-  const dup = existingPosts.some(
-    (p) =>
-      p.slug === article.slug ||
-      (p.title || '').trim().toLowerCase() === normalizedTitle
-  );
+  const titleTokens = tokenize(article.title);
+  const dup = existingPosts.some((p) => {
+    if (!p) return false;
+    if (p.slug === article.slug) return true;
+    const pTitle = (p.title || '').trim().toLowerCase();
+    if (pTitle && pTitle === normalizedTitle) return true;
+    const pTokens = tokenize(p.title);
+    if (titleTokens.size >= 3 && pTokens.size >= 3) {
+      let overlap = 0;
+      for (const t of titleTokens) {
+        if (pTokens.has(t)) overlap++;
+      }
+      const jaccard = overlap / (titleTokens.size + pTokens.size - overlap);
+      if (jaccard >= 0.65) return true;
+    }
+    return false;
+  });
   if (dup) {
-    failures.push(`Duplicate article detected for slug "${article.slug}"`);
+    failures.push(`Duplicate or near-duplicate article detected for "${article.title}"`);
   }
 
   return {

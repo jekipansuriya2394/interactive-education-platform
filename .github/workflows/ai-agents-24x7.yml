@@ -89,7 +89,7 @@ jobs:
           GA4_PROPERTY_ID: ${{ secrets.GA4_PROPERTY_ID }}
           GSC_SITE_URL: ${{ secrets.GSC_SITE_URL }}
           GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
-          SITE_URL: https://jekipansuriya2394.github.io/interactive-education-platform
+          SITE_URL: https://nobleedu.in
         run: |
           if [ -n "${{ steps.pick_mode.outputs.agent }}" ]; then
             node agents/runner.mjs --agent "${{ steps.pick_mode.outputs.agent }}"

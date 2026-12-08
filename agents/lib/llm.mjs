@@ -12,7 +12,7 @@ export async function generateWithLLM({ systemPrompt, userPrompt, jsonMode = fal
   const openaiKey = process.env.OPENAI_API_KEY;
 
   if (geminiKey) {
-    const model = process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite';
+    const model = process.env.GEMINI_MODEL || 'gemini-2.5-flash';
     const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(geminiKey)}`;
     const body = {
       systemInstruction: systemPrompt ? { parts: [{ text: systemPrompt }] } : undefined,
@@ -32,8 +32,10 @@ export async function generateWithLLM({ systemPrompt, userPrompt, jsonMode = fal
       throw new Error(`Gemini API error (${res.status}): ${errText.slice(0, 200)}`);
     }
     const data = await res.json();
-    const text = data?.candidates?.[0]?.content?.parts?.[0]?.text || '';
-    return jsonMode ? JSON.parse(text) : text;
+    const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text || '';
+    if (!jsonMode) return rawText;
+    const cleaned = rawText.replace(/^```(?:json)?\s*/i, '').replace(/```\s*$/i, '').trim();
+    return JSON.parse(cleaned);
   }
 
   if (openaiKey) {

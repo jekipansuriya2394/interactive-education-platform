@@ -62,9 +62,12 @@ export async function runSupervisorPipeline(mode = 'content_production') {
         content: `${draft.content}\n<figure class="blog-figure"><img src="${media.supportingImage}" alt="${media.supportingAlt}" /><figcaption>${media.supportingAlt}</figcaption></figure>`,
       };
 
-      // Step 5: Supervisor Quality Control Gate
+      // Step 5: Supervisor Quality Control Gate (check both published posts and pending/approved queue)
       const existingPosts = readJson(path.join(CONTENT_DIR, 'blogPosts.json'), []);
-      const qc = validateQualityControl(enrichedArticle, existingPosts);
+      const existingApprovals = getAgentStore('approvals', [])
+        .filter((a) => a.approvalStatus !== 'rejected' && a.article)
+        .map((a) => a.article);
+      const qc = validateQualityControl(enrichedArticle, [...existingPosts, ...existingApprovals]);
       if (!qc.passed) {
         throw new Error(`Supervisor QC failed: ${qc.failures.join('; ')}`);
       }
