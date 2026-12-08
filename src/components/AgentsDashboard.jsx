@@ -262,7 +262,7 @@ export default function AgentsDashboard({ showToast }) {
         const nowIso = new Date().toISOString();
         const updatedApprovals = approvalsList.map((a) =>
           a.id === approvalId
-            ? { ...a, approvalStatus: action === 'approve' ? 'approved' : 'rejected', reviewedAt: nowIso }
+            ? { ...a, approvalStatus: action === 'approve' ? 'published' : 'rejected', reviewedAt: nowIso }
             : a
         );
 
@@ -555,18 +555,18 @@ export default function AgentsDashboard({ showToast }) {
             </button>
           </div>
 
-          {(state?.approvals || []).length === 0 ? (
-            <div className="ap-card ap-empty"><p>No articles in the Approval Centre yet. Run "Full Content Pipeline" to generate a draft.</p></div>
+          {pendingApprovals.length === 0 ? (
+            <div className="ap-card ap-empty">
+              <p>All caught up! No pending articles waiting for approval. Run "Full Content Pipeline" to generate a new draft.</p>
+            </div>
           ) : (
             <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
-              {(state?.approvals || []).map((item) => (
-                <div key={item.id} className="ap-card" style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
+              {pendingApprovals.map((item) => (
+                <div key={item.id} className="ap-card" style={{ display: 'flex', flexDirection: 'column', gap: 12, borderLeft: '3px solid #F59E0B' }}>
                   <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: 12, flexWrap: 'wrap' }}>
                     <div>
                       <div style={{ display: 'flex', gap: 8, alignItems: 'center', marginBottom: 6 }}>
-                        <span className={`ap-badge ${item.approvalStatus === 'published' ? 'ap-badge-green' : item.approvalStatus === 'rejected' ? '' : 'ap-badge-purple'}`}>
-                          {item.approvalStatus.toUpperCase()}
-                        </span>
+                        <span className="ap-badge ap-badge-purple">PENDING APPROVAL</span>
                         <span className="ap-badge">{item.article?.category}</span>
                         {item.qcPassed && <span className="ap-badge ap-badge-green">QC Passed</span>}
                       </div>
@@ -577,16 +577,12 @@ export default function AgentsDashboard({ showToast }) {
                       <button type="button" className="ap-btn ap-btn-secondary ap-btn-sm" onClick={() => setPreviewArticle(previewArticle?.id === item.id ? null : item)}>
                         {previewArticle?.id === item.id ? 'Hide Preview' : 'Preview Article'}
                       </button>
-                      {item.approvalStatus === 'pending' && (
-                        <>
-                          <button type="button" className="ap-btn ap-btn-primary ap-btn-sm" onClick={() => handleApproval(item.id, 'approve')}>
-                            <FiCheck size={14} /> Approve &amp; Publish
-                          </button>
-                          <button type="button" className="ap-btn ap-btn-danger ap-btn-sm" onClick={() => handleApproval(item.id, 'reject')}>
-                            <FiX size={14} /> Reject
-                          </button>
-                        </>
-                      )}
+                      <button type="button" className="ap-btn ap-btn-primary ap-btn-sm" onClick={() => handleApproval(item.id, 'approve')}>
+                        <FiCheck size={14} /> Approve &amp; Publish
+                      </button>
+                      <button type="button" className="ap-btn ap-btn-danger ap-btn-sm" onClick={() => handleApproval(item.id, 'reject')}>
+                        <FiX size={14} /> Reject
+                      </button>
                     </div>
                   </div>
                   {previewArticle?.id === item.id && (
@@ -599,6 +595,37 @@ export default function AgentsDashboard({ showToast }) {
                   )}
                 </div>
               ))}
+            </div>
+          )}
+
+          {(state?.approvals || []).some((a) => a.approvalStatus !== 'pending') && (
+            <div className="ap-card" style={{ marginTop: 8 }}>
+              <h3 className="ap-card-title" style={{ marginBottom: 12 }}>
+                Published &amp; Reviewed History ({(state?.approvals || []).filter((a) => a.approvalStatus !== 'pending').length})
+              </h3>
+              <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
+                {(state?.approvals || [])
+                  .filter((a) => a.approvalStatus !== 'pending')
+                  .map((item) => {
+                    const isPub = item.approvalStatus === 'published' || item.approvalStatus === 'approved';
+                    return (
+                      <div key={item.id} style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 12, padding: '12px 14px', borderRadius: 10, background: 'var(--ap-bg)', border: '1px solid var(--ap-border)', flexWrap: 'wrap' }}>
+                        <div style={{ minWidth: 0, flex: 1 }}>
+                          <div style={{ display: 'flex', gap: 8, alignItems: 'center', marginBottom: 4 }}>
+                            <span className={`ap-badge ${isPub ? 'ap-badge-green' : ''}`} style={!isPub ? { background: 'rgba(239,68,68,0.15)', color: '#F87171' } : {}}>
+                              {isPub ? 'PUBLISHED TO /BLOG & BLOG POSTS' : 'REJECTED'}
+                            </span>
+                            <span className="ap-badge">{item.article?.category}</span>
+                          </div>
+                          <div style={{ fontWeight: 600, fontSize: 14, color: 'var(--ap-text)' }}>{item.article?.title}</div>
+                        </div>
+                        <button type="button" className="ap-btn ap-btn-secondary ap-btn-sm" onClick={() => setPreviewArticle(previewArticle?.id === item.id ? null : item)}>
+                          {previewArticle?.id === item.id ? 'Hide Preview' : 'Preview'}
+                        </button>
+                      </div>
+                    );
+                  })}
+              </div>
             </div>
           )}
         </div>
