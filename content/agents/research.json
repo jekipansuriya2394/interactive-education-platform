@@ -1,6 +1,83 @@
 {
   "reports": [
     {
+      "id": "res_1796829339295",
+      "createdAt": "2026-12-09T15:15:39.295Z",
+      "lastVerifiedAt": "2026-12-09T15:15:39.295Z",
+      "recommendedTopic": "JEE Main Physics & Chemistry: How to Avoid Negative Marking and Boost Accuracy",
+      "category": "JEE Main & Advanced",
+      "contentType": "Exam Preparation Guides",
+      "examYear": "2026-27",
+      "keywords": [
+        "jee negative marking strategy",
+        "jee mock test analysis",
+        "jee accuracy tips"
+      ],
+      "educationalAngles": [
+        "Structured syllabus & concept breakdown for JEE Main & Advanced (2026-27)",
+        "Official verification steps, important question areas, and common student mistakes to avoid"
+      ],
+      "sources": [
+        {
+          "source": "NTA JEE Main Portal",
+          "headline": "JEE Main Official Information Bulletins & Notices",
+          "url": "https://jeemain.nta.nic.in/",
+          "notificationDate": "2026-12-09",
+          "lastVerifiedAt": "2026-12-09T15:15:39.199Z",
+          "isOfficial": true
+        },
+        {
+          "source": "JEE Advanced Portal",
+          "headline": "JEE Advanced Official Eligibility & Exam Portal",
+          "url": "https://jeeadv.ac.in/",
+          "notificationDate": "2026-12-09",
+          "lastVerifiedAt": "2026-12-09T15:15:39.199Z",
+          "isOfficial": true
+        },
+        {
+          "source": "NTA Official",
+          "headline": "National Testing Agency Public Notices",
+          "url": "https://www.nta.ac.in/",
+          "notificationDate": "2026-12-09",
+          "lastVerifiedAt": "2026-12-09T15:15:39.199Z",
+          "isOfficial": true
+        },
+        {
+          "headline": "NTA to shift official website to nta.gov.in, JEE Main, NEET UG, CUET and UGC NET updates to get a centralised platform: Check complete details here",
+          "url": "https://timesofindia.indiatimes.com/education/news/nta-to-shift-official-website-to-nta-gov-in-jee-main-neet-ug-cuet-and-ugc-net-updates-to-get-a-centralised-platform-check-complete-details-here/articleshow/136595656.cms",
+          "notificationDate": "2026-12-09",
+          "lastVerifiedAt": "2026-12-09T15:15:38.993Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "US workplace paradox: 60% of employees satisfied with jobs, but over half struggle with stress, anxiety and burnout",
+          "url": "https://timesofindia.indiatimes.com/education/news/us-workplace-paradox-60-of-employees-satisfied-with-jobs-but-over-half-struggle-with-stress-anxiety-and-burnout/articleshow/136593887.cms",
+          "notificationDate": "2026-12-09",
+          "lastVerifiedAt": "2026-12-09T15:15:38.993Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "New Zealand international education surges past NZ$5 billion as university enrolments jump 12%: Why students are picking NZ over Australia for 2027",
+          "url": "https://timesofindia.indiatimes.com/education/news/new-zealand-international-education-surges-past-nz5-billion-as-university-enrolments-jump-12-why-students-are-picking-nz-over-australia-for-2027/articleshow/136589955.cms",
+          "notificationDate": "2026-12-09",
+          "lastVerifiedAt": "2026-12-09T15:15:38.993Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "Delhi Cabinet relaxes PC-PNDT training eligibility, allows MBBS graduates from outside Delhi to apply for vacant seats",
+          "url": "https://timesofindia.indiatimes.com/education/news/delhi-cabinet-relaxes-pc-pndt-training-eligibility-allows-mbbs-graduates-from-outside-delhi-to-apply-for-vacant-seats/articleshow/136591310.cms",
+          "notificationDate": "2026-12-09",
+          "lastVerifiedAt": "2026-12-09T15:15:38.993Z",
+          "source": "Times of India Education",
+          "region": "India"
+        }
+      ],
+      "verifiedCount": 7
+    },
+    {
       "id": "res_1796744846634",
       "createdAt": "2026-12-08T15:47:26.634Z",
       "lastVerifiedAt": "2026-12-08T15:47:26.634Z",
@@ -1125,6 +1202,7 @@
     }
   ],
   "usedTopics": [
+    "JEE Main Physics & Chemistry: How to Avoid Negative Marking and Boost Accuracy",
     "JEE Main Mathematics: Calculus, Coordinate Geometry & Algebra Scoring Strategy",
     "GSEB SSC Class 10 Science & Maths Model Paper Practice and Time Management Tips",
     "Class 11 & 12 Chemistry: Organic Mechanisms, Named Reactions & Inorganic Revision Plan",
