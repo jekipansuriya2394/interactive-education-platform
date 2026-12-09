@@ -1,6 +1,75 @@
 {
   "reports": [
     {
+      "id": "res_1796840095838",
+      "createdAt": "2026-12-09T18:14:55.838Z",
+      "lastVerifiedAt": "2026-12-09T18:14:55.838Z",
+      "recommendedTopic": "NEET UG Biology Line-by-Line NCERT Mastery: Botany & Zoology High-Yield Topics",
+      "category": "NEET UG",
+      "contentType": "Study Materials",
+      "examYear": "2026-27",
+      "keywords": [
+        "neet biology ncert line by line",
+        "neet botany zoology weightage",
+        "neet 340+ biology"
+      ],
+      "educationalAngles": [
+        "Structured syllabus & concept breakdown for NEET UG (2026-27)",
+        "Official verification steps, important question areas, and common student mistakes to avoid"
+      ],
+      "sources": [
+        {
+          "source": "NTA NEET UG Portal",
+          "headline": "NEET UG Official Notifications & Syllabus",
+          "url": "https://neet.nta.nic.in/",
+          "notificationDate": "2026-12-09",
+          "lastVerifiedAt": "2026-12-09T18:14:55.718Z",
+          "isOfficial": true
+        },
+        {
+          "source": "NTA Official",
+          "headline": "National Testing Agency Medical Entrance Notices",
+          "url": "https://www.nta.ac.in/",
+          "notificationDate": "2026-12-09",
+          "lastVerifiedAt": "2026-12-09T18:14:55.718Z",
+          "isOfficial": true
+        },
+        {
+          "headline": "WBCHSE Class 12 4th Semester routine 2027 released; check complete subject-wise exam schedule and supplementary dates",
+          "url": "https://timesofindia.indiatimes.com/education/news/wbchse-class-12-4th-semester-routine-2027-released-check-complete-subject-wise-exam-schedule-and-supplementary-dates/articleshow/136600400.cms",
+          "notificationDate": "2026-12-09",
+          "lastVerifiedAt": "2026-12-09T18:14:55.498Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "JNU to notify 19 additional PhD seats for 2026-27 session amid reservation row; application portal to reopen",
+          "url": "https://timesofindia.indiatimes.com/education/news/jnu-to-notify-19-additional-phd-seats-for-2026-27-session-amid-reservation-row-application-portal-to-reopen/articleshow/136596612.cms",
+          "notificationDate": "2026-12-09",
+          "lastVerifiedAt": "2026-12-09T18:14:55.498Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "NTA to shift official website to nta.gov.in, JEE Main, NEET UG, CUET and UGC NET updates to get a centralised platform: Check complete details here",
+          "url": "https://timesofindia.indiatimes.com/education/news/nta-to-shift-official-website-to-nta-gov-in-jee-main-neet-ug-cuet-and-ugc-net-updates-to-get-a-centralised-platform-check-complete-details-here/articleshow/136595656.cms",
+          "notificationDate": "2026-12-09",
+          "lastVerifiedAt": "2026-12-09T18:14:55.498Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "US workplace paradox: 60% of employees satisfied with jobs, but over half struggle with stress, anxiety and burnout",
+          "url": "https://timesofindia.indiatimes.com/education/news/us-workplace-paradox-60-of-employees-satisfied-with-jobs-but-over-half-struggle-with-stress-anxiety-and-burnout/articleshow/136593887.cms",
+          "notificationDate": "2026-12-09",
+          "lastVerifiedAt": "2026-12-09T18:14:55.498Z",
+          "source": "Times of India Education",
+          "region": "India"
+        }
+      ],
+      "verifiedCount": 6
+    },
+    {
       "id": "res_1796829339295",
       "createdAt": "2026-12-09T15:15:39.295Z",
       "lastVerifiedAt": "2026-12-09T15:15:39.295Z",
@@ -1202,6 +1271,7 @@
     }
   ],
   "usedTopics": [
+    "NEET UG Biology Line-by-Line NCERT Mastery: Botany & Zoology High-Yield Topics",
     "JEE Main Physics & Chemistry: How to Avoid Negative Marking and Boost Accuracy",
     "JEE Main Mathematics: Calculus, Coordinate Geometry & Algebra Scoring Strategy",
     "GSEB SSC Class 10 Science & Maths Model Paper Practice and Time Management Tips",

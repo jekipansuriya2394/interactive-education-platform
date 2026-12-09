@@ -1,5 +1,53 @@
 [
   {
+    "id": "1796840095960_m56wr",
+    "timestamp": "2026-12-09T18:14:55.960Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"content_production\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1796840095959_qajc8",
+    "timestamp": "2026-12-09T18:14:55.959Z",
+    "level": "info",
+    "agentId": "contentPublisher",
+    "message": "Auto-published \"NEET UG Biology Line-by-Line NCERT Mastery: Botany & Zoology High-Yield Topics\" (/blog).",
+    "meta": {}
+  },
+  {
+    "id": "1796840095951_d9fym",
+    "timestamp": "2026-12-09T18:14:55.951Z",
+    "level": "info",
+    "agentId": "mediaCreator",
+    "message": "Generated educational featured image and study roadmap for \"neet-ug-biology-line-by-line-ncert-mastery-botany-\".",
+    "meta": {}
+  },
+  {
+    "id": "1796840095948_njxsv",
+    "timestamp": "2026-12-09T18:14:55.948Z",
+    "level": "info",
+    "agentId": "blogWriter",
+    "message": "Generated academic article draft: \"NEET UG Biology Line-by-Line NCERT Mastery: Botany & Zoology High-Yield Topics\" (NEET UG).",
+    "meta": {}
+  },
+  {
+    "id": "1796840095845_bkbfc",
+    "timestamp": "2026-12-09T18:14:55.845Z",
+    "level": "info",
+    "agentId": "seoGrowth",
+    "message": "SEO audit completed across 5 articles.",
+    "meta": {}
+  },
+  {
+    "id": "1796840095840_tbwix",
+    "timestamp": "2026-12-09T18:14:55.840Z",
+    "level": "info",
+    "agentId": "marketResearch",
+    "message": "Education research completed for \"NEET UG Biology Line-by-Line NCERT Mastery: Botany & Zoology High-Yield Topics\" (NEET UG).",
+    "meta": {}
+  },
+  {
     "id": "1796829339303_x9upy",
     "timestamp": "2026-12-09T15:15:39.303Z",
     "level": "info",
