@@ -1,0 +1,24 @@
+[
+  {
+    "id": "1",
+    "password": "Noble2026@",
+    "permissions": [
+      "dashboard",
+      "announcements",
+      "results",
+      "gallery",
+      "testimonials",
+      "courses",
+      "stats",
+      "features",
+      "contactInfo",
+      "inquiries",
+      "settings",
+      "popup",
+      "videos",
+      "pagePhotos"
+    ],
+    "role": "superadmin",
+    "username": "nobleedudigital@gmail.com"
+  }
+]
