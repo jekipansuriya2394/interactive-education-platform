@@ -1,6 +1,36 @@
 {
   "audits": [
     {
+      "id": "seo_1796922420096",
+      "auditedAt": "2026-12-10T17:07:00.096Z",
+      "totalPostsAudited": 8,
+      "cannibalizationWarnings": [],
+      "missingMetaSlugs": [],
+      "recommendations": [
+        "Continue building topic clusters around GSEB/CBSE Std 8-12, JEE Main, NEET UG, GUJCET, DDCET, and GTU Engineering."
+      ],
+      "latestOptimization": {
+        "optimizedTitle": "GUJCET Physics, Chemistry & Maths/Biology MCQ Speed and Accuracy Blueprint",
+        "keywords": [
+          "gujcet mcq practice",
+          "gujcet board percentage weightage",
+          "gujcet score booster"
+        ],
+        "schemaMarkup": {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "GUJCET Physics, Chemistry & Maths/Biology MCQ Speed and Accuracy Blueprint",
+          "description": "Academic guide on GUJCET Physics, Chemistry & Maths/Biology MCQ Speed and Accuracy Blueprint",
+          "author": {
+            "@type": "Organization",
+            "name": "Noble Education"
+          },
+          "datePublished": "2026-12-10T17:07:00.096Z"
+        },
+        "seoScore": 94
+      }
+    },
+    {
       "id": "seo_1796896169029",
       "auditedAt": "2026-12-10T09:49:29.029Z",
       "totalPostsAudited": 6,
@@ -528,6 +558,8 @@
     "jee main chapter weightage",
     "neet ug ncert biology",
     "ddcet syllabus pattern",
-    "class 12 physics derivations"
+    "class 12 physics derivations",
+    "events",
+    "education tips"
   ]
 }

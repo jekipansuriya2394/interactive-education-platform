@@ -1,5 +1,29 @@
 [
   {
+    "id": "1796922420098_1xe4b",
+    "timestamp": "2026-12-10T17:07:00.098Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"morning_research\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1796922420097_9itws",
+    "timestamp": "2026-12-10T17:07:00.097Z",
+    "level": "info",
+    "agentId": "seoGrowth",
+    "message": "SEO audit completed across 8 articles.",
+    "meta": {}
+  },
+  {
+    "id": "1796922420094_64pth",
+    "timestamp": "2026-12-10T17:07:00.094Z",
+    "level": "info",
+    "agentId": "marketResearch",
+    "message": "Education research completed for \"GUJCET Physics, Chemistry & Maths/Biology MCQ Speed and Accuracy Blueprint\" (GUJCET).",
+    "meta": {}
+  },
+  {
     "id": "1796907041781_fuk72",
     "timestamp": "2026-12-10T12:50:41.782Z",
     "level": "info",

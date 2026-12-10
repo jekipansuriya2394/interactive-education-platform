@@ -1,6 +1,75 @@
 {
   "reports": [
     {
+      "id": "res_1796922420093",
+      "createdAt": "2026-12-10T17:07:00.093Z",
+      "lastVerifiedAt": "2026-12-10T17:07:00.093Z",
+      "recommendedTopic": "GUJCET Physics, Chemistry & Maths/Biology MCQ Speed and Accuracy Blueprint",
+      "category": "GUJCET",
+      "contentType": "Exam Preparation Guides",
+      "examYear": "2026-27",
+      "keywords": [
+        "gujcet mcq practice",
+        "gujcet board percentage weightage",
+        "gujcet score booster"
+      ],
+      "educationalAngles": [
+        "Structured syllabus & concept breakdown for GUJCET (2026-27)",
+        "Official verification steps, important question areas, and common student mistakes to avoid"
+      ],
+      "sources": [
+        {
+          "source": "GUJCET GSEB Portal",
+          "headline": "GUJCET Official Registration & Exam Updates",
+          "url": "https://gujcet.gseb.org/",
+          "notificationDate": "2026-12-10",
+          "lastVerifiedAt": "2026-12-10T17:06:59.948Z",
+          "isOfficial": true
+        },
+        {
+          "source": "ACPC Gujarat",
+          "headline": "ACPC Degree Engineering & Pharmacy Admissions",
+          "url": "https://acpc.gujarat.gov.in/",
+          "notificationDate": "2026-12-10",
+          "lastVerifiedAt": "2026-12-10T17:06:59.948Z",
+          "isOfficial": true
+        },
+        {
+          "headline": "From pushing away a plate in Texas to funding meals and mental-health aid in India: Meet the Indian-American teens turning essays into impact",
+          "url": "https://timesofindia.indiatimes.com/education/news/from-pushing-away-a-plate-in-texas-to-funding-meals-and-mental-health-aid-in-india-meet-the-indian-american-teens-turning-essays-into-impact/articleshow/136617984.cms",
+          "notificationDate": "2026-12-10",
+          "lastVerifiedAt": "2026-12-10T17:06:59.761Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "Two Indian-American teens win top honours in US essay contest: Meet Naga Prerani and Adhitri, using their writing to address India's social challenges",
+          "url": "https://timesofindia.indiatimes.com/education/news/two-indian-american-teens-win-top-honours-in-us-essay-contest-meet-naga-prerani-and-adhitri-using-their-writing-to-address-indias-social-challenges/articleshow/136620034.cms",
+          "notificationDate": "2026-12-10",
+          "lastVerifiedAt": "2026-12-10T17:06:59.761Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "Meet the Indian-American teens winning a US essay competition: How Aditi Soham and Vedanth Ananth are supporting education and fighting hunger in India",
+          "url": "https://timesofindia.indiatimes.com/education/news/meet-the-indian-american-teens-winning-a-us-essay-competition-how-aditi-soham-and-vedanth-ananth-are-supporting-education-and-fighting-hunger-in-india/articleshow/136619332.cms",
+          "notificationDate": "2026-12-10",
+          "lastVerifiedAt": "2026-12-10T17:06:59.761Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "UP Police Constable recruitment 2026: Notification released for 2,954 posts; registration begins tomorrow at uppbpb.gov.in",
+          "url": "https://timesofindia.indiatimes.com/education/news/up-police-constable-recruitment-2026-notification-released-for-2954-posts-registration-begins-tomorrow-at-uppbpb-gov-in/articleshow/136620929.cms",
+          "notificationDate": "2026-12-10",
+          "lastVerifiedAt": "2026-12-10T17:06:59.761Z",
+          "source": "Times of India Education",
+          "region": "India"
+        }
+      ],
+      "verifiedCount": 6
+    },
+    {
       "id": "res_1796896169023",
       "createdAt": "2026-12-10T09:49:29.023Z",
       "lastVerifiedAt": "2026-12-10T09:49:29.023Z",
@@ -1340,6 +1409,7 @@
     }
   ],
   "usedTopics": [
+    "GUJCET Physics, Chemistry & Maths/Biology MCQ Speed and Accuracy Blueprint",
     "MBBS & BDS Admission Counselling Guide: All India Quota vs Gujarat State Quota Process",
     "NEET UG Biology Line-by-Line NCERT Mastery: Botany & Zoology High-Yield Topics",
     "JEE Main Physics & Chemistry: How to Avoid Negative Marking and Boost Accuracy",
