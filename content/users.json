@@ -20,5 +20,15 @@
     ],
     "role": "superadmin",
     "username": "nobleedudigital@gmail.com"
+  },
+  {
+    "id": "1796898772112",
+    "username": "Admin",
+    "password": "Admin@123",
+    "role": "staff",
+    "permissions": [
+      "dashboard",
+      "inquiries:view"
+    ]
   }
 ]
