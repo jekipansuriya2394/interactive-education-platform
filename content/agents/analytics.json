@@ -1,35 +1,35 @@
 {
   "latest": {
-    "id": "ana_1796777669121",
-    "generatedAt": "2026-12-09T00:54:29.121Z",
+    "id": "ana_1796879504071",
+    "generatedAt": "2026-12-10T05:11:44.071Z",
     "period": "daily",
     "integrations": {
       "googleAnalytics4": "Connected",
       "googleSearchConsole": "Connected"
     },
     "metrics": {
-      "publishedArticles": 5,
-      "trackedKeywords": 4,
+      "publishedArticles": 6,
+      "trackedKeywords": 5,
       "uptimePct": 100,
-      "avgLatencyMs": 143,
-      "activeUsers28d": 76,
-      "pageViews28d": 1122,
-      "bounceRate": 0.4909090909090909,
-      "avgSessionDurationSec": 296,
-      "clicks28d": 4,
-      "impressions28d": 35,
-      "ctrPct": 11.43,
+      "avgLatencyMs": 302,
+      "activeUsers28d": 99,
+      "pageViews28d": 1153,
+      "bounceRate": 0.562962962962963,
+      "avgSessionDurationSec": 254,
+      "clicks28d": 5,
+      "impressions28d": 40,
+      "ctrPct": 12.5,
       "topQueries": [
         {
           "query": "noble education",
-          "clicks": 2,
-          "impressions": 9,
-          "position": 1.7
+          "clicks": 3,
+          "impressions": 10,
+          "position": 1.6
         },
         {
           "query": "noble education vadodara",
           "clicks": 2,
-          "impressions": 4,
+          "impressions": 5,
           "position": 1
         },
         {
@@ -54,37 +54,37 @@
     },
     "topBlogs": [
       {
+        "title": "NEET UG Biology Line-by-Line NCERT Mastery: Botany & Zoology High-Yield Topics",
+        "slug": "neet-ug-biology-line-by-line-ncert-mastery-botany-zoology-high-yield-topics-5947",
+        "category": "NEET UG",
+        "readTimeMinutes": 6,
+        "seoScore": 92
+      },
+      {
         "title": "JEE Main Mathematics: Calculus, Coordinate Geometry & Algebra Scoring Strategy",
         "slug": "jee-main-mathematics-calculus-coordinate-geometry-algebra-scoring-strategy-6715",
         "category": "JEE Main & Advanced",
         "readTimeMinutes": 6,
-        "seoScore": 92
+        "seoScore": 89
       },
       {
         "title": "JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap",
         "slug": "jee-main-advanced-chapter-wise-weightage-exam-pattern-preparation-roadmap-0301",
         "category": "JEE Main & Advanced",
         "readTimeMinutes": 6,
-        "seoScore": 89
+        "seoScore": 86
       },
       {
         "title": "NEET UG Biology, Physics & Chemistry NCERT-Focused Preparation Guide",
         "slug": "neet-ug-ncert-biology-physics-chemistry-preparation-guide",
         "category": "NEET UG",
         "readTimeMinutes": 6,
-        "seoScore": 86
+        "seoScore": 83
       },
       {
         "title": "DDCET & Gujarat Diploma-to-Degree Engineering Lateral Entry: Syllabus & Preparation Guide",
         "slug": "ddcet-gujarat-diploma-to-degree-engineering-lateral-entry-syllabus-preparat-7066",
         "category": "Diploma & DDCET",
-        "readTimeMinutes": 6,
-        "seoScore": 83
-      },
-      {
-        "title": "CBSE & GSEB Class 12 Physics High-Weightage Chapters, Derivations & Numericals Strategy",
-        "slug": "cbse-gseb-class-12-physics-high-weightage-chapters-derivations-numericals-s-0468",
-        "category": "School Education (Std 8-12)",
         "readTimeMinutes": 6,
         "seoScore": 80
       }
@@ -92,6 +92,98 @@
     "recommendations": []
   },
   "history": [
+    {
+      "id": "ana_1796879504071",
+      "generatedAt": "2026-12-10T05:11:44.071Z",
+      "period": "daily",
+      "integrations": {
+        "googleAnalytics4": "Connected",
+        "googleSearchConsole": "Connected"
+      },
+      "metrics": {
+        "publishedArticles": 6,
+        "trackedKeywords": 5,
+        "uptimePct": 100,
+        "avgLatencyMs": 302,
+        "activeUsers28d": 99,
+        "pageViews28d": 1153,
+        "bounceRate": 0.562962962962963,
+        "avgSessionDurationSec": 254,
+        "clicks28d": 5,
+        "impressions28d": 40,
+        "ctrPct": 12.5,
+        "topQueries": [
+          {
+            "query": "noble education",
+            "clicks": 3,
+            "impressions": 10,
+            "position": 1.6
+          },
+          {
+            "query": "noble education vadodara",
+            "clicks": 2,
+            "impressions": 5,
+            "position": 1
+          },
+          {
+            "query": "be education",
+            "clicks": 0,
+            "impressions": 1,
+            "position": 47
+          },
+          {
+            "query": "best gseb school in vadodara",
+            "clicks": 0,
+            "impressions": 1,
+            "position": 14
+          },
+          {
+            "query": "coaching classes in vadodara",
+            "clicks": 0,
+            "impressions": 1,
+            "position": 121
+          }
+        ]
+      },
+      "topBlogs": [
+        {
+          "title": "NEET UG Biology Line-by-Line NCERT Mastery: Botany & Zoology High-Yield Topics",
+          "slug": "neet-ug-biology-line-by-line-ncert-mastery-botany-zoology-high-yield-topics-5947",
+          "category": "NEET UG",
+          "readTimeMinutes": 6,
+          "seoScore": 92
+        },
+        {
+          "title": "JEE Main Mathematics: Calculus, Coordinate Geometry & Algebra Scoring Strategy",
+          "slug": "jee-main-mathematics-calculus-coordinate-geometry-algebra-scoring-strategy-6715",
+          "category": "JEE Main & Advanced",
+          "readTimeMinutes": 6,
+          "seoScore": 89
+        },
+        {
+          "title": "JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap",
+          "slug": "jee-main-advanced-chapter-wise-weightage-exam-pattern-preparation-roadmap-0301",
+          "category": "JEE Main & Advanced",
+          "readTimeMinutes": 6,
+          "seoScore": 86
+        },
+        {
+          "title": "NEET UG Biology, Physics & Chemistry NCERT-Focused Preparation Guide",
+          "slug": "neet-ug-ncert-biology-physics-chemistry-preparation-guide",
+          "category": "NEET UG",
+          "readTimeMinutes": 6,
+          "seoScore": 83
+        },
+        {
+          "title": "DDCET & Gujarat Diploma-to-Degree Engineering Lateral Entry: Syllabus & Preparation Guide",
+          "slug": "ddcet-gujarat-diploma-to-degree-engineering-lateral-entry-syllabus-preparat-7066",
+          "category": "Diploma & DDCET",
+          "readTimeMinutes": 6,
+          "seoScore": 80
+        }
+      ],
+      "recommendations": []
+    },
     {
       "id": "ana_1796777669121",
       "generatedAt": "2026-12-09T00:54:29.121Z",
