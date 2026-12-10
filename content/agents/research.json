@@ -1,6 +1,75 @@
 {
   "reports": [
     {
+      "id": "res_1796896169023",
+      "createdAt": "2026-12-10T09:49:29.023Z",
+      "lastVerifiedAt": "2026-12-10T09:49:29.023Z",
+      "recommendedTopic": "MBBS & BDS Admission Counselling Guide: All India Quota vs Gujarat State Quota Process",
+      "category": "NEET UG",
+      "contentType": "Admission Updates",
+      "examYear": "2026-27",
+      "keywords": [
+        "mbbs counselling gujarat",
+        "mcc neet counselling",
+        "medical admission documents"
+      ],
+      "educationalAngles": [
+        "Structured syllabus & concept breakdown for NEET UG (2026-27)",
+        "Official verification steps, important question areas, and common student mistakes to avoid"
+      ],
+      "sources": [
+        {
+          "source": "NTA NEET UG Portal",
+          "headline": "NEET UG Official Notifications & Syllabus",
+          "url": "https://neet.nta.nic.in/",
+          "notificationDate": "2026-12-10",
+          "lastVerifiedAt": "2026-12-10T09:49:28.872Z",
+          "isOfficial": true
+        },
+        {
+          "source": "NTA Official",
+          "headline": "National Testing Agency Medical Entrance Notices",
+          "url": "https://www.nta.ac.in/",
+          "notificationDate": "2026-12-10",
+          "lastVerifiedAt": "2026-12-10T09:49:28.872Z",
+          "isOfficial": true
+        },
+        {
+          "headline": "Crawling on his knees to teach village children: How Bihar's polio survivor Fantoosh Kumar turned his childhood struggles into a teaching mission",
+          "url": "https://timesofindia.indiatimes.com/education/news/crawling-on-his-knees-to-teach-village-children-how-bihars-polio-survivor-fantoosh-kumar-turned-his-childhood-struggles-into-a-teaching-mission/articleshow/136612744.cms",
+          "notificationDate": "2026-12-10",
+          "lastVerifiedAt": "2026-12-10T09:49:28.539Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "Jharkhand HC quashes order cancelling Forest Range Officer, ACF recruitment; asks state to proceed with appointments",
+          "url": "https://timesofindia.indiatimes.com/education/news/jharkhand-hc-quashes-order-cancelling-forest-range-officer-acf-recruitment-asks-state-to-proceed-with-appointments/articleshow/136616465.cms",
+          "notificationDate": "2026-12-10",
+          "lastVerifiedAt": "2026-12-10T09:49:28.539Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "Want to become a successful engineer? 12 career lessons that can help you build skills, learn from mistakes and grow professionally",
+          "url": "https://timesofindia.indiatimes.com/education/news/want-to-become-a-successful-engineer-12-career-lessons-that-can-help-you-build-skills-learn-from-mistakes-and-grow-professionally/articleshow/136614645.cms",
+          "notificationDate": "2026-12-10",
+          "lastVerifiedAt": "2026-12-10T09:49:28.539Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "Keralam Assembly passes Bills fixing Vice-Chancellors’ tenure at 5 years, upper age limit at 70",
+          "url": "https://timesofindia.indiatimes.com/education/news/keralam-assembly-passes-bills-fixing-vice-chancellors-tenure-at-5-years-upper-age-limit-at-70/articleshow/136616023.cms",
+          "notificationDate": "2026-12-10",
+          "lastVerifiedAt": "2026-12-10T09:49:28.539Z",
+          "source": "Times of India Education",
+          "region": "India"
+        }
+      ],
+      "verifiedCount": 6
+    },
+    {
       "id": "res_1796840095838",
       "createdAt": "2026-12-09T18:14:55.838Z",
       "lastVerifiedAt": "2026-12-09T18:14:55.838Z",
@@ -1271,6 +1340,7 @@
     }
   ],
   "usedTopics": [
+    "MBBS & BDS Admission Counselling Guide: All India Quota vs Gujarat State Quota Process",
     "NEET UG Biology Line-by-Line NCERT Mastery: Botany & Zoology High-Yield Topics",
     "JEE Main Physics & Chemistry: How to Avoid Negative Marking and Boost Accuracy",
     "JEE Main Mathematics: Calculus, Coordinate Geometry & Algebra Scoring Strategy",

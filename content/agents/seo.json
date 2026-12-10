@@ -1,6 +1,36 @@
 {
   "audits": [
     {
+      "id": "seo_1796896169029",
+      "auditedAt": "2026-12-10T09:49:29.029Z",
+      "totalPostsAudited": 6,
+      "cannibalizationWarnings": [],
+      "missingMetaSlugs": [],
+      "recommendations": [
+        "Continue building topic clusters around GSEB/CBSE Std 8-12, JEE Main, NEET UG, GUJCET, DDCET, and GTU Engineering."
+      ],
+      "latestOptimization": {
+        "optimizedTitle": "MBBS & BDS Admission Counselling Guide: All India Quota vs Gujarat State Quota Process",
+        "keywords": [
+          "mbbs counselling gujarat",
+          "mcc neet counselling",
+          "medical admission documents"
+        ],
+        "schemaMarkup": {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "MBBS & BDS Admission Counselling Guide: All India Quota vs Gujarat State Quota Process",
+          "description": "Academic guide on MBBS & BDS Admission Counselling Guide: All India Quota vs Gujarat State Quota Process",
+          "author": {
+            "@type": "Organization",
+            "name": "Noble Education"
+          },
+          "datePublished": "2026-12-10T09:49:29.029Z"
+        },
+        "seoScore": 94
+      }
+    },
+    {
       "id": "seo_1796840095843",
       "auditedAt": "2026-12-09T18:14:55.843Z",
       "totalPostsAudited": 5,
@@ -493,6 +523,7 @@
     }
   ],
   "keywordsTracked": [
+    "neet biology ncert line by line",
     "jee main maths calculus",
     "jee main chapter weightage",
     "neet ug ncert biology",
