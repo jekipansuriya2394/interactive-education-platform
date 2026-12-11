@@ -618,21 +618,29 @@ Return STRICT JSON:
           parts: [{ text: String(h.text || '') }],
         }));
 
-        const geminiRes = await fetch(
-          `https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent?key=${encodeURIComponent(geminiKey)}`,
-          {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({
-              systemInstruction: { parts: [{ text: sysPrompt }] },
-              contents: [...historyParts, { role: 'user', parts: [{ text: message }] }],
-              generationConfig: { temperature: 0.4, responseMimeType: 'application/json' },
-            }),
+        let geminiRes = null;
+        for (const modelName of ['gemini-flash-latest', 'gemini-flash-lite-latest', 'gemini-pro-latest']) {
+          const attemptRes = await fetch(
+            `https://generativelanguage.googleapis.com/v1beta/models/${modelName}:generateContent?key=${encodeURIComponent(geminiKey)}`,
+            {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({
+                systemInstruction: { parts: [{ text: sysPrompt }] },
+                contents: [...historyParts, { role: 'user', parts: [{ text: message }] }],
+                generationConfig: { temperature: 0.4, responseMimeType: 'application/json' },
+              }),
+            }
+          );
+          if (attemptRes.ok) {
+            geminiRes = attemptRes;
+            break;
           }
-        );
+          geminiRes = attemptRes;
+        }
 
-        if (!geminiRes.ok) {
-          return jsonResponse({ fallback: true, reason: `Gemini HTTP ${geminiRes.status}` }, 200, corsHeaders);
+        if (!geminiRes || !geminiRes.ok) {
+          return jsonResponse({ fallback: true, reason: `Gemini HTTP ${geminiRes?.status || 'ERR'}` }, 200, corsHeaders);
         }
         const gData = await geminiRes.json();
         const rawText = gData?.candidates?.[0]?.content?.parts?.[0]?.text || '{}';
@@ -799,21 +807,29 @@ Return STRICT JSON:
           parts: [{ text: String(h.text || '') }],
         }));
 
-        const geminiRes = await fetch(
-          `https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent?key=${encodeURIComponent(geminiKey)}`,
-          {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({
-              systemInstruction: { parts: [{ text: sysPrompt }] },
-              contents: [...historyParts, { role: 'user', parts: [{ text: message }] }],
-              generationConfig: { temperature: 0.4, responseMimeType: 'application/json' },
-            }),
+        let geminiRes = null;
+        for (const modelName of ['gemini-flash-latest', 'gemini-flash-lite-latest', 'gemini-pro-latest']) {
+          const attemptRes = await fetch(
+            `https://generativelanguage.googleapis.com/v1beta/models/${modelName}:generateContent?key=${encodeURIComponent(geminiKey)}`,
+            {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({
+                systemInstruction: { parts: [{ text: sysPrompt }] },
+                contents: [...historyParts, { role: 'user', parts: [{ text: message }] }],
+                generationConfig: { temperature: 0.4, responseMimeType: 'application/json' },
+              }),
+            }
+          );
+          if (attemptRes.ok) {
+            geminiRes = attemptRes;
+            break;
           }
-        );
+          geminiRes = attemptRes;
+        }
 
-        if (!geminiRes.ok) {
-          return jsonResponse({ fallback: true, reason: `Gemini HTTP ${geminiRes.status}` }, 200, corsHeaders);
+        if (!geminiRes || !geminiRes.ok) {
+          return jsonResponse({ fallback: true, reason: `Gemini HTTP ${geminiRes?.status || 'ERR'}` }, 200, corsHeaders);
         }
         const gData = await geminiRes.json();
         const rawText = gData?.candidates?.[0]?.content?.parts?.[0]?.text || '{}';
