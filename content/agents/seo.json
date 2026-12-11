@@ -1,6 +1,36 @@
 {
   "audits": [
     {
+      "id": "seo_1796988753187",
+      "auditedAt": "2026-12-11T11:32:33.187Z",
+      "totalPostsAudited": 9,
+      "cannibalizationWarnings": [],
+      "missingMetaSlugs": [],
+      "recommendations": [
+        "Continue building topic clusters around GSEB/CBSE Std 8-12, JEE Main, NEET UG, GUJCET, DDCET, and GTU Engineering."
+      ],
+      "latestOptimization": {
+        "optimizedTitle": "GTU Diploma Engineering Semester Exams: Backlogs Prevention, Practicals & Study Notes",
+        "keywords": [
+          "gtu diploma semester exam",
+          "gtu practical viva tips",
+          "diploma engineering study"
+        ],
+        "schemaMarkup": {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "GTU Diploma Engineering Semester Exams: Backlogs Prevention, Practicals & Study Notes",
+          "description": "Academic guide on GTU Diploma Engineering Semester Exams: Backlogs Prevention, Practicals & Study Notes",
+          "author": {
+            "@type": "Organization",
+            "name": "Noble Education"
+          },
+          "datePublished": "2026-12-11T11:32:33.187Z"
+        },
+        "seoScore": 94
+      }
+    },
+    {
       "id": "seo_1796932797397",
       "auditedAt": "2026-12-10T19:59:57.397Z",
       "totalPostsAudited": 8,
@@ -583,6 +613,7 @@
     }
   ],
   "keywordsTracked": [
+    "acpdc diploma admission",
     "neet biology ncert line by line",
     "jee main maths calculus",
     "jee main chapter weightage",

@@ -1,6 +1,83 @@
 {
   "reports": [
     {
+      "id": "res_1796988753183",
+      "createdAt": "2026-12-11T11:32:33.183Z",
+      "lastVerifiedAt": "2026-12-11T11:32:33.183Z",
+      "recommendedTopic": "GTU Diploma Engineering Semester Exams: Backlogs Prevention, Practicals & Study Notes",
+      "category": "Diploma & DDCET",
+      "contentType": "Study Materials",
+      "examYear": "2026-27",
+      "keywords": [
+        "gtu diploma semester exam",
+        "gtu practical viva tips",
+        "diploma engineering study"
+      ],
+      "educationalAngles": [
+        "Structured syllabus & concept breakdown for Diploma & DDCET (2026-27)",
+        "Official verification steps, important question areas, and common student mistakes to avoid"
+      ],
+      "sources": [
+        {
+          "source": "ACPDC Gujarat",
+          "headline": "ACPDC Gujarat Diploma Admission Notifications",
+          "url": "https://acpdc.gujarat.gov.in/",
+          "notificationDate": "2026-12-11",
+          "lastVerifiedAt": "2026-12-11T11:32:33.036Z",
+          "isOfficial": true
+        },
+        {
+          "source": "ACPC DDCET Portal",
+          "headline": "DDCET Diploma-to-Degree Entrance & Counselling",
+          "url": "https://acpc.gujarat.gov.in/",
+          "notificationDate": "2026-12-11",
+          "lastVerifiedAt": "2026-12-11T11:32:33.036Z",
+          "isOfficial": true
+        },
+        {
+          "source": "GTU Official",
+          "headline": "Gujarat Technological University Diploma Circulars",
+          "url": "https://www.gtu.ac.in/",
+          "notificationDate": "2026-12-11",
+          "lastVerifiedAt": "2026-12-11T11:32:33.036Z",
+          "isOfficial": true
+        },
+        {
+          "headline": "\"My manager micromanages everything and I dread going to work\": Ankur Warikoo says employees must identify the real problem before quitting a job",
+          "url": "https://timesofindia.indiatimes.com/education/news/my-manager-micromanages-everything-and-i-dread-going-to-work-ankur-warikoo-says-employees-must-identify-the-real-problem-before-quitting-a-job/articleshow/136651019.cms",
+          "notificationDate": "2026-12-11",
+          "lastVerifiedAt": "2026-12-11T11:32:32.412Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "Before quitting a job you hate, ask yourself one difficult question: Are you struggling with your manager or your own performance?",
+          "url": "https://timesofindia.indiatimes.com/education/news/before-quitting-a-job-you-hate-ask-yourself-one-difficult-question-are-you-struggling-with-your-manager-or-your-own-performance/articleshow/136651374.cms",
+          "notificationDate": "2026-12-11",
+          "lastVerifiedAt": "2026-12-11T11:32:32.412Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "Four IISER Bhopal scientists elected NASI Fellows in 2026: Meet the researchers studying yeast stress, selenium compounds, active matter and Himalayan glaciers",
+          "url": "https://timesofindia.indiatimes.com/education/news/four-iiser-bhopal-scientists-elected-nasi-fellows-in-2026-meet-the-researchers-studying-yeast-stress-selenium-compounds-active-matter-and-himalayan-glaciers/articleshow/136651130.cms",
+          "notificationDate": "2026-12-11",
+          "lastVerifiedAt": "2026-12-11T11:32:32.412Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "Maharashtra government: Aadhaar card not mandatory for students to access educational facilities",
+          "url": "https://timesofindia.indiatimes.com/education/news/maharashtra-government-aadhaar-card-not-mandatory-for-students-to-access-educational-facilities/articleshow/136649722.cms",
+          "notificationDate": "2026-12-11",
+          "lastVerifiedAt": "2026-12-11T11:32:32.412Z",
+          "source": "Times of India Education",
+          "region": "India"
+        }
+      ],
+      "verifiedCount": 7
+    },
+    {
       "id": "res_1796932797393",
       "createdAt": "2026-12-10T19:59:57.393Z",
       "lastVerifiedAt": "2026-12-10T19:59:57.393Z",
@@ -1486,6 +1563,7 @@
     }
   ],
   "usedTopics": [
+    "GTU Diploma Engineering Semester Exams: Backlogs Prevention, Practicals & Study Notes",
     "ACPDC Gujarat Diploma Engineering Admission: Merit List, Choice Filling & College Selection",
     "GUJCET Physics, Chemistry & Maths/Biology MCQ Speed and Accuracy Blueprint",
     "MBBS & BDS Admission Counselling Guide: All India Quota vs Gujarat State Quota Process",
