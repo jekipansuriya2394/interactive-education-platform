@@ -153,14 +153,14 @@ export default function AdminCopilot({ onNavigate, onCreateBlogDraft, showToast,
     return null;
   };
 
-  const executePublishTopic = async (topic) => {
+  const executePublishTopic = async (topic, customPrompt = null) => {
     if (!ensureOnlineAuth()) return;
     if (isLocal) {
       addMessage('assistant', `🤖 Running 8-step AI pipeline (Research → SEO → Writer → Media → Supervisor QC → Publish) for **"${topic}"**...`);
       const res = await fetch('/api/agents/run', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ mode: 'content_production', topic, forcePublish: true }),
+        body: JSON.stringify({ mode: 'content_production', topic, customPrompt, forcePublish: true }),
       });
       const data = await res.json();
       if (!res.ok || !data.ok) throw new Error(data.error || 'Topic pipeline failed');
@@ -184,6 +184,7 @@ export default function AdminCopilot({ onNavigate, onCreateBlogDraft, showToast,
             {
               mode: 'content_production',
               topic,
+              ...(customPrompt ? { customPrompt: customPrompt.slice(0, 6000) } : {}),
               forcePublish: true,
               requestedAt: new Date(startedAtMs).toISOString(),
             },
@@ -375,7 +376,7 @@ export default function AdminCopilot({ onNavigate, onCreateBlogDraft, showToast,
         if (llmRes?.ok && (llmRes.reply || (llmRes.actions && llmRes.actions.length > 0))) {
           if (llmRes.reply) addMessage('assistant', llmRes.reply);
           for (const act of llmRes.actions || []) {
-            if (act.type === 'publish_topic' && act.topic) await executePublishTopic(act.topic);
+            if (act.type === 'publish_topic' && act.topic) await executePublishTopic(act.topic, act.customPrompt || (text.length > 180 ? text : null));
             else if (act.type === 'run_agent') await executeWorkflowOrAgent({ agentId: act.agentId || null, mode: act.mode || 'content_production', label: act.label || act.agentId || act.mode });
             else if (act.type === 'show_pending') {
               const pend = (live?.approvals || []).filter((a) => a.approvalStatus === 'pending');

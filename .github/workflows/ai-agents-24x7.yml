@@ -75,10 +75,12 @@ jobs:
             AGENT=$(node -e "const t = JSON.parse(require('fs').readFileSync('content/agents/trigger.json','utf8')); console.log(t.agentId || '');")
             TOPIC=$(node -e "const t = JSON.parse(require('fs').readFileSync('content/agents/trigger.json','utf8')); console.log(t.topic || '');")
             FORCE=$(node -e "const t = JSON.parse(require('fs').readFileSync('content/agents/trigger.json','utf8')); console.log(t.forcePublish ? 'true' : 'false');")
+            HAS_PROMPT=$(node -e "const t = JSON.parse(require('fs').readFileSync('content/agents/trigger.json','utf8')); console.log(t.customPrompt ? 'true' : 'false');")
             echo "mode=$MODE" >> $GITHUB_OUTPUT
             echo "agent=$AGENT" >> $GITHUB_OUTPUT
             echo "topic=$TOPIC" >> $GITHUB_OUTPUT
             echo "force=$FORCE" >> $GITHUB_OUTPUT
+            echo "has_prompt=$HAS_PROMPT" >> $GITHUB_OUTPUT
           elif [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             echo "mode=${{ github.event.inputs.mode }}" >> $GITHUB_OUTPUT
             echo "agent=${{ github.event.inputs.agent }}" >> $GITHUB_OUTPUT
@@ -113,8 +115,16 @@ jobs:
             ARGS="--mode \"${{ steps.pick_mode.outputs.mode }}\""
             if [ -n "${{ steps.pick_mode.outputs.topic }}" ]; then
               TOPIC_ARG="${{ steps.pick_mode.outputs.topic }}"
+              PROMPT_ARG=""
+              if [ "${{ steps.pick_mode.outputs.has_prompt }}" = "true" ]; then
+                PROMPT_ARG=$(node -e "const t = JSON.parse(require('fs').readFileSync('content/agents/trigger.json','utf8')); console.log(t.customPrompt || '');")
+              fi
               if [ "${{ steps.pick_mode.outputs.force }}" = "true" ]; then
-                node agents/runner.mjs --mode "${{ steps.pick_mode.outputs.mode }}" --topic "$TOPIC_ARG" --force-publish
+                if [ -n "$PROMPT_ARG" ]; then
+                  node agents/runner.mjs --mode "${{ steps.pick_mode.outputs.mode }}" --topic "$TOPIC_ARG" --prompt "$PROMPT_ARG" --force-publish
+                else
+                  node agents/runner.mjs --mode "${{ steps.pick_mode.outputs.mode }}" --topic "$TOPIC_ARG" --force-publish
+                fi
               else
                 node agents/runner.mjs --mode "${{ steps.pick_mode.outputs.mode }}" --topic "$TOPIC_ARG"
               fi

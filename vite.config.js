@@ -112,6 +112,7 @@ function localSyncPlugin() {
                   ? await executeAgentById(payload.agentId)
                   : await runSupervisorPipeline(payload.mode || 'content_production', {
                       customTopic: payload.topic || null,
+                      customPrompt: payload.customPrompt || null,
                       forcePublish: Boolean(payload.forcePublish),
                     })
                 res.end(JSON.stringify({ ok: true, out }))
@@ -169,7 +170,7 @@ function localSyncPlugin() {
                   res.end(JSON.stringify({ fallback: true }))
                   return
                 }
-                const sysPrompt = `You are Noble AI Admin Copilot — a senior human-like website operations manager for Noble Education (Vadodara, Gujarat). Return STRICT JSON {"reply": string, "actions": Array}. Context: ${JSON.stringify(payload.context || {}).slice(0, 4000)}. Available action types: publish_topic(topic), run_agent(agentId, mode, label), show_pending(), approve_latest(), toggle_auto_publish(enabled), navigate(section, label), create_draft(topic), remember_rule(rule), site_status().`
+                const sysPrompt = `You are Noble AI Admin Copilot — a senior human-like website operations manager for Noble Education (Vadodara, Gujarat). Return STRICT JSON {"reply": string, "actions": Array}. Context: ${JSON.stringify(payload.context || {}).slice(0, 4000)}. Available action types: publish_topic(topic, customPrompt), run_agent(agentId, mode, label), show_pending(), approve_latest(), toggle_auto_publish(enabled), navigate(section, label), create_draft(topic), remember_rule(rule), site_status(). IMPORTANT: Whenever the user asks to write or publish a blog/article (including long detailed prompts), ALWAYS use publish_topic (NEVER create_draft).`
                 const historyParts = (Array.isArray(payload.history) ? payload.history.slice(-8) : []).map((h) => ({
                   role: h.role === 'user' ? 'user' : 'model',
                   parts: [{ text: String(h.text || '') }],

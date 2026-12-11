@@ -15,8 +15,9 @@ import { validateQualityControl } from '../lib/safety.mjs';
 export function publishArticleToCms(article) {
   const blogFile = path.join(CONTENT_DIR, 'blogPosts.json');
   const existingPosts = readJson(blogFile, []);
-  const duplicate = existingPosts.some((p) => p.slug === article.slug);
-  if (duplicate) {
+  const existing = existingPosts.find((p) => p.slug === article.slug);
+  const isPlaceholder = existing && ((existing.content || '').includes('Start writing your educational guide here') || (existing.content || '').replace(/<[^>]+>/g, '').trim().length < 250);
+  if (existing && !isPlaceholder) {
     throw new Error(`Duplicate publish prevented for slug "${article.slug}"`);
   }
 
@@ -27,7 +28,7 @@ export function publishArticleToCms(article) {
     updatedAt: new Date().toISOString(),
   };
 
-  const updatedPosts = [publishedPost, ...existingPosts];
+  const updatedPosts = [publishedPost, ...existingPosts.filter((p) => p.slug !== article.slug)];
   writeJson(blogFile, updatedPosts);
 
   // Also sync into src/data/sync_data.json for local dev server consistency

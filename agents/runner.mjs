@@ -72,6 +72,7 @@ if (process.argv[1] && process.argv[1].endsWith('runner.mjs')) {
   const agent = getArg('--agent');
   const mode = getArg('--mode');
   const topic = getArg('--topic');
+  const prompt = getArg('--prompt');
   const forcePublish = args.includes('--force-publish');
   const approveId = getArg('--approve');
   const rejectId = getArg('--reject');
@@ -88,6 +89,7 @@ if (process.argv[1] && process.argv[1].endsWith('runner.mjs')) {
       } else {
         out = await runSupervisorPipeline(mode || 'content_production', {
           customTopic: topic,
+          customPrompt: prompt,
           forcePublish,
         });
       }

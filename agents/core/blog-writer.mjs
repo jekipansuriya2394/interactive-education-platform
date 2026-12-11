@@ -97,7 +97,7 @@ ${ACADEMIC_VERIFICATION_NOTICE_HTML}
   };
 }
 
-export async function runBlogWriterAgent(researchInput = null, seoInput = null) {
+export async function runBlogWriterAgent(researchInput = null, seoInput = null, customPrompt = null) {
   const agentId = 'blogWriter';
   const taskId = `task_${agentId}_${Date.now()}`;
   const config = getAgentStore('config', {});
@@ -134,7 +134,7 @@ export async function runBlogWriterAgent(researchInput = null, seoInput = null) 
         const llmDraft = await generateWithLLM({
           systemPrompt:
             `You are a senior Indian Academic Mentor & Education Writer at Noble Education (Vadodara, Gujarat). Brand voice: ${memory.brandVoice}\nWrite genuinely human, deeply helpful, practical HTML articles (<h2>, <h3>, <p>, <ul>, <ol>, <div class="blog-callout blog-callout-tip">) with real study strategies, chapter tips, and FAQs. STRICT RULES: Never invent exam dates, cutoffs, or results; never include trading, stock market, or finance topics; clearly distinguish tentative vs official info.\nPERSISTENT EDITORIAL RULES TO NEVER FORGET:\n${learnedRulesText || '- Write deeply and practically for Indian students.'}\nReturn JSON with keys: title, slug, excerpt, category, contentType, examYear, content, readTimeMinutes, tags, seo: {metaTitle, metaDescription, primaryKeyword, searchIntent}.`,
-          userPrompt: `Write a comprehensive, human-sounding educational article on "${topic}".\nCategory: ${category}\nContent Type: ${contentType}\nAcademic Year: ${examYear}\nTarget keywords: ${keywords.join(', ')}.\nVerified official & news references:\n${refList}\nAlready published articles (link naturally if relevant, never repeat them):\n${internalList}`,
+          userPrompt: `Write a comprehensive, human-sounding educational article on "${topic}".\nCategory: ${category}\nContent Type: ${contentType}\nAcademic Year: ${examYear}\nTarget keywords: ${keywords.join(', ')}.\nVerified official & news references:\n${refList}\nAlready published articles (link naturally if relevant, never repeat them):\n${internalList}${customPrompt ? `\n\nFOLLOW ALL STRUCTURE, TABLE, SEO, ACCURACY, AND FAQ INSTRUCTIONS IN THIS USER BRIEF:\n${customPrompt.slice(0, 6000)}` : ''}`,
           jsonMode: true,
           temperature: 0.55,
         });

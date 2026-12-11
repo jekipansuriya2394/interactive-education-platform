@@ -597,13 +597,13 @@ Live Website Context:
 ${JSON.stringify(context).slice(0, 4500)}
 
 Available actions you can include in "actions" (array of objects):
-1. { "type": "publish_topic", "topic": "<exact academic topic>" } -> Researches, writes, verifies (Supervisor QC), and publishes a blog post on that topic.
+1. { "type": "publish_topic", "topic": "<concise academic title/topic>", "customPrompt": "<user full detailed brief if provided>" } -> Researches, writes, verifies (Supervisor QC), and publishes a complete blog post on that topic. ALWAYS use this when the user asks to write or publish a blog/article (including long detailed prompts).
 2. { "type": "run_agent", "agentId": "websiteManager|marketResearch|seoGrowth|websiteAnalytics|contentUpdater|mediaCreator", "mode": "monitoring_24x7|morning_research|content_production|evening_analytics|weekly_update|monthly_growth", "label": "<friendly name>" }
 3. { "type": "show_pending" } -> Lists pending blog drafts with Approve/Reject buttons.
 4. { "type": "approve_latest" } -> Approves and publishes the latest pending draft.
 5. { "type": "toggle_auto_publish", "enabled": true|false }
 6. { "type": "navigate", "section": "dashboard|aiAgents|blog|courses|results|inquiries|seo|settings", "label": "<tab name>" }
-7. { "type": "create_draft", "topic": "<topic>" } -> Creates a manual blog draft and opens the Visual WYSIWYG Editor.
+7. { "type": "create_draft", "topic": "<topic>" } -> ONLY use if user explicitly asks to open a blank manual editor.
 8. { "type": "remember_rule", "rule": "<concise rule/preference to permanently remember for all 9 AI agents>" }
 9. { "type": "site_status" } -> Shows live published blogs, pending count, uptime, and error logs.
 
@@ -786,13 +786,13 @@ Live Website Context:
 ${JSON.stringify(context).slice(0, 4500)}
 
 Available actions you can include in "actions" (array of objects):
-1. { "type": "publish_topic", "topic": "<exact academic topic>" } -> Researches, writes, verifies (Supervisor QC), and publishes a blog post on that topic.
+1. { "type": "publish_topic", "topic": "<concise academic title/topic>", "customPrompt": "<user full detailed brief if provided>" } -> Researches, writes, verifies (Supervisor QC), and publishes a complete blog post on that topic. ALWAYS use this when the user asks to write or publish a blog/article (including long detailed prompts).
 2. { "type": "run_agent", "agentId": "websiteManager|marketResearch|seoGrowth|websiteAnalytics|contentUpdater|mediaCreator", "mode": "monitoring_24x7|morning_research|content_production|evening_analytics|weekly_update|monthly_growth", "label": "<friendly name>" }
 3. { "type": "show_pending" } -> Lists pending blog drafts with Approve/Reject buttons.
 4. { "type": "approve_latest" } -> Approves and publishes the latest pending draft.
 5. { "type": "toggle_auto_publish", "enabled": true|false }
 6. { "type": "navigate", "section": "dashboard|aiAgents|blog|courses|results|inquiries|seo|settings", "label": "<tab name>" }
-7. { "type": "create_draft", "topic": "<topic>" } -> Creates a manual blog draft and opens the Visual WYSIWYG Editor.
+7. { "type": "create_draft", "topic": "<topic>" } -> ONLY use if user explicitly asks to open a blank manual editor.
 8. { "type": "remember_rule", "rule": "<concise rule/preference to permanently remember for all 9 AI agents>" }
 9. { "type": "site_status" } -> Shows live published blogs, pending count, uptime, and error logs.
 

@@ -56,7 +56,11 @@ export async function runSupervisorPipeline(mode = 'content_production', options
         'Step 1: Market Research'
       );
       const seo = await withRetry(() => runSeoGrowthAgent(research), maxRetries, 'Step 2: SEO Validation');
-      const draft = await withRetry(() => runBlogWriterAgent(research, seo), maxRetries, 'Step 3: Blog Writer');
+      const draft = await withRetry(
+        () => runBlogWriterAgent(research, seo, options.customPrompt || null),
+        maxRetries,
+        'Step 3: Blog Writer'
+      );
       const media = await withRetry(() => runMediaCreatorAgent(draft), maxRetries, 'Step 4: Media Creator');
 
       const enrichedArticle = {
