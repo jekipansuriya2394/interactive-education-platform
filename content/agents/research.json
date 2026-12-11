@@ -1,6 +1,76 @@
 {
   "reports": [
     {
+      "id": "res_1797023680178",
+      "createdAt": "2026-12-11T21:14:40.178Z",
+      "lastVerifiedAt": "2026-12-11T21:14:40.178Z",
+      "recommendedTopic": "NDA, NTSE & Science Olympiads: Early Competitive Exam Foundation for School Students",
+      "category": "Competitive Exams",
+      "contentType": "Educational Explainers",
+      "examYear": "2026-27",
+      "keywords": [
+        "nda exam preparation after 12th",
+        "science olympiad foundation",
+        "competitive exams school"
+      ],
+      "educationalAngles": [
+        "Developing high-order analytical skills and scientific inquiry through Junior Science Olympiads (NSEJS, IOQM) to bridge the gap between basic school curriculum and advanced problem-solving.",
+        "Utilizing early aptitude assessments and Mental Ability Tests (MAT) to cultivate the analytical speed, logic, and general awareness essential for the NDA General Ability Test (GAT) and major competitive exams.",
+        "Structuring a dual-track academic routine in Classes 8-10 to master NCERT fundamentals for board examinations while progressively building competitive exam readiness without cognitive overload."
+      ],
+      "sources": [
+        {
+          "source": "NTA CUET Portal",
+          "headline": "CUET UG & PG Official Entrance Updates",
+          "url": "https://www.nta.ac.in/",
+          "notificationDate": "2026-12-11",
+          "lastVerifiedAt": "2026-12-11T21:13:35.369Z",
+          "isOfficial": true
+        },
+        {
+          "source": "Ministry of Education",
+          "headline": "Ministry of Education National Exam & Scholarship Notices",
+          "url": "https://www.education.gov.in/",
+          "notificationDate": "2026-12-11",
+          "lastVerifiedAt": "2026-12-11T21:13:35.369Z",
+          "isOfficial": true
+        },
+        {
+          "headline": "NSUI protests against Delhi University land allotment for Maurice Nagar Police Station, demands hostels for students",
+          "url": "https://timesofindia.indiatimes.com/education/news/nsui-protests-against-delhi-university-land-allotment-for-maurice-nagar-police-station-demands-hostels-for-students/articleshow/136658685.cms",
+          "notificationDate": "2026-12-11",
+          "lastVerifiedAt": "2026-12-11T21:13:35.170Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "From a Durban neighbourhood to Harvard and the Nobel stage: How Navi Pillay's education shaped her journey to becoming a global voice for justice",
+          "url": "https://timesofindia.indiatimes.com/education/news/from-a-durban-neighbourhood-to-harvard-and-the-nobel-stage-how-navi-pillays-education-shaped-her-journey-to-becoming-a-global-voice-for-justice/articleshow/136659039.cms",
+          "notificationDate": "2026-12-11",
+          "lastVerifiedAt": "2026-12-11T21:13:35.170Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "Meet 16-year-old Hamayit Rana from Chandigarh, one of 15 global finalists in the 2026 Breakthrough Junior Challenge, for her film on reprogramming brain immune cells to fight Alzheimer's disease",
+          "url": "https://timesofindia.indiatimes.com/education/news/meet-16-year-old-hamayit-rana-from-chandigarh-one-of-15-global-finalists-in-the-2026-breakthrough-junior-challenge-for-her-film-on-reprogramming-brain-immune-cells-to-fight-alzheimers-disease/articleshow/136645054.cms",
+          "notificationDate": "2026-12-11",
+          "lastVerifiedAt": "2026-12-11T21:13:35.170Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "NEET UG 2027 to be conducted without glitches, says Pralhad Joshi; online exam decision likely in 7-10 days",
+          "url": "https://timesofindia.indiatimes.com/education/news/neet-ug-2027-to-be-conducted-without-glitches-says-pralhad-joshi-online-exam-decision-likely-in-7-10-days/articleshow/136656874.cms",
+          "notificationDate": "2026-12-11",
+          "lastVerifiedAt": "2026-12-11T21:13:35.170Z",
+          "source": "Times of India Education",
+          "region": "India"
+        }
+      ],
+      "verifiedCount": 6
+    },
+    {
       "id": "res_1797013963556",
       "createdAt": "2026-12-11T18:32:43.556Z",
       "lastVerifiedAt": "2026-12-11T18:32:43.556Z",
@@ -1782,6 +1852,7 @@
     }
   ],
   "usedTopics": [
+    "NDA, NTSE & Science Olympiads: Early Competitive Exam Foundation for School Students",
     "Mechanical, Civil & Electrical Engineering: Core Subjects, GATE Foundation & PSU Scope",
     "GSEB SSC Time Table 2027 - Gujarat Board Class 10 New Exam Schedule",
     "Computer & IT Engineering Career Roadmap: DSA, Web Development, AI/ML & Campus Placements",
