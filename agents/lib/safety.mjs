@@ -88,6 +88,10 @@ export function validateQualityControl(article, existingPosts = []) {
   const titleTokens = tokenize(article.title);
   const dup = existingPosts.some((p) => {
     if (!p) return false;
+    const isPlaceholder =
+      (p.content || '').includes('Start writing your educational guide here') ||
+      (p.content || '').replace(/<[^>]+>/g, '').trim().length < 250;
+    if (isPlaceholder) return false;
     if (p.slug === article.slug) return true;
     const pTitle = (p.title || '').trim().toLowerCase();
     if (pTitle && pTitle === normalizedTitle) return true;
