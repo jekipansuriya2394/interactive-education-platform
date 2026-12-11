@@ -12,7 +12,7 @@ export async function generateWithLLM({ systemPrompt, userPrompt, jsonMode = fal
   const openaiKey = (process.env.OPENAI_API_KEY || '').trim();
 
   if (geminiKey) {
-    const model = process.env.GEMINI_MODEL || 'gemini-2.5-flash';
+    const model = process.env.GEMINI_MODEL || 'gemini-flash-latest';
     const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(geminiKey)}`;
     const body = {
       systemInstruction: systemPrompt ? { parts: [{ text: systemPrompt }] } : undefined,
