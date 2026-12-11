@@ -100,7 +100,7 @@ function localSyncPlugin() {
           return
         }
 
-        if (normalizedUrlPath.startsWith('/api/agents/') && req.method === 'POST') {
+        if ((normalizedUrlPath.startsWith('/api/agents/') || normalizedUrlPath.startsWith('/api/copilot/')) && req.method === 'POST') {
           let body = ''
           req.on('data', chunk => { body += chunk })
           req.on('end', async () => {

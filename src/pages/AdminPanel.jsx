@@ -2896,7 +2896,7 @@ function AdminPanel({ onLogout }) {
           <div style={{ display: 'flex', flexDirection: 'column', gap: 12, marginTop: 16 }}>
             {blogPosts.map((p, i) => (
               <div key={i} className="ap-card" style={{ display: 'flex', alignItems: 'center', gap: 16 }}>
-                {p.featuredImage && <img src={p.featuredImage} alt="" style={{ width: 80, height: 56, objectFit: 'cover', borderRadius: 8, flexShrink: 0 }} />}
+                {p.featuredImage && <img src={p.featuredImage} alt="" onError={(e) => { e.currentTarget.style.display = 'none'; }} style={{ width: 80, height: 56, objectFit: 'cover', borderRadius: 8, flexShrink: 0 }} />}
                 <div style={{ flex: 1, minWidth: 0 }}>
                   <div style={{ fontWeight: 700, fontSize: 15, color: '#fff', marginBottom: 4, whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>{p.title}</div>
                   <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', alignItems: 'center' }}>
