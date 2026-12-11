@@ -1,5 +1,59 @@
 [
   {
+    "id": "task_contentPublisher_1796990000336",
+    "agentId": "contentPublisher",
+    "name": "CMS Content Publishing",
+    "status": "Completed",
+    "createdAt": "2026-12-11T11:53:20.336Z",
+    "updatedAt": "2026-12-11T11:53:20.338Z",
+    "summary": "Queued \"Computer & IT Engineering Career Roadmap: DSA, Web Development, AI/ML & Campus Placements\" in Approval Centre"
+  },
+  {
+    "id": "task_mediaCreator_1796990000332",
+    "agentId": "mediaCreator",
+    "name": "AI Educational Media & Infographic Generation",
+    "status": "Completed",
+    "createdAt": "2026-12-11T11:53:20.333Z",
+    "updatedAt": "2026-12-11T11:53:20.334Z",
+    "summary": "Generated 2 educational SVGs (computer-it-engineering-career-roadmap-dsa-web-dev-featured.svg, computer-it-engineering-career-roadmap-dsa-web-dev-roadmap.svg)"
+  },
+  {
+    "id": "task_blogWriter_1796990000241",
+    "agentId": "blogWriter",
+    "name": "AI Academic Blog Article Generation",
+    "status": "Completed",
+    "createdAt": "2026-12-11T11:53:20.242Z",
+    "updatedAt": "2026-12-11T11:53:20.331Z",
+    "summary": "Drafted \"Computer & IT Engineering Career Roadmap: DSA, Web Development, AI/ML & Campus Placements\" (Degree Engineering · 2026-27)"
+  },
+  {
+    "id": "task_seoGrowth_1796990000239",
+    "agentId": "seoGrowth",
+    "name": "SEO & Growth Optimization Audit",
+    "status": "Completed",
+    "createdAt": "2026-12-11T11:53:20.239Z",
+    "updatedAt": "2026-12-11T11:53:20.240Z",
+    "summary": "Audited 10 posts (0 cannibalization alerts)"
+  },
+  {
+    "id": "task_marketResearch_1796989999411",
+    "agentId": "marketResearch",
+    "name": "Education & Exam Notification Research",
+    "status": "Completed",
+    "createdAt": "2026-12-11T11:53:19.416Z",
+    "updatedAt": "2026-12-11T11:53:20.237Z",
+    "summary": "Topic: \"Computer & IT Engineering Career Roadmap: DSA, Web Development, AI/ML & Campus Placements\" (6 official & news sources)"
+  },
+  {
+    "id": "task_supervisor_1796989999409",
+    "agentId": "supervisor",
+    "name": "Supervisor Pipeline (content_production)",
+    "status": "Completed",
+    "createdAt": "2026-12-11T11:53:19.410Z",
+    "updatedAt": "2026-12-11T11:53:20.340Z",
+    "summary": "Completed content_production pipeline successfully"
+  },
+  {
     "id": "task_contentPublisher_1796988753260",
     "agentId": "contentPublisher",
     "name": "CMS Content Publishing",

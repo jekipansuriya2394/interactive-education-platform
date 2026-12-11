@@ -1,5 +1,53 @@
 [
   {
+    "id": "1796990000340_nv26z",
+    "timestamp": "2026-12-11T11:53:20.340Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"content_production\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1796990000339_aja3l",
+    "timestamp": "2026-12-11T11:53:20.339Z",
+    "level": "info",
+    "agentId": "contentPublisher",
+    "message": "Queued \"Computer & IT Engineering Career Roadmap: DSA, Web Development, AI/ML & Campus Placements\" in Approval Centre for admin review.",
+    "meta": {}
+  },
+  {
+    "id": "1796990000334_ofw6k",
+    "timestamp": "2026-12-11T11:53:20.334Z",
+    "level": "info",
+    "agentId": "mediaCreator",
+    "message": "Generated educational featured image and study roadmap for \"computer-it-engineering-career-roadmap-dsa-web-dev\".",
+    "meta": {}
+  },
+  {
+    "id": "1796990000332_3o86q",
+    "timestamp": "2026-12-11T11:53:20.332Z",
+    "level": "info",
+    "agentId": "blogWriter",
+    "message": "Generated academic article draft: \"Computer & IT Engineering Career Roadmap: DSA, Web Development, AI/ML & Campus Placements\" (Degree Engineering).",
+    "meta": {}
+  },
+  {
+    "id": "1796990000241_b8civ",
+    "timestamp": "2026-12-11T11:53:20.241Z",
+    "level": "info",
+    "agentId": "seoGrowth",
+    "message": "SEO audit completed across 10 articles.",
+    "meta": {}
+  },
+  {
+    "id": "1796990000238_2xr1z",
+    "timestamp": "2026-12-11T11:53:20.238Z",
+    "level": "info",
+    "agentId": "marketResearch",
+    "message": "Education research completed for \"Computer & IT Engineering Career Roadmap: DSA, Web Development, AI/ML & Campus Placements\" (Degree Engineering).",
+    "meta": {}
+  },
+  {
     "id": "1796988753266_2dkvc",
     "timestamp": "2026-12-11T11:32:33.266Z",
     "level": "info",
