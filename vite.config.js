@@ -110,7 +110,10 @@ function localSyncPlugin() {
               if (normalizedUrlPath === '/api/agents/run') {
                 const out = payload.agentId
                   ? await executeAgentById(payload.agentId)
-                  : await runSupervisorPipeline(payload.mode || 'content_production')
+                  : await runSupervisorPipeline(payload.mode || 'content_production', {
+                      customTopic: payload.topic || null,
+                      forcePublish: Boolean(payload.forcePublish),
+                    })
                 res.end(JSON.stringify({ ok: true, out }))
                 return
               }
@@ -145,6 +148,54 @@ function localSyncPlugin() {
                 const posts = Array.isArray(payload.blogPosts) ? payload.blogPosts : []
                 fs.writeFileSync(path.join(CONTENT_DIR, 'blogPosts.json'), JSON.stringify(posts, null, 2), 'utf-8')
                 res.end(JSON.stringify({ ok: true, count: posts.length }))
+                return
+              }
+              if (normalizedUrlPath === '/api/agents/memory') {
+                const current = getAgentStore('memory', { brandVoice: '', learnedRules: [], rejectedPatterns: [], recentDecisions: [] })
+                if (payload.rule) {
+                  const clean = String(payload.rule).trim()
+                  if (clean && !current.learnedRules.some(r => r.toLowerCase() === clean.toLowerCase())) {
+                    current.learnedRules = [clean, ...(current.learnedRules || [])].slice(0, 40)
+                  }
+                }
+                current.updatedAt = new Date().toISOString()
+                saveAgentStore('memory', current)
+                res.end(JSON.stringify({ ok: true, memory: current }))
+                return
+              }
+              if (normalizedUrlPath === '/api/copilot/chat') {
+                const geminiKey = process.env.GEMINI_API_KEY
+                if (!geminiKey) {
+                  res.end(JSON.stringify({ fallback: true }))
+                  return
+                }
+                const sysPrompt = `You are Noble AI Admin Copilot — a senior human-like website operations manager for Noble Education (Vadodara, Gujarat). Return STRICT JSON {"reply": string, "actions": Array}. Context: ${JSON.stringify(payload.context || {}).slice(0, 4000)}. Available action types: publish_topic(topic), run_agent(agentId, mode, label), show_pending(), approve_latest(), toggle_auto_publish(enabled), navigate(section, label), create_draft(topic), remember_rule(rule), site_status().`
+                const historyParts = (Array.isArray(payload.history) ? payload.history.slice(-8) : []).map((h) => ({
+                  role: h.role === 'user' ? 'user' : 'model',
+                  parts: [{ text: String(h.text || '') }],
+                }))
+                const gRes = await fetch(
+                  `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(geminiKey)}`,
+                  {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                      systemInstruction: { parts: [{ text: sysPrompt }] },
+                      contents: [...historyParts, { role: 'user', parts: [{ text: String(payload.message || '') }] }],
+                      generationConfig: { temperature: 0.4, responseMimeType: 'application/json' },
+                    }),
+                  }
+                )
+                if (!gRes.ok) {
+                  res.end(JSON.stringify({ fallback: true }))
+                  return
+                }
+                const gData = await gRes.json()
+                const rawText = gData?.candidates?.[0]?.content?.parts?.[0]?.text || '{}'
+                const cleaned = rawText.replace(/^```(?:json)?\s*/i, '').replace(/```\s*$/i, '').trim()
+                let parsed = { reply: rawText, actions: [] }
+                try { parsed = JSON.parse(cleaned) } catch {}
+                res.end(JSON.stringify({ ok: true, reply: parsed.reply || '', actions: Array.isArray(parsed.actions) ? parsed.actions : [] }))
                 return
               }
               res.statusCode = 404

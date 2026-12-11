@@ -407,7 +407,7 @@ export default {
 
       // Authentication Middleware for protected routes
       let user = null;
-      if (path.startsWith('/api/auth/verify') || path.startsWith('/api/git/') || path.startsWith('/api/media/') || path.startsWith('/api/agents/')) {
+      if (path.startsWith('/api/auth/verify') || path.startsWith('/api/git/') || path.startsWith('/api/media/') || path.startsWith('/api/agents/') || path.startsWith('/api/copilot/')) {
         const authHeader = request.headers.get('Authorization');
         if (!authHeader || !authHeader.startsWith('Bearer ')) {
           return errorResponse('Missing or invalid Authorization header', 401, corsHeaders);
@@ -580,6 +580,68 @@ export default {
         return jsonResponse({ success: true }, 200, corsHeaders);
       }
 
+      // 6e. POST /api/copilot/chat — Intelligent Gemini-powered Admin Copilot with tool-calling & persistent memory
+      if (path === '/api/copilot/chat' && request.method === 'POST') {
+        const geminiKey = env.GEMINI_API_KEY;
+        if (!geminiKey) {
+          return jsonResponse({ fallback: true, reason: 'GEMINI_API_KEY not set on worker' }, 200, corsHeaders);
+        }
+        const { message, history = [], context = {} } = await request.json().catch(() => ({}));
+        if (!message) return errorResponse('Missing message', 400, corsHeaders);
+
+        const sysPrompt = `You are Noble AI Admin Copilot — a senior human-like website operations manager for Noble Education (Vadodara, Gujarat).
+You have persistent memory and can execute real tasks on the website by returning structured actions.
+Never invent fake stats; use the live context provided.
+
+Live Website Context:
+${JSON.stringify(context).slice(0, 4500)}
+
+Available actions you can include in "actions" (array of objects):
+1. { "type": "publish_topic", "topic": "<exact academic topic>" } -> Researches, writes, verifies (Supervisor QC), and publishes a blog post on that topic.
+2. { "type": "run_agent", "agentId": "websiteManager|marketResearch|seoGrowth|websiteAnalytics|contentUpdater|mediaCreator", "mode": "monitoring_24x7|morning_research|content_production|evening_analytics|weekly_update|monthly_growth", "label": "<friendly name>" }
+3. { "type": "show_pending" } -> Lists pending blog drafts with Approve/Reject buttons.
+4. { "type": "approve_latest" } -> Approves and publishes the latest pending draft.
+5. { "type": "toggle_auto_publish", "enabled": true|false }
+6. { "type": "navigate", "section": "dashboard|aiAgents|blog|courses|results|inquiries|seo|settings", "label": "<tab name>" }
+7. { "type": "create_draft", "topic": "<topic>" } -> Creates a manual blog draft and opens the Visual WYSIWYG Editor.
+8. { "type": "remember_rule", "rule": "<concise rule/preference to permanently remember for all 9 AI agents>" }
+9. { "type": "site_status" } -> Shows live published blogs, pending count, uptime, and error logs.
+
+Return STRICT JSON:
+{
+  "reply": "Warm, smart, concise human-like response explaining what you're doing or answering the user's question.",
+  "actions": []
+}`;
+
+        const historyParts = (Array.isArray(history) ? history.slice(-8) : []).map((h) => ({
+          role: h.role === 'user' ? 'user' : 'model',
+          parts: [{ text: String(h.text || '') }],
+        }));
+
+        const geminiRes = await fetch(
+          `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(geminiKey)}`,
+          {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              systemInstruction: { parts: [{ text: sysPrompt }] },
+              contents: [...historyParts, { role: 'user', parts: [{ text: message }] }],
+              generationConfig: { temperature: 0.4, responseMimeType: 'application/json' },
+            }),
+          }
+        );
+
+        if (!geminiRes.ok) {
+          return jsonResponse({ fallback: true, reason: `Gemini HTTP ${geminiRes.status}` }, 200, corsHeaders);
+        }
+        const gData = await geminiRes.json();
+        const rawText = gData?.candidates?.[0]?.content?.parts?.[0]?.text || '{}';
+        const cleaned = rawText.replace(/^```(?:json)?\s*/i, '').replace(/```\s*$/i, '').trim();
+        let parsed = { reply: rawText, actions: [] };
+        try { parsed = JSON.parse(cleaned); } catch {}
+        return jsonResponse({ ok: true, reply: parsed.reply || '', actions: Array.isArray(parsed.actions) ? parsed.actions : [] }, 200, corsHeaders);
+      }
+
       // 6b. POST /api/agents/dispatch — Trigger 24/7 AI Agents GitHub Actions workflow from Live Admin Panel
       if (path === '/api/agents/dispatch' && request.method === 'POST') {
         if (user.role !== 'superadmin' && user.role !== 'admin') {
@@ -697,6 +759,68 @@ export default {
         }, env);
 
         return jsonResponse({ success: true }, 200, corsHeaders);
+      }
+
+      // 6e. POST /api/copilot/chat — Intelligent Gemini-powered Admin Copilot with tool-calling & persistent memory
+      if (path === '/api/copilot/chat' && request.method === 'POST') {
+        const geminiKey = env.GEMINI_API_KEY;
+        if (!geminiKey) {
+          return jsonResponse({ fallback: true, reason: 'GEMINI_API_KEY not set on worker' }, 200, corsHeaders);
+        }
+        const { message, history = [], context = {} } = await request.json().catch(() => ({}));
+        if (!message) return errorResponse('Missing message', 400, corsHeaders);
+
+        const sysPrompt = `You are Noble AI Admin Copilot — a senior human-like website operations manager for Noble Education (Vadodara, Gujarat).
+You have persistent memory and can execute real tasks on the website by returning structured actions.
+Never invent fake stats; use the live context provided.
+
+Live Website Context:
+${JSON.stringify(context).slice(0, 4500)}
+
+Available actions you can include in "actions" (array of objects):
+1. { "type": "publish_topic", "topic": "<exact academic topic>" } -> Researches, writes, verifies (Supervisor QC), and publishes a blog post on that topic.
+2. { "type": "run_agent", "agentId": "websiteManager|marketResearch|seoGrowth|websiteAnalytics|contentUpdater|mediaCreator", "mode": "monitoring_24x7|morning_research|content_production|evening_analytics|weekly_update|monthly_growth", "label": "<friendly name>" }
+3. { "type": "show_pending" } -> Lists pending blog drafts with Approve/Reject buttons.
+4. { "type": "approve_latest" } -> Approves and publishes the latest pending draft.
+5. { "type": "toggle_auto_publish", "enabled": true|false }
+6. { "type": "navigate", "section": "dashboard|aiAgents|blog|courses|results|inquiries|seo|settings", "label": "<tab name>" }
+7. { "type": "create_draft", "topic": "<topic>" } -> Creates a manual blog draft and opens the Visual WYSIWYG Editor.
+8. { "type": "remember_rule", "rule": "<concise rule/preference to permanently remember for all 9 AI agents>" }
+9. { "type": "site_status" } -> Shows live published blogs, pending count, uptime, and error logs.
+
+Return STRICT JSON:
+{
+  "reply": "Warm, smart, concise human-like response explaining what you're doing or answering the user's question.",
+  "actions": []
+}`;
+
+        const historyParts = (Array.isArray(history) ? history.slice(-8) : []).map((h) => ({
+          role: h.role === 'user' ? 'user' : 'model',
+          parts: [{ text: String(h.text || '') }],
+        }));
+
+        const geminiRes = await fetch(
+          `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(geminiKey)}`,
+          {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              systemInstruction: { parts: [{ text: sysPrompt }] },
+              contents: [...historyParts, { role: 'user', parts: [{ text: message }] }],
+              generationConfig: { temperature: 0.4, responseMimeType: 'application/json' },
+            }),
+          }
+        );
+
+        if (!geminiRes.ok) {
+          return jsonResponse({ fallback: true, reason: `Gemini HTTP ${geminiRes.status}` }, 200, corsHeaders);
+        }
+        const gData = await geminiRes.json();
+        const rawText = gData?.candidates?.[0]?.content?.parts?.[0]?.text || '{}';
+        const cleaned = rawText.replace(/^```(?:json)?\s*/i, '').replace(/```\s*$/i, '').trim();
+        let parsed = { reply: rawText, actions: [] };
+        try { parsed = JSON.parse(cleaned); } catch {}
+        return jsonResponse({ ok: true, reply: parsed.reply || '', actions: Array.isArray(parsed.actions) ? parsed.actions : [] }, 200, corsHeaders);
       }
 
       // 6. GET /api/git/status

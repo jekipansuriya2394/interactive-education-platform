@@ -1,6 +1,8 @@
 import path from 'path';
 import {
   getAgentStore,
+  getAgentMemory,
+  recordMemoryDecision,
   readJson,
   CONTENT_DIR,
   appendLog,
@@ -123,16 +125,18 @@ export async function runBlogWriterAgent(researchInput = null, seoInput = null) 
     const sources = latestResearch.sources || [];
 
     let draft = null;
+    const memory = getAgentMemory();
+    const learnedRulesText = (memory.learnedRules || []).map((r) => `- ${r}`).join('\n');
     if (hasLlmCredentials()) {
       try {
         const refList = sources.map((s) => `- ${s.source}: ${s.headline} (${s.url})`).join('\n');
-        const internalList = existingPosts.slice(0, 3).map((p) => `- ${p.title} (/blog)`).join('\n');
+        const internalList = existingPosts.slice(0, 6).map((p) => `- ${p.title} (/blog)`).join('\n');
         const llmDraft = await generateWithLLM({
           systemPrompt:
-            'You are an Indian Academic & Entrance Exam Education Writer (Std 8-12, JEE, NEET, GUJCET, Diploma/DDCET, GTU Degree Engineering, CUET). Write original, helpful, SEO-structured HTML articles (<h2>, <h3>, <p>, <ul>, <ol>) with FAQs. STRICT RULES: Never invent exam dates, cutoffs, or results; never include trading, stock market, or finance topics; clearly distinguish tentative vs official info. Return JSON with keys: title, slug, excerpt, category, contentType, examYear, content, readTimeMinutes, tags, seo: {metaTitle, metaDescription, primaryKeyword, searchIntent}.',
-          userPrompt: `Write a detailed educational article on "${topic}".\nCategory: ${category}\nContent Type: ${contentType}\nAcademic Year: ${examYear}\nTarget keywords: ${keywords.join(', ')}.\nVerified official & news references:\n${refList}\nInternal articles:\n${internalList}`,
+            `You are a senior Indian Academic Mentor & Education Writer at Noble Education (Vadodara, Gujarat). Brand voice: ${memory.brandVoice}\nWrite genuinely human, deeply helpful, practical HTML articles (<h2>, <h3>, <p>, <ul>, <ol>, <div class="blog-callout blog-callout-tip">) with real study strategies, chapter tips, and FAQs. STRICT RULES: Never invent exam dates, cutoffs, or results; never include trading, stock market, or finance topics; clearly distinguish tentative vs official info.\nPERSISTENT EDITORIAL RULES TO NEVER FORGET:\n${learnedRulesText || '- Write deeply and practically for Indian students.'}\nReturn JSON with keys: title, slug, excerpt, category, contentType, examYear, content, readTimeMinutes, tags, seo: {metaTitle, metaDescription, primaryKeyword, searchIntent}.`,
+          userPrompt: `Write a comprehensive, human-sounding educational article on "${topic}".\nCategory: ${category}\nContent Type: ${contentType}\nAcademic Year: ${examYear}\nTarget keywords: ${keywords.join(', ')}.\nVerified official & news references:\n${refList}\nAlready published articles (link naturally if relevant, never repeat them):\n${internalList}`,
           jsonMode: true,
-          temperature: 0.4,
+          temperature: 0.55,
         });
         if (llmDraft?.title && llmDraft?.content) {
           draft = {
@@ -147,6 +151,7 @@ export async function runBlogWriterAgent(researchInput = null, seoInput = null) 
         // Fallback to deterministic structured academic writer
       }
     }
+    recordMemoryDecision({ agent: 'blogWriter', action: 'drafted', title: draft?.title || topic, category });
 
     if (!draft) {
       draft = buildFallbackAcademicArticle({

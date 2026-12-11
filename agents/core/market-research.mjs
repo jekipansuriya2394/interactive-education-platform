@@ -266,7 +266,18 @@ function parseRssItems(xmlText, sourceName, region) {
   return items;
 }
 
-export async function runMarketResearchAgent() {
+function inferAcademicCategory(topic = '') {
+  const t = topic.toLowerCase();
+  if (/\b(jee|iit|nit)\b/.test(t)) return 'JEE Main & Advanced';
+  if (/\b(neet|mbbs|bds|medical)\b/.test(t)) return 'NEET UG';
+  if (/\b(gujcet|acpc)\b/.test(t)) return 'GUJCET';
+  if (/\b(ddcet|diploma|acpdc|polytechnic)\b/.test(t)) return 'Diploma & DDCET';
+  if (/\b(gtu|degree\s+engineering|b\.?e\.?|b\.?tech|computer\s+engineering|mechanical|civil|electrical)\b/.test(t)) return 'Degree Engineering';
+  if (/\b(cuet|bitsat|viteee|iiser|nda|olympiad|ntse|competitive)\b/.test(t)) return 'Competitive Exams';
+  return 'School Education (Std 8-12)';
+}
+
+export async function runMarketResearchAgent(customTopic = null) {
   const agentId = 'marketResearch';
   const taskId = `task_${agentId}_${Date.now()}`;
   const config = getAgentStore('config', {});
@@ -310,9 +321,26 @@ export async function runMarketResearchAgent() {
       ].filter(Boolean))
     );
 
-    let selectedCurriculum = CURATED_ACADEMIC_CURRICULUM.find(
-      (c) => !isTopicAlreadyCovered(c.topic, existingTitles)
-    );
+    let selectedCurriculum = null;
+    if (customTopic && typeof customTopic === 'string' && customTopic.trim()) {
+      const cleanTopic = customTopic.trim();
+      selectedCurriculum = {
+        topic: cleanTopic,
+        category: inferAcademicCategory(cleanTopic),
+        contentType: 'Exam Preparation Guides',
+        examYear: '2026-27',
+        keywords: cleanTopic
+          .toLowerCase()
+          .replace(/[^a-z0-9\s]/g, ' ')
+          .split(/\s+/)
+          .filter((w) => w.length > 2)
+          .slice(0, 5),
+      };
+    } else {
+      selectedCurriculum = CURATED_ACADEMIC_CURRICULUM.find(
+        (c) => !isTopicAlreadyCovered(c.topic, existingTitles)
+      );
+    }
 
     if (!selectedCurriculum && hasLlmCredentials()) {
       try {

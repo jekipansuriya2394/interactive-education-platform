@@ -41,6 +41,39 @@ export function saveAgentStore(name, data) {
   writeJson(path.join(AGENTS_DATA_DIR, `${name}.json`), data);
 }
 
+export function getAgentMemory() {
+  return getAgentStore('memory', {
+    brandVoice:
+      'Warm, mentor-like, authoritative academic guidance from Noble Education (Waghodia Road, Vadodara, Gujarat).',
+    learnedRules: [],
+    rejectedPatterns: [],
+    recentDecisions: [],
+    updatedAt: new Date().toISOString(),
+  });
+}
+
+export function rememberRule(rule) {
+  const clean = (rule || '').trim();
+  if (!clean) return getAgentMemory();
+  const mem = getAgentMemory();
+  const existing = Array.isArray(mem.learnedRules) ? mem.learnedRules : [];
+  if (!existing.some((r) => r.toLowerCase() === clean.toLowerCase())) {
+    mem.learnedRules = [clean, ...existing].slice(0, 40);
+  }
+  mem.updatedAt = new Date().toISOString();
+  saveAgentStore('memory', mem);
+  return mem;
+}
+
+export function recordMemoryDecision(entry) {
+  const mem = getAgentMemory();
+  const list = Array.isArray(mem.recentDecisions) ? mem.recentDecisions : [];
+  mem.recentDecisions = [{ ...entry, timestamp: new Date().toISOString() }, ...list].slice(0, 30);
+  mem.updatedAt = new Date().toISOString();
+  saveAgentStore('memory', mem);
+  return mem;
+}
+
 export function appendLog(level, agentId, message, meta = {}) {
   const storeName = level === 'error' ? 'errorLogs' : 'activityLogs';
   const logs = getAgentStore(storeName, []);

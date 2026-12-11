@@ -71,6 +71,8 @@ if (process.argv[1] && process.argv[1].endsWith('runner.mjs')) {
 
   const agent = getArg('--agent');
   const mode = getArg('--mode');
+  const topic = getArg('--topic');
+  const forcePublish = args.includes('--force-publish');
   const approveId = getArg('--approve');
   const rejectId = getArg('--reject');
 
@@ -84,7 +86,10 @@ if (process.argv[1] && process.argv[1].endsWith('runner.mjs')) {
       } else if (agent) {
         out = await executeAgentById(agent);
       } else {
-        out = await runSupervisorPipeline(mode || 'content_production');
+        out = await runSupervisorPipeline(mode || 'content_production', {
+          customTopic: topic,
+          forcePublish,
+        });
       }
       console.log(JSON.stringify({ ok: true, out }, null, 2));
       process.exit(0);

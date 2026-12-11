@@ -37,6 +37,16 @@ on:
         required: false
         default: ''
         type: string
+      topic:
+        description: 'Optional custom topic to research, verify, and publish'
+        required: false
+        default: ''
+        type: string
+      forcePublish:
+        description: 'Force immediate publish after Supervisor QC'
+        required: false
+        default: false
+        type: boolean
 
 permissions:
   contents: write
@@ -63,11 +73,17 @@ jobs:
           if [ "${{ github.event_name }}" = "push" ]; then
             MODE=$(node -e "const t = JSON.parse(require('fs').readFileSync('content/agents/trigger.json','utf8')); console.log(t.mode || 'content_production');")
             AGENT=$(node -e "const t = JSON.parse(require('fs').readFileSync('content/agents/trigger.json','utf8')); console.log(t.agentId || '');")
+            TOPIC=$(node -e "const t = JSON.parse(require('fs').readFileSync('content/agents/trigger.json','utf8')); console.log(t.topic || '');")
+            FORCE=$(node -e "const t = JSON.parse(require('fs').readFileSync('content/agents/trigger.json','utf8')); console.log(t.forcePublish ? 'true' : 'false');")
             echo "mode=$MODE" >> $GITHUB_OUTPUT
             echo "agent=$AGENT" >> $GITHUB_OUTPUT
+            echo "topic=$TOPIC" >> $GITHUB_OUTPUT
+            echo "force=$FORCE" >> $GITHUB_OUTPUT
           elif [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             echo "mode=${{ github.event.inputs.mode }}" >> $GITHUB_OUTPUT
             echo "agent=${{ github.event.inputs.agent }}" >> $GITHUB_OUTPUT
+            echo "topic=${{ github.event.inputs.topic }}" >> $GITHUB_OUTPUT
+            echo "force=${{ github.event.inputs.forcePublish }}" >> $GITHUB_OUTPUT
           elif [ "${{ github.event.schedule }}" = "30 2 * * *" ]; then
             echo "mode=morning_research" >> $GITHUB_OUTPUT
           elif [ "${{ github.event.schedule }}" = "30 4 * * *" ]; then
@@ -94,7 +110,17 @@ jobs:
           if [ -n "${{ steps.pick_mode.outputs.agent }}" ]; then
             node agents/runner.mjs --agent "${{ steps.pick_mode.outputs.agent }}"
           else
-            node agents/runner.mjs --mode "${{ steps.pick_mode.outputs.mode }}"
+            ARGS="--mode \"${{ steps.pick_mode.outputs.mode }}\""
+            if [ -n "${{ steps.pick_mode.outputs.topic }}" ]; then
+              TOPIC_ARG="${{ steps.pick_mode.outputs.topic }}"
+              if [ "${{ steps.pick_mode.outputs.force }}" = "true" ]; then
+                node agents/runner.mjs --mode "${{ steps.pick_mode.outputs.mode }}" --topic "$TOPIC_ARG" --force-publish
+              else
+                node agents/runner.mjs --mode "${{ steps.pick_mode.outputs.mode }}" --topic "$TOPIC_ARG"
+              fi
+            else
+              node agents/runner.mjs --mode "${{ steps.pick_mode.outputs.mode }}"
+            fi
           fi
 
       - name: Commit & Push Agent State, Research, Media & Published Blogs

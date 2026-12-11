@@ -31,7 +31,7 @@ async function withRetry(fn, maxRetries = 2, label = 'task') {
   throw lastErr;
 }
 
-export async function runSupervisorPipeline(mode = 'content_production') {
+export async function runSupervisorPipeline(mode = 'content_production', options = {}) {
   const agentId = 'supervisor';
   const taskId = `task_${agentId}_${Date.now()}`;
   const config = getAgentStore('config', {});
@@ -50,7 +50,11 @@ export async function runSupervisorPipeline(mode = 'content_production') {
       result.seo = await withRetry(() => runSeoGrowthAgent(result.research), maxRetries, 'SEO Validation');
     } else if (mode === 'content_production') {
       // Full 8-step autonomous content production pipeline
-      const research = await withRetry(() => runMarketResearchAgent(), maxRetries, 'Step 1: Market Research');
+      const research = await withRetry(
+        () => runMarketResearchAgent(options.customTopic || null),
+        maxRetries,
+        'Step 1: Market Research'
+      );
       const seo = await withRetry(() => runSeoGrowthAgent(research), maxRetries, 'Step 2: SEO Validation');
       const draft = await withRetry(() => runBlogWriterAgent(research, seo), maxRetries, 'Step 3: Blog Writer');
       const media = await withRetry(() => runMediaCreatorAgent(draft), maxRetries, 'Step 4: Media Creator');
@@ -73,7 +77,9 @@ export async function runSupervisorPipeline(mode = 'content_production') {
       }
 
       // Step 6: Content Publisher (auto-publish or queue for approval)
-      const publishRes = await runContentPublisherAgent(enrichedArticle);
+      const publishRes = await runContentPublisherAgent(enrichedArticle, {
+        forcePublish: Boolean(options.forcePublish),
+      });
 
       // Update content calendar
       const calendar = getAgentStore('calendar', []);

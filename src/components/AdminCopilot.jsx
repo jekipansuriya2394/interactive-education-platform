@@ -17,21 +17,45 @@ const QUICK_PROMPTS = [
   { label: '⚡ Auto-Publish Status', text: 'Check auto-publish setting' },
 ];
 
+const HISTORY_KEY = 'noble_copilot_history_v1';
+const WELCOME_MSG = {
+  id: 'welcome',
+  role: 'assistant',
+  text: 'Hi! I am your **Noble AI Operations Manager**. I remember your preferences across sessions and can execute tasks directly:\n• **"Publish this GUJCET 2026 preparation guide"** — I research, write, verify & publish it\n• **"Remember: always include Gujarat board weightage in Std 10-12 blogs"**\n• **"Show site status"**, **"Show pending approvals"**, **"Run health check"**\n\nWhat would you like me to handle?',
+  actions: [],
+};
+
 export default function AdminCopilot({ onNavigate, onCreateBlogDraft, showToast, onRequireReauth }) {
   const [open, setOpen] = useState(false);
   const [input, setInput] = useState('');
   const [busy, setBusy] = useState(false);
-  const [messages, setMessages] = useState([
-    {
-      id: 'welcome',
-      role: 'assistant',
-      text: 'Hi! I am your **Noble AI Admin Assistant**. I can perform tasks directly for you:\n• Check live website health, analytics & blog counts\n• Run any of the 9 AI agents or full Content Pipeline\n• Show, approve, or reject pending blog drafts\n• Toggle Auto-Publish ON/OFF or open any Admin section\n\nTry a quick action below or type a command!',
-      actions: [],
-    },
-  ]);
+  const [memoryCount, setMemoryCount] = useState(0);
+  const [messages, setMessages] = useState(() => {
+    try {
+      const saved = localStorage.getItem(HISTORY_KEY);
+      if (saved) {
+        const parsed = JSON.parse(saved);
+        if (Array.isArray(parsed) && parsed.length > 0) return parsed;
+      }
+    } catch { /* ignore */ }
+    return [WELCOME_MSG];
+  });
 
   const scrollRef = useRef(null);
+  const pollTimerRef = useRef(null);
   const isLocal = typeof window !== 'undefined' && (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1');
+
+  useEffect(() => {
+    try {
+      localStorage.setItem(HISTORY_KEY, JSON.stringify(messages.slice(-30)));
+    } catch { /* ignore */ }
+  }, [messages]);
+
+  useEffect(() => {
+    return () => {
+      if (pollTimerRef.current) clearInterval(pollTimerRef.current);
+    };
+  }, []);
 
   useEffect(() => {
     if (scrollRef.current) {
@@ -49,17 +73,54 @@ export default function AdminCopilot({ onNavigate, onCreateBlogDraft, showToast,
   const fetchLiveState = async () => {
     if (isLocal) {
       const res = await fetch('/api/agents/state', { cache: 'no-store' });
-      if (res.ok) return await res.json();
+      if (res.ok) {
+        const d = await res.json();
+        if (d?.memory?.learnedRules) setMemoryCount(d.memory.learnedRules.length);
+        return d;
+      }
     }
-    const [config, approvals, health, analytics, errorLogs, blogPosts] = await Promise.all([
+    const [config, approvals, health, analytics, errorLogs, blogPosts, memory] = await Promise.all([
       fetch(`${GH_AGENTS_RAW}/config.json?t=${Date.now()}`, { cache: 'no-store' }).then((r) => (r.ok ? r.json() : null)).catch(() => null),
       fetch(`${GH_AGENTS_RAW}/approvals.json?t=${Date.now()}`, { cache: 'no-store' }).then((r) => (r.ok ? r.json() : [])).catch(() => []),
       fetch(`${GH_AGENTS_RAW}/health.json?t=${Date.now()}`, { cache: 'no-store' }).then((r) => (r.ok ? r.json() : null)).catch(() => null),
       fetch(`${GH_AGENTS_RAW}/analytics.json?t=${Date.now()}`, { cache: 'no-store' }).then((r) => (r.ok ? r.json() : null)).catch(() => null),
       fetch(`${GH_AGENTS_RAW}/errorLogs.json?t=${Date.now()}`, { cache: 'no-store' }).then((r) => (r.ok ? r.json() : [])).catch(() => []),
       fetch(`${GH_BLOGS_RAW}?t=${Date.now()}`, { cache: 'no-store' }).then((r) => (r.ok ? r.json() : [])).catch(() => []),
+      fetch(`${GH_AGENTS_RAW}/memory.json?t=${Date.now()}`, { cache: 'no-store' }).then((r) => (r.ok ? r.json() : null)).catch(() => null),
     ]);
-    return { config, approvals, health, analytics, errorLogs, blogPosts };
+    if (memory?.learnedRules) setMemoryCount(memory.learnedRules.length);
+    return { config, approvals, health, analytics, errorLogs, blogPosts, memory };
+  };
+
+  const saveMemoryRule = async (rule) => {
+    const clean = (rule || '').trim();
+    if (!clean) return;
+    if (!ensureOnlineAuth()) return;
+    if (isLocal) {
+      const res = await fetch('/api/agents/memory', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ rule: clean }),
+      });
+      const d = await res.json();
+      if (d?.memory?.learnedRules) setMemoryCount(d.memory.learnedRules.length);
+    } else {
+      const mem = await fetch(`${GH_AGENTS_RAW}/memory.json?t=${Date.now()}`, { cache: 'no-store' })
+        .then((r) => (r.ok ? r.json() : { brandVoice: '', learnedRules: [], rejectedPatterns: [], recentDecisions: [] }))
+        .catch(() => ({ brandVoice: '', learnedRules: [], rejectedPatterns: [], recentDecisions: [] }));
+      const existing = Array.isArray(mem.learnedRules) ? mem.learnedRules : [];
+      if (!existing.some((r) => r.toLowerCase() === clean.toLowerCase())) {
+        mem.learnedRules = [clean, ...existing].slice(0, 40);
+      }
+      mem.updatedAt = new Date().toISOString();
+      await apiPost('/api/git/batch-commit', {
+        files: [{ path: 'content/agents/memory.json', content: JSON.stringify(mem, null, 2) }],
+        commitMessage: `chore(ai-agents): remember rule via AI Copilot`,
+      });
+      setMemoryCount(mem.learnedRules.length);
+    }
+    addMessage('assistant', `🧠 Saved to permanent Agent Memory: **"${clean}"**\nAll 9 agents will follow this rule from now on.`);
+    if (showToast) showToast('Saved rule to permanent Agent Memory');
   };
 
   const ensureOnlineAuth = () => {
@@ -72,6 +133,101 @@ export default function AdminCopilot({ onNavigate, onCreateBlogDraft, showToast,
       return false;
     }
     return true;
+  };
+
+  const extractPublishTopic = (text) => {
+    const cleaned = text.trim();
+    const patterns = [
+      /^(?:write\s+and\s+publish|research\s+and\s+publish|generate\s+and\s+publish)\s+(?:a\s+)?(?:new\s+)?(?:blog|article|post)?\s*(?:about|on|for|topic)?\s*[:\-]?\s*(.+)$/i,
+      /^publish\s+(?:this\s+)?(?:topic|blog|article|post)?\s*(?:about|on|for)?\s*[:\-]?\s*(.+)$/i,
+    ];
+    for (const re of patterns) {
+      const m = cleaned.match(re);
+      if (m && m[1]) {
+        const candidate = m[1].replace(/\b(topic|blog|article|post)\b$/i, '').trim();
+        if (candidate && !/^(pending|all|a\s+new\s+educational|new\s+educational)$/i.test(candidate)) {
+          return candidate;
+        }
+      }
+    }
+    return null;
+  };
+
+  const executePublishTopic = async (topic) => {
+    if (!ensureOnlineAuth()) return;
+    if (isLocal) {
+      addMessage('assistant', `🤖 Running 8-step AI pipeline (Research → SEO → Writer → Media → Supervisor QC → Publish) for **"${topic}"**...`);
+      const res = await fetch('/api/agents/run', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ mode: 'content_production', topic, forcePublish: true }),
+      });
+      const data = await res.json();
+      if (!res.ok || !data.ok) throw new Error(data.error || 'Topic pipeline failed');
+      const stateRes = await fetch('/api/agents/state', { cache: 'no-store' });
+      if (stateRes.ok) {
+        const fresh = await stateRes.json();
+        if (Array.isArray(fresh?.blogPosts)) adminData.setData('blogPosts', fresh.blogPosts);
+      }
+      const pubTitle = data?.out?.result?.publishRes?.article?.title || topic;
+      addMessage('assistant', `✅ Verified (Supervisor QC) & Published **"${pubTitle}"** to **/blog** and **Blog Posts**!`);
+      if (showToast) showToast(`Published "${pubTitle}" to /blog!`);
+      return;
+    }
+
+    const startedAtMs = Date.now();
+    await apiPost('/api/git/batch-commit', {
+      files: [
+        {
+          path: 'content/agents/trigger.json',
+          content: JSON.stringify(
+            {
+              mode: 'content_production',
+              topic,
+              forcePublish: true,
+              requestedAt: new Date(startedAtMs).toISOString(),
+            },
+            null,
+            2
+          ),
+        },
+      ],
+      commitMessage: `chore(ai-agents): copilot publish topic "${topic}"`,
+    });
+
+    addMessage(
+      'assistant',
+      `🚀 Agents started researching, writing, verifying (Supervisor QC), and publishing **"${topic}"**!\nI am monitoring progress automatically and will notify you right here once it is live on **/blog** (usually 1–3 minutes).`
+    );
+    if (showToast) showToast(`Agents started publishing "${topic}"`);
+
+    if (pollTimerRef.current) clearInterval(pollTimerRef.current);
+    let attempts = 0;
+    pollTimerRef.current = setInterval(async () => {
+      attempts++;
+      if (attempts > 45) {
+        clearInterval(pollTimerRef.current);
+        pollTimerRef.current = null;
+        addMessage('assistant', `⏱️ Still processing **"${topic}"** in GitHub Actions — check **AI Agents → Activity & Errors** or **Blog Posts** shortly.`);
+        return;
+      }
+      try {
+        const posts = await fetch(`${GH_BLOGS_RAW}?t=${Date.now()}`, { cache: 'no-store' }).then((r) => (r.ok ? r.json() : []));
+        if (Array.isArray(posts)) {
+          const match = posts.find((p) => {
+            const pubTime = new Date(p.publishedAt || p.updatedAt || 0).getTime();
+            return pubTime >= startedAtMs - 10000;
+          });
+          if (match) {
+            clearInterval(pollTimerRef.current);
+            pollTimerRef.current = null;
+            adminData.setData('blogPosts', posts);
+            addMessage('assistant', `✅ Verified (Supervisor QC) & Published **"${match.title}"**! Now live on **/blog** and in **Admin → Blog Posts**.`);
+            if (showToast) showToast(`Live on /blog: ${match.title}`);
+          }
+        }
+      } catch { /* retry next tick */ }
+    }, 20000);
   };
 
   const executeWorkflowOrAgent = async ({ mode = null, agentId = null, label }) => {
@@ -186,6 +342,59 @@ export default function AdminCopilot({ onNavigate, onCreateBlogDraft, showToast,
 
     const q = text.toLowerCase();
     try {
+      // 0. Explicit "remember ..." rule
+      const rememberMatch = text.match(/^remember(?:\s+that|\s*:)?\s+(.+)/i);
+      if (rememberMatch && rememberMatch[1]) {
+        await saveMemoryRule(rememberMatch[1]);
+        return;
+      }
+
+      // 0b. Try Gemini LLM-powered Copilot reasoning first (local or Worker)
+      try {
+        const live = await fetchLiveState();
+        const contextPayload = {
+          publishedBlogsCount: Array.isArray(live?.blogPosts) ? live.blogPosts.length : 0,
+          recentBlogs: (live?.blogPosts || []).slice(0, 5).map((p) => p.title),
+          pendingApprovals: (live?.approvals || []).filter((a) => a.approvalStatus === 'pending').map((a) => ({ id: a.id, title: a.article?.title })),
+          autoPublish: Boolean(live?.config?.approvalRules?.autoPublish),
+          uptimePct: live?.health?.latest?.uptimePct ?? null,
+          avgLatencyMs: live?.health?.latest?.avgLatencyMs ?? null,
+          errorLogsCount: Array.isArray(live?.errorLogs) ? live.errorLogs.length : 0,
+          learnedRules: live?.memory?.learnedRules || [],
+        };
+        const llmRes = isLocal
+          ? await fetch('/api/copilot/chat', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ message: text, history: messages.slice(-8), context: contextPayload }),
+            }).then((r) => r.json())
+          : getAuthToken() && !isTokenExpired()
+            ? await apiPost('/api/copilot/chat', { message: text, history: messages.slice(-8), context: contextPayload })
+            : { fallback: true };
+
+        if (llmRes?.ok && (llmRes.reply || (llmRes.actions && llmRes.actions.length > 0))) {
+          if (llmRes.reply) addMessage('assistant', llmRes.reply);
+          for (const act of llmRes.actions || []) {
+            if (act.type === 'publish_topic' && act.topic) await executePublishTopic(act.topic);
+            else if (act.type === 'run_agent') await executeWorkflowOrAgent({ agentId: act.agentId || null, mode: act.mode || 'content_production', label: act.label || act.agentId || act.mode });
+            else if (act.type === 'show_pending') {
+              const pend = (live?.approvals || []).filter((a) => a.approvalStatus === 'pending');
+              addMessage('assistant', pend.length ? `📋 Found **${pend.length}** pending draft(s):` : '✅ **0** pending drafts.', pend.length ? { pendingItems: pend } : {});
+            } else if (act.type === 'approve_latest') {
+              const pend = (live?.approvals || []).filter((a) => a.approvalStatus === 'pending');
+              if (pend.length) await executeApproval(pend[0].id, 'approve');
+            } else if (act.type === 'toggle_auto_publish') await executeAutoPublishToggle(Boolean(act.enabled));
+            else if (act.type === 'navigate' && onNavigate && act.section) onNavigate(act.section);
+            else if (act.type === 'create_draft' && onCreateBlogDraft && act.topic) onCreateBlogDraft(act.topic);
+            else if (act.type === 'remember_rule' && act.rule) await saveMemoryRule(act.rule);
+            else if (act.type === 'site_status') {
+              addMessage('assistant', `📊 **Live Summary:** ${contextPayload.publishedBlogsCount} published blogs · ${contextPayload.pendingApprovals.length} pending · Auto-Publish: ${contextPayload.autoPublish ? 'ON' : 'OFF'} · Uptime: ${contextPayload.uptimePct ?? '—'}% · Errors: ${contextPayload.errorLogsCount}`);
+            }
+          }
+          return;
+        }
+      } catch { /* fall through to deterministic engine */ }
+
       // 1. Navigation commands
       const navMap = [
         { keys: ['open blog', 'go to blog', 'blog posts', 'manage blog'], section: 'blog', label: 'Blog Posts' },
@@ -246,6 +455,13 @@ export default function AdminCopilot({ onNavigate, onCreateBlogDraft, showToast,
         return;
       }
 
+      // 4b. Publish a specific custom topic autonomously (Research -> Write -> Media -> QC -> Publish)
+      const customTopic = extractPublishTopic(text);
+      if (customTopic) {
+        await executePublishTopic(customTopic);
+        return;
+      }
+
       // 5. Show pending approvals
       if (q.includes('pending') || q.includes('approval')) {
         const live = await fetchLiveState();
@@ -303,7 +519,7 @@ export default function AdminCopilot({ onNavigate, onCreateBlogDraft, showToast,
       // Fallback help
       addMessage(
         'assistant',
-        'I can run tasks for you! Try saying:\n• `"Show site status"`\n• `"Write a new blog"`\n• `"Show pending approvals"`\n• `"Approve latest draft"`\n• `"Turn auto-publish on"` / `"off"`\n• `"Run health check"`\n• `"Create blog about GUJCET 2026"`\n• `"Open blog posts"`'
+        'I can run tasks for you! Try saying:\n• `"Publish this GUJCET 2026 preparation guide"`\n• `"Show site status"`\n• `"Write a new blog"`\n• `"Show pending approvals"`\n• `"Approve latest draft"`\n• `"Turn auto-publish on"` / `"off"`\n• `"Run health check"`\n• `"Open blog posts"`'
       );
     } catch (err) {
       addMessage('assistant', `❌ Failed: ${err.message}`);
@@ -368,13 +584,28 @@ export default function AdminCopilot({ onNavigate, onCreateBlogDraft, showToast,
                 <FiZap size={16} />
               </div>
               <div>
-                <div style={{ fontWeight: 700, fontSize: 14, color: '#F0F6FC' }}>Noble AI Admin Copilot</div>
-                <div style={{ fontSize: 11, color: '#4ADE80' }}>● Ready to execute tasks</div>
+                <div style={{ fontWeight: 700, fontSize: 14, color: '#F0F6FC' }}>Noble AI Operations Manager</div>
+                <div style={{ fontSize: 11, color: '#4ADE80' }}>
+                  ● Gemini Agentic Copilot {memoryCount > 0 ? `· 🧠 ${memoryCount} Rules` : ''}
+                </div>
               </div>
             </div>
-            <button type="button" onClick={() => setOpen(false)} style={{ background: 'none', border: 'none', color: '#8B949E', cursor: 'pointer' }}>
-              <FiX size={18} />
-            </button>
+            <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+              <button
+                type="button"
+                title="Reset chat history"
+                onClick={() => {
+                  setMessages([WELCOME_MSG]);
+                  try { localStorage.removeItem(HISTORY_KEY); } catch {}
+                }}
+                style={{ background: 'none', border: '1px solid #30363D', borderRadius: 6, padding: '3px 7px', fontSize: 11, color: '#8B949E', cursor: 'pointer' }}
+              >
+                Clear
+              </button>
+              <button type="button" onClick={() => setOpen(false)} style={{ background: 'none', border: 'none', color: '#8B949E', cursor: 'pointer' }}>
+                <FiX size={18} />
+              </button>
+            </div>
           </div>
 
           {/* Quick Chips */}
