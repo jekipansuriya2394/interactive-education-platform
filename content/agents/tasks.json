@@ -1,5 +1,59 @@
 [
   {
+    "id": "task_contentPublisher_1796992145313",
+    "agentId": "contentPublisher",
+    "name": "CMS Content Publishing",
+    "status": "Completed",
+    "createdAt": "2026-12-11T12:29:05.314Z",
+    "updatedAt": "2026-12-11T12:29:05.320Z",
+    "summary": "Auto-published \"GSEB SSC Time Table 2027: Gujarat Board Class 10 Expected Exam Schedule & Preparation Roadmap\""
+  },
+  {
+    "id": "task_mediaCreator_1796992145306",
+    "agentId": "mediaCreator",
+    "name": "AI Educational Media & Infographic Generation",
+    "status": "Completed",
+    "createdAt": "2026-12-11T12:29:05.306Z",
+    "updatedAt": "2026-12-11T12:29:05.309Z",
+    "summary": "Generated 2 educational SVGs (gseb-ssc-time-table-2027-exam-schedule-featured.svg, gseb-ssc-time-table-2027-exam-schedule-roadmap.svg)"
+  },
+  {
+    "id": "task_blogWriter_1796992098758",
+    "agentId": "blogWriter",
+    "name": "AI Academic Blog Article Generation",
+    "status": "Completed",
+    "createdAt": "2026-12-11T12:28:18.758Z",
+    "updatedAt": "2026-12-11T12:29:05.304Z",
+    "summary": "Drafted \"GSEB SSC Time Table 2027: Gujarat Board Class 10 Expected Exam Schedule & Preparation Roadmap\" (School Education (Std 8-12) · 2027)"
+  },
+  {
+    "id": "task_seoGrowth_1796992098753",
+    "agentId": "seoGrowth",
+    "name": "SEO & Growth Optimization Audit",
+    "status": "Completed",
+    "createdAt": "2026-12-11T12:28:18.754Z",
+    "updatedAt": "2026-12-11T12:28:18.756Z",
+    "summary": "Audited 10 posts (0 cannibalization alerts)"
+  },
+  {
+    "id": "task_marketResearch_1796992088266",
+    "agentId": "marketResearch",
+    "name": "Education & Exam Notification Research",
+    "status": "Completed",
+    "createdAt": "2026-12-11T12:28:08.267Z",
+    "updatedAt": "2026-12-11T12:28:18.752Z",
+    "summary": "Topic: \"GSEB SSC Time Table 2027 - Gujarat Board Class 10 New Exam Schedule\" (7 official & news sources)"
+  },
+  {
+    "id": "task_supervisor_1796992088264",
+    "agentId": "supervisor",
+    "name": "Supervisor Pipeline (content_production)",
+    "status": "Completed",
+    "createdAt": "2026-12-11T12:28:08.265Z",
+    "updatedAt": "2026-12-11T12:29:05.323Z",
+    "summary": "Completed content_production pipeline successfully"
+  },
+  {
     "id": "task_contentPublisher_1796990000336",
     "agentId": "contentPublisher",
     "name": "CMS Content Publishing",

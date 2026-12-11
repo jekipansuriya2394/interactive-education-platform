@@ -1,6 +1,86 @@
 {
   "reports": [
     {
+      "id": "res_1796992098751",
+      "createdAt": "2026-12-11T12:28:18.751Z",
+      "lastVerifiedAt": "2026-12-11T12:28:18.751Z",
+      "recommendedTopic": "GSEB SSC Time Table 2027 - Gujarat Board Class 10 New Exam Schedule",
+      "category": "School Education (Std 8-12)",
+      "contentType": "Exam Preparation Guides",
+      "examYear": "2026-27",
+      "keywords": [
+        "gseb",
+        "ssc",
+        "time",
+        "table",
+        "2027"
+      ],
+      "educationalAngles": [
+        "Long-Term Academic Roadmap: Structuring a structured preparation calendar aligned with school unit tests, preliminary exams, and GSEB term schedules well ahead of the final timetable announcement.",
+        "Subject-Wise Blueprint Strategy: Deconstructing the Gujarat Board Class 10 assessment pattern across Standard/Basic Mathematics, Science, and Social Science to master high-weightage chapters early.",
+        "Authentic Resource Navigation: Guiding students on tracking official notifications exclusively through the GSEB portal (gseb.org) to avoid misinformation regarding exam dates and paper patterns."
+      ],
+      "sources": [
+        {
+          "source": "NCERT Official Portal",
+          "headline": "NCERT Textbooks, Syllabus & Curriculum Updates",
+          "url": "https://ncert.nic.in/",
+          "notificationDate": "2026-12-11",
+          "lastVerifiedAt": "2026-12-11T12:28:10.324Z",
+          "isOfficial": true
+        },
+        {
+          "source": "CBSE Official Portal",
+          "headline": "CBSE Academic Circulars & Board Exam Updates",
+          "url": "https://www.cbse.gov.in/",
+          "notificationDate": "2026-12-11",
+          "lastVerifiedAt": "2026-12-11T12:28:10.324Z",
+          "isOfficial": true
+        },
+        {
+          "source": "GSEB Official Portal",
+          "headline": "Gujarat Secondary & Higher Secondary Education Board",
+          "url": "https://www.gseb.org/",
+          "notificationDate": "2026-12-11",
+          "lastVerifiedAt": "2026-12-11T12:28:10.324Z",
+          "isOfficial": true
+        },
+        {
+          "headline": "CV Raman told Bangalore there is no heaven or rebirth in 1934, then rejected the atheist label in 1945: What India’s first science Nobel laureate really said about God",
+          "url": "https://timesofindia.indiatimes.com/education/news/cv-raman-told-bangalore-there-is-no-heaven-or-rebirth-in-1934-then-rejected-the-atheist-label-in-1945-what-indias-first-science-nobel-laureate-really-said-about-god/articleshow/136650402.cms",
+          "notificationDate": "2026-12-11",
+          "lastVerifiedAt": "2026-12-11T12:28:10.041Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "\"My manager micromanages everything and I dread going to work\": Ankur Warikoo says employees must identify the real problem before quitting a job",
+          "url": "https://timesofindia.indiatimes.com/education/news/my-manager-micromanages-everything-and-i-dread-going-to-work-ankur-warikoo-says-employees-must-identify-the-real-problem-before-quitting-a-job/articleshow/136651019.cms",
+          "notificationDate": "2026-12-11",
+          "lastVerifiedAt": "2026-12-11T12:28:10.041Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "Before quitting a job you hate, ask yourself one difficult question: Are you struggling with your manager or your own performance?",
+          "url": "https://timesofindia.indiatimes.com/education/news/before-quitting-a-job-you-hate-ask-yourself-one-difficult-question-are-you-struggling-with-your-manager-or-your-own-performance/articleshow/136651374.cms",
+          "notificationDate": "2026-12-11",
+          "lastVerifiedAt": "2026-12-11T12:28:10.041Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "Four IISER Bhopal scientists elected NASI Fellows in 2026: Meet the researchers studying yeast stress, selenium compounds, active matter and Himalayan glaciers",
+          "url": "https://timesofindia.indiatimes.com/education/news/four-iiser-bhopal-scientists-elected-nasi-fellows-in-2026-meet-the-researchers-studying-yeast-stress-selenium-compounds-active-matter-and-himalayan-glaciers/articleshow/136651130.cms",
+          "notificationDate": "2026-12-11",
+          "lastVerifiedAt": "2026-12-11T12:28:10.041Z",
+          "source": "Times of India Education",
+          "region": "India"
+        }
+      ],
+      "verifiedCount": 7
+    },
+    {
       "id": "res_1796990000236",
       "createdAt": "2026-12-11T11:53:20.236Z",
       "lastVerifiedAt": "2026-12-11T11:53:20.236Z",
@@ -1632,6 +1712,7 @@
     }
   ],
   "usedTopics": [
+    "GSEB SSC Time Table 2027 - Gujarat Board Class 10 New Exam Schedule",
     "Computer & IT Engineering Career Roadmap: DSA, Web Development, AI/ML & Campus Placements",
     "GTU Diploma Engineering Semester Exams: Backlogs Prevention, Practicals & Study Notes",
     "ACPDC Gujarat Diploma Engineering Admission: Merit List, Choice Filling & College Selection",

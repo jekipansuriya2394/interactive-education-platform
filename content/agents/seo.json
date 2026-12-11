@@ -1,6 +1,38 @@
 {
   "audits": [
     {
+      "id": "seo_1796992098756",
+      "auditedAt": "2026-12-11T12:28:18.756Z",
+      "totalPostsAudited": 10,
+      "cannibalizationWarnings": [],
+      "missingMetaSlugs": [],
+      "recommendations": [
+        "Continue building topic clusters around GSEB/CBSE Std 8-12, JEE Main, NEET UG, GUJCET, DDCET, and GTU Engineering."
+      ],
+      "latestOptimization": {
+        "optimizedTitle": "GSEB SSC Time Table 2027 - Gujarat Board Class 10 New Exam Schedule",
+        "keywords": [
+          "gseb",
+          "ssc",
+          "time",
+          "table",
+          "2027"
+        ],
+        "schemaMarkup": {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "GSEB SSC Time Table 2027 - Gujarat Board Class 10 New Exam Schedule",
+          "description": "Academic guide on GSEB SSC Time Table 2027 - Gujarat Board Class 10 New Exam Schedule",
+          "author": {
+            "@type": "Organization",
+            "name": "Noble Education"
+          },
+          "datePublished": "2026-12-11T12:28:18.755Z"
+        },
+        "seoScore": 94
+      }
+    },
+    {
       "id": "seo_1796990000240",
       "auditedAt": "2026-12-11T11:53:20.240Z",
       "totalPostsAudited": 10,
@@ -652,6 +684,6 @@
     "ddcet syllabus pattern",
     "class 12 physics derivations",
     "events",
-    "education tips"
+    "school education (std 8-12)"
   ]
 }

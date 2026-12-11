@@ -1,5 +1,53 @@
 [
   {
+    "id": "1796992145324_32bub",
+    "timestamp": "2026-12-11T12:29:05.324Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"content_production\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1796992145321_cn48y",
+    "timestamp": "2026-12-11T12:29:05.321Z",
+    "level": "info",
+    "agentId": "contentPublisher",
+    "message": "Auto-published \"GSEB SSC Time Table 2027: Gujarat Board Class 10 Expected Exam Schedule & Preparation Roadmap\" (/blog).",
+    "meta": {}
+  },
+  {
+    "id": "1796992145310_28ole",
+    "timestamp": "2026-12-11T12:29:05.310Z",
+    "level": "info",
+    "agentId": "mediaCreator",
+    "message": "Generated educational featured image and study roadmap for \"gseb-ssc-time-table-2027-exam-schedule\".",
+    "meta": {}
+  },
+  {
+    "id": "1796992145305_txz6z",
+    "timestamp": "2026-12-11T12:29:05.305Z",
+    "level": "info",
+    "agentId": "blogWriter",
+    "message": "Generated academic article draft: \"GSEB SSC Time Table 2027: Gujarat Board Class 10 Expected Exam Schedule & Preparation Roadmap\" (School Education (Std 8-12)).",
+    "meta": {}
+  },
+  {
+    "id": "1796992098757_ja4uj",
+    "timestamp": "2026-12-11T12:28:18.757Z",
+    "level": "info",
+    "agentId": "seoGrowth",
+    "message": "SEO audit completed across 10 articles.",
+    "meta": {}
+  },
+  {
+    "id": "1796992098753_8qtjm",
+    "timestamp": "2026-12-11T12:28:18.753Z",
+    "level": "info",
+    "agentId": "marketResearch",
+    "message": "Education research completed for \"GSEB SSC Time Table 2027 - Gujarat Board Class 10 New Exam Schedule\" (School Education (Std 8-12)).",
+    "meta": {}
+  },
+  {
     "id": "1796990000340_nv26z",
     "timestamp": "2026-12-11T11:53:20.340Z",
     "level": "info",
