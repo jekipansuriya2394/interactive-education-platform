@@ -1,6 +1,76 @@
 {
   "reports": [
     {
+      "id": "res_1797013963556",
+      "createdAt": "2026-12-11T18:32:43.556Z",
+      "lastVerifiedAt": "2026-12-11T18:32:43.556Z",
+      "recommendedTopic": "Mechanical, Civil & Electrical Engineering: Core Subjects, GATE Foundation & PSU Scope",
+      "category": "Degree Engineering",
+      "contentType": "Engineering Academic Updates",
+      "examYear": "2026-27",
+      "keywords": [
+        "mechanical civil electrical scope",
+        "gate foundation engineering",
+        "core engineering careers"
+      ],
+      "educationalAngles": [
+        "Semester-Wise GATE Mapping: Harmonizing 2nd and 3rd-year university curriculum (Thermodynamics, Strength of Materials, Structural Analysis, Electrical Machines, and Network Theory) with GATE core syllabus to build standard numerical problem-solving skills early.",
+        "PSU Recruitment Pathways: Demystifying Maharatna and Navratna PSU selection processes (IOCL, NTPC, ONGC, PowerGrid, BHEL) through GATE performance, emphasizing high-weightage sections, Engineering Mathematics, and General Aptitude.",
+        "Dual-Preparation Strategy: Balancing theoretical university end-semester examinations with concept-driven competitive preparation, including laboratory practical mastery and technical software proficiency (AutoCAD, MATLAB, ETAP, ANSYS) for core technical competence."
+      ],
+      "sources": [
+        {
+          "source": "GTU Official Portal",
+          "headline": "GTU Academic Calendar, Syllabus & Exam Circulars",
+          "url": "https://www.gtu.ac.in/",
+          "notificationDate": "2026-12-11",
+          "lastVerifiedAt": "2026-12-11T18:31:51.796Z",
+          "isOfficial": true
+        },
+        {
+          "source": "ACPC Gujarat",
+          "headline": "Gujarat Degree Engineering Admission & Merit Process",
+          "url": "https://acpc.gujarat.gov.in/",
+          "notificationDate": "2026-12-11",
+          "lastVerifiedAt": "2026-12-11T18:31:51.796Z",
+          "isOfficial": true
+        },
+        {
+          "headline": "NSUI protests against Delhi University land allotment for Maurice Nagar Police Station, demands hostels for students",
+          "url": "https://timesofindia.indiatimes.com/education/news/nsui-protests-against-delhi-university-land-allotment-for-maurice-nagar-police-station-demands-hostels-for-students/articleshow/136658685.cms",
+          "notificationDate": "2026-12-11",
+          "lastVerifiedAt": "2026-12-11T18:31:51.546Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "From a Durban neighbourhood to Harvard and the Nobel stage: How Navi Pillay's education shaped her journey to becoming a global voice for justice",
+          "url": "https://timesofindia.indiatimes.com/education/news/from-a-durban-neighbourhood-to-harvard-and-the-nobel-stage-how-navi-pillays-education-shaped-her-journey-to-becoming-a-global-voice-for-justice/articleshow/136659039.cms",
+          "notificationDate": "2026-12-11",
+          "lastVerifiedAt": "2026-12-11T18:31:51.546Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "Meet 16-year-old Hamayit Rana from Chandigarh, one of 15 global finalists in the 2026 Breakthrough Junior Challenge, for her film on reprogramming brain immune cells to fight Alzheimer's disease",
+          "url": "https://timesofindia.indiatimes.com/education/news/meet-16-year-old-hamayit-rana-from-chandigarh-one-of-15-global-finalists-in-the-2026-breakthrough-junior-challenge-for-her-film-on-reprogramming-brain-immune-cells-to-fight-alzheimers-disease/articleshow/136645054.cms",
+          "notificationDate": "2026-12-11",
+          "lastVerifiedAt": "2026-12-11T18:31:51.546Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "NEET UG 2027 to be conducted without glitches, says Pralhad Joshi; online exam decision likely in 7-10 days",
+          "url": "https://timesofindia.indiatimes.com/education/news/neet-ug-2027-to-be-conducted-without-glitches-says-pralhad-joshi-online-exam-decision-likely-in-7-10-days/articleshow/136656874.cms",
+          "notificationDate": "2026-12-11",
+          "lastVerifiedAt": "2026-12-11T18:31:51.546Z",
+          "source": "Times of India Education",
+          "region": "India"
+        }
+      ],
+      "verifiedCount": 6
+    },
+    {
       "id": "res_1796992098751",
       "createdAt": "2026-12-11T12:28:18.751Z",
       "lastVerifiedAt": "2026-12-11T12:28:18.751Z",
@@ -1712,6 +1782,7 @@
     }
   ],
   "usedTopics": [
+    "Mechanical, Civil & Electrical Engineering: Core Subjects, GATE Foundation & PSU Scope",
     "GSEB SSC Time Table 2027 - Gujarat Board Class 10 New Exam Schedule",
     "Computer & IT Engineering Career Roadmap: DSA, Web Development, AI/ML & Campus Placements",
     "GTU Diploma Engineering Semester Exams: Backlogs Prevention, Practicals & Study Notes",

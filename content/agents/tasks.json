@@ -1,5 +1,32 @@
 [
   {
+    "id": "task_seoGrowth_1797013963559",
+    "agentId": "seoGrowth",
+    "name": "SEO & Growth Optimization Audit",
+    "status": "Completed",
+    "createdAt": "2026-12-11T18:32:43.560Z",
+    "updatedAt": "2026-12-11T18:32:43.562Z",
+    "summary": "Audited 12 posts (0 cannibalization alerts)"
+  },
+  {
+    "id": "task_marketResearch_1797013911286",
+    "agentId": "marketResearch",
+    "name": "Education & Exam Notification Research",
+    "status": "Completed",
+    "createdAt": "2026-12-11T18:31:51.383Z",
+    "updatedAt": "2026-12-11T18:32:43.557Z",
+    "summary": "Topic: \"Mechanical, Civil & Electrical Engineering: Core Subjects, GATE Foundation & PSU Scope\" (6 official & news sources)"
+  },
+  {
+    "id": "task_supervisor_1797013911217",
+    "agentId": "supervisor",
+    "name": "Supervisor Pipeline (morning_research)",
+    "status": "Completed",
+    "createdAt": "2026-12-11T18:31:51.284Z",
+    "updatedAt": "2026-12-11T18:32:43.563Z",
+    "summary": "Completed morning_research pipeline successfully"
+  },
+  {
     "id": "task_contentPublisher_1796992145313",
     "agentId": "contentPublisher",
     "name": "CMS Content Publishing",
@@ -1771,32 +1798,5 @@
     "createdAt": "2026-12-03T12:59:49.956Z",
     "updatedAt": "2026-12-03T12:59:49.962Z",
     "summary": "Drafted \"Price Action & Market Structure for Beginners\" (6 min read)"
-  },
-  {
-    "id": "task_seoGrowth_1796302789937",
-    "agentId": "seoGrowth",
-    "name": "SEO & Growth Optimization Audit",
-    "status": "Completed",
-    "createdAt": "2026-12-03T12:59:49.943Z",
-    "updatedAt": "2026-12-03T12:59:49.949Z",
-    "summary": "Audited 0 posts (0 cannibalization alerts)"
-  },
-  {
-    "id": "task_marketResearch_1796302788480",
-    "agentId": "marketResearch",
-    "name": "Trading Market Research & Trend Analysis",
-    "status": "Completed",
-    "createdAt": "2026-12-03T12:59:48.485Z",
-    "updatedAt": "2026-12-03T12:59:49.848Z",
-    "summary": "Topic: \"Price Action & Market Structure for Beginners\" (6 verified sources)"
-  },
-  {
-    "id": "task_supervisor_1796302788440",
-    "agentId": "supervisor",
-    "name": "Supervisor Pipeline (content_production)",
-    "status": "Completed",
-    "createdAt": "2026-12-03T12:59:48.476Z",
-    "updatedAt": "2026-12-03T12:59:49.995Z",
-    "summary": "Completed content_production pipeline successfully"
   }
 ]
