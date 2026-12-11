@@ -93,8 +93,8 @@
       "name": "Website Manager Agent",
       "enabled": true,
       "status": "Idle",
-      "lastRun": "2026-12-11T07:15:04.105Z",
-      "runsCount": 26,
+      "lastRun": "2026-12-11T08:51:34.592Z",
+      "runsCount": 27,
       "errorCount": 0
     },
     "marketResearch": {
@@ -165,8 +165,8 @@
       "name": "AI Supervisor Agent",
       "enabled": true,
       "status": "Idle",
-      "lastRun": "2026-12-11T07:15:04.107Z",
-      "runsCount": 42,
+      "lastRun": "2026-12-11T08:51:34.595Z",
+      "runsCount": 43,
       "errorCount": 1
     }
   }
