@@ -8,8 +8,8 @@ export function hasLlmCredentials() {
 }
 
 export async function generateWithLLM({ systemPrompt, userPrompt, jsonMode = false, temperature = 0.5 }) {
-  const geminiKey = process.env.GEMINI_API_KEY;
-  const openaiKey = process.env.OPENAI_API_KEY;
+  const geminiKey = (process.env.GEMINI_API_KEY || '').trim();
+  const openaiKey = (process.env.OPENAI_API_KEY || '').trim();
 
   if (geminiKey) {
     const model = process.env.GEMINI_MODEL || 'gemini-2.5-flash';

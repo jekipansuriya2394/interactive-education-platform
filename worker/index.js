@@ -582,7 +582,7 @@ export default {
 
       // 6e. POST /api/copilot/chat — Intelligent Gemini-powered Admin Copilot with tool-calling & persistent memory
       if (path === '/api/copilot/chat' && request.method === 'POST') {
-        const geminiKey = env.GEMINI_API_KEY;
+        const geminiKey = (env.GEMINI_API_KEY || '').trim();
         if (!geminiKey) {
           return jsonResponse({ fallback: true, reason: 'GEMINI_API_KEY not set on worker' }, 200, corsHeaders);
         }
@@ -763,7 +763,7 @@ Return STRICT JSON:
 
       // 6e. POST /api/copilot/chat — Intelligent Gemini-powered Admin Copilot with tool-calling & persistent memory
       if (path === '/api/copilot/chat' && request.method === 'POST') {
-        const geminiKey = env.GEMINI_API_KEY;
+        const geminiKey = (env.GEMINI_API_KEY || '').trim();
         if (!geminiKey) {
           return jsonResponse({ fallback: true, reason: 'GEMINI_API_KEY not set on worker' }, 200, corsHeaders);
         }
