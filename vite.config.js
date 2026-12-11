@@ -86,6 +86,7 @@ function localSyncPlugin() {
             activityLogs: getAgentStore('activityLogs', []),
             errorLogs: getAgentStore('errorLogs', []),
             revisions: getAgentStore('revisions', []),
+            memory: getAgentStore('memory', { brandVoice: '', learnedRules: [], rejectedPatterns: [], recentDecisions: [] }),
             blogPosts: readJson(path.join(CONTENT_DIR, 'blogPosts.json'), []),
             integrations: {
               geminiConfigured: Boolean(process.env.GEMINI_API_KEY),
