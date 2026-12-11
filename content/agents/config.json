@@ -46,7 +46,7 @@
     "region": "Gujarat & All-India Academic Examinations"
   },
   "approvalRules": {
-    "autoPublish": true,
+    "autoPublish": false,
     "requireSupervisorVerification": true,
     "requireDisclaimer": true,
     "requireMedia": true,
