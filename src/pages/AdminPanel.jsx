@@ -12,6 +12,7 @@ import {
 import { adminData } from '../utils/adminData';
 import { syncInstagramFeed, importInstagramByUrl, DEFAULT_INSTAGRAM_CONFIG } from '../utils/instagramSync';
 import AgentsDashboard from '../components/AgentsDashboard';
+import AdminCopilot from '../components/AdminCopilot';
 import { getFirebaseUrl, setFirebaseUrl, testFirebaseConnection } from '../utils/firebaseConfig';
 import { inquiryService } from '../utils/inquiryService';
 import { commitContent, getDeploymentStatus, getCommitLog, uploadMedia, checkWorkerHealth } from '../services/gitSyncService';
@@ -5554,6 +5555,25 @@ function AdminPanel({ onLogout }) {
           onClose={() => setEditingUser(null)} 
         />
       )}
+
+      <AdminCopilot
+        onNavigate={navigate}
+        onCreateBlogDraft={(topic) => {
+          navigate('blog');
+          setEditingBlogPost({
+            title: topic,
+            slug: slugify(topic),
+            category: 'School Education (Std 8-12)',
+            status: 'draft',
+            author: 'Noble Education',
+            excerpt: `Comprehensive academic guide covering ${topic}.`,
+            content: `<h2>${topic}</h2><p>Start writing your educational guide here...</p>`,
+            tags: [topic.split(' ')[0] || 'Education'],
+          });
+        }}
+        showToast={showToast}
+        onRequireReauth={handleLogout}
+      />
     </div>
   );
 }
