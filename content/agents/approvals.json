@@ -1,7 +1,7 @@
 [
   {
     "id": "apr_1797023748765",
-    "approvalStatus": "pending",
+    "approvalStatus": "published",
     "createdAt": "2026-12-11T21:15:48.765Z",
     "article": {
       "title": "NDA, NTSE & Science Olympiad Foundation: Early Competitive Exam Guide for Classes 8 to 12",
@@ -86,7 +86,8 @@
       "featuredImage": "/images/ai-blog/nda-ntse-science-olympiad-early-foundation-school--featured.svg",
       "featuredAlt": "Educational banner for NDA, NTSE & Science Olympiad Foundation: Early Competitive Exam Guide for Classes 8 to 12"
     },
-    "qcPassed": true
+    "qcPassed": true,
+    "reviewedAt": "2026-12-12T11:21:32.268Z"
   },
   {
     "id": "apr_1796990000337",
