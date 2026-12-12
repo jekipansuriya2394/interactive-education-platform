@@ -1,6 +1,38 @@
 {
   "audits": [
     {
+      "id": "seo_1797095462613",
+      "auditedAt": "2026-12-12T17:11:02.613Z",
+      "totalPostsAudited": 13,
+      "cannibalizationWarnings": [],
+      "missingMetaSlugs": [],
+      "recommendations": [
+        "Continue building topic clusters around GSEB/CBSE Std 8-12, JEE Main, NEET UG, GUJCET, DDCET, and GTU Engineering."
+      ],
+      "latestOptimization": {
+        "optimizedTitle": "Class 10 to 11 Transition: PCM, PCB, or PCMB? How to Choose the Right Science Stream for Your Career Goals",
+        "keywords": [
+          "Class 11 science stream selection",
+          "PCM vs PCB vs PCMB",
+          "career options after Class 10 science",
+          "choosing stream after 10th board",
+          "science stream subject combinations"
+        ],
+        "schemaMarkup": {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Class 10 to 11 Transition: PCM, PCB, or PCMB? How to Choose the Right Science Stream for Your Career Goals",
+          "description": "Academic guide on Class 10 to 11 Transition: PCM, PCB, or PCMB? How to Choose the Right Science Stream for Your Career Goals",
+          "author": {
+            "@type": "Organization",
+            "name": "Noble Education"
+          },
+          "datePublished": "2026-12-12T17:11:02.613Z"
+        },
+        "seoScore": 94
+      }
+    },
+    {
       "id": "seo_1797023680183",
       "auditedAt": "2026-12-11T21:14:40.183Z",
       "totalPostsAudited": 12,
@@ -735,6 +767,7 @@
     }
   ],
   "keywordsTracked": [
+    "competitive exams school",
     "computer engineering roadmap",
     "gseb ssc time table 2027",
     "gtu diploma semester exam",
