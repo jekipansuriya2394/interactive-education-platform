@@ -10,6 +10,13 @@
     {
       "agent": "blogWriter",
       "action": "drafted",
+      "title": "Beyond MBBS and BDS: BAMS, BHMS, B.V.Sc and Physiotherapy (BPT) Admission Guide, NEET Cutoff Trends & Career Scope",
+      "category": "NEET UG",
+      "timestamp": "2026-12-12T19:59:00.848Z"
+    },
+    {
+      "agent": "blogWriter",
+      "action": "drafted",
       "title": "NDA, NTSE & Science Olympiad Foundation: Early Competitive Exam Guide for Classes 8 to 12",
       "category": "Competitive Exams",
       "timestamp": "2026-12-11T21:15:48.752Z"
@@ -22,5 +29,5 @@
       "timestamp": "2026-12-11T12:29:05.302Z"
     }
   ],
-  "updatedAt": "2026-12-11T21:15:48.752Z"
+  "updatedAt": "2026-12-12T19:59:00.848Z"
 }

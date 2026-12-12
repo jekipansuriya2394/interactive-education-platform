@@ -1,6 +1,39 @@
 {
   "audits": [
     {
+      "id": "seo_1797105464298",
+      "auditedAt": "2026-12-12T19:57:44.298Z",
+      "totalPostsAudited": 13,
+      "cannibalizationWarnings": [],
+      "missingMetaSlugs": [],
+      "recommendations": [
+        "Continue building topic clusters around GSEB/CBSE Std 8-12, JEE Main, NEET UG, GUJCET, DDCET, and GTU Engineering."
+      ],
+      "latestOptimization": {
+        "optimizedTitle": "Beyond MBBS and BDS: BAMS, BHMS, B.V.Sc and Physiotherapy (BPT) Admission Guide, NEET Cutoff Trends & Career Scope",
+        "keywords": [
+          "NEET UG alternative careers",
+          "BAMS BHMS admission process",
+          "AACCC AYUSH counselling",
+          "Physiotherapy BPT course scope",
+          "BVSc admission through NEET",
+          "NEET qualifying marks for AYUSH"
+        ],
+        "schemaMarkup": {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Beyond MBBS and BDS: BAMS, BHMS, B.V.Sc and Physiotherapy (BPT) Admission Guide, NEET Cutoff Trends & Career Scope",
+          "description": "Academic guide on Beyond MBBS and BDS: BAMS, BHMS, B.V.Sc and Physiotherapy (BPT) Admission Guide, NEET Cutoff Trends & Career Scope",
+          "author": {
+            "@type": "Organization",
+            "name": "Noble Education"
+          },
+          "datePublished": "2026-12-12T19:57:44.298Z"
+        },
+        "seoScore": 94
+      }
+    },
+    {
       "id": "seo_1797095462613",
       "auditedAt": "2026-12-12T17:11:02.613Z",
       "totalPostsAudited": 13,

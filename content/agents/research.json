@@ -1,6 +1,79 @@
 {
   "reports": [
     {
+      "id": "res_1797105464292",
+      "createdAt": "2026-12-12T19:57:44.292Z",
+      "lastVerifiedAt": "2026-12-12T19:57:44.292Z",
+      "recommendedTopic": "Beyond MBBS and BDS: BAMS, BHMS, B.V.Sc and Physiotherapy (BPT) Admission Guide, NEET Cutoff Trends & Career Scope",
+      "category": "NEET UG",
+      "contentType": "Career Guidance & Counselling Guide",
+      "examYear": "2026-27",
+      "keywords": [
+        "NEET UG alternative careers",
+        "BAMS BHMS admission process",
+        "AACCC AYUSH counselling",
+        "Physiotherapy BPT course scope",
+        "BVSc admission through NEET",
+        "NEET qualifying marks for AYUSH"
+      ],
+      "educationalAngles": [
+        "Strategic Counseling Mapping: Evaluating NEET score bands to differentiate between AACCC (Ayush Admissions Central Counseling Committee), VCI (Veterinary Council of India), and state-level counseling pathways for BAMS, BHMS, B.V.Sc, and BPT seats.",
+        "Curricular Comparison & Licensing Frameworks: Understanding the foundational academic demands, modern medical integration, and regulatory registration bodies (NCISM, NCH, and VCI) across non-MBBS medical sciences.",
+        "Long-term Career Scope & Postgraduate Specializations: Exploring post-degree avenues such as AIAPGET for MD/MS in AYUSH, specialized clinical master's programs in Physiotherapy (MPT), and research/clinical practice opportunities in Veterinary Sciences."
+      ],
+      "sources": [
+        {
+          "source": "NTA NEET UG Portal",
+          "headline": "NEET UG Official Notifications & Syllabus",
+          "url": "https://neet.nta.nic.in/",
+          "notificationDate": "2026-12-12",
+          "lastVerifiedAt": "2026-12-12T19:57:28.566Z",
+          "isOfficial": true
+        },
+        {
+          "source": "NTA Official",
+          "headline": "National Testing Agency Medical Entrance Notices",
+          "url": "https://www.nta.ac.in/",
+          "notificationDate": "2026-12-12",
+          "lastVerifiedAt": "2026-12-12T19:57:28.566Z",
+          "isOfficial": true
+        },
+        {
+          "headline": "Sikkim launches English training programme for 210 government primary teachers with British Council",
+          "url": "https://timesofindia.indiatimes.com/education/news/sikkim-launches-english-training-programme-for-210-government-primary-teachers-with-british-council/articleshow/136679240.cms",
+          "notificationDate": "2026-12-12",
+          "lastVerifiedAt": "2026-12-12T19:56:58.689Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "Warren Buffett invested $100 in one skill to overcome his biggest fear and called the returns ‘incalculable’",
+          "url": "https://timesofindia.indiatimes.com/education/news/warren-buffett-invested-100-in-one-skill-to-overcome-his-biggest-fear-and-called-the-returns-incalculable/articleshow/136677993.cms",
+          "notificationDate": "2026-12-12",
+          "lastVerifiedAt": "2026-12-12T19:56:58.689Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "US Senate passes stopgap funding bill with 82-14 vote, shutdown averted until March 19, 2027: What Indian F-1 students, OPT workers and H-1B applicants need to know about immigration services and employment-related filings",
+          "url": "https://timesofindia.indiatimes.com/education/news/us-senate-passes-stopgap-funding-bill-with-82-14-vote-shutdown-averted-until-march-19-2027-what-indian-f-1-students-opt-workers-and-h-1b-applicants-need-to-know-about-immigration-services-and-employment-related-filings/articleshow/136677731.cms",
+          "notificationDate": "2026-12-12",
+          "lastVerifiedAt": "2026-12-12T19:56:58.689Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "Telangana Police Constable hall ticket 2026 out at tgprb.in: Check direct link to download, important exam day guidelines",
+          "url": "https://timesofindia.indiatimes.com/education/news/telangana-police-constable-hall-ticket-2026-out-at-tgprb-in-check-direct-link-to-download-important-exam-day-guidelines/articleshow/136676822.cms",
+          "notificationDate": "2026-12-12",
+          "lastVerifiedAt": "2026-12-12T19:56:58.689Z",
+          "source": "Times of India Education",
+          "region": "India"
+        }
+      ],
+      "verifiedCount": 6
+    },
+    {
       "id": "res_1797095462608",
       "createdAt": "2026-12-12T17:11:02.608Z",
       "lastVerifiedAt": "2026-12-12T17:11:02.608Z",
@@ -1931,6 +2004,7 @@
     }
   ],
   "usedTopics": [
+    "Beyond MBBS and BDS: BAMS, BHMS, B.V.Sc and Physiotherapy (BPT) Admission Guide, NEET Cutoff Trends & Career Scope",
     "Class 10 to 11 Transition: PCM, PCB, or PCMB? How to Choose the Right Science Stream for Your Career Goals",
     "NDA, NTSE & Science Olympiads: Early Competitive Exam Foundation for School Students",
     "Mechanical, Civil & Electrical Engineering: Core Subjects, GATE Foundation & PSU Scope",

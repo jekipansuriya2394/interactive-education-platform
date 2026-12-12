@@ -1,5 +1,59 @@
 [
   {
+    "id": "task_contentPublisher_1797105540857",
+    "agentId": "contentPublisher",
+    "name": "CMS Content Publishing",
+    "status": "Completed",
+    "createdAt": "2026-12-12T19:59:00.858Z",
+    "updatedAt": "2026-12-12T19:59:00.862Z",
+    "summary": "Queued \"Beyond MBBS and BDS: BAMS, BHMS, B.V.Sc and Physiotherapy (BPT) Admission Guide, NEET Cutoff Trends & Career Scope\" in Approval Centre"
+  },
+  {
+    "id": "task_mediaCreator_1797105540851",
+    "agentId": "mediaCreator",
+    "name": "AI Educational Media & Infographic Generation",
+    "status": "Completed",
+    "createdAt": "2026-12-12T19:59:00.851Z",
+    "updatedAt": "2026-12-12T19:59:00.853Z",
+    "summary": "Generated 2 educational SVGs (beyond-mbbs-bds-bams-bhms-bvsc-bpt-admission-guide-featured.svg, beyond-mbbs-bds-bams-bhms-bvsc-bpt-admission-guide-roadmap.svg)"
+  },
+  {
+    "id": "task_blogWriter_1797105464314",
+    "agentId": "blogWriter",
+    "name": "AI Academic Blog Article Generation",
+    "status": "Completed",
+    "createdAt": "2026-12-12T19:57:44.315Z",
+    "updatedAt": "2026-12-12T19:59:00.849Z",
+    "summary": "Drafted \"Beyond MBBS and BDS: BAMS, BHMS, B.V.Sc and Physiotherapy (BPT) Admission Guide, NEET Cutoff Trends & Career Scope\" (NEET UG · 2026-27)"
+  },
+  {
+    "id": "task_seoGrowth_1797105464296",
+    "agentId": "seoGrowth",
+    "name": "SEO & Growth Optimization Audit",
+    "status": "Completed",
+    "createdAt": "2026-12-12T19:57:44.296Z",
+    "updatedAt": "2026-12-12T19:57:44.312Z",
+    "summary": "Audited 13 posts (0 cannibalization alerts)"
+  },
+  {
+    "id": "task_marketResearch_1797105418458",
+    "agentId": "marketResearch",
+    "name": "Education & Exam Notification Research",
+    "status": "Completed",
+    "createdAt": "2026-12-12T19:56:58.458Z",
+    "updatedAt": "2026-12-12T19:57:44.293Z",
+    "summary": "Topic: \"Beyond MBBS and BDS: BAMS, BHMS, B.V.Sc and Physiotherapy (BPT) Admission Guide, NEET Cutoff Trends & Career Scope\" (6 official & news sources)"
+  },
+  {
+    "id": "task_supervisor_1797105418455",
+    "agentId": "supervisor",
+    "name": "Supervisor Pipeline (content_production)",
+    "status": "Completed",
+    "createdAt": "2026-12-12T19:56:58.456Z",
+    "updatedAt": "2026-12-12T19:59:00.864Z",
+    "summary": "Completed content_production pipeline successfully"
+  },
+  {
     "id": "task_seoGrowth_1797095462611",
     "agentId": "seoGrowth",
     "name": "SEO & Growth Optimization Audit",
@@ -1744,59 +1798,5 @@
     "createdAt": "2026-12-03T14:10:17.264Z",
     "updatedAt": "2026-12-03T14:10:18.617Z",
     "summary": "14% uptime across 7 routes (192ms avg)"
-  },
-  {
-    "id": "task_websiteAnalytics_1796307016797",
-    "agentId": "websiteAnalytics",
-    "name": "Website Analytics & Performance Report",
-    "status": "Completed",
-    "createdAt": "2026-12-03T14:10:16.798Z",
-    "updatedAt": "2026-12-03T14:10:17.263Z",
-    "summary": "GA4: Error: GA4 API error (403): {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"User does not have sufficient permissions for this property. To learn more about Property ID, see https://developers.google.com/analytics/devguides/repo · GSC: Connected · 0 articles"
-  },
-  {
-    "id": "task_supervisor_1796307016796",
-    "agentId": "supervisor",
-    "name": "Supervisor Pipeline (evening_analytics)",
-    "status": "Completed",
-    "createdAt": "2026-12-03T14:10:16.797Z",
-    "updatedAt": "2026-12-03T14:10:18.618Z",
-    "summary": "Completed evening_analytics pipeline successfully"
-  },
-  {
-    "id": "task_contentPublisher_1796306223226",
-    "agentId": "contentPublisher",
-    "name": "CMS Content Publishing",
-    "status": "Completed",
-    "createdAt": "2026-12-03T13:57:03.226Z",
-    "updatedAt": "2026-12-03T13:57:03.227Z",
-    "summary": "Queued \"Support and Resistance Zones: How Institutional Liquidity Works\" in Approval Centre"
-  },
-  {
-    "id": "task_mediaCreator_1796306223223",
-    "agentId": "mediaCreator",
-    "name": "AI Educational Media & Diagram Generation",
-    "status": "Completed",
-    "createdAt": "2026-12-03T13:57:03.224Z",
-    "updatedAt": "2026-12-03T13:57:03.225Z",
-    "summary": "Generated 2 optimized educational SVGs (support-and-resistance-zones-institutional-liquidi-featured.svg, support-and-resistance-zones-institutional-liquidi-diagram.svg)"
-  },
-  {
-    "id": "task_blogWriter_1796306211565",
-    "agentId": "blogWriter",
-    "name": "AI Blog Article Generation",
-    "status": "Completed",
-    "createdAt": "2026-12-03T13:56:51.566Z",
-    "updatedAt": "2026-12-03T13:57:03.223Z",
-    "summary": "Drafted \"Support and Resistance Zones: How Institutional Liquidity Works\" (5 min read)"
-  },
-  {
-    "id": "task_seoGrowth_1796306211563",
-    "agentId": "seoGrowth",
-    "name": "SEO & Growth Optimization Audit",
-    "status": "Completed",
-    "createdAt": "2026-12-03T13:56:51.563Z",
-    "updatedAt": "2026-12-03T13:56:51.564Z",
-    "summary": "Audited 0 posts (0 cannibalization alerts)"
   }
 ]
