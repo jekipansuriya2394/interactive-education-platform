@@ -1,5 +1,32 @@
 [
   {
+    "id": "task_websiteManager_1797059478572",
+    "agentId": "websiteManager",
+    "name": "24/7 Website Health & Technical Audit",
+    "status": "Completed",
+    "createdAt": "2026-12-12T07:11:18.575Z",
+    "updatedAt": "2026-12-12T07:11:20.274Z",
+    "summary": "100% uptime across 7 routes (241ms avg)"
+  },
+  {
+    "id": "task_websiteAnalytics_1797059477473",
+    "agentId": "websiteAnalytics",
+    "name": "Website Analytics & Performance Report",
+    "status": "Completed",
+    "createdAt": "2026-12-12T07:11:17.474Z",
+    "updatedAt": "2026-12-12T07:11:18.570Z",
+    "summary": "GA4: Connected · GSC: Connected · 12 articles"
+  },
+  {
+    "id": "task_supervisor_1797059477470",
+    "agentId": "supervisor",
+    "name": "Supervisor Pipeline (evening_analytics)",
+    "status": "Completed",
+    "createdAt": "2026-12-12T07:11:17.471Z",
+    "updatedAt": "2026-12-12T07:11:20.276Z",
+    "summary": "Completed evening_analytics pipeline successfully"
+  },
+  {
     "id": "task_websiteManager_1797051732209",
     "agentId": "websiteManager",
     "name": "24/7 Website Health & Technical Audit",
@@ -1771,32 +1798,5 @@
     "createdAt": "2026-12-03T13:20:03.691Z",
     "updatedAt": "2026-12-03T13:20:03.692Z",
     "summary": "Queued \"Candlestick Patterns Explained: Pin Bar, Engulfing & Doji\" in Approval Centre"
-  },
-  {
-    "id": "task_mediaCreator_1796304003688",
-    "agentId": "mediaCreator",
-    "name": "AI Educational Media & Diagram Generation",
-    "status": "Completed",
-    "createdAt": "2026-12-03T13:20:03.688Z",
-    "updatedAt": "2026-12-03T13:20:03.690Z",
-    "summary": "Generated 2 optimized educational SVGs (candlestick-patterns-explained-pin-bar-engulfing-d-featured.svg, candlestick-patterns-explained-pin-bar-engulfing-d-diagram.svg)"
-  },
-  {
-    "id": "task_blogWriter_1796304003686",
-    "agentId": "blogWriter",
-    "name": "AI Blog Article Generation",
-    "status": "Completed",
-    "createdAt": "2026-12-03T13:20:03.686Z",
-    "updatedAt": "2026-12-03T13:20:03.687Z",
-    "summary": "Drafted \"Candlestick Patterns Explained: Pin Bar, Engulfing & Doji\" (6 min read)"
-  },
-  {
-    "id": "task_seoGrowth_1796304003684",
-    "agentId": "seoGrowth",
-    "name": "SEO & Growth Optimization Audit",
-    "status": "Completed",
-    "createdAt": "2026-12-03T13:20:03.684Z",
-    "updatedAt": "2026-12-03T13:20:03.685Z",
-    "summary": "Audited 0 posts (0 cannibalization alerts)"
   }
 ]
