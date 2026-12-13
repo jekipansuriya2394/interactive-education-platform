@@ -1,6 +1,78 @@
 {
   "reports": [
     {
+      "id": "res_1797179315955",
+      "createdAt": "2026-12-13T16:28:35.955Z",
+      "lastVerifiedAt": "2026-12-13T16:28:35.955Z",
+      "recommendedTopic": "CUET UG Science Stream Domain Mapping: Subject Combinations, Normalization & Eligibility Guide for Top Central Universities",
+      "category": "Competitive Exams",
+      "contentType": "Admissions & Strategy Guide",
+      "examYear": "2026-27",
+      "keywords": [
+        "CUET UG Science Subject Mapping",
+        "CUET DU B.Sc Eligibility Criteria",
+        "CUET Domain Subjects Selection",
+        "CUET BHU Science Admissions",
+        "CUET Normalization Process"
+      ],
+      "educationalAngles": [
+        "University-Specific Domain Mapping: Analyzing mandatory Class 12 subject alignment rules (e.g., Delhi University's requirement that candidates only appear in CUET domains studied in Class 12 vs. BHU's specific subject prerequisites for B.Sc. programs)",
+        "Domain Subject vs. General Test Optimization: Strategic selection of Language (Section IA), Science Domains (Physics, Chemistry, Mathematics, Biology), and Section III (General Test) to maximize concurrent eligibility across pure science and professional degree courses",
+        "Synchronization with Board and Entrance Syllabi: Managing Class 12 Board preparation alongside CUET domain revision, leveraging NCERT alignment without disrupting parallel prep for exams like JEE or NEET"
+      ],
+      "sources": [
+        {
+          "source": "NTA CUET Portal",
+          "headline": "CUET UG & PG Official Entrance Updates",
+          "url": "https://www.nta.ac.in/",
+          "notificationDate": "2026-12-13",
+          "lastVerifiedAt": "2026-12-13T16:27:06.252Z",
+          "isOfficial": true
+        },
+        {
+          "source": "Ministry of Education",
+          "headline": "Ministry of Education National Exam & Scholarship Notices",
+          "url": "https://www.education.gov.in/",
+          "notificationDate": "2026-12-13",
+          "lastVerifiedAt": "2026-12-13T16:27:06.252Z",
+          "isOfficial": true
+        },
+        {
+          "headline": "Bihar Board Matric, Intermediate marksheets and certificates for 2020-2026 batches available on DigiLocker: Check steps to download here",
+          "url": "https://timesofindia.indiatimes.com/education/news/bihar-board-matric-intermediate-marksheets-and-certificates-for-2020-2026-batches-available-on-digilocker-check-steps-to-download-here/articleshow/136704970.cms",
+          "notificationDate": "2026-12-13",
+          "lastVerifiedAt": "2026-12-13T16:25:47.345Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "CWC admit card 2026 hall ticket expected to be released soon for 327 Assistant Manager, Junior Executive posts: Check direct link to download admit card here",
+          "url": "https://timesofindia.indiatimes.com/education/news/cwc-admit-card-2026-hall-ticket-expected-to-be-released-soon-for-327-assistant-manager-junior-executive-posts-check-direct-link-to-download-admit-card-here/articleshow/136704327.cms",
+          "notificationDate": "2026-12-13",
+          "lastVerifiedAt": "2026-12-13T16:25:47.345Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "J&amp;K Police Constable answer key 2026: JKSSB provisional key, response sheet download link to be activated at jkssb.nic.in, check complete details here",
+          "url": "https://timesofindia.indiatimes.com/education/news/jk-police-constable-answer-key-2026-jkssb-provisional-key-response-sheet-download-link-to-be-activated-at-jkssb-nic-in-check-complete-details-here/articleshow/136703011.cms",
+          "notificationDate": "2026-12-13",
+          "lastVerifiedAt": "2026-12-13T16:25:47.345Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "CGBSE Class 12 Board Exams 2027: Chhattisgarh Board likely to revise dates due to JEE Main Session 2 clash",
+          "url": "https://timesofindia.indiatimes.com/education/news/cgbse-class-12-board-exams-2027-chhattisgarh-board-likely-to-revise-dates-due-to-jee-main-session-2-clash/articleshow/136699996.cms",
+          "notificationDate": "2026-12-13",
+          "lastVerifiedAt": "2026-12-13T16:25:47.345Z",
+          "source": "Times of India Education",
+          "region": "India"
+        }
+      ],
+      "verifiedCount": 6
+    },
+    {
       "id": "res_1797105464292",
       "createdAt": "2026-12-12T19:57:44.292Z",
       "lastVerifiedAt": "2026-12-12T19:57:44.292Z",
@@ -2004,6 +2076,7 @@
     }
   ],
   "usedTopics": [
+    "CUET UG Science Stream Domain Mapping: Subject Combinations, Normalization & Eligibility Guide for Top Central Universities",
     "Beyond MBBS and BDS: BAMS, BHMS, B.V.Sc and Physiotherapy (BPT) Admission Guide, NEET Cutoff Trends & Career Scope",
     "Class 10 to 11 Transition: PCM, PCB, or PCMB? How to Choose the Right Science Stream for Your Career Goals",
     "NDA, NTSE & Science Olympiads: Early Competitive Exam Foundation for School Students",

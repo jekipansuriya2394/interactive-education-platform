@@ -1,6 +1,38 @@
 {
   "audits": [
     {
+      "id": "seo_1797179315959",
+      "auditedAt": "2026-12-13T16:28:35.959Z",
+      "totalPostsAudited": 13,
+      "cannibalizationWarnings": [],
+      "missingMetaSlugs": [],
+      "recommendations": [
+        "Continue building topic clusters around GSEB/CBSE Std 8-12, JEE Main, NEET UG, GUJCET, DDCET, and GTU Engineering."
+      ],
+      "latestOptimization": {
+        "optimizedTitle": "CUET UG Science Stream Domain Mapping: Subject Combinations, Normalization & Eligibility Guide for Top Central Universities",
+        "keywords": [
+          "CUET UG Science Subject Mapping",
+          "CUET DU B.Sc Eligibility Criteria",
+          "CUET Domain Subjects Selection",
+          "CUET BHU Science Admissions",
+          "CUET Normalization Process"
+        ],
+        "schemaMarkup": {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "CUET UG Science Stream Domain Mapping: Subject Combinations, Normalization & Eligibility Guide for Top Central Universities",
+          "description": "Academic guide on CUET UG Science Stream Domain Mapping: Subject Combinations, Normalization & Eligibility Guide for Top Central Universities",
+          "author": {
+            "@type": "Organization",
+            "name": "Noble Education"
+          },
+          "datePublished": "2026-12-13T16:28:35.959Z"
+        },
+        "seoScore": 94
+      }
+    },
+    {
       "id": "seo_1797105464298",
       "auditedAt": "2026-12-12T19:57:44.298Z",
       "totalPostsAudited": 13,
