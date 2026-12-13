@@ -10,6 +10,13 @@
     {
       "agent": "blogWriter",
       "action": "drafted",
+      "title": "CBSE & State Board Class 12 Practical Exams: Physics, Chemistry & Biology Viva Voce, Experiment Records and 30-Mark Scoring Blueprint",
+      "category": "School Education (Std 8-12)",
+      "timestamp": "2026-12-13T19:24:14.877Z"
+    },
+    {
+      "agent": "blogWriter",
+      "action": "drafted",
       "title": "Beyond MBBS and BDS: BAMS, BHMS, B.V.Sc and Physiotherapy (BPT) Admission Guide, NEET Cutoff Trends & Career Scope",
       "category": "NEET UG",
       "timestamp": "2026-12-12T19:59:00.848Z"
@@ -29,5 +36,5 @@
       "timestamp": "2026-12-11T12:29:05.302Z"
     }
   ],
-  "updatedAt": "2026-12-12T19:59:00.848Z"
+  "updatedAt": "2026-12-13T19:24:14.877Z"
 }

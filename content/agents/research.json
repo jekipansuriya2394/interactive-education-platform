@@ -1,6 +1,87 @@
 {
   "reports": [
     {
+      "id": "res_1797189806346",
+      "createdAt": "2026-12-13T19:23:26.346Z",
+      "lastVerifiedAt": "2026-12-13T19:23:26.346Z",
+      "recommendedTopic": "CBSE & State Board Class 12 Practical Exams: Physics, Chemistry & Biology Viva Voce, Experiment Records and 30-Mark Scoring Blueprint",
+      "category": "School Education (Std 8-12)",
+      "contentType": "Comprehensive Practical Guide",
+      "examYear": "2026-27",
+      "keywords": [
+        "Class 12 Practical Exams",
+        "Physics Viva Voce Questions",
+        "Chemistry Salt Analysis Class 12",
+        "Biology Spotting Experiments",
+        "CBSE Board Practicals",
+        "Internal Assessment Scoring"
+      ],
+      "educationalAngles": [
+        "Demystifying the 30-Mark Rubric: Structured breakdown of mark distribution across major experiments, minor experiments, investigatory project submission, journal verification, and external examiner viva voce for CBSE and State Boards.",
+        "Subject-Wise High-Yield Viva Voce Frameworks: Targeted preparation strategies covering core conceptual principles behind apparatus handling (e.g., optical bench alignments, galvanometer conversions), qualitative/quantitative chemistry tests (salt analysis, redox titrations), and biology specimen spotting.",
+        "Error Minimization and Data Integrity in Lab Records: Step-by-step guidance on recording observations without parallax/zero errors, tabular precision, significant figures, and maintaining complete, verified practical notebooks to secure full internal evaluation marks."
+      ],
+      "sources": [
+        {
+          "source": "NCERT Official Portal",
+          "headline": "NCERT Textbooks, Syllabus & Curriculum Updates",
+          "url": "https://ncert.nic.in/",
+          "notificationDate": "2026-12-13",
+          "lastVerifiedAt": "2026-12-13T19:23:04.000Z",
+          "isOfficial": true
+        },
+        {
+          "source": "CBSE Official Portal",
+          "headline": "CBSE Academic Circulars & Board Exam Updates",
+          "url": "https://www.cbse.gov.in/",
+          "notificationDate": "2026-12-13",
+          "lastVerifiedAt": "2026-12-13T19:23:04.000Z",
+          "isOfficial": true
+        },
+        {
+          "source": "GSEB Official Portal",
+          "headline": "Gujarat Secondary & Higher Secondary Education Board",
+          "url": "https://www.gseb.org/",
+          "notificationDate": "2026-12-13",
+          "lastVerifiedAt": "2026-12-13T19:23:04.000Z",
+          "isOfficial": true
+        },
+        {
+          "headline": "West Bengal Assembly passes four education bills; teacher transfers, college recruitment and reservation rules set for overhaul",
+          "url": "https://timesofindia.indiatimes.com/education/news/west-bengal-assembly-passes-four-education-bills-teacher-transfers-college-recruitment-and-reservation-rules-set-for-overhaul/articleshow/136706300.cms",
+          "notificationDate": "2026-12-13",
+          "lastVerifiedAt": "2026-12-13T19:22:53.432Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "Sikkim selects 210 primary teachers for British Council-led English training programme; 1,200 appeared for assessment",
+          "url": "https://timesofindia.indiatimes.com/education/news/sikkim-selects-210-primary-teachers-for-british-council-led-english-training-programme-1200-appeared-for-assessment/articleshow/136705295.cms",
+          "notificationDate": "2026-12-13",
+          "lastVerifiedAt": "2026-12-13T19:22:53.432Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "Bihar Board Matric, Intermediate marksheets and certificates for 2020-2026 batches available on DigiLocker: Check steps to download here",
+          "url": "https://timesofindia.indiatimes.com/education/news/bihar-board-matric-intermediate-marksheets-and-certificates-for-2020-2026-batches-available-on-digilocker-check-steps-to-download-here/articleshow/136704970.cms",
+          "notificationDate": "2026-12-13",
+          "lastVerifiedAt": "2026-12-13T19:22:53.432Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "CWC admit card 2026 hall ticket expected to be released soon for 327 Assistant Manager, Junior Executive posts: Check direct link to download admit card here",
+          "url": "https://timesofindia.indiatimes.com/education/news/cwc-admit-card-2026-hall-ticket-expected-to-be-released-soon-for-327-assistant-manager-junior-executive-posts-check-direct-link-to-download-admit-card-here/articleshow/136704327.cms",
+          "notificationDate": "2026-12-13",
+          "lastVerifiedAt": "2026-12-13T19:22:53.432Z",
+          "source": "Times of India Education",
+          "region": "India"
+        }
+      ],
+      "verifiedCount": 7
+    },
+    {
       "id": "res_1797179315955",
       "createdAt": "2026-12-13T16:28:35.955Z",
       "lastVerifiedAt": "2026-12-13T16:28:35.955Z",
@@ -2076,6 +2157,7 @@
     }
   ],
   "usedTopics": [
+    "CBSE & State Board Class 12 Practical Exams: Physics, Chemistry & Biology Viva Voce, Experiment Records and 30-Mark Scoring Blueprint",
     "CUET UG Science Stream Domain Mapping: Subject Combinations, Normalization & Eligibility Guide for Top Central Universities",
     "Beyond MBBS and BDS: BAMS, BHMS, B.V.Sc and Physiotherapy (BPT) Admission Guide, NEET Cutoff Trends & Career Scope",
     "Class 10 to 11 Transition: PCM, PCB, or PCMB? How to Choose the Right Science Stream for Your Career Goals",

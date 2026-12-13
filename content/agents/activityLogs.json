@@ -1,5 +1,53 @@
 [
   {
+    "id": "1797189854891_x9owq",
+    "timestamp": "2026-12-13T19:24:14.891Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"content_production\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1797189854889_cjacr",
+    "timestamp": "2026-12-13T19:24:14.889Z",
+    "level": "info",
+    "agentId": "contentPublisher",
+    "message": "Queued \"CBSE & State Board Class 12 Practical Exams: Physics, Chemistry & Biology Viva Voce, Experiment Records and 30-Mark Scoring Blueprint\" in Approval Centre for admin review.",
+    "meta": {}
+  },
+  {
+    "id": "1797189854882_klnm0",
+    "timestamp": "2026-12-13T19:24:14.882Z",
+    "level": "info",
+    "agentId": "mediaCreator",
+    "message": "Generated educational featured image and study roadmap for \"cbse-state-board-class-12-practical-exams-viva-voc\".",
+    "meta": {}
+  },
+  {
+    "id": "1797189854879_aek8p",
+    "timestamp": "2026-12-13T19:24:14.879Z",
+    "level": "info",
+    "agentId": "blogWriter",
+    "message": "Generated academic article draft: \"CBSE & State Board Class 12 Practical Exams: Physics, Chemistry & Biology Viva Voce, Experiment Records and 30-Mark Scoring Blueprint\" (School Education (Std 8-12)).",
+    "meta": {}
+  },
+  {
+    "id": "1797189806351_bdtwc",
+    "timestamp": "2026-12-13T19:23:26.351Z",
+    "level": "info",
+    "agentId": "seoGrowth",
+    "message": "SEO audit completed across 13 articles.",
+    "meta": {}
+  },
+  {
+    "id": "1797189806348_31lxx",
+    "timestamp": "2026-12-13T19:23:26.348Z",
+    "level": "info",
+    "agentId": "marketResearch",
+    "message": "Education research completed for \"CBSE & State Board Class 12 Practical Exams: Physics, Chemistry & Biology Viva Voce, Experiment Records and 30-Mark Scoring Blueprint\" (School Education (Std 8-12)).",
+    "meta": {}
+  },
+  {
     "id": "1797179315962_k1hu8",
     "timestamp": "2026-12-13T16:28:35.962Z",
     "level": "info",
