@@ -1,35 +1,35 @@
 {
   "latest": {
-    "id": "ana_1797059478568",
-    "generatedAt": "2026-12-12T07:11:18.568Z",
+    "id": "ana_1797140528946",
+    "generatedAt": "2026-12-13T05:42:08.946Z",
     "period": "daily",
     "integrations": {
       "googleAnalytics4": "Connected",
       "googleSearchConsole": "Connected"
     },
     "metrics": {
-      "publishedArticles": 12,
-      "trackedKeywords": 12,
+      "publishedArticles": 13,
+      "trackedKeywords": 13,
       "uptimePct": 100,
-      "avgLatencyMs": 252,
-      "activeUsers28d": 139,
-      "pageViews28d": 1293,
-      "bounceRate": 0.5513513513513514,
-      "avgSessionDurationSec": 279,
+      "avgLatencyMs": 639,
+      "activeUsers28d": 149,
+      "pageViews28d": 1314,
+      "bounceRate": 0.5357142857142857,
+      "avgSessionDurationSec": 267,
       "clicks28d": 6,
-      "impressions28d": 65,
-      "ctrPct": 9.23,
+      "impressions28d": 72,
+      "ctrPct": 8.33,
       "topQueries": [
         {
           "query": "noble education",
           "clicks": 4,
-          "impressions": 24,
-          "position": 3.7
+          "impressions": 25,
+          "position": 3.6
         },
         {
           "query": "noble education vadodara",
           "clicks": 2,
-          "impressions": 5,
+          "impressions": 7,
           "position": 1
         },
         {
@@ -54,37 +54,37 @@
     },
     "topBlogs": [
       {
+        "title": "NDA, NTSE & Science Olympiad Foundation: Early Competitive Exam Guide for Classes 8 to 12",
+        "slug": "nda-ntse-science-olympiad-early-foundation-school-students",
+        "category": "Competitive Exams",
+        "readTimeMinutes": 9,
+        "seoScore": 92
+      },
+      {
         "title": "Computer & IT Engineering Career Roadmap: DSA, Web Development, AI/ML & Campus Placements",
         "slug": "computer-it-engineering-career-roadmap-dsa-web-development-ai-ml-campus-pla-0331",
         "category": "Degree Engineering",
         "readTimeMinutes": 6,
-        "seoScore": 92
+        "seoScore": 89
       },
       {
         "title": "GSEB SSC Time Table 2027: Gujarat Board Class 10 Expected Exam Schedule & Preparation Roadmap",
         "slug": "gseb-ssc-time-table-2027-exam-schedule",
         "category": "School Education (Std 8-12)",
         "readTimeMinutes": 8,
-        "seoScore": 89
+        "seoScore": 86
       },
       {
         "title": "GTU Diploma Engineering Semester Exams: Backlogs Prevention, Practicals & Study Notes",
         "slug": "gtu-diploma-engineering-semester-exams-backlogs-prevention-practicals-study-3255",
         "category": "Diploma & DDCET",
         "readTimeMinutes": 6,
-        "seoScore": 86
+        "seoScore": 83
       },
       {
         "title": "ACPDC Gujarat Diploma Engineering Admission: Merit List, Choice Filling & College Selection",
         "slug": "acpdc-gujarat-diploma-engineering-admission-merit-list-choice-filling-colle-7519",
         "category": "Diploma & DDCET",
-        "readTimeMinutes": 6,
-        "seoScore": 83
-      },
-      {
-        "title": "NEET UG Biology Line-by-Line NCERT Mastery: Botany & Zoology High-Yield Topics",
-        "slug": "neet-ug-biology-line-by-line-ncert-mastery-botany-zoology-high-yield-topics-5947",
-        "category": "NEET UG",
         "readTimeMinutes": 6,
         "seoScore": 80
       }
@@ -92,6 +92,98 @@
     "recommendations": []
   },
   "history": [
+    {
+      "id": "ana_1797140528946",
+      "generatedAt": "2026-12-13T05:42:08.946Z",
+      "period": "daily",
+      "integrations": {
+        "googleAnalytics4": "Connected",
+        "googleSearchConsole": "Connected"
+      },
+      "metrics": {
+        "publishedArticles": 13,
+        "trackedKeywords": 13,
+        "uptimePct": 100,
+        "avgLatencyMs": 639,
+        "activeUsers28d": 149,
+        "pageViews28d": 1314,
+        "bounceRate": 0.5357142857142857,
+        "avgSessionDurationSec": 267,
+        "clicks28d": 6,
+        "impressions28d": 72,
+        "ctrPct": 8.33,
+        "topQueries": [
+          {
+            "query": "noble education",
+            "clicks": 4,
+            "impressions": 25,
+            "position": 3.6
+          },
+          {
+            "query": "noble education vadodara",
+            "clicks": 2,
+            "impressions": 7,
+            "position": 1
+          },
+          {
+            "query": "be education",
+            "clicks": 0,
+            "impressions": 1,
+            "position": 47
+          },
+          {
+            "query": "best gseb school in vadodara",
+            "clicks": 0,
+            "impressions": 1,
+            "position": 14
+          },
+          {
+            "query": "cbse schools vadodara",
+            "clicks": 0,
+            "impressions": 1,
+            "position": 156
+          }
+        ]
+      },
+      "topBlogs": [
+        {
+          "title": "NDA, NTSE & Science Olympiad Foundation: Early Competitive Exam Guide for Classes 8 to 12",
+          "slug": "nda-ntse-science-olympiad-early-foundation-school-students",
+          "category": "Competitive Exams",
+          "readTimeMinutes": 9,
+          "seoScore": 92
+        },
+        {
+          "title": "Computer & IT Engineering Career Roadmap: DSA, Web Development, AI/ML & Campus Placements",
+          "slug": "computer-it-engineering-career-roadmap-dsa-web-development-ai-ml-campus-pla-0331",
+          "category": "Degree Engineering",
+          "readTimeMinutes": 6,
+          "seoScore": 89
+        },
+        {
+          "title": "GSEB SSC Time Table 2027: Gujarat Board Class 10 Expected Exam Schedule & Preparation Roadmap",
+          "slug": "gseb-ssc-time-table-2027-exam-schedule",
+          "category": "School Education (Std 8-12)",
+          "readTimeMinutes": 8,
+          "seoScore": 86
+        },
+        {
+          "title": "GTU Diploma Engineering Semester Exams: Backlogs Prevention, Practicals & Study Notes",
+          "slug": "gtu-diploma-engineering-semester-exams-backlogs-prevention-practicals-study-3255",
+          "category": "Diploma & DDCET",
+          "readTimeMinutes": 6,
+          "seoScore": 83
+        },
+        {
+          "title": "ACPDC Gujarat Diploma Engineering Admission: Merit List, Choice Filling & College Selection",
+          "slug": "acpdc-gujarat-diploma-engineering-admission-merit-list-choice-filling-colle-7519",
+          "category": "Diploma & DDCET",
+          "readTimeMinutes": 6,
+          "seoScore": 80
+        }
+      ],
+      "recommendations": []
+    },
     {
       "id": "ana_1797059478568",
       "generatedAt": "2026-12-12T07:11:18.568Z",
