@@ -975,19 +975,21 @@
     "slug": "annual-student-felicitation-ceremony",
     "status": "published",
     "title": "Annual Student Felicitation & Excellence Celebration",
-    "updatedAt": "2026-09-04T09:03:32.542Z"
+    "updatedAt": "2026-12-14T18:33:08.130Z",
+    "examYear": "2026-27",
+    "contentType": "Educational Explainers"
   },
   {
     "slug": "gseb-ssc-time-table-2027-gujarat-board-class-10-exam-schedul",
     "title": "GSEB SSC Time Table 2027: Gujarat Board Class 10 Exam Schedule, Date Sheet & Preparation Guide",
     "excerpt": "Comprehensive academic guide covering GSEB SSC Time Table 2027: Gujarat Board Class 10 Exam Schedule, Date Sheet & Preparation Guide.",
-    "content": "<h2>GSEB SSC Time Table 2027: Gujarat Board Class 10 Exam Schedule, Date Sheet &amp; Preparation Guide</h2><p>Start writing your educational guide here...</p>",
+    "content": "<h2>GSEB SSC Time Table 2027: Gujarat Board Class 10 Exam Schedule, Date Sheet &amp; Preparation Guide</h2><p>Start writing your educational guide here...</p>\n\n<div class=\"blog-callout blog-callout-info\" style=\"background:#EFF6FF;border-left:4px solid #1D4ED8;padding:16px 20px;border-radius:12px;margin-top:28px;color:#1E3A8A;font-size:13.5px;line-height:1.6;\">\n  <strong>Official Verification Notice:</strong> Students and parents are advised to always cross-check final examination dates, registration deadlines, syllabus circulars, and counselling schedules on the respective official authority portal (NTA, GSEB, CBSE, NCERT, GTU, ACPC, or ACPDC) cited in the references above.\n</div>",
     "featuredImage": "",
     "category": "School Education (Std 8-12)",
     "author": "Noble Education",
     "authorAvatar": "",
     "publishedAt": "2026-12-11T12:21:11.359Z",
-    "updatedAt": "2026-12-11T12:21:11.359Z",
+    "updatedAt": "2026-12-14T18:33:08.130Z",
     "status": "published",
     "tags": [
       "GSEB"
@@ -996,6 +998,8 @@
     "seo": {
       "metaTitle": "GSEB SSC Time Table 2027: Gujarat Board Class 10 Exam Schedule, Date Sheet & Preparation Guide",
       "metaDescription": "Comprehensive academic guide covering GSEB SSC Time Table 2027: Gujarat Board Class 10 Exam Schedule, Date Sheet & Preparation Guide."
-    }
+    },
+    "examYear": "2026-27",
+    "contentType": "Educational Explainers"
   }
 ]
