@@ -1,6 +1,36 @@
 {
   "audits": [
     {
+      "id": "seo_1797270752496",
+      "auditedAt": "2026-12-14T17:52:32.496Z",
+      "totalPostsAudited": 13,
+      "cannibalizationWarnings": [],
+      "missingMetaSlugs": [],
+      "recommendations": [
+        "Continue building topic clusters around GSEB/CBSE Std 8-12, JEE Main, NEET UG, GUJCET, DDCET, and GTU Engineering."
+      ],
+      "latestOptimization": {
+        "optimizedTitle": "NEET UG Biology Line-by-Line NCERT Mastery: Botany & Zoology High-Yield Topics",
+        "keywords": [
+          "neet biology ncert line by line",
+          "neet botany zoology weightage",
+          "neet 340+ biology"
+        ],
+        "schemaMarkup": {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "NEET UG Biology Line-by-Line NCERT Mastery: Botany & Zoology High-Yield Topics",
+          "description": "Academic guide on NEET UG Biology Line-by-Line NCERT Mastery: Botany & Zoology High-Yield Topics",
+          "author": {
+            "@type": "Organization",
+            "name": "Noble Education"
+          },
+          "datePublished": "2026-12-14T17:52:32.496Z"
+        },
+        "seoScore": 94
+      }
+    },
+    {
       "id": "seo_1797189806350",
       "auditedAt": "2026-12-13T19:23:26.350Z",
       "totalPostsAudited": 13,

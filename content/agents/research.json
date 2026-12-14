@@ -1,6 +1,76 @@
 {
   "reports": [
     {
+      "id": "res_1797270752490",
+      "createdAt": "2026-12-14T17:52:32.490Z",
+      "lastVerifiedAt": "2026-12-14T17:52:32.490Z",
+      "recommendedTopic": "NEET UG Biology Line-by-Line NCERT Mastery: Botany & Zoology High-Yield Topics",
+      "category": "NEET UG",
+      "contentType": "Study Materials",
+      "examYear": "2026-27",
+      "keywords": [
+        "neet biology ncert line by line",
+        "neet botany zoology weightage",
+        "neet 340+ biology"
+      ],
+      "educationalAngles": [
+        "Transforming NCERT statements into Assertion-Reason and Statement-based mock drills to align with current NTA NEET examination patterns.",
+        "Systematic decoding of NCERT diagrams, tables, footnotes, and scientist biographies that are frequently targeted in direct Botany and Zoology questions.",
+        "Integrated revision mapping: Pairing high-yield conceptual chapters (Genetics and Human Physiology) with memory-heavy units (Biological Classification and Plant Morphology) to prevent cognitive overload."
+      ],
+      "sources": [
+        {
+          "source": "NTA NEET UG Portal",
+          "headline": "NEET UG Official Notifications & Syllabus",
+          "url": "https://neet.nta.nic.in/",
+          "notificationDate": "2026-12-14",
+          "lastVerifiedAt": "2026-12-14T17:51:10.052Z",
+          "isOfficial": true
+        },
+        {
+          "source": "NTA Official",
+          "headline": "National Testing Agency Medical Entrance Notices",
+          "url": "https://www.nta.ac.in/",
+          "notificationDate": "2026-12-14",
+          "lastVerifiedAt": "2026-12-14T17:51:10.052Z",
+          "isOfficial": true
+        },
+        {
+          "headline": "MCC releases NEET UG 2026 second special stray vacancy round allotment result; direct link to download here",
+          "url": "https://timesofindia.indiatimes.com/education/news/mcc-releases-neet-ug-2026-second-special-stray-vacancy-round-allotment-result-direct-link-to-download-here/articleshow/136733205.cms",
+          "notificationDate": "2026-12-14",
+          "lastVerifiedAt": "2026-12-14T17:51:07.363Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "GATE 2027 branch-wise schedule released at gate2027.iitm.ac.in; check exam dates and shift timings",
+          "url": "https://timesofindia.indiatimes.com/education/news/gate-2027-branch-wise-schedule-released-at-gate2027-iitm-ac-in-check-exam-dates-and-shift-timings/articleshow/136732522.cms",
+          "notificationDate": "2026-12-14",
+          "lastVerifiedAt": "2026-12-14T17:51:07.364Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "RRB NTPC Graduate city intimation slip 2026 released for CBT 1: Direct link to download here",
+          "url": "https://timesofindia.indiatimes.com/education/news/rrb-ntpc-graduate-city-intimation-slip-2026-released-for-cbt-1-direct-link-to-download-here/articleshow/136732028.cms",
+          "notificationDate": "2026-12-14",
+          "lastVerifiedAt": "2026-12-14T17:51:07.364Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "SSC CHTE 2025 final result declared at ssc.gov.in; 532 candidates shortlisted: Direct link to download here",
+          "url": "https://timesofindia.indiatimes.com/education/news/ssc-chte-2025-final-result-declared-at-ssc-gov-in-532-candidates-shortlisted-direct-link-to-download-here/articleshow/136731097.cms",
+          "notificationDate": "2026-12-14",
+          "lastVerifiedAt": "2026-12-14T17:51:07.364Z",
+          "source": "Times of India Education",
+          "region": "India"
+        }
+      ],
+      "verifiedCount": 6
+    },
+    {
       "id": "res_1797189806346",
       "createdAt": "2026-12-13T19:23:26.346Z",
       "lastVerifiedAt": "2026-12-13T19:23:26.346Z",
@@ -2157,6 +2227,7 @@
     }
   ],
   "usedTopics": [
+    "NEET UG Biology Line-by-Line NCERT Mastery: Botany & Zoology High-Yield Topics",
     "CBSE & State Board Class 12 Practical Exams: Physics, Chemistry & Biology Viva Voce, Experiment Records and 30-Mark Scoring Blueprint",
     "CUET UG Science Stream Domain Mapping: Subject Combinations, Normalization & Eligibility Guide for Top Central Universities",
     "Beyond MBBS and BDS: BAMS, BHMS, B.V.Sc and Physiotherapy (BPT) Admission Guide, NEET Cutoff Trends & Career Scope",
@@ -2169,7 +2240,6 @@
     "ACPDC Gujarat Diploma Engineering Admission: Merit List, Choice Filling & College Selection",
     "GUJCET Physics, Chemistry & Maths/Biology MCQ Speed and Accuracy Blueprint",
     "MBBS & BDS Admission Counselling Guide: All India Quota vs Gujarat State Quota Process",
-    "NEET UG Biology Line-by-Line NCERT Mastery: Botany & Zoology High-Yield Topics",
     "JEE Main Physics & Chemistry: How to Avoid Negative Marking and Boost Accuracy",
     "JEE Main Mathematics: Calculus, Coordinate Geometry & Algebra Scoring Strategy",
     "GSEB SSC Class 10 Science & Maths Model Paper Practice and Time Management Tips",
