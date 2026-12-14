@@ -1,6 +1,38 @@
 {
   "audits": [
     {
+      "id": "seo_1797283688912",
+      "auditedAt": "2026-12-14T21:28:08.912Z",
+      "totalPostsAudited": 13,
+      "cannibalizationWarnings": [],
+      "missingMetaSlugs": [],
+      "recommendations": [
+        "Continue building topic clusters around GSEB/CBSE Std 8-12, JEE Main, NEET UG, GUJCET, DDCET, and GTU Engineering."
+      ],
+      "latestOptimization": {
+        "optimizedTitle": "Mastering Competency-Based Questions for CBSE Class 10 & 12: Proven Strategies for Case-Based, Assertion-Reasoning & Analytical Numericals",
+        "keywords": [
+          "CBSE competency based questions",
+          "case study questions class 12 physics",
+          "assertion reasoning strategy class 10",
+          "CBSE new pattern 50 percent competency",
+          "high scoring tips board exam 2026"
+        ],
+        "schemaMarkup": {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Mastering Competency-Based Questions for CBSE Class 10 & 12: Proven Strategies for Case-Based, Assertion-Reasoning & Analytical Numericals",
+          "description": "Academic guide on Mastering Competency-Based Questions for CBSE Class 10 & 12: Proven Strategies for Case-Based, Assertion-Reasoning & Analytical Numericals",
+          "author": {
+            "@type": "Organization",
+            "name": "Noble Education"
+          },
+          "datePublished": "2026-12-14T21:28:08.912Z"
+        },
+        "seoScore": 94
+      }
+    },
+    {
       "id": "seo_1797273188126",
       "auditedAt": "2026-12-14T18:33:08.126Z",
       "totalPostsAudited": 13,
@@ -840,36 +872,6 @@
             "name": "Noble Education"
           },
           "datePublished": "2026-12-03T14:23:10.365Z"
-        },
-        "seoScore": 94
-      }
-    },
-    {
-      "id": "seo_1796307720282",
-      "auditedAt": "2026-12-03T14:22:00.282Z",
-      "totalPostsAudited": 1,
-      "cannibalizationWarnings": [],
-      "missingMetaSlugs": [],
-      "recommendations": [
-        "Continue building topic clusters around GSEB/CBSE Std 8-12, JEE Main, NEET UG, GUJCET, DDCET, and GTU Engineering."
-      ],
-      "latestOptimization": {
-        "optimizedTitle": "JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap",
-        "keywords": [
-          "jee main chapter weightage",
-          "jee advanced exam pattern",
-          "nta jee preparation"
-        ],
-        "schemaMarkup": {
-          "@context": "https://schema.org",
-          "@type": "Article",
-          "headline": "JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap",
-          "description": "Academic guide on JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap",
-          "author": {
-            "@type": "Organization",
-            "name": "Noble Education"
-          },
-          "datePublished": "2026-12-03T14:22:00.281Z"
         },
         "seoScore": 94
       }

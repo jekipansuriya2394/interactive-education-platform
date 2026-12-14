@@ -1,5 +1,53 @@
 [
   {
+    "id": "1797283782512_rktoe",
+    "timestamp": "2026-12-14T21:29:42.512Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"content_production\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1797283782510_t6hfc",
+    "timestamp": "2026-12-14T21:29:42.510Z",
+    "level": "info",
+    "agentId": "contentPublisher",
+    "message": "Queued \"Mastering Competency-Based Questions for CBSE Class 10 & 12: Proven Strategies for Case-Based, Assertion-Reasoning & Analytical Numericals\" in Approval Centre for admin review.",
+    "meta": {}
+  },
+  {
+    "id": "1797283782466_tcqwc",
+    "timestamp": "2026-12-14T21:29:42.466Z",
+    "level": "info",
+    "agentId": "mediaCreator",
+    "message": "Generated educational featured image and study roadmap for \"mastering-cbse-competency-based-questions-class-10\".",
+    "meta": {}
+  },
+  {
+    "id": "1797283782386_01lqh",
+    "timestamp": "2026-12-14T21:29:42.386Z",
+    "level": "info",
+    "agentId": "blogWriter",
+    "message": "Generated academic article draft: \"Mastering Competency-Based Questions for CBSE Class 10 & 12: Proven Strategies for Case-Based, Assertion-Reasoning & Analytical Numericals\" (School Education (Std 8-12)).",
+    "meta": {}
+  },
+  {
+    "id": "1797283688914_jnmsf",
+    "timestamp": "2026-12-14T21:28:08.914Z",
+    "level": "info",
+    "agentId": "seoGrowth",
+    "message": "SEO audit completed across 13 articles.",
+    "meta": {}
+  },
+  {
+    "id": "1797283688908_780c3",
+    "timestamp": "2026-12-14T21:28:08.908Z",
+    "level": "info",
+    "agentId": "marketResearch",
+    "message": "Education research completed for \"Mastering Competency-Based Questions for CBSE Class 10 & 12: Proven Strategies for Case-Based, Assertion-Reasoning & Analytical Numericals\" (School Education (Std 8-12)).",
+    "meta": {}
+  },
+  {
     "id": "1797273188138_9a8mf",
     "timestamp": "2026-12-14T18:33:08.138Z",
     "level": "info",
@@ -1949,46 +1997,6 @@
     "level": "info",
     "agentId": "supervisor",
     "message": "Supervisor completed \"content_production\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1796302789990_1koae",
-    "timestamp": "2026-12-03T12:59:49.990Z",
-    "level": "info",
-    "agentId": "contentPublisher",
-    "message": "Queued \"Price Action & Market Structure for Beginners\" in Approval Centre for admin review.",
-    "meta": {}
-  },
-  {
-    "id": "1796302789977_zj22g",
-    "timestamp": "2026-12-03T12:59:49.977Z",
-    "level": "info",
-    "agentId": "mediaCreator",
-    "message": "Generated educational featured image and diagram for \"price-action-market-structure-for-beginners-9960\".",
-    "meta": {}
-  },
-  {
-    "id": "1796302789964_6zqda",
-    "timestamp": "2026-12-03T12:59:49.964Z",
-    "level": "info",
-    "agentId": "blogWriter",
-    "message": "Generated educational article draft: \"Price Action & Market Structure for Beginners\".",
-    "meta": {}
-  },
-  {
-    "id": "1796302789951_w76us",
-    "timestamp": "2026-12-03T12:59:49.951Z",
-    "level": "info",
-    "agentId": "seoGrowth",
-    "message": "SEO audit completed across 0 articles.",
-    "meta": {}
-  },
-  {
-    "id": "1796302789849_fy1s6",
-    "timestamp": "2026-12-03T12:59:49.849Z",
-    "level": "info",
-    "agentId": "marketResearch",
-    "message": "Research completed for \"Price Action & Market Structure for Beginners\" with 6 verifiable sources.",
     "meta": {}
   }
 ]

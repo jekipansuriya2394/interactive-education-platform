@@ -10,6 +10,13 @@
     {
       "agent": "blogWriter",
       "action": "drafted",
+      "title": "Mastering Competency-Based Questions for CBSE Class 10 & 12: Proven Strategies for Case-Based, Assertion-Reasoning & Analytical Numericals",
+      "category": "School Education (Std 8-12)",
+      "timestamp": "2026-12-14T21:29:42.384Z"
+    },
+    {
+      "agent": "blogWriter",
+      "action": "drafted",
       "title": "CBSE & State Board Class 12 Practical Exams: Physics, Chemistry & Biology Viva Voce, Experiment Records and 30-Mark Scoring Blueprint",
       "category": "School Education (Std 8-12)",
       "timestamp": "2026-12-13T19:24:14.877Z"
@@ -36,5 +43,5 @@
       "timestamp": "2026-12-11T12:29:05.302Z"
     }
   ],
-  "updatedAt": "2026-12-13T19:24:14.877Z"
+  "updatedAt": "2026-12-14T21:29:42.384Z"
 }
