@@ -1,6 +1,79 @@
 {
   "reports": [
     {
+      "id": "res_1797371953790",
+      "createdAt": "2026-12-15T21:59:13.790Z",
+      "lastVerifiedAt": "2026-12-15T21:59:13.790Z",
+      "recommendedTopic": "NEET UG Physics 150+ Strategy: Chapter-Wise Formula Mastery, Mechanics Breakdown & Error Log System for Medical Aspirants",
+      "category": "NEET UG",
+      "contentType": "Exam Preparation Guide",
+      "examYear": "2026-27",
+      "keywords": [
+        "NEET UG Physics preparation",
+        "NEET Physics formula sheet",
+        "How to score 150 in NEET Physics",
+        "Mechanics and Electrodynamics NEET",
+        "NEET numerical solving strategy",
+        "Error notebook for NEET"
+      ],
+      "educationalAngles": [
+        "Mechanics Deconstruction Framework: Converting high-friction chapters like Work-Power-Energy, System of Particles, and Rotational Motion into predictable scoring zones through standardized free-body diagram routines and standard case templates.",
+        "Systematic Physics Error-Logging Protocol: Structuring an actionable error log that tags incorrect mock answers into conceptual deficit, calculation slip, or misread question types to eliminate recurring negative marking.",
+        "Active Formula & Boundary-Condition Sheets: Replacing passive formula memorization with dimensional analysis verification, limiting-case testing, and unit consistency drills tailored for twisted multi-statement/assertion-reason questions."
+      ],
+      "sources": [
+        {
+          "source": "NTA NEET UG Portal",
+          "headline": "NEET UG Official Notifications & Syllabus",
+          "url": "https://neet.nta.nic.in/",
+          "notificationDate": "2026-12-15",
+          "lastVerifiedAt": "2026-12-15T21:58:55.594Z",
+          "isOfficial": true
+        },
+        {
+          "source": "NTA Official",
+          "headline": "National Testing Agency Medical Entrance Notices",
+          "url": "https://www.nta.ac.in/",
+          "notificationDate": "2026-12-15",
+          "lastVerifiedAt": "2026-12-15T21:58:55.594Z",
+          "isOfficial": true
+        },
+        {
+          "headline": "CUET PG 2027: NTA issues five-point advisory for applicants, asks candidates to update Aadhaar and category certificates",
+          "url": "https://timesofindia.indiatimes.com/education/news/cuet-pg-2027-nta-issues-five-point-advisory-for-applicants-asks-candidates-to-update-aadhaar-and-category-certificates/articleshow/136756345.cms",
+          "notificationDate": "2026-12-15",
+          "lastVerifiedAt": "2026-12-15T21:58:46.690Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "WBBME revised exam schedule 2027 released for High Madrasah, Alim and Fazil: Check steps to download timetable here",
+          "url": "https://timesofindia.indiatimes.com/education/news/wbbme-revised-exam-schedule-2027-released-for-high-madrasah-alim-and-fazil-check-steps-to-download-timetable-here/articleshow/136755145.cms",
+          "notificationDate": "2026-12-15",
+          "lastVerifiedAt": "2026-12-15T21:58:46.690Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "Bareilly School Holiday 2026: Schools up to Class 8 closed for two days amid severe cold wave, check details here",
+          "url": "https://timesofindia.indiatimes.com/education/news/bareilly-school-holiday-2026-schools-up-to-class-8-closed-for-two-days-amid-severe-cold-wave-check-details-here/articleshow/136753732.cms",
+          "notificationDate": "2026-12-15",
+          "lastVerifiedAt": "2026-12-15T21:58:46.690Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "KSP PST/ET call letter 2026 released at cetonline.karnataka.gov.in; physical test rescheduled: Direct link to download hall tickets here",
+          "url": "https://timesofindia.indiatimes.com/education/news/ksp-pst/et-call-letter-2026-released-at-cetonline-karnataka-gov-in-physical-test-rescheduled-direct-link-to-download-hall-tickets-here/articleshow/136751941.cms",
+          "notificationDate": "2026-12-15",
+          "lastVerifiedAt": "2026-12-15T21:58:46.690Z",
+          "source": "Times of India Education",
+          "region": "India"
+        }
+      ],
+      "verifiedCount": 6
+    },
+    {
       "id": "res_1797283688905",
       "createdAt": "2026-12-14T21:28:08.905Z",
       "lastVerifiedAt": "2026-12-14T21:28:08.905Z",
@@ -2307,6 +2380,7 @@
     }
   ],
   "usedTopics": [
+    "NEET UG Physics 150+ Strategy: Chapter-Wise Formula Mastery, Mechanics Breakdown & Error Log System for Medical Aspirants",
     "Mastering Competency-Based Questions for CBSE Class 10 & 12: Proven Strategies for Case-Based, Assertion-Reasoning & Analytical Numericals",
     "NEET UG Biology Line-by-Line NCERT Mastery: Botany & Zoology High-Yield Topics",
     "CBSE & State Board Class 12 Practical Exams: Physics, Chemistry & Biology Viva Voce, Experiment Records and 30-Mark Scoring Blueprint",

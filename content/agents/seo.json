@@ -1,6 +1,39 @@
 {
   "audits": [
     {
+      "id": "seo_1797371953796",
+      "auditedAt": "2026-12-15T21:59:13.796Z",
+      "totalPostsAudited": 14,
+      "cannibalizationWarnings": [],
+      "missingMetaSlugs": [],
+      "recommendations": [
+        "Continue building topic clusters around GSEB/CBSE Std 8-12, JEE Main, NEET UG, GUJCET, DDCET, and GTU Engineering."
+      ],
+      "latestOptimization": {
+        "optimizedTitle": "NEET UG Physics 150+ Strategy: Chapter-Wise Formula Mastery, Mechanics Breakdown & Error Log System for Medical Aspirants",
+        "keywords": [
+          "NEET UG Physics preparation",
+          "NEET Physics formula sheet",
+          "How to score 150 in NEET Physics",
+          "Mechanics and Electrodynamics NEET",
+          "NEET numerical solving strategy",
+          "Error notebook for NEET"
+        ],
+        "schemaMarkup": {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "NEET UG Physics 150+ Strategy: Chapter-Wise Formula Mastery, Mechanics Breakdown & Error Log System for Medical Aspirants",
+          "description": "Academic guide on NEET UG Physics 150+ Strategy: Chapter-Wise Formula Mastery, Mechanics Breakdown & Error Log System for Medical Aspirants",
+          "author": {
+            "@type": "Organization",
+            "name": "Noble Education"
+          },
+          "datePublished": "2026-12-15T21:59:13.796Z"
+        },
+        "seoScore": 94
+      }
+    },
+    {
       "id": "seo_1797283688912",
       "auditedAt": "2026-12-14T21:28:08.912Z",
       "totalPostsAudited": 13,
@@ -845,39 +878,10 @@
         },
         "seoScore": 94
       }
-    },
-    {
-      "id": "seo_1796307790365",
-      "auditedAt": "2026-12-03T14:23:10.365Z",
-      "totalPostsAudited": 1,
-      "cannibalizationWarnings": [],
-      "missingMetaSlugs": [],
-      "recommendations": [
-        "Continue building topic clusters around GSEB/CBSE Std 8-12, JEE Main, NEET UG, GUJCET, DDCET, and GTU Engineering."
-      ],
-      "latestOptimization": {
-        "optimizedTitle": "NEET UG Biology, Physics & Chemistry NCERT-Focused Preparation Guide",
-        "keywords": [
-          "neet ug ncert biology",
-          "neet physics chemistry strategy",
-          "nta neet ug guide"
-        ],
-        "schemaMarkup": {
-          "@context": "https://schema.org",
-          "@type": "Article",
-          "headline": "NEET UG Biology, Physics & Chemistry NCERT-Focused Preparation Guide",
-          "description": "Academic guide on NEET UG Biology, Physics & Chemistry NCERT-Focused Preparation Guide",
-          "author": {
-            "@type": "Organization",
-            "name": "Noble Education"
-          },
-          "datePublished": "2026-12-03T14:23:10.365Z"
-        },
-        "seoScore": 94
-      }
     }
   ],
   "keywordsTracked": [
+    "neet ug alternative careers",
     "competitive exams school",
     "computer engineering roadmap",
     "gseb ssc time table 2027",
