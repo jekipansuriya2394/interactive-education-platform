@@ -1,29 +1,29 @@
 {
   "latest": {
-    "id": "ana_1797225322234",
-    "generatedAt": "2026-12-14T05:15:22.234Z",
+    "id": "ana_1797334612066",
+    "generatedAt": "2026-12-15T11:36:52.066Z",
     "period": "daily",
     "integrations": {
       "googleAnalytics4": "Connected",
       "googleSearchConsole": "Connected"
     },
     "metrics": {
-      "publishedArticles": 13,
+      "publishedArticles": 14,
       "trackedKeywords": 13,
       "uptimePct": 100,
-      "avgLatencyMs": 266,
-      "activeUsers28d": 155,
-      "pageViews28d": 1320,
-      "bounceRate": 0.5495049504950495,
-      "avgSessionDurationSec": 260,
+      "avgLatencyMs": 332,
+      "activeUsers28d": 171,
+      "pageViews28d": 1341,
+      "bounceRate": 0.5475113122171946,
+      "avgSessionDurationSec": 239,
       "clicks28d": 7,
-      "impressions28d": 76,
-      "ctrPct": 9.21,
+      "impressions28d": 78,
+      "ctrPct": 8.97,
       "topQueries": [
         {
           "query": "noble education",
           "clicks": 5,
-          "impressions": 30,
+          "impressions": 31,
           "position": 3.2
         },
         {
@@ -54,36 +54,36 @@
     },
     "topBlogs": [
       {
+        "title": "Beyond MBBS and BDS: BAMS, BHMS, B.V.Sc and Physiotherapy (BPT) Admission Guide, NEET Cutoff Trends & Career Scope",
+        "slug": "beyond-mbbs-bds-bams-bhms-bvsc-bpt-admission-guide-neet-cutoffs",
+        "category": "NEET UG",
+        "readTimeMinutes": 8,
+        "seoScore": 92
+      },
+      {
         "title": "NDA, NTSE & Science Olympiad Foundation: Early Competitive Exam Guide for Classes 8 to 12",
         "slug": "nda-ntse-science-olympiad-early-foundation-school-students",
         "category": "Competitive Exams",
         "readTimeMinutes": 9,
-        "seoScore": 92
+        "seoScore": 89
       },
       {
         "title": "Computer & IT Engineering Career Roadmap: DSA, Web Development, AI/ML & Campus Placements",
         "slug": "computer-it-engineering-career-roadmap-dsa-web-development-ai-ml-campus-pla-0331",
         "category": "Degree Engineering",
         "readTimeMinutes": 6,
-        "seoScore": 89
+        "seoScore": 86
       },
       {
         "title": "GSEB SSC Time Table 2027: Gujarat Board Class 10 Expected Exam Schedule & Preparation Roadmap",
         "slug": "gseb-ssc-time-table-2027-exam-schedule",
         "category": "School Education (Std 8-12)",
         "readTimeMinutes": 8,
-        "seoScore": 86
+        "seoScore": 83
       },
       {
         "title": "GTU Diploma Engineering Semester Exams: Backlogs Prevention, Practicals & Study Notes",
         "slug": "gtu-diploma-engineering-semester-exams-backlogs-prevention-practicals-study-3255",
-        "category": "Diploma & DDCET",
-        "readTimeMinutes": 6,
-        "seoScore": 83
-      },
-      {
-        "title": "ACPDC Gujarat Diploma Engineering Admission: Merit List, Choice Filling & College Selection",
-        "slug": "acpdc-gujarat-diploma-engineering-admission-merit-list-choice-filling-colle-7519",
         "category": "Diploma & DDCET",
         "readTimeMinutes": 6,
         "seoScore": 80
@@ -92,6 +92,98 @@
     "recommendations": []
   },
   "history": [
+    {
+      "id": "ana_1797334612066",
+      "generatedAt": "2026-12-15T11:36:52.066Z",
+      "period": "daily",
+      "integrations": {
+        "googleAnalytics4": "Connected",
+        "googleSearchConsole": "Connected"
+      },
+      "metrics": {
+        "publishedArticles": 14,
+        "trackedKeywords": 13,
+        "uptimePct": 100,
+        "avgLatencyMs": 332,
+        "activeUsers28d": 171,
+        "pageViews28d": 1341,
+        "bounceRate": 0.5475113122171946,
+        "avgSessionDurationSec": 239,
+        "clicks28d": 7,
+        "impressions28d": 78,
+        "ctrPct": 8.97,
+        "topQueries": [
+          {
+            "query": "noble education",
+            "clicks": 5,
+            "impressions": 31,
+            "position": 3.2
+          },
+          {
+            "query": "noble education vadodara",
+            "clicks": 2,
+            "impressions": 8,
+            "position": 1
+          },
+          {
+            "query": "be education",
+            "clicks": 0,
+            "impressions": 1,
+            "position": 47
+          },
+          {
+            "query": "best concept school in vadodara",
+            "clicks": 0,
+            "impressions": 1,
+            "position": 13
+          },
+          {
+            "query": "best gseb school in vadodara",
+            "clicks": 0,
+            "impressions": 1,
+            "position": 14
+          }
+        ]
+      },
+      "topBlogs": [
+        {
+          "title": "Beyond MBBS and BDS: BAMS, BHMS, B.V.Sc and Physiotherapy (BPT) Admission Guide, NEET Cutoff Trends & Career Scope",
+          "slug": "beyond-mbbs-bds-bams-bhms-bvsc-bpt-admission-guide-neet-cutoffs",
+          "category": "NEET UG",
+          "readTimeMinutes": 8,
+          "seoScore": 92
+        },
+        {
+          "title": "NDA, NTSE & Science Olympiad Foundation: Early Competitive Exam Guide for Classes 8 to 12",
+          "slug": "nda-ntse-science-olympiad-early-foundation-school-students",
+          "category": "Competitive Exams",
+          "readTimeMinutes": 9,
+          "seoScore": 89
+        },
+        {
+          "title": "Computer & IT Engineering Career Roadmap: DSA, Web Development, AI/ML & Campus Placements",
+          "slug": "computer-it-engineering-career-roadmap-dsa-web-development-ai-ml-campus-pla-0331",
+          "category": "Degree Engineering",
+          "readTimeMinutes": 6,
+          "seoScore": 86
+        },
+        {
+          "title": "GSEB SSC Time Table 2027: Gujarat Board Class 10 Expected Exam Schedule & Preparation Roadmap",
+          "slug": "gseb-ssc-time-table-2027-exam-schedule",
+          "category": "School Education (Std 8-12)",
+          "readTimeMinutes": 8,
+          "seoScore": 83
+        },
+        {
+          "title": "GTU Diploma Engineering Semester Exams: Backlogs Prevention, Practicals & Study Notes",
+          "slug": "gtu-diploma-engineering-semester-exams-backlogs-prevention-practicals-study-3255",
+          "category": "Diploma & DDCET",
+          "readTimeMinutes": 6,
+          "seoScore": 80
+        }
+      ],
+      "recommendations": []
+    },
     {
       "id": "ana_1797225322234",
       "generatedAt": "2026-12-14T05:15:22.234Z",
