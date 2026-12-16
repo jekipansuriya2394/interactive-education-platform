@@ -1,6 +1,75 @@
 {
   "reports": [
     {
+      "id": "res_1797435208642",
+      "createdAt": "2026-12-16T15:33:28.642Z",
+      "lastVerifiedAt": "2026-12-16T15:33:28.642Z",
+      "recommendedTopic": "NDA, NTSE & Science Olympiads: Early Competitive Exam Foundation for School Students",
+      "category": "Competitive Exams",
+      "contentType": "Educational Explainers",
+      "examYear": "2026-27",
+      "keywords": [
+        "nda exam preparation after 12th",
+        "science olympiad foundation",
+        "competitive exams school"
+      ],
+      "educationalAngles": [
+        "Structured syllabus & concept breakdown for Competitive Exams (2026-27)",
+        "Official verification steps, important question areas, and common student mistakes to avoid"
+      ],
+      "sources": [
+        {
+          "source": "NTA CUET Portal",
+          "headline": "CUET UG & PG Official Entrance Updates",
+          "url": "https://www.nta.ac.in/",
+          "notificationDate": "2026-12-16",
+          "lastVerifiedAt": "2026-12-16T15:33:26.442Z",
+          "isOfficial": true
+        },
+        {
+          "source": "Ministry of Education",
+          "headline": "Ministry of Education National Exam & Scholarship Notices",
+          "url": "https://www.education.gov.in/",
+          "notificationDate": "2026-12-16",
+          "lastVerifiedAt": "2026-12-16T15:33:26.442Z",
+          "isOfficial": true
+        },
+        {
+          "headline": "University of Jammu announces winter vacation from January 4; check official notice here",
+          "url": "https://timesofindia.indiatimes.com/education/news/university-of-jammu-announces-winter-vacation-from-january-4-check-official-notice-here/articleshow/136789808.cms",
+          "notificationDate": "2026-12-16",
+          "lastVerifiedAt": "2026-12-16T15:33:21.841Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "From Alipurduar to Vietnam and Rashtrapati Bhavan: How 21-year-old Shreya Singh earned national recognition through an international sustainable energy competition",
+          "url": "https://timesofindia.indiatimes.com/education/news/from-alipurduar-to-vietnam-and-rashtrapati-bhavan-how-21-year-old-shreya-singh-earned-national-recognition-through-an-international-sustainable-energy-competition/articleshow/136787598.cms",
+          "notificationDate": "2026-12-16",
+          "lastVerifiedAt": "2026-12-16T15:33:21.841Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "HP PAT, LEET 2027 exam dates announced, application process to begin in March; check details here",
+          "url": "https://timesofindia.indiatimes.com/education/news/hp-pat-leet-2027-exam-dates-announced-application-process-to-begin-in-march-check-details-here/articleshow/136789670.cms",
+          "notificationDate": "2026-12-16",
+          "lastVerifiedAt": "2026-12-16T15:33:21.841Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "Eastern Railway Apprentice recruitment 2026: Notification released for 3,304 posts; registration begins on this date",
+          "url": "https://timesofindia.indiatimes.com/education/news/eastern-railway-apprentice-recruitment-2026-notification-released-for-3304-posts-registration-begins-on-this-date/articleshow/136787207.cms",
+          "notificationDate": "2026-12-16",
+          "lastVerifiedAt": "2026-12-16T15:33:21.841Z",
+          "source": "Times of India Education",
+          "region": "India"
+        }
+      ],
+      "verifiedCount": 6
+    },
+    {
       "id": "res_1797428652281",
       "createdAt": "2026-12-16T13:44:12.281Z",
       "lastVerifiedAt": "2026-12-16T13:44:12.281Z",
@@ -2521,6 +2590,7 @@
     }
   ],
   "usedTopics": [
+    "NDA, NTSE & Science Olympiads: Early Competitive Exam Foundation for School Students",
     "GTU Degree Engineering Semester Study Guide: Computer, IT, Mechanical & Civil Core Tips",
     "ACPC Gujarat B.Tech Admissions Guide: Percentile Merit Rank Calculation, TFWS Quota & Choice-Filling Strategy",
     "NEET UG Physics 150+ Strategy: Chapter-Wise Formula Mastery, Mechanics Breakdown & Error Log System for Medical Aspirants",
@@ -2530,7 +2600,6 @@
     "CUET UG Science Stream Domain Mapping: Subject Combinations, Normalization & Eligibility Guide for Top Central Universities",
     "Beyond MBBS and BDS: BAMS, BHMS, B.V.Sc and Physiotherapy (BPT) Admission Guide, NEET Cutoff Trends & Career Scope",
     "Class 10 to 11 Transition: PCM, PCB, or PCMB? How to Choose the Right Science Stream for Your Career Goals",
-    "NDA, NTSE & Science Olympiads: Early Competitive Exam Foundation for School Students",
     "Mechanical, Civil & Electrical Engineering: Core Subjects, GATE Foundation & PSU Scope",
     "GSEB SSC Time Table 2027 - Gujarat Board Class 10 New Exam Schedule",
     "Computer & IT Engineering Career Roadmap: DSA, Web Development, AI/ML & Campus Placements",

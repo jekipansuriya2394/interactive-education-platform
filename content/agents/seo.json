@@ -1,6 +1,36 @@
 {
   "audits": [
     {
+      "id": "seo_1797435208647",
+      "auditedAt": "2026-12-16T15:33:28.647Z",
+      "totalPostsAudited": 15,
+      "cannibalizationWarnings": [],
+      "missingMetaSlugs": [],
+      "recommendations": [
+        "Continue building topic clusters around GSEB/CBSE Std 8-12, JEE Main, NEET UG, GUJCET, DDCET, and GTU Engineering."
+      ],
+      "latestOptimization": {
+        "optimizedTitle": "NDA, NTSE & Science Olympiads: Early Competitive Exam Foundation for School Students",
+        "keywords": [
+          "nda exam preparation after 12th",
+          "science olympiad foundation",
+          "competitive exams school"
+        ],
+        "schemaMarkup": {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "NDA, NTSE & Science Olympiads: Early Competitive Exam Foundation for School Students",
+          "description": "Academic guide on NDA, NTSE & Science Olympiads: Early Competitive Exam Foundation for School Students",
+          "author": {
+            "@type": "Organization",
+            "name": "Noble Education"
+          },
+          "datePublished": "2026-12-16T15:33:28.647Z"
+        },
+        "seoScore": 94
+      }
+    },
+    {
       "id": "seo_1797428652288",
       "auditedAt": "2026-12-16T13:44:12.288Z",
       "totalPostsAudited": 14,
@@ -850,39 +880,10 @@
         },
         "seoScore": 94
       }
-    },
-    {
-      "id": "seo_1796468416866",
-      "auditedAt": "2026-12-05T11:00:16.866Z",
-      "totalPostsAudited": 1,
-      "cannibalizationWarnings": [],
-      "missingMetaSlugs": [],
-      "recommendations": [
-        "Continue building topic clusters around GSEB/CBSE Std 8-12, JEE Main, NEET UG, GUJCET, DDCET, and GTU Engineering."
-      ],
-      "latestOptimization": {
-        "optimizedTitle": "GTU Degree Engineering Semester Study Guide: Computer, IT, Mechanical & Civil Core Tips",
-        "keywords": [
-          "gtu degree engineering study guide",
-          "gtu computer it mechanical civil",
-          "gtu exam tips"
-        ],
-        "schemaMarkup": {
-          "@context": "https://schema.org",
-          "@type": "Article",
-          "headline": "GTU Degree Engineering Semester Study Guide: Computer, IT, Mechanical & Civil Core Tips",
-          "description": "Academic guide on GTU Degree Engineering Semester Study Guide: Computer, IT, Mechanical & Civil Core Tips",
-          "author": {
-            "@type": "Organization",
-            "name": "Noble Education"
-          },
-          "datePublished": "2026-12-05T11:00:16.866Z"
-        },
-        "seoScore": 94
-      }
     }
   ],
   "keywordsTracked": [
+    "acpc gujarat admission",
     "neet ug alternative careers",
     "competitive exams school",
     "computer engineering roadmap",
