@@ -1,7 +1,7 @@
 [
   {
     "id": "apr_1797381524559",
-    "approvalStatus": "pending",
+    "approvalStatus": "published",
     "createdAt": "2026-12-16T00:38:44.559Z",
     "article": {
       "title": "ACPC Gujarat B.Tech Admissions Guide 2026-27: Merit Rank Calculation, TFWS Quota & Choice Filling Blueprint",
@@ -87,7 +87,8 @@
       "featuredImage": "/images/ai-blog/acpc-gujarat-btech-admissions-merit-rank-tfws-choi-featured.svg",
       "featuredAlt": "Educational banner for ACPC Gujarat B.Tech Admissions Guide 2026-27: Merit Rank Calculation, TFWS Quota & Choice Filling Blueprint"
     },
-    "qcPassed": true
+    "qcPassed": true,
+    "reviewedAt": "2026-12-16T14:36:21.088Z"
   },
   {
     "id": "apr_1797283782507",
