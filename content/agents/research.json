@@ -1,6 +1,75 @@
 {
   "reports": [
     {
+      "id": "res_1797428652281",
+      "createdAt": "2026-12-16T13:44:12.281Z",
+      "lastVerifiedAt": "2026-12-16T13:44:12.281Z",
+      "recommendedTopic": "GTU Degree Engineering Semester Study Guide: Computer, IT, Mechanical & Civil Core Tips",
+      "category": "Degree Engineering",
+      "contentType": "Engineering Academic Updates",
+      "examYear": "2026-27",
+      "keywords": [
+        "gtu degree engineering study guide",
+        "gtu computer it mechanical civil",
+        "gtu exam tips"
+      ],
+      "educationalAngles": [
+        "Structured syllabus & concept breakdown for Degree Engineering (2026-27)",
+        "Official verification steps, important question areas, and common student mistakes to avoid"
+      ],
+      "sources": [
+        {
+          "source": "GTU Official Portal",
+          "headline": "GTU Academic Calendar, Syllabus & Exam Circulars",
+          "url": "https://www.gtu.ac.in/",
+          "notificationDate": "2026-12-16",
+          "lastVerifiedAt": "2026-12-16T13:44:11.635Z",
+          "isOfficial": true
+        },
+        {
+          "source": "ACPC Gujarat",
+          "headline": "Gujarat Degree Engineering Admission & Merit Process",
+          "url": "https://acpc.gujarat.gov.in/",
+          "notificationDate": "2026-12-16",
+          "lastVerifiedAt": "2026-12-16T13:44:11.635Z",
+          "isOfficial": true
+        },
+        {
+          "headline": "From Alipurduar to Vietnam and Rashtrapati Bhavan: How 21-year-old Shreya Singh earned national recognition through an international sustainable energy competition",
+          "url": "https://timesofindia.indiatimes.com/education/news/from-alipurduar-to-vietnam-and-rashtrapati-bhavan-how-21-year-old-shreya-singh-earned-national-recognition-through-an-international-sustainable-energy-competition/articleshow/136787598.cms",
+          "notificationDate": "2026-12-16",
+          "lastVerifiedAt": "2026-12-16T13:39:10.866Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "HP PAT, LEET 2027 exam dates announced, application process to begin in March; check details here",
+          "url": "https://timesofindia.indiatimes.com/education/news/hp-pat-leet-2027-exam-dates-announced-application-process-to-begin-in-march-check-details-here/articleshow/136789670.cms",
+          "notificationDate": "2026-12-16",
+          "lastVerifiedAt": "2026-12-16T13:39:10.866Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "Eastern Railway Apprentice recruitment 2026: Notification released for 3,304 posts; registration begins on this date",
+          "url": "https://timesofindia.indiatimes.com/education/news/eastern-railway-apprentice-recruitment-2026-notification-released-for-3304-posts-registration-begins-on-this-date/articleshow/136787207.cms",
+          "notificationDate": "2026-12-16",
+          "lastVerifiedAt": "2026-12-16T13:39:10.866Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "Supreme Court rules TET not mandatory for special educator recruitment across states, RCI-qualified candidates get major relief",
+          "url": "https://timesofindia.indiatimes.com/education/news/supreme-court-rules-tet-not-mandatory-for-special-educator-recruitment-across-states-rci-qualified-candidates-get-major-relief/articleshow/136788081.cms",
+          "notificationDate": "2026-12-16",
+          "lastVerifiedAt": "2026-12-16T13:39:10.866Z",
+          "source": "Times of India Education",
+          "region": "India"
+        }
+      ],
+      "verifiedCount": 6
+    },
+    {
       "id": "res_1797381482543",
       "createdAt": "2026-12-16T00:38:02.543Z",
       "lastVerifiedAt": "2026-12-16T00:38:02.543Z",
@@ -2452,6 +2521,7 @@
     }
   ],
   "usedTopics": [
+    "GTU Degree Engineering Semester Study Guide: Computer, IT, Mechanical & Civil Core Tips",
     "ACPC Gujarat B.Tech Admissions Guide: Percentile Merit Rank Calculation, TFWS Quota & Choice-Filling Strategy",
     "NEET UG Physics 150+ Strategy: Chapter-Wise Formula Mastery, Mechanics Breakdown & Error Log System for Medical Aspirants",
     "Mastering Competency-Based Questions for CBSE Class 10 & 12: Proven Strategies for Case-Based, Assertion-Reasoning & Analytical Numericals",
@@ -2476,7 +2546,6 @@
     "CUET UG, BITSAT, VITEEE & IISER Aptitude Test: Complete Guide to Major Indian Entrance Exams",
     "NCERT Class 8, 9 & 10 Science and Mathematics Foundation Guide for Board & Olympiad Success",
     "JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap",
-    "GTU Degree Engineering Semester Study Guide: Computer, IT, Mechanical & Civil Core Tips",
     "DDCET & Gujarat Diploma-to-Degree Engineering Lateral Entry: Syllabus & Preparation Guide",
     "GUJCET & ACPC Engineering Admission Process: Syllabus, Pattern & Counselling Guide",
     "NEET UG Biology, Physics & Chemistry NCERT-Focused Preparation Guide",
