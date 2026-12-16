@@ -1,10 +1,10 @@
 {
   "latest": {
-    "id": "health_1797334614343",
-    "checkedAt": "2026-12-15T11:36:54.343Z",
+    "id": "health_1797385943941",
+    "checkedAt": "2026-12-16T01:52:23.941Z",
     "baseUrl": "https://nobleedu.in",
     "uptimePct": 100,
-    "avgLatencyMs": 324,
+    "avgLatencyMs": 238,
     "routesChecked": 7,
     "routesHealthy": 7,
     "checks": [
@@ -12,7 +12,7 @@
         "url": "https://nobleedu.in/",
         "status": 200,
         "ok": true,
-        "latencyMs": 355,
+        "latencyMs": 459,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
@@ -25,7 +25,7 @@
         "url": "https://nobleedu.in/about",
         "status": 200,
         "ok": true,
-        "latencyMs": 406,
+        "latencyMs": 284,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
@@ -38,7 +38,7 @@
         "url": "https://nobleedu.in/courses",
         "status": 200,
         "ok": true,
-        "latencyMs": 305,
+        "latencyMs": 174,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
@@ -51,7 +51,7 @@
         "url": "https://nobleedu.in/gallery",
         "status": 200,
         "ok": true,
-        "latencyMs": 294,
+        "latencyMs": 203,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
@@ -64,7 +64,7 @@
         "url": "https://nobleedu.in/blog",
         "status": 200,
         "ok": true,
-        "latencyMs": 314,
+        "latencyMs": 200,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
@@ -77,7 +77,7 @@
         "url": "https://nobleedu.in/results",
         "status": 200,
         "ok": true,
-        "latencyMs": 299,
+        "latencyMs": 168,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
@@ -90,7 +90,7 @@
         "url": "https://nobleedu.in/contact",
         "status": 200,
         "ok": true,
-        "latencyMs": 296,
+        "latencyMs": 177,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
@@ -110,6 +110,116 @@
     "recommendations": []
   },
   "history": [
+    {
+      "id": "health_1797385943941",
+      "checkedAt": "2026-12-16T01:52:23.941Z",
+      "baseUrl": "https://nobleedu.in",
+      "uptimePct": 100,
+      "avgLatencyMs": 238,
+      "routesChecked": 7,
+      "routesHealthy": 7,
+      "checks": [
+        {
+          "url": "https://nobleedu.in/",
+          "status": 200,
+          "ok": true,
+          "latencyMs": 459,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": "max-age=600"
+          }
+        },
+        {
+          "url": "https://nobleedu.in/about",
+          "status": 200,
+          "ok": true,
+          "latencyMs": 284,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": "max-age=600"
+          }
+        },
+        {
+          "url": "https://nobleedu.in/courses",
+          "status": 200,
+          "ok": true,
+          "latencyMs": 174,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": "max-age=600"
+          }
+        },
+        {
+          "url": "https://nobleedu.in/gallery",
+          "status": 200,
+          "ok": true,
+          "latencyMs": 203,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": "max-age=600"
+          }
+        },
+        {
+          "url": "https://nobleedu.in/blog",
+          "status": 200,
+          "ok": true,
+          "latencyMs": 200,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": "max-age=600"
+          }
+        },
+        {
+          "url": "https://nobleedu.in/results",
+          "status": 200,
+          "ok": true,
+          "latencyMs": 168,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": "max-age=600"
+          }
+        },
+        {
+          "url": "https://nobleedu.in/contact",
+          "status": 200,
+          "ok": true,
+          "latencyMs": 177,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": "max-age=600"
+          }
+        }
+      ],
+      "contentHealth": {
+        "totalBlogPosts": 14,
+        "outdatedCount": 0,
+        "brokenLocalMedia": [],
+        "mobileReady": true,
+        "recommendations": []
+      },
+      "recommendations": []
+    },
     {
       "id": "health_1797334614343",
       "checkedAt": "2026-12-15T11:36:54.343Z",
@@ -3339,126 +3449,6 @@
         "recommendations": []
       },
       "recommendations": []
-    },
-    {
-      "id": "health_1796471493391",
-      "checkedAt": "2026-12-05T11:51:33.391Z",
-      "baseUrl": "https://jekipansuriya2394.github.io/interactive-education-platform",
-      "uptimePct": 14,
-      "avgLatencyMs": 115,
-      "routesChecked": 7,
-      "routesHealthy": 1,
-      "checks": [
-        {
-          "url": "https://jekipansuriya2394.github.io/interactive-education-platform/",
-          "status": 200,
-          "ok": true,
-          "latencyMs": 277,
-          "hasViewport": true,
-          "hasTitle": true,
-          "headers": {
-            "xFrameOptions": null,
-            "contentType": "text/html; charset=utf-8",
-            "cacheControl": "max-age=600"
-          }
-        },
-        {
-          "url": "https://jekipansuriya2394.github.io/interactive-education-platform/about",
-          "status": 404,
-          "ok": false,
-          "latencyMs": 73,
-          "hasViewport": true,
-          "hasTitle": true,
-          "headers": {
-            "xFrameOptions": null,
-            "contentType": "text/html; charset=utf-8",
-            "cacheControl": null
-          }
-        },
-        {
-          "url": "https://jekipansuriya2394.github.io/interactive-education-platform/courses",
-          "status": 404,
-          "ok": false,
-          "latencyMs": 67,
-          "hasViewport": true,
-          "hasTitle": true,
-          "headers": {
-            "xFrameOptions": null,
-            "contentType": "text/html; charset=utf-8",
-            "cacheControl": null
-          }
-        },
-        {
-          "url": "https://jekipansuriya2394.github.io/interactive-education-platform/gallery",
-          "status": 404,
-          "ok": false,
-          "latencyMs": 65,
-          "hasViewport": true,
-          "hasTitle": true,
-          "headers": {
-            "xFrameOptions": null,
-            "contentType": "text/html; charset=utf-8",
-            "cacheControl": null
-          }
-        },
-        {
-          "url": "https://jekipansuriya2394.github.io/interactive-education-platform/blog",
-          "status": 404,
-          "ok": false,
-          "latencyMs": 120,
-          "hasViewport": true,
-          "hasTitle": true,
-          "headers": {
-            "xFrameOptions": null,
-            "contentType": "text/html; charset=utf-8",
-            "cacheControl": null
-          }
-        },
-        {
-          "url": "https://jekipansuriya2394.github.io/interactive-education-platform/results",
-          "status": 404,
-          "ok": false,
-          "latencyMs": 72,
-          "hasViewport": true,
-          "hasTitle": true,
-          "headers": {
-            "xFrameOptions": null,
-            "contentType": "text/html; charset=utf-8",
-            "cacheControl": null
-          }
-        },
-        {
-          "url": "https://jekipansuriya2394.github.io/interactive-education-platform/contact",
-          "status": 404,
-          "ok": false,
-          "latencyMs": 130,
-          "hasViewport": true,
-          "hasTitle": true,
-          "headers": {
-            "xFrameOptions": null,
-            "contentType": "text/html; charset=utf-8",
-            "cacheControl": null
-          }
-        }
-      ],
-      "contentHealth": {
-        "totalBlogPosts": 1,
-        "outdatedCount": 0,
-        "brokenLocalMedia": [
-          {
-            "slug": "candlestick-patterns-explained-pin-bar-engulfing-doji-2744",
-            "image": "/images/ai-blog/candlestick-patterns-explained-pin-bar-engulfing-d-featured.svg"
-          }
-        ],
-        "mobileReady": true,
-        "recommendations": [
-          "Detected 1 missing local blog image(s); trigger Media Creation Agent."
-        ]
-      },
-      "recommendations": [
-        "Detected 1 missing local blog image(s); trigger Media Creation Agent.",
-        "One or more routes returned non-200 status; inspect deployment."
-      ]
     }
   ]
 }
