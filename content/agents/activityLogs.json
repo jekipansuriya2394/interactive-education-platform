@@ -1,5 +1,29 @@
 [
   {
+    "id": "1797404812550_t24is",
+    "timestamp": "2026-12-16T07:06:52.550Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"evening_analytics\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1797404812548_xhjwa",
+    "timestamp": "2026-12-16T07:06:52.548Z",
+    "level": "info",
+    "agentId": "websiteManager",
+    "message": "Health check completed: 100% uptime, 175ms avg latency.",
+    "meta": {}
+  },
+  {
+    "id": "1797404811312_156qs",
+    "timestamp": "2026-12-16T07:06:51.312Z",
+    "level": "info",
+    "agentId": "websiteAnalytics",
+    "message": "Analytics report generated (GA4: Connected, GSC: Connected).",
+    "meta": {}
+  },
+  {
     "id": "1797385943946_kcjba",
     "timestamp": "2026-12-16T01:52:23.946Z",
     "level": "info",
@@ -1973,30 +1997,6 @@
     "level": "info",
     "agentId": "websiteAnalytics",
     "message": "Analytics report generated (GA4: Connected, GSC: Connected).",
-    "meta": {}
-  },
-  {
-    "id": "1796307018619_nasx1",
-    "timestamp": "2026-12-03T14:10:18.619Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"evening_analytics\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1796307018618_znlov",
-    "timestamp": "2026-12-03T14:10:18.618Z",
-    "level": "info",
-    "agentId": "websiteManager",
-    "message": "Health check completed: 14% uptime, 192ms avg latency.",
-    "meta": {}
-  },
-  {
-    "id": "1796307017263_wha55",
-    "timestamp": "2026-12-03T14:10:17.263Z",
-    "level": "info",
-    "agentId": "websiteAnalytics",
-    "message": "Analytics report generated (GA4: Error: GA4 API error (403): {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"User does not have sufficient permissions for this property. To learn more about Property ID, see https://developers.google.com/analytics/devguides/repo, GSC: Connected).",
     "meta": {}
   }
 ]
