@@ -1,6 +1,75 @@
 {
   "reports": [
     {
+      "id": "res_1797505919440",
+      "createdAt": "2026-12-17T11:11:59.440Z",
+      "lastVerifiedAt": "2026-12-17T11:11:59.440Z",
+      "recommendedTopic": "Mechanical, Civil & Electrical Engineering: Core Subjects, GATE Foundation & PSU Scope",
+      "category": "Degree Engineering",
+      "contentType": "Engineering Academic Updates",
+      "examYear": "2026-27",
+      "keywords": [
+        "mechanical civil electrical scope",
+        "gate foundation engineering",
+        "core engineering careers"
+      ],
+      "educationalAngles": [
+        "Structured syllabus & concept breakdown for Degree Engineering (2026-27)",
+        "Official verification steps, important question areas, and common student mistakes to avoid"
+      ],
+      "sources": [
+        {
+          "source": "GTU Official Portal",
+          "headline": "GTU Academic Calendar, Syllabus & Exam Circulars",
+          "url": "https://www.gtu.ac.in/",
+          "notificationDate": "2026-12-17",
+          "lastVerifiedAt": "2026-12-17T11:10:52.484Z",
+          "isOfficial": true
+        },
+        {
+          "source": "ACPC Gujarat",
+          "headline": "Gujarat Degree Engineering Admission & Merit Process",
+          "url": "https://acpc.gujarat.gov.in/",
+          "notificationDate": "2026-12-17",
+          "lastVerifiedAt": "2026-12-17T11:10:52.484Z",
+          "isOfficial": true
+        },
+        {
+          "headline": "University of Jammu announces 10-day winter vacation from January 4; teaching departments to reopen on January 14",
+          "url": "https://timesofindia.indiatimes.com/education/news/university-of-jammu-announces-10-day-winter-vacation-from-january-4-teaching-departments-to-reopen-on-january-14/articleshow/136818288.cms",
+          "notificationDate": "2026-12-17",
+          "lastVerifiedAt": "2026-12-17T11:10:44.482Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "Pune to host the All India Inter School Sports Climbing Cup 2026 at Vidya Valley",
+          "url": "https://timesofindia.indiatimes.com/education/news/pune-to-host-the-all-india-inter-school-sports-climbing-cup-2026-at-vidya-valley/articleshow/136816674.cms",
+          "notificationDate": "2026-12-17",
+          "lastVerifiedAt": "2026-12-17T11:10:44.482Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "IIT Madras students interact with Pralhad Joshi, minister urges young innovators to embrace AI, research and critical minerals for Viksit Bharat 2047",
+          "url": "https://timesofindia.indiatimes.com/education/news/iit-madras-students-interact-with-pralhad-joshi-minister-urges-young-innovators-to-embrace-ai-research-and-critical-minerals-for-viksit-bharat-2047/articleshow/136817210.cms",
+          "notificationDate": "2026-12-17",
+          "lastVerifiedAt": "2026-12-17T11:10:44.482Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "AILET 2027 result out: NLU Delhi releases scorecards at nationallawuniversitydelhi.in; direct link to download here",
+          "url": "https://timesofindia.indiatimes.com/education/news/ailet-2027-result-out-nlu-delhi-releases-scorecards-at-nationallawuniversitydelhi-in-direct-link-to-download-here/articleshow/136815521.cms",
+          "notificationDate": "2026-12-17",
+          "lastVerifiedAt": "2026-12-17T11:10:44.482Z",
+          "source": "Times of India Education",
+          "region": "India"
+        }
+      ],
+      "verifiedCount": 6
+    },
+    {
       "id": "res_1797497014962",
       "createdAt": "2026-12-17T08:43:34.962Z",
       "lastVerifiedAt": "2026-12-17T08:43:34.962Z",
@@ -2671,6 +2740,7 @@
     }
   ],
   "usedTopics": [
+    "Mechanical, Civil & Electrical Engineering: Core Subjects, GATE Foundation & PSU Scope",
     "Gujarat DDCET Preparation Blueprint: Syllabus Breakdown, Engineering Aptitude Strategy & Choice Filling for Direct 2nd Year (D2D) Engineering",
     "NDA, NTSE & Science Olympiads: Early Competitive Exam Foundation for School Students",
     "GTU Degree Engineering Semester Study Guide: Computer, IT, Mechanical & Civil Core Tips",
@@ -2682,7 +2752,6 @@
     "CUET UG Science Stream Domain Mapping: Subject Combinations, Normalization & Eligibility Guide for Top Central Universities",
     "Beyond MBBS and BDS: BAMS, BHMS, B.V.Sc and Physiotherapy (BPT) Admission Guide, NEET Cutoff Trends & Career Scope",
     "Class 10 to 11 Transition: PCM, PCB, or PCMB? How to Choose the Right Science Stream for Your Career Goals",
-    "Mechanical, Civil & Electrical Engineering: Core Subjects, GATE Foundation & PSU Scope",
     "GSEB SSC Time Table 2027 - Gujarat Board Class 10 New Exam Schedule",
     "Computer & IT Engineering Career Roadmap: DSA, Web Development, AI/ML & Campus Placements",
     "GTU Diploma Engineering Semester Exams: Backlogs Prevention, Practicals & Study Notes",

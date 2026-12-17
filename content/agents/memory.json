@@ -10,6 +10,13 @@
     {
       "agent": "blogWriter",
       "action": "drafted",
+      "title": "Mechanical, Civil & Electrical Engineering: Core Subjects, GATE Foundation & PSU Scope (2026-27)",
+      "category": "Degree Engineering",
+      "timestamp": "2026-12-17T11:14:10.065Z"
+    },
+    {
+      "agent": "blogWriter",
+      "action": "drafted",
       "title": "NDA, NTSE & Science Olympiads: Early Competitive Exam Foundation for School Students",
       "category": "Competitive Exams",
       "timestamp": "2026-12-16T15:33:42.917Z"
@@ -57,5 +64,5 @@
       "timestamp": "2026-12-11T12:29:05.302Z"
     }
   ],
-  "updatedAt": "2026-12-16T15:33:42.917Z"
+  "updatedAt": "2026-12-17T11:14:10.065Z"
 }
