@@ -1,6 +1,87 @@
 {
   "reports": [
     {
+      "id": "res_1797497014962",
+      "createdAt": "2026-12-17T08:43:34.962Z",
+      "lastVerifiedAt": "2026-12-17T08:43:34.962Z",
+      "recommendedTopic": "Gujarat DDCET Preparation Blueprint: Syllabus Breakdown, Engineering Aptitude Strategy & Choice Filling for Direct 2nd Year (D2D) Engineering",
+      "category": "Diploma & DDCET",
+      "contentType": "Exam Preparation & Admission Guide",
+      "examYear": "2026-27",
+      "keywords": [
+        "DDCET Gujarat",
+        "Direct Second Year Engineering Admission",
+        "D2D ACPC Gujarat",
+        "Diploma to Degree Common Entrance Test",
+        "DDCET Syllabus and Exam Pattern",
+        "Lateral Entry Engineering Gujarat"
+      ],
+      "educationalAngles": [
+        "Dual-Track Preparation: Aligning GTU Final Semester Diploma Project Work with DDCET Core Engineering Concepts",
+        "Engineering Aptitude & Applied Mathematics Mastery: Topic Weightage Analysis and Speed-Building Drills",
+        "Post-Exam Roadmap: Strategic ACPC Choice-Filling Matrix for Government (GEC) and Leading SFI Engineering Seats"
+      ],
+      "sources": [
+        {
+          "source": "ACPDC Gujarat",
+          "headline": "ACPDC Gujarat Diploma Admission Notifications",
+          "url": "https://acpdc.gujarat.gov.in/",
+          "notificationDate": "2026-12-17",
+          "lastVerifiedAt": "2026-12-17T08:43:12.710Z",
+          "isOfficial": true
+        },
+        {
+          "source": "ACPC DDCET Portal",
+          "headline": "DDCET Diploma-to-Degree Entrance & Counselling",
+          "url": "https://acpc.gujarat.gov.in/",
+          "notificationDate": "2026-12-17",
+          "lastVerifiedAt": "2026-12-17T08:43:12.710Z",
+          "isOfficial": true
+        },
+        {
+          "source": "GTU Official",
+          "headline": "Gujarat Technological University Diploma Circulars",
+          "url": "https://www.gtu.ac.in/",
+          "notificationDate": "2026-12-17",
+          "lastVerifiedAt": "2026-12-17T08:43:12.710Z",
+          "isOfficial": true
+        },
+        {
+          "headline": "Are Indian classrooms turning into deadline factories? Survey flags growing academic workload among students and teachers",
+          "url": "https://timesofindia.indiatimes.com/education/news/are-indian-classrooms-turning-into-deadline-factories-survey-flags-growing-academic-workload-among-students-and-teachers/articleshow/136813671.cms",
+          "notificationDate": "2026-12-17",
+          "lastVerifiedAt": "2026-12-17T08:42:45.670Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "CHSE Odisha 12th admit card 2027 released at samsodisha.gov.in: Direct link to download hall ticket here",
+          "url": "https://timesofindia.indiatimes.com/education/news/chse-odisha-12th-admit-card-2027-released-at-samsodisha-gov-in-direct-link-to-download-hall-ticket-here/articleshow/136812609.cms",
+          "notificationDate": "2026-12-17",
+          "lastVerifiedAt": "2026-12-17T08:42:45.670Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "CAT 2026 final answer key: IIM Indore to release revised key soon at iimcat.ac.in; result expected in January",
+          "url": "https://timesofindia.indiatimes.com/education/news/cat-2026-final-answer-key-iim-indore-to-release-revised-key-soon-at-iimcat-ac-in-result-expected-in-january/articleshow/136812133.cms",
+          "notificationDate": "2026-12-17",
+          "lastVerifiedAt": "2026-12-17T08:42:45.670Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "AICTE Industry Fellowship Programme 2026-27: Application deadline extended to January 15; check eligibility, stipend and how to apply",
+          "url": "https://timesofindia.indiatimes.com/education/news/aicte-industry-fellowship-programme-2026-27-application-deadline-extended-to-january-15-check-eligibility-stipend-and-how-to-apply/articleshow/136812059.cms",
+          "notificationDate": "2026-12-17",
+          "lastVerifiedAt": "2026-12-17T08:42:45.670Z",
+          "source": "Times of India Education",
+          "region": "India"
+        }
+      ],
+      "verifiedCount": 7
+    },
+    {
       "id": "res_1797435208642",
       "createdAt": "2026-12-16T15:33:28.642Z",
       "lastVerifiedAt": "2026-12-16T15:33:28.642Z",
@@ -2590,6 +2671,7 @@
     }
   ],
   "usedTopics": [
+    "Gujarat DDCET Preparation Blueprint: Syllabus Breakdown, Engineering Aptitude Strategy & Choice Filling for Direct 2nd Year (D2D) Engineering",
     "NDA, NTSE & Science Olympiads: Early Competitive Exam Foundation for School Students",
     "GTU Degree Engineering Semester Study Guide: Computer, IT, Mechanical & Civil Core Tips",
     "ACPC Gujarat B.Tech Admissions Guide: Percentile Merit Rank Calculation, TFWS Quota & Choice-Filling Strategy",

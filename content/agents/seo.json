@@ -1,6 +1,39 @@
 {
   "audits": [
     {
+      "id": "seo_1797497014969",
+      "auditedAt": "2026-12-17T08:43:34.969Z",
+      "totalPostsAudited": 15,
+      "cannibalizationWarnings": [],
+      "missingMetaSlugs": [],
+      "recommendations": [
+        "Continue building topic clusters around GSEB/CBSE Std 8-12, JEE Main, NEET UG, GUJCET, DDCET, and GTU Engineering."
+      ],
+      "latestOptimization": {
+        "optimizedTitle": "Gujarat DDCET Preparation Blueprint: Syllabus Breakdown, Engineering Aptitude Strategy & Choice Filling for Direct 2nd Year (D2D) Engineering",
+        "keywords": [
+          "DDCET Gujarat",
+          "Direct Second Year Engineering Admission",
+          "D2D ACPC Gujarat",
+          "Diploma to Degree Common Entrance Test",
+          "DDCET Syllabus and Exam Pattern",
+          "Lateral Entry Engineering Gujarat"
+        ],
+        "schemaMarkup": {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Gujarat DDCET Preparation Blueprint: Syllabus Breakdown, Engineering Aptitude Strategy & Choice Filling for Direct 2nd Year (D2D) Engineering",
+          "description": "Academic guide on Gujarat DDCET Preparation Blueprint: Syllabus Breakdown, Engineering Aptitude Strategy & Choice Filling for Direct 2nd Year (D2D) Engineering",
+          "author": {
+            "@type": "Organization",
+            "name": "Noble Education"
+          },
+          "datePublished": "2026-12-17T08:43:34.968Z"
+        },
+        "seoScore": 94
+      }
+    },
+    {
       "id": "seo_1797435208647",
       "auditedAt": "2026-12-16T15:33:28.647Z",
       "totalPostsAudited": 15,
@@ -847,36 +880,6 @@
             "name": "Noble Education"
           },
           "datePublished": "2026-12-06T10:41:31.746Z"
-        },
-        "seoScore": 94
-      }
-    },
-    {
-      "id": "seo_1796477839133",
-      "auditedAt": "2026-12-05T13:37:19.133Z",
-      "totalPostsAudited": 2,
-      "cannibalizationWarnings": [],
-      "missingMetaSlugs": [],
-      "recommendations": [
-        "Continue building topic clusters around GSEB/CBSE Std 8-12, JEE Main, NEET UG, GUJCET, DDCET, and GTU Engineering."
-      ],
-      "latestOptimization": {
-        "optimizedTitle": "CUET UG, BITSAT, VITEEE & IISER Aptitude Test: Complete Guide to Major Indian Entrance Exams",
-        "keywords": [
-          "cuet ug bitsat viteee guide",
-          "indian competitive exams after 12th",
-          "iiser nda entrance"
-        ],
-        "schemaMarkup": {
-          "@context": "https://schema.org",
-          "@type": "Article",
-          "headline": "CUET UG, BITSAT, VITEEE & IISER Aptitude Test: Complete Guide to Major Indian Entrance Exams",
-          "description": "Academic guide on CUET UG, BITSAT, VITEEE & IISER Aptitude Test: Complete Guide to Major Indian Entrance Exams",
-          "author": {
-            "@type": "Organization",
-            "name": "Noble Education"
-          },
-          "datePublished": "2026-12-05T13:37:19.132Z"
         },
         "seoScore": 94
       }
