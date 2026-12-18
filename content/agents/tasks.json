@@ -1,5 +1,23 @@
 [
   {
+    "id": "task_websiteManager_1797629612592",
+    "agentId": "websiteManager",
+    "name": "24/7 Website Health & Technical Audit",
+    "status": "Completed",
+    "createdAt": "2026-12-18T21:33:32.593Z",
+    "updatedAt": "2026-12-18T21:33:33.294Z",
+    "summary": "100% uptime across 7 routes (98ms avg)"
+  },
+  {
+    "id": "task_supervisor_1797629612590",
+    "agentId": "supervisor",
+    "name": "Supervisor Pipeline (monitoring_24x7)",
+    "status": "Completed",
+    "createdAt": "2026-12-18T21:33:32.591Z",
+    "updatedAt": "2026-12-18T21:33:33.297Z",
+    "summary": "Completed monitoring_24x7 pipeline successfully"
+  },
+  {
     "id": "task_websiteManager_1797621045503",
     "agentId": "websiteManager",
     "name": "24/7 Website Health & Technical Audit",
@@ -1780,23 +1798,5 @@
     "createdAt": "2026-12-08T13:02:29.635Z",
     "updatedAt": "2026-12-08T13:02:30.392Z",
     "summary": "Topic: \"CBSE & GSEB Class 12 Physics High-Weightage Chapters, Derivations & Numericals Strategy\" (7 official & news sources)"
-  },
-  {
-    "id": "task_supervisor_1796734949632",
-    "agentId": "supervisor",
-    "name": "Supervisor Pipeline (content_production)",
-    "status": "Completed",
-    "createdAt": "2026-12-08T13:02:29.633Z",
-    "updatedAt": "2026-12-08T13:02:30.478Z",
-    "summary": "Completed content_production pipeline successfully"
-  },
-  {
-    "id": "task_websiteManager_1796734778638",
-    "agentId": "websiteManager",
-    "name": "24/7 Website Health & Technical Audit",
-    "status": "Completed",
-    "createdAt": "2026-12-08T12:59:38.639Z",
-    "updatedAt": "2026-12-08T12:59:40.190Z",
-    "summary": "100% uptime across 7 routes (219ms avg)"
   }
 ]
