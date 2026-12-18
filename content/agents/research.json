@@ -1,6 +1,83 @@
 {
   "reports": [
     {
+      "id": "res_1797583042374",
+      "createdAt": "2026-12-18T08:37:22.374Z",
+      "lastVerifiedAt": "2026-12-18T08:37:22.374Z",
+      "recommendedTopic": "JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap",
+      "category": "JEE Main & Advanced",
+      "contentType": "Exam Preparation Guides",
+      "examYear": "2026-27",
+      "keywords": [
+        "jee main chapter weightage",
+        "jee advanced exam pattern",
+        "nta jee preparation"
+      ],
+      "educationalAngles": [
+        "Structured syllabus & concept breakdown for JEE Main & Advanced (2026-27)",
+        "Official verification steps, important question areas, and common student mistakes to avoid"
+      ],
+      "sources": [
+        {
+          "source": "NTA JEE Main Portal",
+          "headline": "JEE Main Official Information Bulletins & Notices",
+          "url": "https://jeemain.nta.nic.in/",
+          "notificationDate": "2026-12-18",
+          "lastVerifiedAt": "2026-12-18T08:37:19.941Z",
+          "isOfficial": true
+        },
+        {
+          "source": "JEE Advanced Portal",
+          "headline": "JEE Advanced Official Eligibility & Exam Portal",
+          "url": "https://jeeadv.ac.in/",
+          "notificationDate": "2026-12-18",
+          "lastVerifiedAt": "2026-12-18T08:37:19.941Z",
+          "isOfficial": true
+        },
+        {
+          "source": "NTA Official",
+          "headline": "National Testing Agency Public Notices",
+          "url": "https://www.nta.ac.in/",
+          "notificationDate": "2026-12-18",
+          "lastVerifiedAt": "2026-12-18T08:37:19.941Z",
+          "isOfficial": true
+        },
+        {
+          "headline": "JAC Class 10, 12 model question paper 2027 released at jac.jharkhand.gov.in: Check direct link to download here",
+          "url": "https://timesofindia.indiatimes.com/education/news/jac-class-10-12-model-question-paper-2027-released-at-jac-jharkhand-gov-in-check-direct-link-to-download-here/articleshow/136844165.cms",
+          "notificationDate": "2026-12-18",
+          "lastVerifiedAt": "2026-12-18T08:37:18.316Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "Palantir CEO Alex Karp looks for 'unusually jagged' people who think differently, says he can decide whether to hire someone within just two minutes",
+          "url": "https://timesofindia.indiatimes.com/education/news/palantir-ceo-alex-karp-looks-for-unusually-jagged-people-who-think-differently-says-he-can-decide-whether-to-hire-someone-within-just-two-minutes/articleshow/136841979.cms",
+          "notificationDate": "2026-12-18",
+          "lastVerifiedAt": "2026-12-18T08:37:18.316Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "KVS TGT result 2026 out at kvs.gov.in: Check Librarian, TGT Sanskrit selection panel PDF and download steps here",
+          "url": "https://timesofindia.indiatimes.com/education/news/kvs-tgt-result-2026-out-at-kvs-gov-in-check-librarian-tgt-sanskrit-selection-panel-pdf-and-download-steps-here/articleshow/136843009.cms",
+          "notificationDate": "2026-12-18",
+          "lastVerifiedAt": "2026-12-18T08:37:18.316Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "Jharkhand JPSC-JSSC protest: Several students detained in Ranchi as aspirants launch fresh agitation demanding recruitment reforms, timely appointments and CBI probe into alleged irregularities",
+          "url": "https://timesofindia.indiatimes.com/education/news/jharkhand-jpsc-jssc-protest-several-students-detained-in-ranchi-as-aspirants-launch-fresh-agitation-demanding-recruitment-reforms-timely-appointments-and-cbi-probe-into-alleged-irregularities/articleshow/136841402.cms",
+          "notificationDate": "2026-12-18",
+          "lastVerifiedAt": "2026-12-18T08:37:18.316Z",
+          "source": "Times of India Education",
+          "region": "India"
+        }
+      ],
+      "verifiedCount": 7
+    },
+    {
       "id": "res_1797505919440",
       "createdAt": "2026-12-17T11:11:59.440Z",
       "lastVerifiedAt": "2026-12-17T11:11:59.440Z",
@@ -2740,6 +2817,7 @@
     }
   ],
   "usedTopics": [
+    "JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap",
     "Mechanical, Civil & Electrical Engineering: Core Subjects, GATE Foundation & PSU Scope",
     "Gujarat DDCET Preparation Blueprint: Syllabus Breakdown, Engineering Aptitude Strategy & Choice Filling for Direct 2nd Year (D2D) Engineering",
     "NDA, NTSE & Science Olympiads: Early Competitive Exam Foundation for School Students",
@@ -2765,7 +2843,6 @@
     "CBSE & GSEB Class 12 Physics High-Weightage Chapters, Derivations & Numericals Strategy",
     "CUET UG, BITSAT, VITEEE & IISER Aptitude Test: Complete Guide to Major Indian Entrance Exams",
     "NCERT Class 8, 9 & 10 Science and Mathematics Foundation Guide for Board & Olympiad Success",
-    "JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap",
     "DDCET & Gujarat Diploma-to-Degree Engineering Lateral Entry: Syllabus & Preparation Guide",
     "GUJCET & ACPC Engineering Admission Process: Syllabus, Pattern & Counselling Guide",
     "NEET UG Biology, Physics & Chemistry NCERT-Focused Preparation Guide",
