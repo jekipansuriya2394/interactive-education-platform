@@ -1,7 +1,7 @@
 {
   "latest": {
-    "id": "ana_1797534783032",
-    "generatedAt": "2026-12-17T19:13:03.032Z",
+    "id": "ana_1797621045500",
+    "generatedAt": "2026-12-18T19:10:45.500Z",
     "period": "daily",
     "integrations": {
       "googleAnalytics4": "Connected",
@@ -11,14 +11,14 @@
       "publishedArticles": 15,
       "trackedKeywords": 15,
       "uptimePct": 100,
-      "avgLatencyMs": 217,
-      "activeUsers28d": 205,
-      "pageViews28d": 1404,
-      "bounceRate": 0.5606060606060606,
-      "avgSessionDurationSec": 211,
-      "clicks28d": 11,
-      "impressions28d": 87,
-      "ctrPct": 12.64,
+      "avgLatencyMs": 126,
+      "activeUsers28d": 219,
+      "pageViews28d": 1422,
+      "bounceRate": 0.5714285714285714,
+      "avgSessionDurationSec": 200,
+      "clicks28d": 12,
+      "impressions28d": 54,
+      "ctrPct": 22.22,
       "topQueries": [
         {
           "query": "noble education",
@@ -33,6 +33,12 @@
           "position": 1
         },
         {
+          "query": "nobel school",
+          "clicks": 1,
+          "impressions": 1,
+          "position": 1
+        },
+        {
           "query": "be education",
           "clicks": 0,
           "impressions": 1,
@@ -43,12 +49,6 @@
           "clicks": 0,
           "impressions": 1,
           "position": 13
-        },
-        {
-          "query": "best gseb school in vadodara",
-          "clicks": 0,
-          "impressions": 1,
-          "position": 14
         }
       ]
     },
@@ -92,6 +92,98 @@
     "recommendations": []
   },
   "history": [
+    {
+      "id": "ana_1797621045500",
+      "generatedAt": "2026-12-18T19:10:45.500Z",
+      "period": "daily",
+      "integrations": {
+        "googleAnalytics4": "Connected",
+        "googleSearchConsole": "Connected"
+      },
+      "metrics": {
+        "publishedArticles": 15,
+        "trackedKeywords": 15,
+        "uptimePct": 100,
+        "avgLatencyMs": 126,
+        "activeUsers28d": 219,
+        "pageViews28d": 1422,
+        "bounceRate": 0.5714285714285714,
+        "avgSessionDurationSec": 200,
+        "clicks28d": 12,
+        "impressions28d": 54,
+        "ctrPct": 22.22,
+        "topQueries": [
+          {
+            "query": "noble education",
+            "clicks": 9,
+            "impressions": 36,
+            "position": 2.9
+          },
+          {
+            "query": "noble education vadodara",
+            "clicks": 2,
+            "impressions": 10,
+            "position": 1
+          },
+          {
+            "query": "nobel school",
+            "clicks": 1,
+            "impressions": 1,
+            "position": 1
+          },
+          {
+            "query": "be education",
+            "clicks": 0,
+            "impressions": 1,
+            "position": 47
+          },
+          {
+            "query": "best concept school in vadodara",
+            "clicks": 0,
+            "impressions": 1,
+            "position": 13
+          }
+        ]
+      },
+      "topBlogs": [
+        {
+          "title": "ACPC Gujarat B.Tech Admissions Guide 2026-27: Merit Rank Calculation, TFWS Quota & Choice Filling Blueprint",
+          "slug": "acpc-gujarat-btech-admissions-merit-rank-tfws-choice-filling",
+          "category": "GUJCET",
+          "readTimeMinutes": 9,
+          "seoScore": 92
+        },
+        {
+          "title": "Beyond MBBS and BDS: BAMS, BHMS, B.V.Sc and Physiotherapy (BPT) Admission Guide, NEET Cutoff Trends & Career Scope",
+          "slug": "beyond-mbbs-bds-bams-bhms-bvsc-bpt-admission-guide-neet-cutoffs",
+          "category": "NEET UG",
+          "readTimeMinutes": 8,
+          "seoScore": 89
+        },
+        {
+          "title": "NDA, NTSE & Science Olympiad Foundation: Early Competitive Exam Guide for Classes 8 to 12",
+          "slug": "nda-ntse-science-olympiad-early-foundation-school-students",
+          "category": "Competitive Exams",
+          "readTimeMinutes": 9,
+          "seoScore": 86
+        },
+        {
+          "title": "Computer & IT Engineering Career Roadmap: DSA, Web Development, AI/ML & Campus Placements",
+          "slug": "computer-it-engineering-career-roadmap-dsa-web-development-ai-ml-campus-pla-0331",
+          "category": "Degree Engineering",
+          "readTimeMinutes": 6,
+          "seoScore": 83
+        },
+        {
+          "title": "GSEB SSC Time Table 2027: Gujarat Board Class 10 Expected Exam Schedule & Preparation Roadmap",
+          "slug": "gseb-ssc-time-table-2027-exam-schedule",
+          "category": "School Education (Std 8-12)",
+          "readTimeMinutes": 8,
+          "seoScore": 80
+        }
+      ],
+      "recommendations": []
+    },
     {
       "id": "ana_1797534783032",
       "generatedAt": "2026-12-17T19:13:03.032Z",
