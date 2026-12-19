@@ -1,5 +1,32 @@
 [
   {
+    "id": "task_websiteManager_1797705655373",
+    "agentId": "websiteManager",
+    "name": "24/7 Website Health & Technical Audit",
+    "status": "Completed",
+    "createdAt": "2026-12-19T18:40:55.375Z",
+    "updatedAt": "2026-12-19T18:40:57.634Z",
+    "summary": "100% uptime across 7 routes (321ms avg)"
+  },
+  {
+    "id": "task_websiteAnalytics_1797705654267",
+    "agentId": "websiteAnalytics",
+    "name": "Website Analytics & Performance Report",
+    "status": "Completed",
+    "createdAt": "2026-12-19T18:40:54.268Z",
+    "updatedAt": "2026-12-19T18:40:55.371Z",
+    "summary": "GA4: Connected · GSC: Connected · 15 articles"
+  },
+  {
+    "id": "task_supervisor_1797705654265",
+    "agentId": "supervisor",
+    "name": "Supervisor Pipeline (evening_analytics)",
+    "status": "Completed",
+    "createdAt": "2026-12-19T18:40:54.266Z",
+    "updatedAt": "2026-12-19T18:40:57.636Z",
+    "summary": "Completed evening_analytics pipeline successfully"
+  },
+  {
     "id": "task_websiteManager_1797697740414",
     "agentId": "websiteManager",
     "name": "24/7 Website Health & Technical Audit",
@@ -1771,32 +1798,5 @@
     "createdAt": "2026-12-09T00:54:27.588Z",
     "updatedAt": "2026-12-09T00:54:30.849Z",
     "summary": "Completed evening_analytics pipeline successfully"
-  },
-  {
-    "id": "task_websiteManager_1796751454751",
-    "agentId": "websiteManager",
-    "name": "24/7 Website Health & Technical Audit",
-    "status": "Completed",
-    "createdAt": "2026-12-08T17:37:34.752Z",
-    "updatedAt": "2026-12-08T17:37:35.767Z",
-    "summary": "100% uptime across 7 routes (143ms avg)"
-  },
-  {
-    "id": "task_supervisor_1796751454749",
-    "agentId": "supervisor",
-    "name": "Supervisor Pipeline (monitoring_24x7)",
-    "status": "Completed",
-    "createdAt": "2026-12-08T17:37:34.750Z",
-    "updatedAt": "2026-12-08T17:37:35.770Z",
-    "summary": "Completed monitoring_24x7 pipeline successfully"
-  },
-  {
-    "id": "task_contentPublisher_1796744846722",
-    "agentId": "contentPublisher",
-    "name": "CMS Content Publishing",
-    "status": "Completed",
-    "createdAt": "2026-12-08T15:47:26.722Z",
-    "updatedAt": "2026-12-08T15:47:26.726Z",
-    "summary": "Auto-published \"JEE Main Mathematics: Calculus, Coordinate Geometry & Algebra Scoring Strategy\""
   }
 ]
