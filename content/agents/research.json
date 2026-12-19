@@ -1,6 +1,79 @@
 {
   "reports": [
     {
+      "id": "res_1797675282185",
+      "createdAt": "2026-12-19T10:14:42.185Z",
+      "lastVerifiedAt": "2026-12-19T10:14:42.185Z",
+      "recommendedTopic": "IISER Aptitude Test (IAT) & NEST Complete Guide: Eligibility, Exam Pattern, PCB/PCM Preparation Strategy & Research Admissions (BS-MS)",
+      "category": "Competitive Exams",
+      "contentType": "Exam Preparation Guide",
+      "examYear": "2026-27",
+      "keywords": [
+        "IISER Aptitude Test",
+        "IAT Preparation Strategy",
+        "NEST Exam Pattern",
+        "BS MS Research Admissions",
+        "NISER Bhubaneswar",
+        "IISER Cutoff and Seat Allotment"
+      ],
+      "educationalAngles": [
+        "Cross-Disciplinary Prep Strategy: Balancing the fourth subject (Mathematics for PCB students or Biology for PCM students) without diluting core JEE or NEET preparation schedules.",
+        "Institutional Pathways: Evaluating BS-MS academic curricula at IISERs versus NISER/UM-DAE CEBS, detailing pure science laboratory culture and emerging global research exposure.",
+        "Pattern & Analytical Rigor: Deconstructing conceptual question framing in IAT and NEST compared to speed-oriented NEET and formula-heavy JEE Main formats."
+      ],
+      "sources": [
+        {
+          "source": "NTA CUET Portal",
+          "headline": "CUET UG & PG Official Entrance Updates",
+          "url": "https://www.nta.ac.in/",
+          "notificationDate": "2026-12-19",
+          "lastVerifiedAt": "2026-12-19T10:14:28.525Z",
+          "isOfficial": true
+        },
+        {
+          "source": "Ministry of Education",
+          "headline": "Ministry of Education National Exam & Scholarship Notices",
+          "url": "https://www.education.gov.in/",
+          "notificationDate": "2026-12-19",
+          "lastVerifiedAt": "2026-12-19T10:14:28.525Z",
+          "isOfficial": true
+        },
+        {
+          "headline": "CLAT 2027 toppers list out: Tanmay Aggarwal secures AIR 1 with 116.5 marks, followed by Achintya Gupta with 116.25 marks; check details here",
+          "url": "https://timesofindia.indiatimes.com/education/news/clat-2027-toppers-list-out-tanmay-aggarwal-secures-air-1-with-116-5-marks-followed-by-achintya-gupta-with-116-25-marks/articleshow/136872230.cms",
+          "notificationDate": "2026-12-19",
+          "lastVerifiedAt": "2026-12-19T10:14:17.491Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "UKPSC Lower PCS Admit Card 2026 released at psc.uk.gov.in; download prelims hall ticket",
+          "url": "https://timesofindia.indiatimes.com/education/news/ukpsc-lower-pcs-admit-card-2026-released-at-psc-uk-gov-in-download-prelims-hall-ticket/articleshow/136871175.cms",
+          "notificationDate": "2026-12-19",
+          "lastVerifiedAt": "2026-12-19T10:14:17.491Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "Indian green card holders under 26 could face US draft registration: What F-1 and H-1B visa holders should know",
+          "url": "https://timesofindia.indiatimes.com/education/news/indian-green-card-holders-under-26-could-face-us-draft-registration-what-f-1-and-h-1b-visa-holders-should-know/articleshow/136871063.cms",
+          "notificationDate": "2026-12-19",
+          "lastVerifiedAt": "2026-12-19T10:14:17.491Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "India joins EU's €93.5-billion Horizon Europe programme from January 1: What it means for Indian universities, PhD scholars and startups",
+          "url": "https://timesofindia.indiatimes.com/education/news/india-joins-eus-93-5-billion-horizon-europe-programme-from-january-1-what-it-means-for-indian-universities-phd-scholars-and-startups/articleshow/136869414.cms",
+          "notificationDate": "2026-12-19",
+          "lastVerifiedAt": "2026-12-19T10:14:17.491Z",
+          "source": "Times of India Education",
+          "region": "India"
+        }
+      ],
+      "verifiedCount": 6
+    },
+    {
       "id": "res_1797668484056",
       "createdAt": "2026-12-19T08:21:24.056Z",
       "lastVerifiedAt": "2026-12-19T08:21:24.056Z",
@@ -2889,6 +2962,7 @@
     }
   ],
   "usedTopics": [
+    "IISER Aptitude Test (IAT) & NEST Complete Guide: Eligibility, Exam Pattern, PCB/PCM Preparation Strategy & Research Admissions (BS-MS)",
     "NEET UG Chemistry 160+ Blueprint: High-Yield NCERT Inorganic Trends, Organic Conversions & Mental Math Shortcuts for Physical Chemistry",
     "JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap",
     "Mechanical, Civil & Electrical Engineering: Core Subjects, GATE Foundation & PSU Scope",

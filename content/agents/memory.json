@@ -10,6 +10,13 @@
     {
       "agent": "blogWriter",
       "action": "drafted",
+      "title": "IISER Aptitude Test (IAT) & NEST Complete Guide: Eligibility, Exam Pattern, PCB/PCM Strategy & BS-MS Admissions",
+      "category": "Competitive Exams",
+      "timestamp": "2026-12-19T10:15:08.519Z"
+    },
+    {
+      "agent": "blogWriter",
+      "action": "drafted",
       "title": "Mechanical, Civil & Electrical Engineering: Core Subjects, GATE Foundation & PSU Scope (2026-27)",
       "category": "Degree Engineering",
       "timestamp": "2026-12-17T11:14:10.065Z"
@@ -64,5 +71,5 @@
       "timestamp": "2026-12-11T12:29:05.302Z"
     }
   ],
-  "updatedAt": "2026-12-17T11:14:10.065Z"
+  "updatedAt": "2026-12-19T10:15:08.519Z"
 }
