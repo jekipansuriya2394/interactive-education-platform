@@ -1,6 +1,78 @@
 {
   "reports": [
     {
+      "id": "res_1797668484056",
+      "createdAt": "2026-12-19T08:21:24.056Z",
+      "lastVerifiedAt": "2026-12-19T08:21:24.056Z",
+      "recommendedTopic": "NEET UG Chemistry 160+ Blueprint: High-Yield NCERT Inorganic Trends, Organic Conversions & Mental Math Shortcuts for Physical Chemistry",
+      "category": "NEET UG",
+      "contentType": "Subject Mastery & Preparation Strategy Guide",
+      "examYear": "2026-27",
+      "keywords": [
+        "NEET Chemistry preparation",
+        "NCERT Inorganic Chemistry high yield",
+        "Physical Chemistry calculation shortcuts without calculator",
+        "Organic Chemistry conversion roadmaps NEET",
+        "NEET 160 plus score strategy"
+      ],
+      "educationalAngles": [
+        "NCERT Exception Mapping: Systematic extraction of anomalies in periodic properties, coordination complex configurations, and d-and-f-block trends directly from NCERT tables to eliminate factual errors in Inorganic MCQs.",
+        "Reagent-Based Reaction Roadmaps: Developing step-by-step conversion charts linking hydrocarbons, haloalkanes, and oxygen/nitrogen-containing compounds to master multi-step Organic mechanisms and named reactions.",
+        "Mental Math & Calculation Traps in Physical Chemistry: Implementing rapid logarithmic approximations, scientific notation normalization, and SI-unit consistency checks to solve complex numerical problems within the 60-second NEET time limit."
+      ],
+      "sources": [
+        {
+          "source": "NTA NEET UG Portal",
+          "headline": "NEET UG Official Notifications & Syllabus",
+          "url": "https://neet.nta.nic.in/",
+          "notificationDate": "2026-12-19",
+          "lastVerifiedAt": "2026-12-19T08:20:57.523Z",
+          "isOfficial": true
+        },
+        {
+          "source": "NTA Official",
+          "headline": "National Testing Agency Medical Entrance Notices",
+          "url": "https://www.nta.ac.in/",
+          "notificationDate": "2026-12-19",
+          "lastVerifiedAt": "2026-12-19T08:20:57.523Z",
+          "isOfficial": true
+        },
+        {
+          "headline": "UKPSC Lower PCS Admit Card 2026 released at psc.uk.gov.in; download prelims hall ticket",
+          "url": "https://timesofindia.indiatimes.com/education/news/ukpsc-lower-pcs-admit-card-2026-released-at-psc-uk-gov-in-download-prelims-hall-ticket/articleshow/136871175.cms",
+          "notificationDate": "2026-12-19",
+          "lastVerifiedAt": "2026-12-19T08:19:27.730Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "Indian green card holders under 26 could face US draft registration: What F-1 and H-1B visa holders should know",
+          "url": "https://timesofindia.indiatimes.com/education/news/indian-green-card-holders-under-26-could-face-us-draft-registration-what-f-1-and-h-1b-visa-holders-should-know/articleshow/136871063.cms",
+          "notificationDate": "2026-12-19",
+          "lastVerifiedAt": "2026-12-19T08:19:27.730Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "India joins EU's €93.5-billion Horizon Europe programme from January 1: What it means for Indian universities, PhD scholars and startups",
+          "url": "https://timesofindia.indiatimes.com/education/news/india-joins-eus-93-5-billion-horizon-europe-programme-from-january-1-what-it-means-for-indian-universities-phd-scholars-and-startups/articleshow/136869414.cms",
+          "notificationDate": "2026-12-19",
+          "lastVerifiedAt": "2026-12-19T08:19:27.730Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "Working through an IT consultancy in the US? Why Indian STEM OPT students should examine their employers now",
+          "url": "https://timesofindia.indiatimes.com/education/news/working-through-an-it-consultancy-in-the-us-why-indian-stem-opt-students-should-examine-their-employers-now/articleshow/136868582.cms",
+          "notificationDate": "2026-12-19",
+          "lastVerifiedAt": "2026-12-19T08:19:27.730Z",
+          "source": "Times of India Education",
+          "region": "India"
+        }
+      ],
+      "verifiedCount": 6
+    },
+    {
       "id": "res_1797583042374",
       "createdAt": "2026-12-18T08:37:22.374Z",
       "lastVerifiedAt": "2026-12-18T08:37:22.374Z",
@@ -2817,6 +2889,7 @@
     }
   ],
   "usedTopics": [
+    "NEET UG Chemistry 160+ Blueprint: High-Yield NCERT Inorganic Trends, Organic Conversions & Mental Math Shortcuts for Physical Chemistry",
     "JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap",
     "Mechanical, Civil & Electrical Engineering: Core Subjects, GATE Foundation & PSU Scope",
     "Gujarat DDCET Preparation Blueprint: Syllabus Breakdown, Engineering Aptitude Strategy & Choice Filling for Direct 2nd Year (D2D) Engineering",

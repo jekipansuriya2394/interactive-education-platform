@@ -1,6 +1,38 @@
 {
   "audits": [
     {
+      "id": "seo_1797668484064",
+      "auditedAt": "2026-12-19T08:21:24.064Z",
+      "totalPostsAudited": 15,
+      "cannibalizationWarnings": [],
+      "missingMetaSlugs": [],
+      "recommendations": [
+        "Continue building topic clusters around GSEB/CBSE Std 8-12, JEE Main, NEET UG, GUJCET, DDCET, and GTU Engineering."
+      ],
+      "latestOptimization": {
+        "optimizedTitle": "NEET UG Chemistry 160+ Blueprint: High-Yield NCERT Inorganic Trends, Organic Conversions & Mental Math Shortcuts for Physical Chemistry",
+        "keywords": [
+          "NEET Chemistry preparation",
+          "NCERT Inorganic Chemistry high yield",
+          "Physical Chemistry calculation shortcuts without calculator",
+          "Organic Chemistry conversion roadmaps NEET",
+          "NEET 160 plus score strategy"
+        ],
+        "schemaMarkup": {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "NEET UG Chemistry 160+ Blueprint: High-Yield NCERT Inorganic Trends, Organic Conversions & Mental Math Shortcuts for Physical Chemistry",
+          "description": "Academic guide on NEET UG Chemistry 160+ Blueprint: High-Yield NCERT Inorganic Trends, Organic Conversions & Mental Math Shortcuts for Physical Chemistry",
+          "author": {
+            "@type": "Organization",
+            "name": "Noble Education"
+          },
+          "datePublished": "2026-12-19T08:21:24.064Z"
+        },
+        "seoScore": 94
+      }
+    },
+    {
       "id": "seo_1797583042382",
       "auditedAt": "2026-12-18T08:37:22.382Z",
       "totalPostsAudited": 15,
@@ -853,36 +885,6 @@
         "Continue building topic clusters around GSEB/CBSE Std 8-12, JEE Main, NEET UG, GUJCET, DDCET, and GTU Engineering."
       ],
       "latestOptimization": null
-    },
-    {
-      "id": "seo_1796644424115",
-      "auditedAt": "2026-12-07T11:53:44.115Z",
-      "totalPostsAudited": 2,
-      "cannibalizationWarnings": [],
-      "missingMetaSlugs": [],
-      "recommendations": [
-        "Continue building topic clusters around GSEB/CBSE Std 8-12, JEE Main, NEET UG, GUJCET, DDCET, and GTU Engineering."
-      ],
-      "latestOptimization": {
-        "optimizedTitle": "NCERT Class 8, 9 & 10 Science and Mathematics Foundation Guide for Board & Olympiad Success",
-        "keywords": [
-          "ncert class 8 9 10 foundation",
-          "science maths important questions",
-          "olympiad preparation"
-        ],
-        "schemaMarkup": {
-          "@context": "https://schema.org",
-          "@type": "Article",
-          "headline": "NCERT Class 8, 9 & 10 Science and Mathematics Foundation Guide for Board & Olympiad Success",
-          "description": "Academic guide on NCERT Class 8, 9 & 10 Science and Mathematics Foundation Guide for Board & Olympiad Success",
-          "author": {
-            "@type": "Organization",
-            "name": "Noble Education"
-          },
-          "datePublished": "2026-12-07T11:53:44.114Z"
-        },
-        "seoScore": 94
-      }
     }
   ],
   "keywordsTracked": [
