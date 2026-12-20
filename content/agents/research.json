@@ -1,6 +1,83 @@
 {
   "reports": [
     {
+      "id": "res_1797755684902",
+      "createdAt": "2026-12-20T08:34:44.902Z",
+      "lastVerifiedAt": "2026-12-20T08:34:44.902Z",
+      "recommendedTopic": "JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap",
+      "category": "JEE Main & Advanced",
+      "contentType": "Exam Preparation Guides",
+      "examYear": "2026-27",
+      "keywords": [
+        "jee main chapter weightage",
+        "jee advanced exam pattern",
+        "nta jee preparation"
+      ],
+      "educationalAngles": [
+        "Structured syllabus & concept breakdown for JEE Main & Advanced (2026-27)",
+        "Official verification steps, important question areas, and common student mistakes to avoid"
+      ],
+      "sources": [
+        {
+          "source": "NTA JEE Main Portal",
+          "headline": "JEE Main Official Information Bulletins & Notices",
+          "url": "https://jeemain.nta.nic.in/",
+          "notificationDate": "2026-12-20",
+          "lastVerifiedAt": "2026-12-20T08:34:42.080Z",
+          "isOfficial": true
+        },
+        {
+          "source": "JEE Advanced Portal",
+          "headline": "JEE Advanced Official Eligibility & Exam Portal",
+          "url": "https://jeeadv.ac.in/",
+          "notificationDate": "2026-12-20",
+          "lastVerifiedAt": "2026-12-20T08:34:42.080Z",
+          "isOfficial": true
+        },
+        {
+          "source": "NTA Official",
+          "headline": "National Testing Agency Public Notices",
+          "url": "https://www.nta.ac.in/",
+          "notificationDate": "2026-12-20",
+          "lastVerifiedAt": "2026-12-20T08:34:42.080Z",
+          "isOfficial": true
+        },
+        {
+          "headline": "CBSE Recruitment 2026: Applications open for senior-level posts, salary up to Rs 2.16 lakh; check eligibility and last date",
+          "url": "https://timesofindia.indiatimes.com/education/news/cbse-recruitment-2026-applications-open-for-senior-level-posts-salary-up-to-rs-2-16-lakh-check-eligibility-and-last-date/articleshow/136891642.cms",
+          "notificationDate": "2026-12-20",
+          "lastVerifiedAt": "2026-12-20T08:34:40.719Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "HTET admit card 2026 released at bseh.org.in: Direct link to download hall tickets here, check complete details here",
+          "url": "https://timesofindia.indiatimes.com/education/news/htet-admit-card-2026-released-at-bseh-org-in-direct-link-to-download-hall-tickets-here-check-complete-details-here/articleshow/136891047.cms",
+          "notificationDate": "2026-12-20",
+          "lastVerifiedAt": "2026-12-20T08:34:40.719Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "Punjab revises school timings in 3 districts amid severe cold, dense fog; check new schedule till January 15",
+          "url": "https://timesofindia.indiatimes.com/education/news/punjab-revises-school-timings-in-3-districts-amid-severe-cold-dense-fog-check-new-schedule-till-january-15/articleshow/136890735.cms",
+          "notificationDate": "2026-12-20",
+          "lastVerifiedAt": "2026-12-20T08:34:40.719Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "Odisha SSB recruitment 2026: Librarian, Junior Assistant and Laboratory Assistant exams to be held in CBT mode",
+          "url": "https://timesofindia.indiatimes.com/education/news/odisha-ssb-recruitment-2026-librarian-junior-assistant-and-laboratory-assistant-exams-to-be-held-in-cbt-mode/articleshow/136890350.cms",
+          "notificationDate": "2026-12-20",
+          "lastVerifiedAt": "2026-12-20T08:34:40.719Z",
+          "source": "Times of India Education",
+          "region": "India"
+        }
+      ],
+      "verifiedCount": 7
+    },
+    {
       "id": "res_1797675282185",
       "createdAt": "2026-12-19T10:14:42.185Z",
       "lastVerifiedAt": "2026-12-19T10:14:42.185Z",
@@ -2962,9 +3039,9 @@
     }
   ],
   "usedTopics": [
+    "JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap",
     "IISER Aptitude Test (IAT) & NEST Complete Guide: Eligibility, Exam Pattern, PCB/PCM Preparation Strategy & Research Admissions (BS-MS)",
     "NEET UG Chemistry 160+ Blueprint: High-Yield NCERT Inorganic Trends, Organic Conversions & Mental Math Shortcuts for Physical Chemistry",
-    "JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap",
     "Mechanical, Civil & Electrical Engineering: Core Subjects, GATE Foundation & PSU Scope",
     "Gujarat DDCET Preparation Blueprint: Syllabus Breakdown, Engineering Aptitude Strategy & Choice Filling for Direct 2nd Year (D2D) Engineering",
     "NDA, NTSE & Science Olympiads: Early Competitive Exam Foundation for School Students",
