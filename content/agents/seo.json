@@ -1,6 +1,39 @@
 {
   "audits": [
     {
+      "id": "seo_1797762005448",
+      "auditedAt": "2026-12-20T10:20:05.448Z",
+      "totalPostsAudited": 15,
+      "cannibalizationWarnings": [],
+      "missingMetaSlugs": [],
+      "recommendations": [
+        "Continue building topic clusters around GSEB/CBSE Std 8-12, JEE Main, NEET UG, GUJCET, DDCET, and GTU Engineering."
+      ],
+      "latestOptimization": {
+        "optimizedTitle": "GSEB Class 12 Science vs GUJCET: Master Strategy to Balance Board Descriptive Writing and Entrance Exam 50:50 Merit Weightage",
+        "keywords": [
+          "GUJCET preparation",
+          "GSEB Class 12 Science",
+          "ACPC 50:50 merit formula",
+          "GSEB Part B descriptive tips",
+          "board vs entrance exam balance",
+          "GUJCET percentile rank"
+        ],
+        "schemaMarkup": {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "GSEB Class 12 Science vs GUJCET: Master Strategy to Balance Board Descriptive Writing and Entrance Exam 50:50 Merit Weightage",
+          "description": "Academic guide on GSEB Class 12 Science vs GUJCET: Master Strategy to Balance Board Descriptive Writing and Entrance Exam 50:50 Merit Weightage",
+          "author": {
+            "@type": "Organization",
+            "name": "Noble Education"
+          },
+          "datePublished": "2026-12-20T10:20:05.448Z"
+        },
+        "seoScore": 94
+      }
+    },
+    {
       "id": "seo_1797755684908",
       "auditedAt": "2026-12-20T08:34:44.908Z",
       "totalPostsAudited": 15,
@@ -874,36 +907,6 @@
             "name": "Noble Education"
           },
           "datePublished": "2026-12-08T13:33:37.008Z"
-        },
-        "seoScore": 94
-      }
-    },
-    {
-      "id": "seo_1796734950395",
-      "auditedAt": "2026-12-08T13:02:30.395Z",
-      "totalPostsAudited": 3,
-      "cannibalizationWarnings": [],
-      "missingMetaSlugs": [],
-      "recommendations": [
-        "Continue building topic clusters around GSEB/CBSE Std 8-12, JEE Main, NEET UG, GUJCET, DDCET, and GTU Engineering."
-      ],
-      "latestOptimization": {
-        "optimizedTitle": "CBSE & GSEB Class 12 Physics High-Weightage Chapters, Derivations & Numericals Strategy",
-        "keywords": [
-          "class 12 physics derivations",
-          "gseb physics blueprint",
-          "cbse class 12 physics"
-        ],
-        "schemaMarkup": {
-          "@context": "https://schema.org",
-          "@type": "Article",
-          "headline": "CBSE & GSEB Class 12 Physics High-Weightage Chapters, Derivations & Numericals Strategy",
-          "description": "Academic guide on CBSE & GSEB Class 12 Physics High-Weightage Chapters, Derivations & Numericals Strategy",
-          "author": {
-            "@type": "Organization",
-            "name": "Noble Education"
-          },
-          "datePublished": "2026-12-08T13:02:30.395Z"
         },
         "seoScore": 94
       }

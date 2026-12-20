@@ -1,6 +1,78 @@
 {
   "reports": [
     {
+      "id": "res_1797762005443",
+      "createdAt": "2026-12-20T10:20:05.443Z",
+      "lastVerifiedAt": "2026-12-20T10:20:05.443Z",
+      "recommendedTopic": "GSEB Class 12 Science vs GUJCET: Master Strategy to Balance Board Descriptive Writing and Entrance Exam 50:50 Merit Weightage",
+      "category": "GUJCET",
+      "contentType": "Preparation Strategy & Merit Blueprint",
+      "examYear": "2026-27",
+      "keywords": [
+        "GUJCET preparation",
+        "GSEB Class 12 Science",
+        "ACPC 50:50 merit formula",
+        "GSEB Part B descriptive tips",
+        "board vs entrance exam balance",
+        "GUJCET percentile rank"
+      ],
+      "educationalAngles": [
+        "Structured syllabus & concept breakdown for GUJCET (2026-27)",
+        "Official verification steps, important question areas, and common student mistakes to avoid"
+      ],
+      "sources": [
+        {
+          "source": "GUJCET GSEB Portal",
+          "headline": "GUJCET Official Registration & Exam Updates",
+          "url": "https://gujcet.gseb.org/",
+          "notificationDate": "2026-12-20",
+          "lastVerifiedAt": "2026-12-20T10:20:03.047Z",
+          "isOfficial": true
+        },
+        {
+          "source": "ACPC Gujarat",
+          "headline": "ACPC Degree Engineering & Pharmacy Admissions",
+          "url": "https://acpc.gujarat.gov.in/",
+          "notificationDate": "2026-12-20",
+          "lastVerifiedAt": "2026-12-20T10:20:03.047Z",
+          "isOfficial": true
+        },
+        {
+          "headline": "SSC tightens data security after claim of 25 million candidates' personal information being held by unidentified entity",
+          "url": "https://timesofindia.indiatimes.com/education/news/ssc-tightens-data-security-after-claim-of-25-million-candidates-personal-information-being-held-by-unidentified-entity/articleshow/136892402.cms",
+          "notificationDate": "2026-12-20",
+          "lastVerifiedAt": "2026-12-20T10:19:07.897Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "CBSE Recruitment 2026: Applications open for senior-level posts, salary up to Rs 2.16 lakh; check eligibility and last date",
+          "url": "https://timesofindia.indiatimes.com/education/news/cbse-recruitment-2026-applications-open-for-senior-level-posts-salary-up-to-rs-2-16-lakh-check-eligibility-and-last-date/articleshow/136891642.cms",
+          "notificationDate": "2026-12-20",
+          "lastVerifiedAt": "2026-12-20T10:19:07.897Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "HTET admit card 2026 released at bseh.org.in: Direct link to download hall tickets here, check complete details here",
+          "url": "https://timesofindia.indiatimes.com/education/news/htet-admit-card-2026-released-at-bseh-org-in-direct-link-to-download-hall-tickets-here-check-complete-details-here/articleshow/136891047.cms",
+          "notificationDate": "2026-12-20",
+          "lastVerifiedAt": "2026-12-20T10:19:07.897Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "Punjab revises school timings in 3 districts amid severe cold, dense fog; check new schedule till January 15",
+          "url": "https://timesofindia.indiatimes.com/education/news/punjab-revises-school-timings-in-3-districts-amid-severe-cold-dense-fog-check-new-schedule-till-january-15/articleshow/136890735.cms",
+          "notificationDate": "2026-12-20",
+          "lastVerifiedAt": "2026-12-20T10:19:07.897Z",
+          "source": "Times of India Education",
+          "region": "India"
+        }
+      ],
+      "verifiedCount": 6
+    },
+    {
       "id": "res_1797755684902",
       "createdAt": "2026-12-20T08:34:44.902Z",
       "lastVerifiedAt": "2026-12-20T08:34:44.902Z",
@@ -3039,6 +3111,7 @@
     }
   ],
   "usedTopics": [
+    "GSEB Class 12 Science vs GUJCET: Master Strategy to Balance Board Descriptive Writing and Entrance Exam 50:50 Merit Weightage",
     "JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap",
     "IISER Aptitude Test (IAT) & NEST Complete Guide: Eligibility, Exam Pattern, PCB/PCM Preparation Strategy & Research Admissions (BS-MS)",
     "NEET UG Chemistry 160+ Blueprint: High-Yield NCERT Inorganic Trends, Organic Conversions & Mental Math Shortcuts for Physical Chemistry",

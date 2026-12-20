@@ -1,5 +1,53 @@
 [
   {
+    "id": "1797762006284_e0mev",
+    "timestamp": "2026-12-20T10:20:06.284Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"content_production\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1797762006283_bfmbv",
+    "timestamp": "2026-12-20T10:20:06.283Z",
+    "level": "info",
+    "agentId": "contentPublisher",
+    "message": "Queued \"GSEB Class 12 Science vs GUJCET: Master Strategy to Balance Board Descriptive Writing and Entrance Exam 50:50 Merit Weightage\" in Approval Centre for admin review.",
+    "meta": {}
+  },
+  {
+    "id": "1797762006273_di5jx",
+    "timestamp": "2026-12-20T10:20:06.273Z",
+    "level": "info",
+    "agentId": "mediaCreator",
+    "message": "Generated educational featured image and study roadmap for \"gseb-class-12-science-vs-gujcet-master-strategy-to\".",
+    "meta": {}
+  },
+  {
+    "id": "1797762006271_v9hi5",
+    "timestamp": "2026-12-20T10:20:06.271Z",
+    "level": "info",
+    "agentId": "blogWriter",
+    "message": "Generated academic article draft: \"GSEB Class 12 Science vs GUJCET: Master Strategy to Balance Board Descriptive Writing and Entrance Exam 50:50 Merit Weightage\" (GUJCET).",
+    "meta": {}
+  },
+  {
+    "id": "1797762005449_68fq6",
+    "timestamp": "2026-12-20T10:20:05.449Z",
+    "level": "info",
+    "agentId": "seoGrowth",
+    "message": "SEO audit completed across 15 articles.",
+    "meta": {}
+  },
+  {
+    "id": "1797762005445_0ocqx",
+    "timestamp": "2026-12-20T10:20:05.445Z",
+    "level": "info",
+    "agentId": "marketResearch",
+    "message": "Education research completed for \"GSEB Class 12 Science vs GUJCET: Master Strategy to Balance Board Descriptive Writing and Entrance Exam 50:50 Merit Weightage\" (GUJCET).",
+    "meta": {}
+  },
+  {
     "id": "1797755684912_swxl5",
     "timestamp": "2026-12-20T08:34:44.912Z",
     "level": "info",
@@ -1949,54 +1997,6 @@
     "level": "info",
     "agentId": "marketResearch",
     "message": "Education research completed for \"NCERT Class 8, 9 & 10 Science and Mathematics Foundation Guide for Board & Olympiad Success\" (School Education (Std 8-12)).",
-    "meta": {}
-  },
-  {
-    "id": "1796623248162_dyinl",
-    "timestamp": "2026-12-07T06:00:48.162Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"monitoring_24x7\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1796623248161_icuz4",
-    "timestamp": "2026-12-07T06:00:48.161Z",
-    "level": "info",
-    "agentId": "websiteManager",
-    "message": "Health check completed: 100% uptime, 656ms avg latency.",
-    "meta": {}
-  },
-  {
-    "id": "1796601205080_ugs89",
-    "timestamp": "2026-12-06T23:53:25.080Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"monitoring_24x7\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1796601205079_gmf14",
-    "timestamp": "2026-12-06T23:53:25.079Z",
-    "level": "info",
-    "agentId": "websiteManager",
-    "message": "Health check completed: 100% uptime, 598ms avg latency.",
-    "meta": {}
-  },
-  {
-    "id": "1796594436916_bvvvj",
-    "timestamp": "2026-12-06T22:00:36.916Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"evening_analytics\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1796594436915_zmcc9",
-    "timestamp": "2026-12-06T22:00:36.915Z",
-    "level": "info",
-    "agentId": "websiteManager",
-    "message": "Health check completed: 100% uptime, 325ms avg latency.",
     "meta": {}
   }
 ]
