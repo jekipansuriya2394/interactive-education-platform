@@ -1,30 +1,30 @@
 {
   "latest": {
-    "id": "ana_1797792221109",
-    "generatedAt": "2026-12-20T18:43:41.109Z",
+    "id": "ana_1797891085170",
+    "generatedAt": "2026-12-21T22:11:25.170Z",
     "period": "daily",
     "integrations": {
       "googleAnalytics4": "Connected",
       "googleSearchConsole": "Connected"
     },
     "metrics": {
-      "publishedArticles": 15,
+      "publishedArticles": 12,
       "trackedKeywords": 15,
       "uptimePct": 100,
-      "avgLatencyMs": 243,
-      "activeUsers28d": 241,
-      "pageViews28d": 1453,
-      "bounceRate": 0.5695364238410596,
-      "avgSessionDurationSec": 190,
+      "avgLatencyMs": 114,
+      "activeUsers28d": 270,
+      "pageViews28d": 1628,
+      "bounceRate": 0.5545722713864307,
+      "avgSessionDurationSec": 194,
       "clicks28d": 13,
-      "impressions28d": 59,
-      "ctrPct": 22.03,
+      "impressions28d": 60,
+      "ctrPct": 21.67,
       "topQueries": [
         {
           "query": "noble education",
           "clicks": 10,
-          "impressions": 40,
-          "position": 2.8
+          "impressions": 41,
+          "position": 2.7
         },
         {
           "query": "noble education vadodara",
@@ -54,44 +54,136 @@
     },
     "topBlogs": [
       {
-        "title": "ACPC Gujarat B.Tech Admissions Guide 2026-27: Merit Rank Calculation, TFWS Quota & Choice Filling Blueprint",
-        "slug": "acpc-gujarat-btech-admissions-merit-rank-tfws-choice-filling",
-        "category": "GUJCET",
-        "readTimeMinutes": 9,
-        "seoScore": 92
-      },
-      {
-        "title": "Beyond MBBS and BDS: BAMS, BHMS, B.V.Sc and Physiotherapy (BPT) Admission Guide, NEET Cutoff Trends & Career Scope",
-        "slug": "beyond-mbbs-bds-bams-bhms-bvsc-bpt-admission-guide-neet-cutoffs",
-        "category": "NEET UG",
-        "readTimeMinutes": 8,
-        "seoScore": 89
-      },
-      {
-        "title": "NDA, NTSE & Science Olympiad Foundation: Early Competitive Exam Guide for Classes 8 to 12",
-        "slug": "nda-ntse-science-olympiad-early-foundation-school-students",
-        "category": "Competitive Exams",
-        "readTimeMinutes": 9,
-        "seoScore": 86
-      },
-      {
         "title": "Computer & IT Engineering Career Roadmap: DSA, Web Development, AI/ML & Campus Placements",
         "slug": "computer-it-engineering-career-roadmap-dsa-web-development-ai-ml-campus-pla-0331",
         "category": "Degree Engineering",
         "readTimeMinutes": 6,
-        "seoScore": 83
+        "seoScore": 92
       },
       {
         "title": "GSEB SSC Time Table 2027: Gujarat Board Class 10 Expected Exam Schedule & Preparation Roadmap",
         "slug": "gseb-ssc-time-table-2027-exam-schedule",
         "category": "School Education (Std 8-12)",
         "readTimeMinutes": 8,
+        "seoScore": 89
+      },
+      {
+        "title": "GTU Diploma Engineering Semester Exams: Backlogs Prevention, Practicals & Study Notes",
+        "slug": "gtu-diploma-engineering-semester-exams-backlogs-prevention-practicals-study-3255",
+        "category": "Diploma & DDCET",
+        "readTimeMinutes": 6,
+        "seoScore": 86
+      },
+      {
+        "title": "ACPDC Gujarat Diploma Engineering Admission: Merit List, Choice Filling & College Selection",
+        "slug": "acpdc-gujarat-diploma-engineering-admission-merit-list-choice-filling-colle-7519",
+        "category": "Diploma & DDCET",
+        "readTimeMinutes": 6,
+        "seoScore": 83
+      },
+      {
+        "title": "NEET UG Biology Line-by-Line NCERT Mastery: Botany & Zoology High-Yield Topics",
+        "slug": "neet-ug-biology-line-by-line-ncert-mastery-botany-zoology-high-yield-topics-5947",
+        "category": "NEET UG",
+        "readTimeMinutes": 6,
         "seoScore": 80
       }
     ],
     "recommendations": []
   },
   "history": [
+    {
+      "id": "ana_1797891085170",
+      "generatedAt": "2026-12-21T22:11:25.170Z",
+      "period": "daily",
+      "integrations": {
+        "googleAnalytics4": "Connected",
+        "googleSearchConsole": "Connected"
+      },
+      "metrics": {
+        "publishedArticles": 12,
+        "trackedKeywords": 15,
+        "uptimePct": 100,
+        "avgLatencyMs": 114,
+        "activeUsers28d": 270,
+        "pageViews28d": 1628,
+        "bounceRate": 0.5545722713864307,
+        "avgSessionDurationSec": 194,
+        "clicks28d": 13,
+        "impressions28d": 60,
+        "ctrPct": 21.67,
+        "topQueries": [
+          {
+            "query": "noble education",
+            "clicks": 10,
+            "impressions": 41,
+            "position": 2.7
+          },
+          {
+            "query": "noble education vadodara",
+            "clicks": 2,
+            "impressions": 10,
+            "position": 1
+          },
+          {
+            "query": "nobel school",
+            "clicks": 1,
+            "impressions": 1,
+            "position": 1
+          },
+          {
+            "query": "11th cbse schools near me",
+            "clicks": 0,
+            "impressions": 1,
+            "position": 44
+          },
+          {
+            "query": "be education",
+            "clicks": 0,
+            "impressions": 1,
+            "position": 47
+          }
+        ]
+      },
+      "topBlogs": [
+        {
+          "title": "Computer & IT Engineering Career Roadmap: DSA, Web Development, AI/ML & Campus Placements",
+          "slug": "computer-it-engineering-career-roadmap-dsa-web-development-ai-ml-campus-pla-0331",
+          "category": "Degree Engineering",
+          "readTimeMinutes": 6,
+          "seoScore": 92
+        },
+        {
+          "title": "GSEB SSC Time Table 2027: Gujarat Board Class 10 Expected Exam Schedule & Preparation Roadmap",
+          "slug": "gseb-ssc-time-table-2027-exam-schedule",
+          "category": "School Education (Std 8-12)",
+          "readTimeMinutes": 8,
+          "seoScore": 89
+        },
+        {
+          "title": "GTU Diploma Engineering Semester Exams: Backlogs Prevention, Practicals & Study Notes",
+          "slug": "gtu-diploma-engineering-semester-exams-backlogs-prevention-practicals-study-3255",
+          "category": "Diploma & DDCET",
+          "readTimeMinutes": 6,
+          "seoScore": 86
+        },
+        {
+          "title": "ACPDC Gujarat Diploma Engineering Admission: Merit List, Choice Filling & College Selection",
+          "slug": "acpdc-gujarat-diploma-engineering-admission-merit-list-choice-filling-colle-7519",
+          "category": "Diploma & DDCET",
+          "readTimeMinutes": 6,
+          "seoScore": 83
+        },
+        {
+          "title": "NEET UG Biology Line-by-Line NCERT Mastery: Botany & Zoology High-Yield Topics",
+          "slug": "neet-ug-biology-line-by-line-ncert-mastery-botany-zoology-high-yield-topics-5947",
+          "category": "NEET UG",
+          "readTimeMinutes": 6,
+          "seoScore": 80
+        }
+      ],
+      "recommendations": []
+    },
     {
       "id": "ana_1797792221109",
       "generatedAt": "2026-12-20T18:43:41.109Z",
