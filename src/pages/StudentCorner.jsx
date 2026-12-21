@@ -111,7 +111,7 @@ export default function StudentCorner() {
               </p>
             </div>
             <a
-              href="https://nobleeducation.org/login"
+              href="https://nobleeducation.theonlinetests.com/dynamicwl/login"
               target="_blank"
               rel="noopener noreferrer"
               className="bg-[#1C2E60] hover:bg-[#142247] text-white font-extrabold px-6 py-3 rounded-2xl text-xs tracking-wider uppercase transition-all shadow-md flex-shrink-0 cursor-pointer whitespace-nowrap"
