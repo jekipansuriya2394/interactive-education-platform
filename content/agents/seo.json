@@ -1,6 +1,36 @@
 {
   "audits": [
     {
+      "id": "seo_1797845595378",
+      "auditedAt": "2026-12-21T09:33:15.378Z",
+      "totalPostsAudited": 15,
+      "cannibalizationWarnings": [],
+      "missingMetaSlugs": [],
+      "recommendations": [
+        "Continue building topic clusters around GSEB/CBSE Std 8-12, JEE Main, NEET UG, GUJCET, DDCET, and GTU Engineering."
+      ],
+      "latestOptimization": {
+        "optimizedTitle": "GSEB SSC Class 10 Science & Maths Model Paper Practice and Time Management Tips",
+        "keywords": [
+          "gseb ssc class 10 maths",
+          "class 10 science model paper",
+          "board time management"
+        ],
+        "schemaMarkup": {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "GSEB SSC Class 10 Science & Maths Model Paper Practice and Time Management Tips",
+          "description": "Academic guide on GSEB SSC Class 10 Science & Maths Model Paper Practice and Time Management Tips",
+          "author": {
+            "@type": "Organization",
+            "name": "Noble Education"
+          },
+          "datePublished": "2026-12-21T09:33:15.378Z"
+        },
+        "seoScore": 94
+      }
+    },
+    {
       "id": "seo_1797762005448",
       "auditedAt": "2026-12-20T10:20:05.448Z",
       "totalPostsAudited": 15,
@@ -877,36 +907,6 @@
             "name": "Noble Education"
           },
           "datePublished": "2026-12-08T15:47:26.638Z"
-        },
-        "seoScore": 94
-      }
-    },
-    {
-      "id": "seo_1796736817008",
-      "auditedAt": "2026-12-08T13:33:37.008Z",
-      "totalPostsAudited": 4,
-      "cannibalizationWarnings": [],
-      "missingMetaSlugs": [],
-      "recommendations": [
-        "Continue building topic clusters around GSEB/CBSE Std 8-12, JEE Main, NEET UG, GUJCET, DDCET, and GTU Engineering."
-      ],
-      "latestOptimization": {
-        "optimizedTitle": "Class 11 & 12 Chemistry: Organic Mechanisms, Named Reactions & Inorganic Revision Plan",
-        "keywords": [
-          "class 12 organic chemistry",
-          "named reactions chemistry",
-          "ncert chemistry revision"
-        ],
-        "schemaMarkup": {
-          "@context": "https://schema.org",
-          "@type": "Article",
-          "headline": "Class 11 & 12 Chemistry: Organic Mechanisms, Named Reactions & Inorganic Revision Plan",
-          "description": "Academic guide on Class 11 & 12 Chemistry: Organic Mechanisms, Named Reactions & Inorganic Revision Plan",
-          "author": {
-            "@type": "Organization",
-            "name": "Noble Education"
-          },
-          "datePublished": "2026-12-08T13:33:37.008Z"
         },
         "seoScore": 94
       }

@@ -1,5 +1,29 @@
 [
   {
+    "id": "1797845595383_rb222",
+    "timestamp": "2026-12-21T09:33:15.383Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"morning_research\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1797845595380_4u0ai",
+    "timestamp": "2026-12-21T09:33:15.380Z",
+    "level": "info",
+    "agentId": "seoGrowth",
+    "message": "SEO audit completed across 15 articles.",
+    "meta": {}
+  },
+  {
+    "id": "1797845595375_gng9t",
+    "timestamp": "2026-12-21T09:33:15.375Z",
+    "level": "info",
+    "agentId": "marketResearch",
+    "message": "Education research completed for \"GSEB SSC Class 10 Science & Maths Model Paper Practice and Time Management Tips\" (School Education (Std 8-12)).",
+    "meta": {}
+  },
+  {
     "id": "1797825064921_0xplp",
     "timestamp": "2026-12-21T03:51:04.921Z",
     "level": "info",
@@ -1973,30 +1997,6 @@
     "level": "info",
     "agentId": "websiteAnalytics",
     "message": "Analytics report generated (GA4: Connected, GSC: Connected).",
-    "meta": {}
-  },
-  {
-    "id": "1796692337493_e2c1w",
-    "timestamp": "2026-12-08T01:12:17.493Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"monitoring_24x7\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1796692337492_d2lg1",
-    "timestamp": "2026-12-08T01:12:17.492Z",
-    "level": "info",
-    "agentId": "websiteManager",
-    "message": "Health check completed: 100% uptime, 164ms avg latency.",
-    "meta": {}
-  },
-  {
-    "id": "1796659073861_q195p",
-    "timestamp": "2026-12-07T15:57:53.861Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"content_production\" workflow.",
     "meta": {}
   }
 ]

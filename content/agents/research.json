@@ -1,6 +1,84 @@
 {
   "reports": [
     {
+      "id": "res_1797845595372",
+      "createdAt": "2026-12-21T09:33:15.372Z",
+      "lastVerifiedAt": "2026-12-21T09:33:15.372Z",
+      "recommendedTopic": "GSEB SSC Class 10 Science & Maths Model Paper Practice and Time Management Tips",
+      "category": "School Education (Std 8-12)",
+      "contentType": "Exam Preparation Guides",
+      "examYear": "2026-27",
+      "keywords": [
+        "gseb ssc class 10 maths",
+        "class 10 science model paper",
+        "board time management"
+      ],
+      "educationalAngles": [
+        "Time-budgeting frameworks tailored for GSEB SSC Basic vs Standard Mathematics question papers, ensuring adequate buffer for lengthy step-wise proofs and constructions.",
+        "Precision scoring techniques in GSEB SSC Science model papers, emphasizing high-yield chemical equations, neat labeled ray/biology diagrams, and concise 2-mark definitions.",
+        "Simulation-based exam conditioning and error log maintenance using official GSEB sample papers to eliminate calculation blunders and optimize Section A objective pacing."
+      ],
+      "sources": [
+        {
+          "source": "NCERT Official Portal",
+          "headline": "NCERT Textbooks, Syllabus & Curriculum Updates",
+          "url": "https://ncert.nic.in/",
+          "notificationDate": "2026-12-21",
+          "lastVerifiedAt": "2026-12-21T09:29:19.624Z",
+          "isOfficial": true
+        },
+        {
+          "source": "CBSE Official Portal",
+          "headline": "CBSE Academic Circulars & Board Exam Updates",
+          "url": "https://www.cbse.gov.in/",
+          "notificationDate": "2026-12-21",
+          "lastVerifiedAt": "2026-12-21T09:29:19.624Z",
+          "isOfficial": true
+        },
+        {
+          "source": "GSEB Official Portal",
+          "headline": "Gujarat Secondary & Higher Secondary Education Board",
+          "url": "https://www.gseb.org/",
+          "notificationDate": "2026-12-21",
+          "lastVerifiedAt": "2026-12-21T09:29:19.624Z",
+          "isOfficial": true
+        },
+        {
+          "headline": "SSC Delhi Police Constable Final Result 2026 out at ssc.gov.in; 6,907 candidates selected, check PDF and cut-off here",
+          "url": "https://timesofindia.indiatimes.com/education/news/ssc-delhi-police-constable-final-result-2026-out-at-ssc-gov-in-6907-candidates-selected-check-pdf-and-cut-off-here/articleshow/136916327.cms",
+          "notificationDate": "2026-12-21",
+          "lastVerifiedAt": "2026-12-21T09:24:18.658Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "Bihar government school teachers' leave rules tightened; only one teacher may get leave per day",
+          "url": "https://timesofindia.indiatimes.com/education/news/bihar-government-school-teachers-leave-rules-tightened-only-one-teacher-may-get-leave-per-day/articleshow/136911596.cms",
+          "notificationDate": "2026-12-21",
+          "lastVerifiedAt": "2026-12-21T09:24:18.658Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "UPSC EPFO APFC Answer Key 2026 expected soon; check release date, marking scheme and latest updates",
+          "url": "https://timesofindia.indiatimes.com/education/news/upsc-epfo-apfc-answer-key-2026-expected-soon-check-release-date-marking-scheme-and-latest-updates/articleshow/136911357.cms",
+          "notificationDate": "2026-12-21",
+          "lastVerifiedAt": "2026-12-21T09:24:18.658Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "IIT Roorkee wins Best Patent Portfolio Award at CII Industrial Intellectual Property Awards 2026",
+          "url": "https://timesofindia.indiatimes.com/education/news/iit-roorkee-wins-best-patent-portfolio-award-at-cii-industrial-intellectual-property-awards-2026/articleshow/136912159.cms",
+          "notificationDate": "2026-12-21",
+          "lastVerifiedAt": "2026-12-21T09:24:18.658Z",
+          "source": "Times of India Education",
+          "region": "India"
+        }
+      ],
+      "verifiedCount": 7
+    },
+    {
       "id": "res_1797762005443",
       "createdAt": "2026-12-20T10:20:05.443Z",
       "lastVerifiedAt": "2026-12-20T10:20:05.443Z",
@@ -3111,6 +3189,7 @@
     }
   ],
   "usedTopics": [
+    "GSEB SSC Class 10 Science & Maths Model Paper Practice and Time Management Tips",
     "GSEB Class 12 Science vs GUJCET: Master Strategy to Balance Board Descriptive Writing and Entrance Exam 50:50 Merit Weightage",
     "JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap",
     "IISER Aptitude Test (IAT) & NEST Complete Guide: Eligibility, Exam Pattern, PCB/PCM Preparation Strategy & Research Admissions (BS-MS)",
@@ -3135,7 +3214,6 @@
     "MBBS & BDS Admission Counselling Guide: All India Quota vs Gujarat State Quota Process",
     "JEE Main Physics & Chemistry: How to Avoid Negative Marking and Boost Accuracy",
     "JEE Main Mathematics: Calculus, Coordinate Geometry & Algebra Scoring Strategy",
-    "GSEB SSC Class 10 Science & Maths Model Paper Practice and Time Management Tips",
     "Class 11 & 12 Chemistry: Organic Mechanisms, Named Reactions & Inorganic Revision Plan",
     "CBSE & GSEB Class 12 Physics High-Weightage Chapters, Derivations & Numericals Strategy",
     "CUET UG, BITSAT, VITEEE & IISER Aptitude Test: Complete Guide to Major Indian Entrance Exams",
