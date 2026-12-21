@@ -238,7 +238,7 @@ export default function Home() {
                 className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#1C2E60]/50 border border-red-500/30 text-slate-100 font-extrabold text-xs tracking-wider uppercase mb-6 shadow-[0_0_15px_rgba(220,38,38,0.15)]"
               >
                 <span className="w-2 h-2 rounded-full bg-[#DC2626] animate-ping" />
-                VADODARA'S TRUSTED COACHING & ADMISSION GUIDANCE
+                VADODARA'S DESTINATION FOR CONCEPT-BASED LEARNING
               </motion.div>
 
               {/* Rotating Highlighted Title */}

@@ -1,1418 +1,10 @@
 [
   {
-    "id": "1797855063147_9il5o",
-    "timestamp": "2026-12-21T12:11:03.147Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"content_production\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1797855063145_oaaf2",
-    "timestamp": "2026-12-21T12:11:03.145Z",
+    "id": "1796993237669_vhwrq",
+    "timestamp": "2026-12-11T12:47:17.669Z",
     "level": "info",
     "agentId": "contentPublisher",
-    "message": "Queued \"GTU Degree Engineering Semester Study Guide: Computer, IT, Mechanical & Civil Core Tips\" in Approval Centre for admin review.",
-    "meta": {}
-  },
-  {
-    "id": "1797855063134_kl845",
-    "timestamp": "2026-12-21T12:11:03.134Z",
-    "level": "info",
-    "agentId": "mediaCreator",
-    "message": "Generated educational featured image and study roadmap for \"gtu-degree-engineering-semester-study-guide-comput\".",
-    "meta": {}
-  },
-  {
-    "id": "1797855063130_bxdww",
-    "timestamp": "2026-12-21T12:11:03.130Z",
-    "level": "info",
-    "agentId": "blogWriter",
-    "message": "Generated academic article draft: \"GTU Degree Engineering Semester Study Guide: Computer, IT, Mechanical & Civil Core Tips\" (Degree Engineering).",
-    "meta": {}
-  },
-  {
-    "id": "1797855061223_nvm1e",
-    "timestamp": "2026-12-21T12:11:01.223Z",
-    "level": "info",
-    "agentId": "seoGrowth",
-    "message": "SEO audit completed across 15 articles.",
-    "meta": {}
-  },
-  {
-    "id": "1797855061219_pc9iy",
-    "timestamp": "2026-12-21T12:11:01.219Z",
-    "level": "info",
-    "agentId": "marketResearch",
-    "message": "Education research completed for \"GTU Degree Engineering Semester Study Guide: Computer, IT, Mechanical & Civil Core Tips\" (Degree Engineering).",
-    "meta": {}
-  },
-  {
-    "id": "1797847534516_b8wgf",
-    "timestamp": "2026-12-21T10:05:34.516Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"weekly_update\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1797847534514_zyh2q",
-    "timestamp": "2026-12-21T10:05:34.514Z",
-    "level": "info",
-    "agentId": "contentUpdater",
-    "message": "Content Update Agent reviewed 15 articles (0 updated).",
-    "meta": {}
-  },
-  {
-    "id": "1797847534510_cj7iy",
-    "timestamp": "2026-12-21T10:05:34.510Z",
-    "level": "info",
-    "agentId": "seoGrowth",
-    "message": "SEO audit completed across 15 articles.",
-    "meta": {}
-  },
-  {
-    "id": "1797845595383_rb222",
-    "timestamp": "2026-12-21T09:33:15.383Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"morning_research\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1797845595380_4u0ai",
-    "timestamp": "2026-12-21T09:33:15.380Z",
-    "level": "info",
-    "agentId": "seoGrowth",
-    "message": "SEO audit completed across 15 articles.",
-    "meta": {}
-  },
-  {
-    "id": "1797845595375_gng9t",
-    "timestamp": "2026-12-21T09:33:15.375Z",
-    "level": "info",
-    "agentId": "marketResearch",
-    "message": "Education research completed for \"GSEB SSC Class 10 Science & Maths Model Paper Practice and Time Management Tips\" (School Education (Std 8-12)).",
-    "meta": {}
-  },
-  {
-    "id": "1797825064921_0xplp",
-    "timestamp": "2026-12-21T03:51:04.921Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"monitoring_24x7\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1797825064920_nc6tl",
-    "timestamp": "2026-12-21T03:51:04.920Z",
-    "level": "info",
-    "agentId": "websiteManager",
-    "message": "Health check completed: 100% uptime, 138ms avg latency.",
-    "meta": {}
-  },
-  {
-    "id": "1797800573667_ur5qs",
-    "timestamp": "2026-12-20T21:02:53.667Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"monitoring_24x7\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1797800573665_hh94q",
-    "timestamp": "2026-12-20T21:02:53.665Z",
-    "level": "info",
-    "agentId": "websiteManager",
-    "message": "Health check completed: 100% uptime, 254ms avg latency.",
-    "meta": {}
-  },
-  {
-    "id": "1797792222079_aa80y",
-    "timestamp": "2026-12-20T18:43:42.079Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"evening_analytics\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1797792222077_1fuh1",
-    "timestamp": "2026-12-20T18:43:42.077Z",
-    "level": "info",
-    "agentId": "websiteManager",
-    "message": "Health check completed: 100% uptime, 136ms avg latency.",
-    "meta": {}
-  },
-  {
-    "id": "1797792221112_nso4c",
-    "timestamp": "2026-12-20T18:43:41.112Z",
-    "level": "info",
-    "agentId": "websiteAnalytics",
-    "message": "Analytics report generated (GA4: Connected, GSC: Connected).",
-    "meta": {}
-  },
-  {
-    "id": "1797785204835_rrveg",
-    "timestamp": "2026-12-20T16:46:44.835Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"monitoring_24x7\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1797785204832_7luxq",
-    "timestamp": "2026-12-20T16:46:44.832Z",
-    "level": "info",
-    "agentId": "websiteManager",
-    "message": "Health check completed: 100% uptime, 243ms avg latency.",
-    "meta": {}
-  },
-  {
-    "id": "1797766553315_bc18f",
-    "timestamp": "2026-12-20T11:35:53.315Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"monitoring_24x7\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1797766553313_msf9z",
-    "timestamp": "2026-12-20T11:35:53.313Z",
-    "level": "info",
-    "agentId": "websiteManager",
-    "message": "Health check completed: 100% uptime, 109ms avg latency.",
-    "meta": {}
-  },
-  {
-    "id": "1797762006284_e0mev",
-    "timestamp": "2026-12-20T10:20:06.284Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"content_production\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1797762006283_bfmbv",
-    "timestamp": "2026-12-20T10:20:06.283Z",
-    "level": "info",
-    "agentId": "contentPublisher",
-    "message": "Queued \"GSEB Class 12 Science vs GUJCET: Master Strategy to Balance Board Descriptive Writing and Entrance Exam 50:50 Merit Weightage\" in Approval Centre for admin review.",
-    "meta": {}
-  },
-  {
-    "id": "1797762006273_di5jx",
-    "timestamp": "2026-12-20T10:20:06.273Z",
-    "level": "info",
-    "agentId": "mediaCreator",
-    "message": "Generated educational featured image and study roadmap for \"gseb-class-12-science-vs-gujcet-master-strategy-to\".",
-    "meta": {}
-  },
-  {
-    "id": "1797762006271_v9hi5",
-    "timestamp": "2026-12-20T10:20:06.271Z",
-    "level": "info",
-    "agentId": "blogWriter",
-    "message": "Generated academic article draft: \"GSEB Class 12 Science vs GUJCET: Master Strategy to Balance Board Descriptive Writing and Entrance Exam 50:50 Merit Weightage\" (GUJCET).",
-    "meta": {}
-  },
-  {
-    "id": "1797762005449_68fq6",
-    "timestamp": "2026-12-20T10:20:05.449Z",
-    "level": "info",
-    "agentId": "seoGrowth",
-    "message": "SEO audit completed across 15 articles.",
-    "meta": {}
-  },
-  {
-    "id": "1797762005445_0ocqx",
-    "timestamp": "2026-12-20T10:20:05.445Z",
-    "level": "info",
-    "agentId": "marketResearch",
-    "message": "Education research completed for \"GSEB Class 12 Science vs GUJCET: Master Strategy to Balance Board Descriptive Writing and Entrance Exam 50:50 Merit Weightage\" (GUJCET).",
-    "meta": {}
-  },
-  {
-    "id": "1797755684912_swxl5",
-    "timestamp": "2026-12-20T08:34:44.912Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"morning_research\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1797755684910_otu3z",
-    "timestamp": "2026-12-20T08:34:44.910Z",
-    "level": "info",
-    "agentId": "seoGrowth",
-    "message": "SEO audit completed across 15 articles.",
-    "meta": {}
-  },
-  {
-    "id": "1797755684905_lelyx",
-    "timestamp": "2026-12-20T08:34:44.905Z",
-    "level": "info",
-    "agentId": "marketResearch",
-    "message": "Education research completed for \"JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap\" (JEE Main & Advanced).",
-    "meta": {}
-  },
-  {
-    "id": "1797737544149_lhcce",
-    "timestamp": "2026-12-20T03:32:24.149Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"monitoring_24x7\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1797737544147_01rt3",
-    "timestamp": "2026-12-20T03:32:24.147Z",
-    "level": "info",
-    "agentId": "websiteManager",
-    "message": "Health check completed: 100% uptime, 296ms avg latency.",
-    "meta": {}
-  },
-  {
-    "id": "1797713510292_zt4xf",
-    "timestamp": "2026-12-19T20:51:50.293Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"monitoring_24x7\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1797713510291_iejsm",
-    "timestamp": "2026-12-19T20:51:50.291Z",
-    "level": "info",
-    "agentId": "websiteManager",
-    "message": "Health check completed: 100% uptime, 120ms avg latency.",
-    "meta": {}
-  },
-  {
-    "id": "1797705657637_uodqr",
-    "timestamp": "2026-12-19T18:40:57.637Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"evening_analytics\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1797705657635_nsqaf",
-    "timestamp": "2026-12-19T18:40:57.635Z",
-    "level": "info",
-    "agentId": "websiteManager",
-    "message": "Health check completed: 100% uptime, 321ms avg latency.",
-    "meta": {}
-  },
-  {
-    "id": "1797705655373_avw6n",
-    "timestamp": "2026-12-19T18:40:55.373Z",
-    "level": "info",
-    "agentId": "websiteAnalytics",
-    "message": "Analytics report generated (GA4: Connected, GSC: Connected).",
-    "meta": {}
-  },
-  {
-    "id": "1797697741219_hgkcb",
-    "timestamp": "2026-12-19T16:29:01.219Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"monitoring_24x7\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1797697741218_vtvxl",
-    "timestamp": "2026-12-19T16:29:01.218Z",
-    "level": "info",
-    "agentId": "websiteManager",
-    "message": "Health check completed: 100% uptime, 112ms avg latency.",
-    "meta": {}
-  },
-  {
-    "id": "1797679628661_x1yjz",
-    "timestamp": "2026-12-19T11:27:08.661Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"monitoring_24x7\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1797679628659_nftrf",
-    "timestamp": "2026-12-19T11:27:08.659Z",
-    "level": "info",
-    "agentId": "websiteManager",
-    "message": "Health check completed: 100% uptime, 163ms avg latency.",
-    "meta": {}
-  },
-  {
-    "id": "1797675308535_a9srn",
-    "timestamp": "2026-12-19T10:15:08.535Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"content_production\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1797675308533_jqy94",
-    "timestamp": "2026-12-19T10:15:08.533Z",
-    "level": "info",
-    "agentId": "contentPublisher",
-    "message": "Queued \"IISER Aptitude Test (IAT) & NEST Complete Guide: Eligibility, Exam Pattern, PCB/PCM Strategy & BS-MS Admissions\" in Approval Centre for admin review.",
-    "meta": {}
-  },
-  {
-    "id": "1797675308524_b1i25",
-    "timestamp": "2026-12-19T10:15:08.524Z",
-    "level": "info",
-    "agentId": "mediaCreator",
-    "message": "Generated educational featured image and study roadmap for \"iiser-iat-nest-exam-guide-bs-ms-admissions\".",
-    "meta": {}
-  },
-  {
-    "id": "1797675308521_ph7az",
-    "timestamp": "2026-12-19T10:15:08.521Z",
-    "level": "info",
-    "agentId": "blogWriter",
-    "message": "Generated academic article draft: \"IISER Aptitude Test (IAT) & NEST Complete Guide: Eligibility, Exam Pattern, PCB/PCM Strategy & BS-MS Admissions\" (Competitive Exams).",
-    "meta": {}
-  },
-  {
-    "id": "1797675282192_g6bms",
-    "timestamp": "2026-12-19T10:14:42.192Z",
-    "level": "info",
-    "agentId": "seoGrowth",
-    "message": "SEO audit completed across 15 articles.",
-    "meta": {}
-  },
-  {
-    "id": "1797675282188_oxd8g",
-    "timestamp": "2026-12-19T10:14:42.188Z",
-    "level": "info",
-    "agentId": "marketResearch",
-    "message": "Education research completed for \"IISER Aptitude Test (IAT) & NEST Complete Guide: Eligibility, Exam Pattern, PCB/PCM Preparation Strategy & Research Admissions (BS-MS)\" (Competitive Exams).",
-    "meta": {}
-  },
-  {
-    "id": "1797668484070_5a3gx",
-    "timestamp": "2026-12-19T08:21:24.070Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"morning_research\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1797668484067_f9yg4",
-    "timestamp": "2026-12-19T08:21:24.067Z",
-    "level": "info",
-    "agentId": "seoGrowth",
-    "message": "SEO audit completed across 15 articles.",
-    "meta": {}
-  },
-  {
-    "id": "1797668484060_gu54t",
-    "timestamp": "2026-12-19T08:21:24.060Z",
-    "level": "info",
-    "agentId": "marketResearch",
-    "message": "Education research completed for \"NEET UG Chemistry 160+ Blueprint: High-Yield NCERT Inorganic Trends, Organic Conversions & Mental Math Shortcuts for Physical Chemistry\" (NEET UG).",
-    "meta": {}
-  },
-  {
-    "id": "1797651927969_r513c",
-    "timestamp": "2026-12-19T03:45:27.969Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"monitoring_24x7\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1797651927967_z7xzj",
-    "timestamp": "2026-12-19T03:45:27.967Z",
-    "level": "info",
-    "agentId": "websiteManager",
-    "message": "Health check completed: 100% uptime, 259ms avg latency.",
-    "meta": {}
-  },
-  {
-    "id": "1797629613297_wcv9c",
-    "timestamp": "2026-12-18T21:33:33.297Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"monitoring_24x7\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1797629613296_4x53i",
-    "timestamp": "2026-12-18T21:33:33.296Z",
-    "level": "info",
-    "agentId": "websiteManager",
-    "message": "Health check completed: 100% uptime, 98ms avg latency.",
-    "meta": {}
-  },
-  {
-    "id": "1797621047854_hxs2x",
-    "timestamp": "2026-12-18T19:10:47.854Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"evening_analytics\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1797621047852_keh9x",
-    "timestamp": "2026-12-18T19:10:47.852Z",
-    "level": "info",
-    "agentId": "websiteManager",
-    "message": "Health check completed: 100% uptime, 334ms avg latency.",
-    "meta": {}
-  },
-  {
-    "id": "1797621045502_02xd6",
-    "timestamp": "2026-12-18T19:10:45.502Z",
-    "level": "info",
-    "agentId": "websiteAnalytics",
-    "message": "Analytics report generated (GA4: Connected, GSC: Connected).",
-    "meta": {}
-  },
-  {
-    "id": "1797614894246_4t12o",
-    "timestamp": "2026-12-18T17:28:14.246Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"monitoring_24x7\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1797614894245_p9rxv",
-    "timestamp": "2026-12-18T17:28:14.245Z",
-    "level": "info",
-    "agentId": "websiteManager",
-    "message": "Health check completed: 100% uptime, 126ms avg latency.",
-    "meta": {}
-  },
-  {
-    "id": "1797595012048_1bnlg",
-    "timestamp": "2026-12-18T11:56:52.048Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"monitoring_24x7\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1797595012046_gsyhh",
-    "timestamp": "2026-12-18T11:56:52.046Z",
-    "level": "info",
-    "agentId": "websiteManager",
-    "message": "Health check completed: 100% uptime, 111ms avg latency.",
-    "meta": {}
-  },
-  {
-    "id": "1797583042386_5c7ve",
-    "timestamp": "2026-12-18T08:37:22.386Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"morning_research\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1797583042383_82g55",
-    "timestamp": "2026-12-18T08:37:22.383Z",
-    "level": "info",
-    "agentId": "seoGrowth",
-    "message": "SEO audit completed across 15 articles.",
-    "meta": {}
-  },
-  {
-    "id": "1797583042379_5u8ht",
-    "timestamp": "2026-12-18T08:37:22.379Z",
-    "level": "info",
-    "agentId": "marketResearch",
-    "message": "Education research completed for \"JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap\" (JEE Main & Advanced).",
-    "meta": {}
-  },
-  {
-    "id": "1797565823492_4w6ks",
-    "timestamp": "2026-12-18T03:50:23.492Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"monitoring_24x7\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1797565823491_jrkxj",
-    "timestamp": "2026-12-18T03:50:23.491Z",
-    "level": "info",
-    "agentId": "websiteManager",
-    "message": "Health check completed: 100% uptime, 270ms avg latency.",
-    "meta": {}
-  },
-  {
-    "id": "1797543941243_wcyk6",
-    "timestamp": "2026-12-17T21:45:41.243Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"monitoring_24x7\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1797543941242_povcz",
-    "timestamp": "2026-12-17T21:45:41.242Z",
-    "level": "info",
-    "agentId": "websiteManager",
-    "message": "Health check completed: 100% uptime, 208ms avg latency.",
-    "meta": {}
-  },
-  {
-    "id": "1797534783931_vjua7",
-    "timestamp": "2026-12-17T19:13:03.931Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"evening_analytics\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1797534783929_8o466",
-    "timestamp": "2026-12-17T19:13:03.929Z",
-    "level": "info",
-    "agentId": "websiteManager",
-    "message": "Health check completed: 100% uptime, 126ms avg latency.",
-    "meta": {}
-  },
-  {
-    "id": "1797534783035_hqt6p",
-    "timestamp": "2026-12-17T19:13:03.035Z",
-    "level": "info",
-    "agentId": "websiteAnalytics",
-    "message": "Analytics report generated (GA4: Connected, GSC: Connected).",
-    "meta": {}
-  },
-  {
-    "id": "1797509950342_wdi41",
-    "timestamp": "2026-12-17T12:19:10.342Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"monitoring_24x7\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1797509950340_d9e3q",
-    "timestamp": "2026-12-17T12:19:10.340Z",
-    "level": "info",
-    "agentId": "websiteManager",
-    "message": "Health check completed: 100% uptime, 217ms avg latency.",
-    "meta": {}
-  },
-  {
-    "id": "1797506050080_2s12r",
-    "timestamp": "2026-12-17T11:14:10.080Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"content_production\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1797506050079_dixfp",
-    "timestamp": "2026-12-17T11:14:10.079Z",
-    "level": "info",
-    "agentId": "contentPublisher",
-    "message": "Queued \"Mechanical, Civil & Electrical Engineering: Core Subjects, GATE Foundation & PSU Scope (2026-27)\" in Approval Centre for admin review.",
-    "meta": {}
-  },
-  {
-    "id": "1797506050069_qq4d5",
-    "timestamp": "2026-12-17T11:14:10.069Z",
-    "level": "info",
-    "agentId": "mediaCreator",
-    "message": "Generated educational featured image and study roadmap for \"mechanical-civil-electrical-engineering-core-subje\".",
-    "meta": {}
-  },
-  {
-    "id": "1797506050066_22bky",
-    "timestamp": "2026-12-17T11:14:10.067Z",
-    "level": "info",
-    "agentId": "blogWriter",
-    "message": "Generated academic article draft: \"Mechanical, Civil & Electrical Engineering: Core Subjects, GATE Foundation & PSU Scope (2026-27)\" (Degree Engineering).",
-    "meta": {}
-  },
-  {
-    "id": "1797505919447_a0jcw",
-    "timestamp": "2026-12-17T11:11:59.447Z",
-    "level": "info",
-    "agentId": "seoGrowth",
-    "message": "SEO audit completed across 15 articles.",
-    "meta": {}
-  },
-  {
-    "id": "1797505919443_rh06z",
-    "timestamp": "2026-12-17T11:11:59.443Z",
-    "level": "info",
-    "agentId": "marketResearch",
-    "message": "Education research completed for \"Mechanical, Civil & Electrical Engineering: Core Subjects, GATE Foundation & PSU Scope\" (Degree Engineering).",
-    "meta": {}
-  },
-  {
-    "id": "1797497014973_5pikz",
-    "timestamp": "2026-12-17T08:43:34.973Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"morning_research\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1797497014971_lqwiw",
-    "timestamp": "2026-12-17T08:43:34.971Z",
-    "level": "info",
-    "agentId": "seoGrowth",
-    "message": "SEO audit completed across 15 articles.",
-    "meta": {}
-  },
-  {
-    "id": "1797497014966_cypjx",
-    "timestamp": "2026-12-17T08:43:34.966Z",
-    "level": "info",
-    "agentId": "marketResearch",
-    "message": "Education research completed for \"Gujarat DDCET Preparation Blueprint: Syllabus Breakdown, Engineering Aptitude Strategy & Choice Filling for Direct 2nd Year (D2D) Engineering\" (Diploma & DDCET).",
-    "meta": {}
-  },
-  {
-    "id": "1797482019618_3btu8",
-    "timestamp": "2026-12-17T04:33:39.618Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"monitoring_24x7\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1797482019617_nf47e",
-    "timestamp": "2026-12-17T04:33:39.617Z",
-    "level": "info",
-    "agentId": "websiteManager",
-    "message": "Health check completed: 100% uptime, 122ms avg latency.",
-    "meta": {}
-  },
-  {
-    "id": "1797464659946_m1mjd",
-    "timestamp": "2026-12-16T23:44:19.946Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"monitoring_24x7\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1797464659944_fpnag",
-    "timestamp": "2026-12-16T23:44:19.944Z",
-    "level": "info",
-    "agentId": "websiteManager",
-    "message": "Health check completed: 100% uptime, 110ms avg latency.",
-    "meta": {}
-  },
-  {
-    "id": "1797459399951_e0pzu",
-    "timestamp": "2026-12-16T22:16:39.951Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"evening_analytics\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1797459399948_w1wvr",
-    "timestamp": "2026-12-16T22:16:39.948Z",
-    "level": "info",
-    "agentId": "websiteManager",
-    "message": "Health check completed: 100% uptime, 283ms avg latency.",
-    "meta": {}
-  },
-  {
-    "id": "1797459397954_vevir",
-    "timestamp": "2026-12-16T22:16:37.954Z",
-    "level": "info",
-    "agentId": "websiteAnalytics",
-    "message": "Analytics report generated (GA4: Connected, GSC: Connected).",
-    "meta": {}
-  },
-  {
-    "id": "1797439186434_6i87m",
-    "timestamp": "2026-12-16T16:39:46.434Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"monitoring_24x7\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1797439186432_pvmf4",
-    "timestamp": "2026-12-16T16:39:46.432Z",
-    "level": "info",
-    "agentId": "websiteManager",
-    "message": "Health check completed: 100% uptime, 286ms avg latency.",
-    "meta": {}
-  },
-  {
-    "id": "1797435222936_hfw6s",
-    "timestamp": "2026-12-16T15:33:42.936Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"content_production\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1797435222934_l69uc",
-    "timestamp": "2026-12-16T15:33:42.934Z",
-    "level": "info",
-    "agentId": "contentPublisher",
-    "message": "Queued \"NDA, NTSE & Science Olympiads: Early Competitive Exam Foundation for School Students\" in Approval Centre for admin review.",
-    "meta": {}
-  },
-  {
-    "id": "1797435222923_43nar",
-    "timestamp": "2026-12-16T15:33:42.923Z",
-    "level": "info",
-    "agentId": "mediaCreator",
-    "message": "Generated educational featured image and study roadmap for \"nda-ntse-science-olympiads-early-competitive-exam-\".",
-    "meta": {}
-  },
-  {
-    "id": "1797435222919_2f3ep",
-    "timestamp": "2026-12-16T15:33:42.919Z",
-    "level": "info",
-    "agentId": "blogWriter",
-    "message": "Generated academic article draft: \"NDA, NTSE & Science Olympiads: Early Competitive Exam Foundation for School Students\" (Competitive Exams).",
-    "meta": {}
-  },
-  {
-    "id": "1797435208648_shexa",
-    "timestamp": "2026-12-16T15:33:28.648Z",
-    "level": "info",
-    "agentId": "seoGrowth",
-    "message": "SEO audit completed across 15 articles.",
-    "meta": {}
-  },
-  {
-    "id": "1797435208644_7ei17",
-    "timestamp": "2026-12-16T15:33:28.644Z",
-    "level": "info",
-    "agentId": "marketResearch",
-    "message": "Education research completed for \"NDA, NTSE & Science Olympiads: Early Competitive Exam Foundation for School Students\" (Competitive Exams).",
-    "meta": {}
-  },
-  {
-    "id": "1797428652292_vyy6f",
-    "timestamp": "2026-12-16T13:44:12.292Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"morning_research\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1797428652290_ib52n",
-    "timestamp": "2026-12-16T13:44:12.290Z",
-    "level": "info",
-    "agentId": "seoGrowth",
-    "message": "SEO audit completed across 14 articles.",
-    "meta": {}
-  },
-  {
-    "id": "1797428652284_csjk2",
-    "timestamp": "2026-12-16T13:44:12.284Z",
-    "level": "info",
-    "agentId": "marketResearch",
-    "message": "Education research completed for \"GTU Degree Engineering Semester Study Guide: Computer, IT, Mechanical & Civil Core Tips\" (Degree Engineering).",
-    "meta": {}
-  },
-  {
-    "id": "1797404812550_t24is",
-    "timestamp": "2026-12-16T07:06:52.550Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"evening_analytics\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1797404812548_xhjwa",
-    "timestamp": "2026-12-16T07:06:52.548Z",
-    "level": "info",
-    "agentId": "websiteManager",
-    "message": "Health check completed: 100% uptime, 175ms avg latency.",
-    "meta": {}
-  },
-  {
-    "id": "1797404811312_156qs",
-    "timestamp": "2026-12-16T07:06:51.312Z",
-    "level": "info",
-    "agentId": "websiteAnalytics",
-    "message": "Analytics report generated (GA4: Connected, GSC: Connected).",
-    "meta": {}
-  },
-  {
-    "id": "1797385943946_kcjba",
-    "timestamp": "2026-12-16T01:52:23.946Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"monitoring_24x7\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1797385943944_uzwtz",
-    "timestamp": "2026-12-16T01:52:23.944Z",
-    "level": "info",
-    "agentId": "websiteManager",
-    "message": "Health check completed: 100% uptime, 238ms avg latency.",
-    "meta": {}
-  },
-  {
-    "id": "1797381524563_b9uht",
-    "timestamp": "2026-12-16T00:38:44.563Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"content_production\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1797381524561_qbgk7",
-    "timestamp": "2026-12-16T00:38:44.561Z",
-    "level": "info",
-    "agentId": "contentPublisher",
-    "message": "Queued \"ACPC Gujarat B.Tech Admissions Guide 2026-27: Merit Rank Calculation, TFWS Quota & Choice Filling Blueprint\" in Approval Centre for admin review.",
-    "meta": {}
-  },
-  {
-    "id": "1797381524552_49ivf",
-    "timestamp": "2026-12-16T00:38:44.552Z",
-    "level": "info",
-    "agentId": "mediaCreator",
-    "message": "Generated educational featured image and study roadmap for \"acpc-gujarat-btech-admissions-merit-rank-tfws-choi\".",
-    "meta": {}
-  },
-  {
-    "id": "1797381524549_z4cih",
-    "timestamp": "2026-12-16T00:38:44.549Z",
-    "level": "info",
-    "agentId": "blogWriter",
-    "message": "Generated academic article draft: \"ACPC Gujarat B.Tech Admissions Guide 2026-27: Merit Rank Calculation, TFWS Quota & Choice Filling Blueprint\" (GUJCET).",
-    "meta": {}
-  },
-  {
-    "id": "1797381482553_rtyc8",
-    "timestamp": "2026-12-16T00:38:02.553Z",
-    "level": "info",
-    "agentId": "seoGrowth",
-    "message": "SEO audit completed across 14 articles.",
-    "meta": {}
-  },
-  {
-    "id": "1797381482550_iyx66",
-    "timestamp": "2026-12-16T00:38:02.550Z",
-    "level": "info",
-    "agentId": "marketResearch",
-    "message": "Education research completed for \"ACPC Gujarat B.Tech Admissions Guide: Percentile Merit Rank Calculation, TFWS Quota & Choice-Filling Strategy\" (GUJCET).",
-    "meta": {}
-  },
-  {
-    "id": "1797371953800_z32xf",
-    "timestamp": "2026-12-15T21:59:13.800Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"morning_research\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1797371953798_2emf9",
-    "timestamp": "2026-12-15T21:59:13.798Z",
-    "level": "info",
-    "agentId": "seoGrowth",
-    "message": "SEO audit completed across 14 articles.",
-    "meta": {}
-  },
-  {
-    "id": "1797371953793_6ap5k",
-    "timestamp": "2026-12-15T21:59:13.793Z",
-    "level": "info",
-    "agentId": "marketResearch",
-    "message": "Education research completed for \"NEET UG Physics 150+ Strategy: Chapter-Wise Formula Mastery, Mechanics Breakdown & Error Log System for Medical Aspirants\" (NEET UG).",
-    "meta": {}
-  },
-  {
-    "id": "1797334614345_qq84j",
-    "timestamp": "2026-12-15T11:36:54.345Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"evening_analytics\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1797334614344_1vl1g",
-    "timestamp": "2026-12-15T11:36:54.344Z",
-    "level": "info",
-    "agentId": "websiteManager",
-    "message": "Health check completed: 100% uptime, 324ms avg latency.",
-    "meta": {}
-  },
-  {
-    "id": "1797334612067_i07bb",
-    "timestamp": "2026-12-15T11:36:52.067Z",
-    "level": "info",
-    "agentId": "websiteAnalytics",
-    "message": "Analytics report generated (GA4: Connected, GSC: Connected).",
-    "meta": {}
-  },
-  {
-    "id": "1797294309403_s5vk3",
-    "timestamp": "2026-12-15T00:25:09.403Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"monitoring_24x7\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1797294309401_5qnle",
-    "timestamp": "2026-12-15T00:25:09.401Z",
-    "level": "info",
-    "agentId": "websiteManager",
-    "message": "Health check completed: 100% uptime, 332ms avg latency.",
-    "meta": {}
-  },
-  {
-    "id": "1797283782512_rktoe",
-    "timestamp": "2026-12-14T21:29:42.512Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"content_production\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1797283782510_t6hfc",
-    "timestamp": "2026-12-14T21:29:42.510Z",
-    "level": "info",
-    "agentId": "contentPublisher",
-    "message": "Queued \"Mastering Competency-Based Questions for CBSE Class 10 & 12: Proven Strategies for Case-Based, Assertion-Reasoning & Analytical Numericals\" in Approval Centre for admin review.",
-    "meta": {}
-  },
-  {
-    "id": "1797283782466_tcqwc",
-    "timestamp": "2026-12-14T21:29:42.466Z",
-    "level": "info",
-    "agentId": "mediaCreator",
-    "message": "Generated educational featured image and study roadmap for \"mastering-cbse-competency-based-questions-class-10\".",
-    "meta": {}
-  },
-  {
-    "id": "1797283782386_01lqh",
-    "timestamp": "2026-12-14T21:29:42.386Z",
-    "level": "info",
-    "agentId": "blogWriter",
-    "message": "Generated academic article draft: \"Mastering Competency-Based Questions for CBSE Class 10 & 12: Proven Strategies for Case-Based, Assertion-Reasoning & Analytical Numericals\" (School Education (Std 8-12)).",
-    "meta": {}
-  },
-  {
-    "id": "1797283688914_jnmsf",
-    "timestamp": "2026-12-14T21:28:08.914Z",
-    "level": "info",
-    "agentId": "seoGrowth",
-    "message": "SEO audit completed across 13 articles.",
-    "meta": {}
-  },
-  {
-    "id": "1797283688908_780c3",
-    "timestamp": "2026-12-14T21:28:08.908Z",
-    "level": "info",
-    "agentId": "marketResearch",
-    "message": "Education research completed for \"Mastering Competency-Based Questions for CBSE Class 10 & 12: Proven Strategies for Case-Based, Assertion-Reasoning & Analytical Numericals\" (School Education (Std 8-12)).",
-    "meta": {}
-  },
-  {
-    "id": "1797273188138_9a8mf",
-    "timestamp": "2026-12-14T18:33:08.138Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"weekly_update\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1797273188136_jrfdz",
-    "timestamp": "2026-12-14T18:33:08.136Z",
-    "level": "info",
-    "agentId": "contentUpdater",
-    "message": "Content Update Agent reviewed 13 articles (2 updated).",
-    "meta": {}
-  },
-  {
-    "id": "1797273188127_xz3ex",
-    "timestamp": "2026-12-14T18:33:08.127Z",
-    "level": "info",
-    "agentId": "seoGrowth",
-    "message": "SEO audit completed across 13 articles.",
-    "meta": {}
-  },
-  {
-    "id": "1797270752500_3nn5x",
-    "timestamp": "2026-12-14T17:52:32.500Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"morning_research\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1797270752498_jkrpe",
-    "timestamp": "2026-12-14T17:52:32.498Z",
-    "level": "info",
-    "agentId": "seoGrowth",
-    "message": "SEO audit completed across 13 articles.",
-    "meta": {}
-  },
-  {
-    "id": "1797270752492_0aklq",
-    "timestamp": "2026-12-14T17:52:32.492Z",
-    "level": "info",
-    "agentId": "marketResearch",
-    "message": "Education research completed for \"NEET UG Biology Line-by-Line NCERT Mastery: Botany & Zoology High-Yield Topics\" (NEET UG).",
-    "meta": {}
-  },
-  {
-    "id": "1797225324206_kp0uo",
-    "timestamp": "2026-12-14T05:15:24.206Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"evening_analytics\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1797225324204_odddd",
-    "timestamp": "2026-12-14T05:15:24.204Z",
-    "level": "info",
-    "agentId": "websiteManager",
-    "message": "Health check completed: 100% uptime, 279ms avg latency.",
-    "meta": {}
-  },
-  {
-    "id": "1797225322237_fa782",
-    "timestamp": "2026-12-14T05:15:22.237Z",
-    "level": "info",
-    "agentId": "websiteAnalytics",
-    "message": "Analytics report generated (GA4: Connected, GSC: Connected).",
-    "meta": {}
-  },
-  {
-    "id": "1797217859992_528lq",
-    "timestamp": "2026-12-14T03:10:59.992Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"monitoring_24x7\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1797217859991_hgv1b",
-    "timestamp": "2026-12-14T03:10:59.991Z",
-    "level": "info",
-    "agentId": "websiteManager",
-    "message": "Health check completed: 100% uptime, 266ms avg latency.",
-    "meta": {}
-  },
-  {
-    "id": "1797189854891_x9owq",
-    "timestamp": "2026-12-13T19:24:14.891Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"content_production\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1797189854889_cjacr",
-    "timestamp": "2026-12-13T19:24:14.889Z",
-    "level": "info",
-    "agentId": "contentPublisher",
-    "message": "Queued \"CBSE & State Board Class 12 Practical Exams: Physics, Chemistry & Biology Viva Voce, Experiment Records and 30-Mark Scoring Blueprint\" in Approval Centre for admin review.",
-    "meta": {}
-  },
-  {
-    "id": "1797189854882_klnm0",
-    "timestamp": "2026-12-13T19:24:14.882Z",
-    "level": "info",
-    "agentId": "mediaCreator",
-    "message": "Generated educational featured image and study roadmap for \"cbse-state-board-class-12-practical-exams-viva-voc\".",
-    "meta": {}
-  },
-  {
-    "id": "1797189854879_aek8p",
-    "timestamp": "2026-12-13T19:24:14.879Z",
-    "level": "info",
-    "agentId": "blogWriter",
-    "message": "Generated academic article draft: \"CBSE & State Board Class 12 Practical Exams: Physics, Chemistry & Biology Viva Voce, Experiment Records and 30-Mark Scoring Blueprint\" (School Education (Std 8-12)).",
-    "meta": {}
-  },
-  {
-    "id": "1797189806351_bdtwc",
-    "timestamp": "2026-12-13T19:23:26.351Z",
-    "level": "info",
-    "agentId": "seoGrowth",
-    "message": "SEO audit completed across 13 articles.",
-    "meta": {}
-  },
-  {
-    "id": "1797189806348_31lxx",
-    "timestamp": "2026-12-13T19:23:26.348Z",
-    "level": "info",
-    "agentId": "marketResearch",
-    "message": "Education research completed for \"CBSE & State Board Class 12 Practical Exams: Physics, Chemistry & Biology Viva Voce, Experiment Records and 30-Mark Scoring Blueprint\" (School Education (Std 8-12)).",
-    "meta": {}
-  },
-  {
-    "id": "1797179315962_k1hu8",
-    "timestamp": "2026-12-13T16:28:35.962Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"morning_research\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1797179315960_1bz2s",
-    "timestamp": "2026-12-13T16:28:35.960Z",
-    "level": "info",
-    "agentId": "seoGrowth",
-    "message": "SEO audit completed across 13 articles.",
-    "meta": {}
-  },
-  {
-    "id": "1797179315957_jyvuf",
-    "timestamp": "2026-12-13T16:28:35.957Z",
-    "level": "info",
-    "agentId": "marketResearch",
-    "message": "Education research completed for \"CUET UG Science Stream Domain Mapping: Subject Combinations, Normalization & Eligibility Guide for Top Central Universities\" (Competitive Exams).",
-    "meta": {}
-  },
-  {
-    "id": "1797161538355_taei9",
-    "timestamp": "2026-12-13T11:32:18.355Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"monitoring_24x7\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1797161538353_8ybmf",
-    "timestamp": "2026-12-13T11:32:18.353Z",
-    "level": "info",
-    "agentId": "websiteManager",
-    "message": "Health check completed: 100% uptime, 343ms avg latency.",
-    "meta": {}
-  },
-  {
-    "id": "1797140530870_kebtp",
-    "timestamp": "2026-12-13T05:42:10.870Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"evening_analytics\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1797140530868_tg0du",
-    "timestamp": "2026-12-13T05:42:10.868Z",
-    "level": "info",
-    "agentId": "websiteManager",
-    "message": "Health check completed: 100% uptime, 272ms avg latency.",
-    "meta": {}
-  },
-  {
-    "id": "1797140528949_sv04z",
-    "timestamp": "2026-12-13T05:42:08.949Z",
-    "level": "info",
-    "agentId": "websiteAnalytics",
-    "message": "Analytics report generated (GA4: Connected, GSC: Connected).",
-    "meta": {}
-  },
-  {
-    "id": "1797111018825_pcn9j",
-    "timestamp": "2026-12-12T21:30:18.825Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"monitoring_24x7\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1797111018823_2271t",
-    "timestamp": "2026-12-12T21:30:18.823Z",
-    "level": "info",
-    "agentId": "websiteManager",
-    "message": "Health check completed: 100% uptime, 639ms avg latency.",
-    "meta": {}
-  },
-  {
-    "id": "1797105540865_704rl",
-    "timestamp": "2026-12-12T19:59:00.865Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"content_production\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1797105540863_pf3n9",
-    "timestamp": "2026-12-12T19:59:00.863Z",
-    "level": "info",
-    "agentId": "contentPublisher",
-    "message": "Queued \"Beyond MBBS and BDS: BAMS, BHMS, B.V.Sc and Physiotherapy (BPT) Admission Guide, NEET Cutoff Trends & Career Scope\" in Approval Centre for admin review.",
-    "meta": {}
-  },
-  {
-    "id": "1797105540854_pic8j",
-    "timestamp": "2026-12-12T19:59:00.854Z",
-    "level": "info",
-    "agentId": "mediaCreator",
-    "message": "Generated educational featured image and study roadmap for \"beyond-mbbs-bds-bams-bhms-bvsc-bpt-admission-guide\".",
-    "meta": {}
-  },
-  {
-    "id": "1797105540850_61w09",
-    "timestamp": "2026-12-12T19:59:00.850Z",
-    "level": "info",
-    "agentId": "blogWriter",
-    "message": "Generated academic article draft: \"Beyond MBBS and BDS: BAMS, BHMS, B.V.Sc and Physiotherapy (BPT) Admission Guide, NEET Cutoff Trends & Career Scope\" (NEET UG).",
-    "meta": {}
-  },
-  {
-    "id": "1797105464313_h14hg",
-    "timestamp": "2026-12-12T19:57:44.313Z",
-    "level": "info",
-    "agentId": "seoGrowth",
-    "message": "SEO audit completed across 13 articles.",
-    "meta": {}
-  },
-  {
-    "id": "1797105464295_ii10q",
-    "timestamp": "2026-12-12T19:57:44.295Z",
-    "level": "info",
-    "agentId": "marketResearch",
-    "message": "Education research completed for \"Beyond MBBS and BDS: BAMS, BHMS, B.V.Sc and Physiotherapy (BPT) Admission Guide, NEET Cutoff Trends & Career Scope\" (NEET UG).",
-    "meta": {}
-  },
-  {
-    "id": "1797095462616_hmt5r",
-    "timestamp": "2026-12-12T17:11:02.616Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"morning_research\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1797095462614_a40oh",
-    "timestamp": "2026-12-12T17:11:02.614Z",
-    "level": "info",
-    "agentId": "seoGrowth",
-    "message": "SEO audit completed across 13 articles.",
-    "meta": {}
-  },
-  {
-    "id": "1797095462610_18eur",
-    "timestamp": "2026-12-12T17:11:02.610Z",
-    "level": "info",
-    "agentId": "marketResearch",
-    "message": "Education research completed for \"Class 10 to 11 Transition: PCM, PCB, or PCMB? How to Choose the Right Science Stream for Your Career Goals\" (School Education (Std 8-12)).",
-    "meta": {}
-  },
-  {
-    "id": "1797059480276_jv2vh",
-    "timestamp": "2026-12-12T07:11:20.276Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"evening_analytics\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1797059480275_vmh69",
-    "timestamp": "2026-12-12T07:11:20.275Z",
-    "level": "info",
-    "agentId": "websiteManager",
-    "message": "Health check completed: 100% uptime, 241ms avg latency.",
-    "meta": {}
-  },
-  {
-    "id": "1797059478571_dhcqt",
-    "timestamp": "2026-12-12T07:11:18.571Z",
-    "level": "info",
-    "agentId": "websiteAnalytics",
-    "message": "Analytics report generated (GA4: Connected, GSC: Connected).",
-    "meta": {}
-  },
-  {
-    "id": "1797051733991_xob7f",
-    "timestamp": "2026-12-12T05:02:13.991Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"monitoring_24x7\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1797051733989_pzpgl",
-    "timestamp": "2026-12-12T05:02:13.989Z",
-    "level": "info",
-    "agentId": "websiteManager",
-    "message": "Health check completed: 100% uptime, 252ms avg latency.",
-    "meta": {}
-  },
-  {
-    "id": "1797023748770_bvp35",
-    "timestamp": "2026-12-11T21:15:48.770Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"content_production\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1797023748768_rju86",
-    "timestamp": "2026-12-11T21:15:48.768Z",
-    "level": "info",
-    "agentId": "contentPublisher",
-    "message": "Queued \"NDA, NTSE & Science Olympiad Foundation: Early Competitive Exam Guide for Classes 8 to 12\" in Approval Centre for admin review.",
-    "meta": {}
-  },
-  {
-    "id": "1797023748760_96ec5",
-    "timestamp": "2026-12-11T21:15:48.760Z",
-    "level": "info",
-    "agentId": "mediaCreator",
-    "message": "Generated educational featured image and study roadmap for \"nda-ntse-science-olympiad-early-foundation-school-\".",
-    "meta": {}
-  },
-  {
-    "id": "1797023748754_epv98",
-    "timestamp": "2026-12-11T21:15:48.754Z",
-    "level": "info",
-    "agentId": "blogWriter",
-    "message": "Generated academic article draft: \"NDA, NTSE & Science Olympiad Foundation: Early Competitive Exam Guide for Classes 8 to 12\" (Competitive Exams).",
-    "meta": {}
-  },
-  {
-    "id": "1797023680185_tilob",
-    "timestamp": "2026-12-11T21:14:40.185Z",
-    "level": "info",
-    "agentId": "seoGrowth",
-    "message": "SEO audit completed across 12 articles.",
-    "meta": {}
-  },
-  {
-    "id": "1797023680180_4og09",
-    "timestamp": "2026-12-11T21:14:40.180Z",
-    "level": "info",
-    "agentId": "marketResearch",
-    "message": "Education research completed for \"NDA, NTSE & Science Olympiads: Early Competitive Exam Foundation for School Students\" (Competitive Exams).",
-    "meta": {}
-  },
-  {
-    "id": "1797013963564_vzgao",
-    "timestamp": "2026-12-11T18:32:43.564Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"morning_research\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1797013963563_nng5j",
-    "timestamp": "2026-12-11T18:32:43.563Z",
-    "level": "info",
-    "agentId": "seoGrowth",
-    "message": "SEO audit completed across 12 articles.",
-    "meta": {}
-  },
-  {
-    "id": "1797013963558_ktt79",
-    "timestamp": "2026-12-11T18:32:43.558Z",
-    "level": "info",
-    "agentId": "marketResearch",
-    "message": "Education research completed for \"Mechanical, Civil & Electrical Engineering: Core Subjects, GATE Foundation & PSU Scope\" (Degree Engineering).",
+    "message": "Admin approved & published \"Computer & IT Engineering Career Roadmap: DSA, Web Development, AI/ML & Campus Placements\".",
     "meta": {}
   },
   {
@@ -1997,6 +589,1014 @@
     "level": "info",
     "agentId": "supervisor",
     "message": "Supervisor completed \"content_production\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1796734950477_uqo55",
+    "timestamp": "2026-12-08T13:02:30.477Z",
+    "level": "info",
+    "agentId": "contentPublisher",
+    "message": "Queued \"CBSE & GSEB Class 12 Physics High-Weightage Chapters, Derivations & Numericals Strategy\" in Approval Centre for admin review.",
+    "meta": {}
+  },
+  {
+    "id": "1796734950472_7megk",
+    "timestamp": "2026-12-08T13:02:30.472Z",
+    "level": "info",
+    "agentId": "mediaCreator",
+    "message": "Generated educational featured image and study roadmap for \"cbse-gseb-class-12-physics-high-weightage-chapters\".",
+    "meta": {}
+  },
+  {
+    "id": "1796734950469_e6jjm",
+    "timestamp": "2026-12-08T13:02:30.469Z",
+    "level": "info",
+    "agentId": "blogWriter",
+    "message": "Generated academic article draft: \"CBSE & GSEB Class 12 Physics High-Weightage Chapters, Derivations & Numericals Strategy\" (School Education (Std 8-12)).",
+    "meta": {}
+  },
+  {
+    "id": "1796734950396_2z99j",
+    "timestamp": "2026-12-08T13:02:30.396Z",
+    "level": "info",
+    "agentId": "seoGrowth",
+    "message": "SEO audit completed across 3 articles.",
+    "meta": {}
+  },
+  {
+    "id": "1796734950393_qikf4",
+    "timestamp": "2026-12-08T13:02:30.393Z",
+    "level": "info",
+    "agentId": "marketResearch",
+    "message": "Education research completed for \"CBSE & GSEB Class 12 Physics High-Weightage Chapters, Derivations & Numericals Strategy\" (School Education (Std 8-12)).",
+    "meta": {}
+  },
+  {
+    "id": "1796734780191_ja6qi",
+    "timestamp": "2026-12-08T12:59:40.191Z",
+    "level": "info",
+    "agentId": "websiteManager",
+    "message": "Health check completed: 100% uptime, 219ms avg latency.",
+    "meta": {}
+  },
+  {
+    "id": "1796701358778_lana0",
+    "timestamp": "2026-12-08T03:42:38.778Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"evening_analytics\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1796701358776_hjdqa",
+    "timestamp": "2026-12-08T03:42:38.776Z",
+    "level": "info",
+    "agentId": "websiteManager",
+    "message": "Health check completed: 100% uptime, 286ms avg latency.",
+    "meta": {}
+  },
+  {
+    "id": "1796701356767_7srch",
+    "timestamp": "2026-12-08T03:42:36.767Z",
+    "level": "info",
+    "agentId": "websiteAnalytics",
+    "message": "Analytics report generated (GA4: Connected, GSC: Connected).",
+    "meta": {}
+  },
+  {
+    "id": "1796692337493_e2c1w",
+    "timestamp": "2026-12-08T01:12:17.493Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"monitoring_24x7\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1796692337492_d2lg1",
+    "timestamp": "2026-12-08T01:12:17.492Z",
+    "level": "info",
+    "agentId": "websiteManager",
+    "message": "Health check completed: 100% uptime, 164ms avg latency.",
+    "meta": {}
+  },
+  {
+    "id": "1796659073861_q195p",
+    "timestamp": "2026-12-07T15:57:53.861Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"content_production\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1796659073859_t8skh",
+    "timestamp": "2026-12-07T15:57:53.859Z",
+    "level": "info",
+    "agentId": "contentPublisher",
+    "message": "Queued \"CUET UG, BITSAT, VITEEE & IISER Aptitude Test: Complete Guide to Major Indian Entrance Exams\" in Approval Centre for admin review.",
+    "meta": {}
+  },
+  {
+    "id": "1796659073852_yba4x",
+    "timestamp": "2026-12-07T15:57:53.852Z",
+    "level": "info",
+    "agentId": "mediaCreator",
+    "message": "Generated educational featured image and study roadmap for \"cuet-ug-bitsat-viteee-iiser-aptitude-test-complete\".",
+    "meta": {}
+  },
+  {
+    "id": "1796659073848_r9r1p",
+    "timestamp": "2026-12-07T15:57:53.848Z",
+    "level": "info",
+    "agentId": "blogWriter",
+    "message": "Generated academic article draft: \"CUET UG, BITSAT, VITEEE & IISER Aptitude Test: Complete Guide to Major Indian Entrance Exams\" (Competitive Exams).",
+    "meta": {}
+  },
+  {
+    "id": "1796659065354_adf6g",
+    "timestamp": "2026-12-07T15:57:45.354Z",
+    "level": "info",
+    "agentId": "seoGrowth",
+    "message": "SEO audit completed across 2 articles.",
+    "meta": {}
+  },
+  {
+    "id": "1796659065350_qi881",
+    "timestamp": "2026-12-07T15:57:45.350Z",
+    "level": "info",
+    "agentId": "marketResearch",
+    "message": "Education research completed for \"CUET UG, BITSAT, VITEEE & IISER Aptitude Test: Complete Guide to Major Indian Entrance Exams\" (Competitive Exams).",
+    "meta": {}
+  },
+  {
+    "id": "1796647302053_5v8wm",
+    "timestamp": "2026-12-07T12:41:42.053Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"weekly_update\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1796647302051_o07eg",
+    "timestamp": "2026-12-07T12:41:42.051Z",
+    "level": "info",
+    "agentId": "contentUpdater",
+    "message": "Content Update Agent reviewed 2 articles (0 updated).",
+    "meta": {}
+  },
+  {
+    "id": "1796647302048_off7b",
+    "timestamp": "2026-12-07T12:41:42.048Z",
+    "level": "info",
+    "agentId": "seoGrowth",
+    "message": "SEO audit completed across 2 articles.",
+    "meta": {}
+  },
+  {
+    "id": "1796644424117_gomkl",
+    "timestamp": "2026-12-07T11:53:44.117Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"morning_research\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1796644424116_biusq",
+    "timestamp": "2026-12-07T11:53:44.116Z",
+    "level": "info",
+    "agentId": "seoGrowth",
+    "message": "SEO audit completed across 2 articles.",
+    "meta": {}
+  },
+  {
+    "id": "1796644424106_1rd5i",
+    "timestamp": "2026-12-07T11:53:44.106Z",
+    "level": "info",
+    "agentId": "marketResearch",
+    "message": "Education research completed for \"NCERT Class 8, 9 & 10 Science and Mathematics Foundation Guide for Board & Olympiad Success\" (School Education (Std 8-12)).",
+    "meta": {}
+  },
+  {
+    "id": "1796623248162_dyinl",
+    "timestamp": "2026-12-07T06:00:48.162Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"monitoring_24x7\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1796623248161_icuz4",
+    "timestamp": "2026-12-07T06:00:48.161Z",
+    "level": "info",
+    "agentId": "websiteManager",
+    "message": "Health check completed: 100% uptime, 656ms avg latency.",
+    "meta": {}
+  },
+  {
+    "id": "1796601205080_ugs89",
+    "timestamp": "2026-12-06T23:53:25.080Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"monitoring_24x7\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1796601205079_gmf14",
+    "timestamp": "2026-12-06T23:53:25.079Z",
+    "level": "info",
+    "agentId": "websiteManager",
+    "message": "Health check completed: 100% uptime, 598ms avg latency.",
+    "meta": {}
+  },
+  {
+    "id": "1796594436916_bvvvj",
+    "timestamp": "2026-12-06T22:00:36.916Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"evening_analytics\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1796594436915_zmcc9",
+    "timestamp": "2026-12-06T22:00:36.915Z",
+    "level": "info",
+    "agentId": "websiteManager",
+    "message": "Health check completed: 100% uptime, 325ms avg latency.",
+    "meta": {}
+  },
+  {
+    "id": "1796594434632_slac9",
+    "timestamp": "2026-12-06T22:00:34.632Z",
+    "level": "info",
+    "agentId": "websiteAnalytics",
+    "message": "Analytics report generated (GA4: Connected, GSC: Connected).",
+    "meta": {}
+  },
+  {
+    "id": "1796569882327_ec3mj",
+    "timestamp": "2026-12-06T15:11:22.327Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"monitoring_24x7\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1796569882326_4u4jk",
+    "timestamp": "2026-12-06T15:11:22.326Z",
+    "level": "info",
+    "agentId": "websiteManager",
+    "message": "Health check completed: 100% uptime, 135ms avg latency.",
+    "meta": {}
+  },
+  {
+    "id": "1796565014169_n65ve",
+    "timestamp": "2026-12-06T13:50:14.169Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"content_production\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1796565014167_tkuo0",
+    "timestamp": "2026-12-06T13:50:14.168Z",
+    "level": "info",
+    "agentId": "contentPublisher",
+    "message": "Queued \"JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap\" in Approval Centre for admin review.",
+    "meta": {}
+  },
+  {
+    "id": "1796565014164_2jvr7",
+    "timestamp": "2026-12-06T13:50:14.164Z",
+    "level": "info",
+    "agentId": "mediaCreator",
+    "message": "Generated educational featured image and study roadmap for \"jee-main-advanced-chapter-wise-weightage-exam-patt\".",
+    "meta": {}
+  },
+  {
+    "id": "1796565014162_ofysm",
+    "timestamp": "2026-12-06T13:50:14.162Z",
+    "level": "info",
+    "agentId": "blogWriter",
+    "message": "Generated academic article draft: \"JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap\" (JEE Main & Advanced).",
+    "meta": {}
+  },
+  {
+    "id": "1796565008537_8uooa",
+    "timestamp": "2026-12-06T13:50:08.537Z",
+    "level": "info",
+    "agentId": "seoGrowth",
+    "message": "SEO audit completed across 2 articles.",
+    "meta": {}
+  },
+  {
+    "id": "1796565008535_c6541",
+    "timestamp": "2026-12-06T13:50:08.535Z",
+    "level": "info",
+    "agentId": "marketResearch",
+    "message": "Education research completed for \"JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap\" (JEE Main & Advanced).",
+    "meta": {}
+  },
+  {
+    "id": "1796553691749_stadq",
+    "timestamp": "2026-12-06T10:41:31.749Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"morning_research\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1796553691747_qny75",
+    "timestamp": "2026-12-06T10:41:31.747Z",
+    "level": "info",
+    "agentId": "seoGrowth",
+    "message": "SEO audit completed across 2 articles.",
+    "meta": {}
+  },
+  {
+    "id": "1796553691744_vpfu0",
+    "timestamp": "2026-12-06T10:41:31.744Z",
+    "level": "info",
+    "agentId": "marketResearch",
+    "message": "Education research completed for \"NCERT Class 8, 9 & 10 Science and Mathematics Foundation Guide for Board & Olympiad Success\" (School Education (Std 8-12)).",
+    "meta": {}
+  },
+  {
+    "id": "1796535626927_0w2eu",
+    "timestamp": "2026-12-06T05:40:26.927Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"monitoring_24x7\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1796535626926_xmyxq",
+    "timestamp": "2026-12-06T05:40:26.926Z",
+    "level": "info",
+    "agentId": "websiteManager",
+    "message": "Health check completed: 100% uptime, 137ms avg latency.",
+    "meta": {}
+  },
+  {
+    "id": "1796514466943_i712g",
+    "timestamp": "2026-12-05T23:47:46.943Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"monitoring_24x7\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1796514466941_4puoe",
+    "timestamp": "2026-12-05T23:47:46.941Z",
+    "level": "info",
+    "agentId": "websiteManager",
+    "message": "Health check completed: 100% uptime, 159ms avg latency.",
+    "meta": {}
+  },
+  {
+    "id": "1796507918614_t6cid",
+    "timestamp": "2026-12-05T21:58:38.614Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"evening_analytics\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1796507918613_yc3cz",
+    "timestamp": "2026-12-05T21:58:38.613Z",
+    "level": "info",
+    "agentId": "websiteManager",
+    "message": "Health check completed: 100% uptime, 116ms avg latency.",
+    "meta": {}
+  },
+  {
+    "id": "1796507917790_0m8dn",
+    "timestamp": "2026-12-05T21:58:37.790Z",
+    "level": "info",
+    "agentId": "websiteAnalytics",
+    "message": "Analytics report generated (GA4: Connected, GSC: Connected).",
+    "meta": {}
+  },
+  {
+    "id": "1796483403368_urzc1",
+    "timestamp": "2026-12-05T15:10:03.368Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"monitoring_24x7\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1796483403365_5sbn3",
+    "timestamp": "2026-12-05T15:10:03.365Z",
+    "level": "info",
+    "agentId": "websiteManager",
+    "message": "Health check completed: 100% uptime, 93ms avg latency.",
+    "meta": {}
+  },
+  {
+    "id": "1796477844373_28hu0",
+    "timestamp": "2026-12-05T13:37:24.373Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"content_production\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1796477844371_xs9es",
+    "timestamp": "2026-12-05T13:37:24.371Z",
+    "level": "info",
+    "agentId": "contentPublisher",
+    "message": "Queued \"CUET UG, BITSAT, VITEEE & IISER Aptitude Test: Complete Guide to Major Indian Entrance Exams\" in Approval Centre for admin review.",
+    "meta": {}
+  },
+  {
+    "id": "1796477844368_9expz",
+    "timestamp": "2026-12-05T13:37:24.368Z",
+    "level": "info",
+    "agentId": "mediaCreator",
+    "message": "Generated educational featured image and study roadmap for \"cuet-ug-bitsat-viteee-iiser-complete-guide-indian-\".",
+    "meta": {}
+  },
+  {
+    "id": "1796477844365_0kgca",
+    "timestamp": "2026-12-05T13:37:24.365Z",
+    "level": "info",
+    "agentId": "blogWriter",
+    "message": "Generated academic article draft: \"CUET UG, BITSAT, VITEEE & IISER Aptitude Test: Complete Guide to Major Indian Entrance Exams\" (Competitive Exams).",
+    "meta": {}
+  },
+  {
+    "id": "1796477839133_k2zey",
+    "timestamp": "2026-12-05T13:37:19.133Z",
+    "level": "info",
+    "agentId": "seoGrowth",
+    "message": "SEO audit completed across 2 articles.",
+    "meta": {}
+  },
+  {
+    "id": "1796477839130_j9wzy",
+    "timestamp": "2026-12-05T13:37:19.130Z",
+    "level": "info",
+    "agentId": "marketResearch",
+    "message": "Education research completed for \"CUET UG, BITSAT, VITEEE & IISER Aptitude Test: Complete Guide to Major Indian Entrance Exams\" (Competitive Exams).",
+    "meta": {}
+  },
+  {
+    "id": "1796471493395_geyeg",
+    "timestamp": "2026-12-05T11:51:33.395Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"monitoring_24x7\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1796471493393_vdzsd",
+    "timestamp": "2026-12-05T11:51:33.393Z",
+    "level": "info",
+    "agentId": "websiteManager",
+    "message": "Health check completed: 14% uptime, 115ms avg latency.",
+    "meta": {}
+  },
+  {
+    "id": "1796470464271_61x79",
+    "timestamp": "2026-12-05T11:34:24.271Z",
+    "level": "info",
+    "agentId": "websiteManager",
+    "message": "Health check completed: 14% uptime, 191ms avg latency.",
+    "meta": {}
+  },
+  {
+    "id": "1796468416868_5j1xv",
+    "timestamp": "2026-12-05T11:00:16.868Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"morning_research\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1796468416867_iqio1",
+    "timestamp": "2026-12-05T11:00:16.867Z",
+    "level": "info",
+    "agentId": "seoGrowth",
+    "message": "SEO audit completed across 1 articles.",
+    "meta": {}
+  },
+  {
+    "id": "1796468416851_7y56z",
+    "timestamp": "2026-12-05T11:00:16.851Z",
+    "level": "info",
+    "agentId": "marketResearch",
+    "message": "Education research completed for \"GTU Degree Engineering Semester Study Guide: Computer, IT, Mechanical & Civil Core Tips\" (Degree Engineering).",
+    "meta": {}
+  },
+  {
+    "id": "1796450004364_k3m7d",
+    "timestamp": "2026-12-05T05:53:24.364Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"monitoring_24x7\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1796450004364_j1n9t",
+    "timestamp": "2026-12-05T05:53:24.364Z",
+    "level": "info",
+    "agentId": "websiteManager",
+    "message": "Health check completed: 14% uptime, 56ms avg latency.",
+    "meta": {}
+  },
+  {
+    "id": "1796422017254_tmcxw",
+    "timestamp": "2026-12-04T22:06:57.254Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"evening_analytics\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1796422017251_awn1l",
+    "timestamp": "2026-12-04T22:06:57.251Z",
+    "level": "info",
+    "agentId": "websiteManager",
+    "message": "Health check completed: 14% uptime, 115ms avg latency.",
+    "meta": {}
+  },
+  {
+    "id": "1796422016437_9ub5p",
+    "timestamp": "2026-12-04T22:06:56.437Z",
+    "level": "info",
+    "agentId": "websiteAnalytics",
+    "message": "Analytics report generated (GA4: Connected, GSC: Connected).",
+    "meta": {}
+  },
+  {
+    "id": "1796415375200_0y1pm",
+    "timestamp": "2026-12-04T20:16:15.200Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"monitoring_24x7\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1796415375199_wwl8o",
+    "timestamp": "2026-12-04T20:16:15.199Z",
+    "level": "info",
+    "agentId": "websiteManager",
+    "message": "Health check completed: 14% uptime, 232ms avg latency.",
+    "meta": {}
+  },
+  {
+    "id": "1796392557075_a3ii3",
+    "timestamp": "2026-12-04T13:55:57.075Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"content_production\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1796392557074_nrqk9",
+    "timestamp": "2026-12-04T13:55:57.074Z",
+    "level": "info",
+    "agentId": "contentPublisher",
+    "message": "Queued \"DDCET & Gujarat Diploma-to-Degree Engineering Lateral Entry: Syllabus & Preparation Guide\" in Approval Centre for admin review.",
+    "meta": {}
+  },
+  {
+    "id": "1796392557070_6kor7",
+    "timestamp": "2026-12-04T13:55:57.070Z",
+    "level": "info",
+    "agentId": "mediaCreator",
+    "message": "Generated educational featured image and study roadmap for \"ddcet-gujarat-diploma-to-degree-engineering-latera\".",
+    "meta": {}
+  },
+  {
+    "id": "1796392557067_k92hl",
+    "timestamp": "2026-12-04T13:55:57.067Z",
+    "level": "info",
+    "agentId": "blogWriter",
+    "message": "Generated academic article draft: \"DDCET & Gujarat Diploma-to-Degree Engineering Lateral Entry: Syllabus & Preparation Guide\" (Diploma & DDCET).",
+    "meta": {}
+  },
+  {
+    "id": "1796392554473_ir29x",
+    "timestamp": "2026-12-04T13:55:54.473Z",
+    "level": "info",
+    "agentId": "seoGrowth",
+    "message": "SEO audit completed across 1 articles.",
+    "meta": {}
+  },
+  {
+    "id": "1796392554470_kbfay",
+    "timestamp": "2026-12-04T13:55:54.470Z",
+    "level": "info",
+    "agentId": "marketResearch",
+    "message": "Education research completed for \"DDCET & Gujarat Diploma-to-Degree Engineering Lateral Entry: Syllabus & Preparation Guide\" (Diploma & DDCET).",
+    "meta": {}
+  },
+  {
+    "id": "1796391791888_t0cn2",
+    "timestamp": "2026-12-04T13:43:11.888Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"morning_research\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1796391791810_yvw52",
+    "timestamp": "2026-12-04T13:43:11.810Z",
+    "level": "info",
+    "agentId": "seoGrowth",
+    "message": "SEO audit completed across 1 articles.",
+    "meta": {}
+  },
+  {
+    "id": "1796391791538_puor2",
+    "timestamp": "2026-12-04T13:43:11.538Z",
+    "level": "info",
+    "agentId": "marketResearch",
+    "message": "Education research completed for \"GUJCET & ACPC Engineering Admission Process: Syllabus, Pattern & Counselling Guide\" (GUJCET).",
+    "meta": {}
+  },
+  {
+    "id": "1796376510671_7g788",
+    "timestamp": "2026-12-04T09:28:30.671Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"monitoring_24x7\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1796376510670_r3sc1",
+    "timestamp": "2026-12-04T09:28:30.670Z",
+    "level": "info",
+    "agentId": "websiteManager",
+    "message": "Health check completed: 14% uptime, 48ms avg latency.",
+    "meta": {}
+  },
+  {
+    "id": "1796373618131_akxwd",
+    "timestamp": "2026-12-04T08:40:18.131Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"evening_analytics\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1796373618130_uxpde",
+    "timestamp": "2026-12-04T08:40:18.130Z",
+    "level": "info",
+    "agentId": "websiteManager",
+    "message": "Health check completed: 14% uptime, 73ms avg latency.",
+    "meta": {}
+  },
+  {
+    "id": "1796373617611_4jgjb",
+    "timestamp": "2026-12-04T08:40:17.611Z",
+    "level": "info",
+    "agentId": "websiteAnalytics",
+    "message": "Analytics report generated (GA4: Connected, GSC: Connected).",
+    "meta": {}
+  },
+  {
+    "id": "1796307798518_352ap",
+    "timestamp": "2026-12-03T14:23:18.518Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"content_production\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1796307798517_aal88",
+    "timestamp": "2026-12-03T14:23:18.517Z",
+    "level": "info",
+    "agentId": "contentPublisher",
+    "message": "Queued \"NEET UG Biology, Physics & Chemistry NCERT-Focused Preparation Guide\" in Approval Centre for admin review.",
+    "meta": {}
+  },
+  {
+    "id": "1796307798514_gknwz",
+    "timestamp": "2026-12-03T14:23:18.514Z",
+    "level": "info",
+    "agentId": "mediaCreator",
+    "message": "Generated educational featured image and study roadmap for \"neet-ug-ncert-biology-physics-chemistry-preparatio\".",
+    "meta": {}
+  },
+  {
+    "id": "1796307798511_j3eqn",
+    "timestamp": "2026-12-03T14:23:18.511Z",
+    "level": "info",
+    "agentId": "blogWriter",
+    "message": "Generated academic article draft: \"NEET UG Biology, Physics & Chemistry NCERT-Focused Preparation Guide\" (NEET UG).",
+    "meta": {}
+  },
+  {
+    "id": "1796307790367_tnrhq",
+    "timestamp": "2026-12-03T14:23:10.367Z",
+    "level": "info",
+    "agentId": "seoGrowth",
+    "message": "SEO audit completed across 1 articles.",
+    "meta": {}
+  },
+  {
+    "id": "1796307790364_drb9a",
+    "timestamp": "2026-12-03T14:23:10.364Z",
+    "level": "info",
+    "agentId": "marketResearch",
+    "message": "Education research completed for \"NEET UG Biology, Physics & Chemistry NCERT-Focused Preparation Guide\" (NEET UG).",
+    "meta": {}
+  },
+  {
+    "id": "1796307720351_9p3t8",
+    "timestamp": "2026-12-03T14:22:00.351Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"content_production\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1796307720343_r7jx3",
+    "timestamp": "2026-12-03T14:22:00.343Z",
+    "level": "info",
+    "agentId": "contentPublisher",
+    "message": "Queued \"JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap\" in Approval Centre for admin review.",
+    "meta": {}
+  },
+  {
+    "id": "1796307720324_81n1z",
+    "timestamp": "2026-12-03T14:22:00.324Z",
+    "level": "info",
+    "agentId": "mediaCreator",
+    "message": "Generated educational featured image and study roadmap for \"jee-main-advanced-chapter-wise-weightage-exam-patt\".",
+    "meta": {}
+  },
+  {
+    "id": "1796307720307_qlymt",
+    "timestamp": "2026-12-03T14:22:00.307Z",
+    "level": "info",
+    "agentId": "blogWriter",
+    "message": "Generated academic article draft: \"JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap\" (JEE Main & Advanced).",
+    "meta": {}
+  },
+  {
+    "id": "1796307720291_k5tvt",
+    "timestamp": "2026-12-03T14:22:00.291Z",
+    "level": "info",
+    "agentId": "seoGrowth",
+    "message": "SEO audit completed across 1 articles.",
+    "meta": {}
+  },
+  {
+    "id": "1796307720269_jb5eh",
+    "timestamp": "2026-12-03T14:22:00.269Z",
+    "level": "info",
+    "agentId": "marketResearch",
+    "message": "Education research completed for \"JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap\" (JEE Main & Advanced).",
+    "meta": {}
+  },
+  {
+    "id": "1796307690266_2i97i",
+    "timestamp": "2026-12-03T14:21:30.266Z",
+    "level": "info",
+    "agentId": "mediaCreator",
+    "message": "Generated educational featured image and study roadmap for \"gseb-cbse-class-10-and-12-board-exam-preparation-s\".",
+    "meta": {}
+  },
+  {
+    "id": "1796307690248_s85pl",
+    "timestamp": "2026-12-03T14:21:30.248Z",
+    "level": "info",
+    "agentId": "blogWriter",
+    "message": "Generated academic article draft: \"GSEB & CBSE Class 10 and 12 Board Exam Preparation Strategy & Subject-Wise Study Plan\" (School Education (Std 8-12)).",
+    "meta": {}
+  },
+  {
+    "id": "1796307690229_6tp8p",
+    "timestamp": "2026-12-03T14:21:30.229Z",
+    "level": "info",
+    "agentId": "seoGrowth",
+    "message": "SEO audit completed across 1 articles.",
+    "meta": {}
+  },
+  {
+    "id": "1796307690204_uaxp9",
+    "timestamp": "2026-12-03T14:21:30.204Z",
+    "level": "info",
+    "agentId": "marketResearch",
+    "message": "Education research completed for \"GSEB & CBSE Class 10 and 12 Board Exam Preparation Strategy & Subject-Wise Study Plan\" (School Education (Std 8-12)).",
+    "meta": {}
+  },
+  {
+    "id": "1796307281616_9xhxb",
+    "timestamp": "2026-12-03T14:14:41.616Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"evening_analytics\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1796307281615_h720v",
+    "timestamp": "2026-12-03T14:14:41.615Z",
+    "level": "info",
+    "agentId": "websiteManager",
+    "message": "Health check completed: 14% uptime, 103ms avg latency.",
+    "meta": {}
+  },
+  {
+    "id": "1796307280883_i6tbw",
+    "timestamp": "2026-12-03T14:14:40.883Z",
+    "level": "info",
+    "agentId": "websiteAnalytics",
+    "message": "Analytics report generated (GA4: Connected, GSC: Connected).",
+    "meta": {}
+  },
+  {
+    "id": "1796307018619_nasx1",
+    "timestamp": "2026-12-03T14:10:18.619Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"evening_analytics\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1796307018618_znlov",
+    "timestamp": "2026-12-03T14:10:18.618Z",
+    "level": "info",
+    "agentId": "websiteManager",
+    "message": "Health check completed: 14% uptime, 192ms avg latency.",
+    "meta": {}
+  },
+  {
+    "id": "1796307017263_wha55",
+    "timestamp": "2026-12-03T14:10:17.263Z",
+    "level": "info",
+    "agentId": "websiteAnalytics",
+    "message": "Analytics report generated (GA4: Error: GA4 API error (403): {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"User does not have sufficient permissions for this property. To learn more about Property ID, see https://developers.google.com/analytics/devguides/repo, GSC: Connected).",
+    "meta": {}
+  },
+  {
+    "id": "1796306223229_w0qyi",
+    "timestamp": "2026-12-03T13:57:03.229Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"content_production\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1796306223228_cohov",
+    "timestamp": "2026-12-03T13:57:03.228Z",
+    "level": "info",
+    "agentId": "contentPublisher",
+    "message": "Queued \"Support and Resistance Zones: How Institutional Liquidity Works\" in Approval Centre for admin review.",
+    "meta": {}
+  },
+  {
+    "id": "1796306223225_rq6bt",
+    "timestamp": "2026-12-03T13:57:03.225Z",
+    "level": "info",
+    "agentId": "mediaCreator",
+    "message": "Generated educational featured image and diagram for \"support-and-resistance-zones-institutional-liquidi\".",
+    "meta": {}
+  },
+  {
+    "id": "1796306223223_e7tfg",
+    "timestamp": "2026-12-03T13:57:03.223Z",
+    "level": "info",
+    "agentId": "blogWriter",
+    "message": "Generated educational article draft: \"Support and Resistance Zones: How Institutional Liquidity Works\".",
+    "meta": {}
+  },
+  {
+    "id": "1796306211565_3hcf0",
+    "timestamp": "2026-12-03T13:56:51.565Z",
+    "level": "info",
+    "agentId": "seoGrowth",
+    "message": "SEO audit completed across 0 articles.",
+    "meta": {}
+  },
+  {
+    "id": "1796306211562_xidl0",
+    "timestamp": "2026-12-03T13:56:51.562Z",
+    "level": "info",
+    "agentId": "marketResearch",
+    "message": "Research completed for \"Support and Resistance Zones: How Institutional Liquidity Works\" with 6 verifiable sources.",
+    "meta": {}
+  },
+  {
+    "id": "1796304003694_eoz4l",
+    "timestamp": "2026-12-03T13:20:03.694Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"content_production\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1796304003693_5c6y4",
+    "timestamp": "2026-12-03T13:20:03.693Z",
+    "level": "info",
+    "agentId": "contentPublisher",
+    "message": "Queued \"Candlestick Patterns Explained: Pin Bar, Engulfing & Doji\" in Approval Centre for admin review.",
+    "meta": {}
+  },
+  {
+    "id": "1796304003690_ngcb4",
+    "timestamp": "2026-12-03T13:20:03.690Z",
+    "level": "info",
+    "agentId": "mediaCreator",
+    "message": "Generated educational featured image and diagram for \"candlestick-patterns-explained-pin-bar-engulfing-d\".",
+    "meta": {}
+  },
+  {
+    "id": "1796304003688_ew6do",
+    "timestamp": "2026-12-03T13:20:03.688Z",
+    "level": "info",
+    "agentId": "blogWriter",
+    "message": "Generated educational article draft: \"Candlestick Patterns Explained: Pin Bar, Engulfing & Doji\".",
+    "meta": {}
+  },
+  {
+    "id": "1796304003686_cgb5b",
+    "timestamp": "2026-12-03T13:20:03.686Z",
+    "level": "info",
+    "agentId": "seoGrowth",
+    "message": "SEO audit completed across 0 articles.",
+    "meta": {}
+  },
+  {
+    "id": "1796304003684_mdvvd",
+    "timestamp": "2026-12-03T13:20:03.684Z",
+    "level": "info",
+    "agentId": "marketResearch",
+    "message": "Research completed for \"Candlestick Patterns Explained: Pin Bar, Engulfing & Doji\" with 6 verifiable sources.",
+    "meta": {}
+  },
+  {
+    "id": "1796302798930_60fqr",
+    "timestamp": "2026-12-03T12:59:58.930Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"evening_analytics\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1796302798920_dea73",
+    "timestamp": "2026-12-03T12:59:58.920Z",
+    "level": "info",
+    "agentId": "websiteManager",
+    "message": "Health check completed: 14% uptime, 609ms avg latency.",
+    "meta": {}
+  },
+  {
+    "id": "1796302794429_jj6vo",
+    "timestamp": "2026-12-03T12:59:54.429Z",
+    "level": "info",
+    "agentId": "websiteAnalytics",
+    "message": "Analytics report generated (0 published articles).",
+    "meta": {}
+  },
+  {
+    "id": "1796302789996_ol68r",
+    "timestamp": "2026-12-03T12:59:49.996Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"content_production\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1796302789990_1koae",
+    "timestamp": "2026-12-03T12:59:49.990Z",
+    "level": "info",
+    "agentId": "contentPublisher",
+    "message": "Queued \"Price Action & Market Structure for Beginners\" in Approval Centre for admin review.",
+    "meta": {}
+  },
+  {
+    "id": "1796302789977_zj22g",
+    "timestamp": "2026-12-03T12:59:49.977Z",
+    "level": "info",
+    "agentId": "mediaCreator",
+    "message": "Generated educational featured image and diagram for \"price-action-market-structure-for-beginners-9960\".",
+    "meta": {}
+  },
+  {
+    "id": "1796302789964_6zqda",
+    "timestamp": "2026-12-03T12:59:49.964Z",
+    "level": "info",
+    "agentId": "blogWriter",
+    "message": "Generated educational article draft: \"Price Action & Market Structure for Beginners\".",
+    "meta": {}
+  },
+  {
+    "id": "1796302789951_w76us",
+    "timestamp": "2026-12-03T12:59:49.951Z",
+    "level": "info",
+    "agentId": "seoGrowth",
+    "message": "SEO audit completed across 0 articles.",
+    "meta": {}
+  },
+  {
+    "id": "1796302789849_fy1s6",
+    "timestamp": "2026-12-03T12:59:49.849Z",
+    "level": "info",
+    "agentId": "marketResearch",
+    "message": "Research completed for \"Price Action & Market Structure for Beginners\" with 6 verifiable sources.",
     "meta": {}
   }
 ]
