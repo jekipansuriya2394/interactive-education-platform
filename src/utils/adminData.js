@@ -163,27 +163,879 @@ const DEFAULTS = {
     { emoji: "📍", text: "Visit Waghodia Road Campus (Above Bank of India) or Call 9104206999" }
   ],
   results: [
-    { name: "Deep Rohit", score: "AIR 947 (Cat.)", exam: "JEE Advanced 2026", branch: "IIT Admission", status: "Category AIR 947", school: "Noble Education & Heaven Vidyalaya", image: "/images/results/deep-rohit.jpg" },
-    { name: "Jay Soni", score: "99.45 PR", exam: "12th Board / GUJCET / JEE", branch: "GUJCET 109/120 · JEE 96.34 PR", status: "A1-Grade Topper", school: "Noble Education, Vadodara", image: "/images/results/jay-soni.jpg" },
-    { name: "Swayam Rana", score: "99.12 PR", exam: "12th Board / GUJCET / JEE", branch: "GUJCET 107/120 · JEE 99.10 PR", status: "A1-Grade Topper", school: "Noble Education, Vadodara", image: "/images/results/swayam-rana.jpg" },
-    { name: "Mahi Shah", score: "MBBS Selected", exam: "NEET UG", branch: "Medical Stream", status: "MBBS Admission", school: "Noble Education, Vadodara", image: "/images/results/mahi-shah.jpg" },
-    { name: "Gaurav Damor", score: "NIT Selected", exam: "JEE Main", branch: "Engineering Stream", status: "NIT Admission", school: "Noble Education, Vadodara", image: "/images/results/gaurav-damor.jpg" },
-    { name: "Sahil Patel", score: "97.57 PR · NIT", exam: "HSC Board & JEE Main", branch: "12th Science + NIT", status: "NIT Admission", school: "Noble Education, Vadodara", image: "/images/results/sahil-patel.jpg" },
-    { name: "Diya Sharma", score: "99.63 PR", exam: "HSC Board (12th Science)", branch: "12th Science Topper", status: "A1-Grade Performer", school: "Noble Education, Vadodara", image: "/images/results/diya-sharma.jpg" },
-    { name: "Harvi Pancholi", score: "98.00 PR", exam: "HSC Board (12th Science)", branch: "12th Science Topper", status: "Outstanding Score", school: "Noble Education, Vadodara", image: "/images/results/harvi-pancholi.jpg" },
-    { name: "Krishna Parmar", score: "97.49 PR", exam: "HSC Board (12th Science)", branch: "12th Science Topper", status: "Outstanding Score", school: "Noble Education, Vadodara", image: "/images/results/krishna-parmar.jpg" },
-    { name: "Simran", score: "97.41 PR", exam: "HSC Board (12th Science)", branch: "12th Science Topper", status: "Outstanding Score", school: "Noble Education, Vadodara", image: "/images/results/simran.jpg" },
-    { name: "Krish Rohit", score: "97.31 PR", exam: "HSC Board (12th Science)", branch: "12th Science Topper", status: "Outstanding Score", school: "Noble Education, Vadodara", image: "/images/results/krish-rohit.jpg" },
-    { name: "Darsh Patel", score: "97.31 PR", exam: "HSC Board (12th Science)", branch: "12th Science Topper", status: "Outstanding Score", school: "Noble Education, Vadodara", image: "/images/results/darsh-patel.jpg" },
-    { name: "Shital Kumavat", score: "99.60 PR", exam: "SSC Board (Std 10th)", branch: "10th Standard Topper", status: "A1-Grade Performer", school: "Noble Education, Vadodara", image: "/images/results/shital-kumavat.jpg" },
-    { name: "Jiya Patel", score: "99.53 PR", exam: "SSC Board (Std 10th)", branch: "10th Standard Topper", status: "A1-Grade Performer", school: "Noble Education, Vadodara", image: "/images/results/jiya-patel.jpg" },
-    { name: "Prachi Parmar", score: "99.22 PR", exam: "SSC Board (Std 10th)", branch: "10th Standard Topper", status: "A1-Grade Performer", school: "Noble Education, Vadodara", image: "/images/results/prachi-parmar.jpg" },
-    { name: "Rohit Lohar", score: "98.82 PR", exam: "SSC Board (Std 10th)", branch: "10th Standard Topper", status: "A1-Grade Performer", school: "Noble Education, Vadodara", image: "/images/results/rohit-lohar.jpg" },
-    { name: "Pratiksha Pandey", score: "97.52 PR", exam: "SSC Board (Std 10th)", branch: "10th Standard Topper", status: "Outstanding Score", school: "Noble Education, Vadodara", image: "/images/results/pratiksha-pandey.jpg" },
-    { name: "Jethi Suthar", score: "97.27 PR", exam: "SSC Board (Std 10th)", branch: "10th Standard Topper", status: "Outstanding Score", school: "Noble Education, Vadodara", image: "/images/results/jethi-suthar.jpg" },
-    { name: "Dhairya Darji", score: "97.14 PR", exam: "SSC Board (Std 10th)", branch: "10th Standard Topper", status: "Outstanding Score", school: "Noble Education, Vadodara", image: "/images/results/dhairya-darji.jpg" },
-    { name: "D2D Merit Topper", score: "Rank 1", exam: "DDCET Entrance", branch: "All Gujarat Merit", status: "State 1st Ranker", school: "Noble Engineering, Vadodara", image: "/images/results/ddcet-rank1.jpg" },
-    { name: "Shrushti Shah", score: "9.33 SPI", exam: "Diploma Engineering", branch: "Computer Engineering", status: "GTU Top Scorer", school: "Noble Engineering, Vadodara", image: "/images/results/shrushti-shah.jpg" }
+      {
+          "name": "Deep Rohit",
+          "score": "AIR 947 (Cat.)",
+          "exam": "JEE Advanced 2026",
+          "branch": "IIT Admission",
+          "status": "Category AIR 947",
+          "school": "Noble Education & Heaven Vidyalaya",
+          "image": "/images/results/deep-rohit.jpg"
+      },
+      {
+          "name": "Jay Soni",
+          "score": "99.45 PR",
+          "exam": "12th Board / GUJCET / JEE",
+          "branch": "GUJCET 109/120 · JEE 96.34 PR",
+          "status": "A1-Grade Topper",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/jay-soni.jpg"
+      },
+      {
+          "name": "Swayam Rana",
+          "score": "99.12 PR",
+          "exam": "12th Board / GUJCET / JEE",
+          "branch": "GUJCET 107/120 · JEE 99.10 PR",
+          "status": "A1-Grade Topper",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/swayam-rana.jpg"
+      },
+      {
+          "name": "Mahi Shah",
+          "score": "MBBS Selected",
+          "exam": "NEET UG",
+          "branch": "Medical Stream",
+          "status": "MBBS Admission",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/mahi-shah.jpg"
+      },
+      {
+          "name": "Gaurav Damor",
+          "score": "NIT Selected",
+          "exam": "JEE Main",
+          "branch": "Engineering Stream",
+          "status": "NIT Admission",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/gaurav-damor.jpg"
+      },
+      {
+          "name": "Sahil Patel",
+          "score": "97.57 PR · NIT",
+          "exam": "HSC Board & JEE Main",
+          "branch": "12th Science + NIT",
+          "status": "NIT Admission",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/sahil-patel.jpg"
+      },
+      {
+          "name": "Diya Sharma",
+          "score": "99.63 PR",
+          "exam": "HSC Board (12th Science)",
+          "branch": "12th Science Topper",
+          "status": "A1-Grade Performer",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/diya-sharma.jpg"
+      },
+      {
+          "name": "Harvi Pancholi",
+          "score": "98.00 PR",
+          "exam": "HSC Board (12th Science)",
+          "branch": "12th Science Topper",
+          "status": "Outstanding Score",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/harvi-pancholi.jpg"
+      },
+      {
+          "name": "Krishna Parmar",
+          "score": "97.49 PR",
+          "exam": "HSC Board (12th Science)",
+          "branch": "12th Science Topper",
+          "status": "Outstanding Score",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/krishna-parmar.jpg"
+      },
+      {
+          "name": "Simran",
+          "score": "97.41 PR",
+          "exam": "HSC Board (12th Science)",
+          "branch": "12th Science Topper",
+          "status": "Outstanding Score",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/simran.jpg"
+      },
+      {
+          "name": "Krish Rohit",
+          "score": "97.31 PR",
+          "exam": "HSC Board (12th Science)",
+          "branch": "12th Science Topper",
+          "status": "Outstanding Score",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/krish-rohit.jpg"
+      },
+      {
+          "name": "Darsh Patel",
+          "score": "97.31 PR",
+          "exam": "HSC Board (12th Science)",
+          "branch": "12th Science Topper",
+          "status": "Outstanding Score",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/darsh-patel.jpg"
+      },
+      {
+          "name": "Luvkesh Mittal",
+          "score": "95.83 PR",
+          "exam": "HSC Board (12th Science)",
+          "branch": "12th Science Topper",
+          "status": "Distinction",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/luvkesh-mittal.jpg"
+      },
+      {
+          "name": "Khushbu Kathalaya",
+          "score": "95.63 PR",
+          "exam": "HSC Board (12th Science)",
+          "branch": "12th Science Topper",
+          "status": "Distinction",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/khushbu-kathalaya.jpg"
+      },
+      {
+          "name": "Tirth Bhatt",
+          "score": "95.08 PR",
+          "exam": "HSC Board (12th Science)",
+          "branch": "12th Science Topper",
+          "status": "Distinction",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/tirth-bhatt.jpg"
+      },
+      {
+          "name": "Malav Panchal",
+          "score": "91.92 PR",
+          "exam": "HSC Board (12th Science)",
+          "branch": "12th Science Topper",
+          "status": "First Class",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/malav-panchal.jpg"
+      },
+      {
+          "name": "Nasreen Hathiwala",
+          "score": "90.96 PR",
+          "exam": "HSC Board (12th Science)",
+          "branch": "12th Science Topper",
+          "status": "First Class",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/nasreen-hathiwala.jpg"
+      },
+      {
+          "name": "Shital Kumavat",
+          "score": "99.60 PR",
+          "exam": "SSC Board (Std 10th)",
+          "branch": "10th Standard A1 Topper",
+          "status": "A1-Grade Performer",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/shital-kumavat.jpg"
+      },
+      {
+          "name": "Jiya Patel",
+          "score": "99.53 PR",
+          "exam": "SSC Board (Std 10th)",
+          "branch": "10th Standard A1 Topper",
+          "status": "A1-Grade Performer",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/jiya-patel.jpg"
+      },
+      {
+          "name": "Prachi Parmar",
+          "score": "99.22 PR",
+          "exam": "SSC Board (Std 10th)",
+          "branch": "10th Standard A1 Topper",
+          "status": "A1-Grade Performer",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/prachi-parmar.jpg"
+      },
+      {
+          "name": "Rohit Lohar",
+          "score": "98.82 PR",
+          "exam": "SSC Board (Std 10th)",
+          "branch": "10th Standard A1 Topper",
+          "status": "A1-Grade Performer",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/rohit-lohar.jpg"
+      },
+      {
+          "name": "Pratiksha Pandey",
+          "score": "97.52 PR",
+          "exam": "SSC Board (Std 10th)",
+          "branch": "10th Standard A1 Topper",
+          "status": "A1-Grade Performer",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/pratiksha-pandey.jpg"
+      },
+      {
+          "name": "Jethi Suthar",
+          "score": "97.27 PR",
+          "exam": "SSC Board (Std 10th)",
+          "branch": "10th Standard A1 Topper",
+          "status": "A1-Grade Performer",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/jethi-suthar.jpg"
+      },
+      {
+          "name": "Dhairya Darji",
+          "score": "97.14 PR",
+          "exam": "SSC Board (Std 10th)",
+          "branch": "10th Standard A1 Topper",
+          "status": "A1-Grade Performer",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/dhairya-darji.jpg"
+      },
+      {
+          "name": "Lakshya",
+          "score": "96.76 PR",
+          "exam": "SSC Board (Std 10th)",
+          "branch": "10th Standard A1 Topper",
+          "status": "A1-Grade Performer",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/lakshya.jpg"
+      },
+      {
+          "name": "Het Thakkar",
+          "score": "96.76 PR",
+          "exam": "SSC Board (Std 10th)",
+          "branch": "10th Standard A1 Topper",
+          "status": "A1-Grade Performer",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/het-thakkar.jpg"
+      },
+      {
+          "name": "Srushti Patel",
+          "score": "96.34 PR",
+          "exam": "SSC Board (Std 10th)",
+          "branch": "10th Standard A2 Achiever",
+          "status": "A2-Grade Achiever",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/srushti-patel.jpg"
+      },
+      {
+          "name": "Aditya Vyas",
+          "score": "96.07 PR",
+          "exam": "SSC Board (Std 10th)",
+          "branch": "10th Standard A2 Achiever",
+          "status": "A2-Grade Achiever",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/aditya-vyas.jpg"
+      },
+      {
+          "name": "Ansh Shah",
+          "score": "95.79 PR",
+          "exam": "SSC Board (Std 10th)",
+          "branch": "10th Standard A2 Achiever",
+          "status": "A2-Grade Achiever",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/ansh-shah.jpg"
+      },
+      {
+          "name": "Srushti Barad",
+          "score": "95.49 PR",
+          "exam": "SSC Board (Std 10th)",
+          "branch": "10th Standard A2 Achiever",
+          "status": "A2-Grade Achiever",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/srushti-barad.jpg"
+      },
+      {
+          "name": "Krish Tanti",
+          "score": "95.39 PR",
+          "exam": "SSC Board (Std 10th)",
+          "branch": "10th Standard A2 Achiever",
+          "status": "A2-Grade Achiever",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/krish-tanti.jpg"
+      },
+      {
+          "name": "Sheetal Rajput",
+          "score": "95.18 PR",
+          "exam": "SSC Board (Std 10th)",
+          "branch": "10th Standard A2 Achiever",
+          "status": "A2-Grade Achiever",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/sheetal-rajput.jpg"
+      },
+      {
+          "name": "Dax Shah",
+          "score": "95.08 PR",
+          "exam": "SSC Board (Std 10th)",
+          "branch": "10th Standard A2 Achiever",
+          "status": "A2-Grade Achiever",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/dax-shah.jpg"
+      },
+      {
+          "name": "Chesha Ghetia",
+          "score": "95.03 PR",
+          "exam": "SSC Board (Std 10th)",
+          "branch": "10th Standard A2 Achiever",
+          "status": "A2-Grade Achiever",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/chesha-ghetia.jpg"
+      },
+      {
+          "name": "Nandini Pamar",
+          "score": "94.87 PR",
+          "exam": "SSC Board (Std 10th)",
+          "branch": "10th Standard A2 Achiever",
+          "status": "A2-Grade Achiever",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/nandini-pamar.jpg"
+      },
+      {
+          "name": "Shikha Shah",
+          "score": "94.02 PR",
+          "exam": "SSC Board (Std 10th)",
+          "branch": "10th Standard A2 Achiever",
+          "status": "A2-Grade Achiever",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/shikha-shah.jpg"
+      },
+      {
+          "name": "Jyoti Kumavat",
+          "score": "93.91 PR",
+          "exam": "SSC Board (Std 10th)",
+          "branch": "10th Standard A2 Achiever",
+          "status": "A2-Grade Achiever",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/jyoti-kumavat.jpg"
+      },
+      {
+          "name": "Khushi Taak",
+          "score": "93.70 PR",
+          "exam": "SSC Board (Std 10th)",
+          "branch": "10th Standard A2 Achiever",
+          "status": "A2-Grade Achiever",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/khushi-taak.jpg"
+      },
+      {
+          "name": "Dhruviba Solanki",
+          "score": "93.58 PR",
+          "exam": "SSC Board (Std 10th)",
+          "branch": "10th Standard A2 Achiever",
+          "status": "A2-Grade Achiever",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/dhruviba-solanki.jpg"
+      },
+      {
+          "name": "Harshit Borat",
+          "score": "93.28 PR",
+          "exam": "SSC Board (Std 10th)",
+          "branch": "10th Standard A2 Achiever",
+          "status": "A2-Grade Achiever",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/harshit-borat.jpg"
+      },
+      {
+          "name": "Dhruvi Vanadariya",
+          "score": "93.06 PR",
+          "exam": "SSC Board (Std 10th)",
+          "branch": "10th Standard A2 Achiever",
+          "status": "A2-Grade Achiever",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/dhruvi-vanadariya.jpg"
+      },
+      {
+          "name": "Stuti Vaidya",
+          "score": "92.93 PR",
+          "exam": "SSC Board (Std 10th)",
+          "branch": "10th Standard A2 Achiever",
+          "status": "A2-Grade Achiever",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/stuti-vaidya.jpg"
+      },
+      {
+          "name": "Diya Upadhyay",
+          "score": "92.89 PR",
+          "exam": "SSC Board (Std 10th)",
+          "branch": "10th Standard A2 Achiever",
+          "status": "A2-Grade Achiever",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/diya-upadhyay.jpg"
+      },
+      {
+          "name": "Krushika Bariya",
+          "score": "92.89 PR",
+          "exam": "SSC Board (Std 10th)",
+          "branch": "10th Standard A2 Achiever",
+          "status": "A2-Grade Achiever",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/krushika-bariya.jpg"
+      },
+      {
+          "name": "Shruti Patel",
+          "score": "92.04 PR",
+          "exam": "SSC Board (Std 10th)",
+          "branch": "10th Standard A2 Achiever",
+          "status": "A2-Grade Achiever",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/shruti-patel.jpg"
+      },
+      {
+          "name": "Janvi Bhatiya",
+          "score": "91.25 PR",
+          "exam": "SSC Board (Std 10th)",
+          "branch": "10th Standard A2 Achiever",
+          "status": "A2-Grade Achiever",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/janvi-bhatiya.jpg"
+      },
+      {
+          "name": "Reman Dhank",
+          "score": "90.67 PR",
+          "exam": "SSC Board (Std 10th)",
+          "branch": "10th Standard A2 Achiever",
+          "status": "A2-Grade Achiever",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/reman-dhank.jpg"
+      },
+      {
+          "name": "Yaksh Patel",
+          "score": "90.48 PR",
+          "exam": "SSC Board (Std 10th)",
+          "branch": "10th Standard A2 Achiever",
+          "status": "A2-Grade Achiever",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/yaksh-patel.jpg"
+      },
+      {
+          "name": "Aryan Abhangi",
+          "score": "90.48 PR",
+          "exam": "SSC Board (Std 10th)",
+          "branch": "10th Standard A2 Achiever",
+          "status": "A2-Grade Achiever",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/aryan-abhangi.jpg"
+      },
+      {
+          "name": "Hetraj Solanki",
+          "score": "89.86 PR",
+          "exam": "SSC Board (Std 10th)",
+          "branch": "10th Standard A2 Achiever",
+          "status": "A2-Grade Achiever",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/hetraj-solanki.jpg"
+      },
+      {
+          "name": "Janvi Raval",
+          "score": "89.06 PR",
+          "exam": "SSC Board (Std 10th)",
+          "branch": "10th Standard A2 Achiever",
+          "status": "A2-Grade Achiever",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/janvi-raval.jpg"
+      },
+      {
+          "name": "Vanshit Panchal",
+          "score": "88.44 PR",
+          "exam": "SSC Board (Std 10th)",
+          "branch": "10th Standard A2 Achiever",
+          "status": "A2-Grade Achiever",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/vanshit-panchal.jpg"
+      },
+      {
+          "name": "Khushi Pawar",
+          "score": "87.80 PR",
+          "exam": "SSC Board (Std 10th)",
+          "branch": "10th Standard A2 Achiever",
+          "status": "A2-Grade Achiever",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/khushi-pawar.jpg"
+      },
+      {
+          "name": "Hansika Shekhawat",
+          "score": "86.60 PR",
+          "exam": "SSC Board (Std 10th)",
+          "branch": "10th Standard A2 Achiever",
+          "status": "A2-Grade Achiever",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/hansika-shekhawat.jpg"
+      },
+      {
+          "name": "Divyanshi Bhadoriya",
+          "score": "86.30 PR",
+          "exam": "SSC Board (Std 10th)",
+          "branch": "10th Standard A2 Achiever",
+          "status": "A2-Grade Achiever",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/divyanshi-bhadoriya.jpg"
+      },
+      {
+          "name": "Komal Jat",
+          "score": "86.30 PR",
+          "exam": "SSC Board (Std 10th)",
+          "branch": "10th Standard A2 Achiever",
+          "status": "A2-Grade Achiever",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/komal-jat.jpg"
+      },
+      {
+          "name": "Divy Tandel",
+          "score": "Gold Medal",
+          "exam": "IMO / SOF Olympiad",
+          "branch": "Olympiad Winner",
+          "status": "Gold Medal Winner",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/divy-tandel.jpg"
+      },
+      {
+          "name": "Bhavya Chaudhary",
+          "score": "Gold Medal",
+          "exam": "IMO / SOF Olympiad",
+          "branch": "Olympiad Winner",
+          "status": "Gold Medal Winner",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/bhavya-chaudhary.jpg"
+      },
+      {
+          "name": "Reyansh Barot",
+          "score": "Gold Medal",
+          "exam": "IMO / SOF Olympiad",
+          "branch": "Olympiad Winner",
+          "status": "Gold Medal Winner",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/reyansh-barot.jpg"
+      },
+      {
+          "name": "Jinal Kher",
+          "score": "Gold Medal",
+          "exam": "IMO / SOF Olympiad",
+          "branch": "Olympiad Winner",
+          "status": "Gold Medal Winner",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/jinal-kher.jpg"
+      },
+      {
+          "name": "Gurdit Singh",
+          "score": "Gold Medal",
+          "exam": "IMO / SOF Olympiad",
+          "branch": "Olympiad Winner",
+          "status": "Gold Medal Winner",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/gurdit-singh.jpg"
+      },
+      {
+          "name": "Patil Rajvardhan",
+          "score": "Gold Medal",
+          "exam": "IMO / SOF Olympiad",
+          "branch": "Olympiad Winner",
+          "status": "Gold Medal Winner",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/patil-rajvardhan.jpg"
+      },
+      {
+          "name": "Vishnu Rajpurohit",
+          "score": "Gold Medal",
+          "exam": "IMO / SOF Olympiad",
+          "branch": "Olympiad Winner",
+          "status": "Gold Medal Winner",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/vishnu-rajpurohit.jpg"
+      },
+      {
+          "name": "Aaditya Agrawal",
+          "score": "Gold Medal",
+          "exam": "IMO / SOF Olympiad",
+          "branch": "Olympiad Winner",
+          "status": "Gold Medal Winner",
+          "school": "Noble Education, Vadodara",
+          "image": "/images/results/aaditya-agrawal.jpg"
+      },
+      {
+          "name": "D2D Merit Topper",
+          "score": "Rank 1",
+          "exam": "DDCET Entrance",
+          "branch": "All Gujarat Merit",
+          "status": "State 1st Ranker",
+          "school": "Noble Engineering, Vadodara",
+          "image": "/images/results/ddcet-rank1.jpg"
+      },
+      {
+          "name": "Rehan Rangrej",
+          "score": "Rank 190",
+          "exam": "DDCET Entrance",
+          "branch": "All Gujarat Merit",
+          "status": "Top Merit Ranker",
+          "school": "Noble Engineering, Vadodara",
+          "image": "/images/results/rehan-rangrej.jpg"
+      },
+      {
+          "name": "Aditya Soni",
+          "score": "Rank 490",
+          "exam": "DDCET Entrance",
+          "branch": "All Gujarat Merit",
+          "status": "Top Merit Ranker",
+          "school": "Noble Engineering, Vadodara",
+          "image": "/images/results/aditya-soni.jpg"
+      },
+      {
+          "name": "Parth Chaudhary",
+          "score": "Rank 582",
+          "exam": "DDCET Entrance",
+          "branch": "All Gujarat Merit",
+          "status": "Merit Ranker",
+          "school": "Noble Engineering, Vadodara",
+          "image": "/images/results/parth-chaudhary.jpg"
+      },
+      {
+          "name": "Manish Prajapati",
+          "score": "Placed · Godrej",
+          "exam": "Diploma Placement",
+          "branch": "Engineering Placement",
+          "status": "Selected at Godrej",
+          "school": "Noble Engineering, Vadodara",
+          "image": "/images/results/manish-prajapati.jpg"
+      },
+      {
+          "name": "Parth Shah",
+          "score": "Placed · Godrej",
+          "exam": "Diploma Placement",
+          "branch": "Engineering Placement",
+          "status": "Selected at Godrej",
+          "school": "Noble Engineering, Vadodara",
+          "image": "/images/results/parth-shah.jpg"
+      },
+      {
+          "name": "Meet More",
+          "score": "Placed · ESSAR",
+          "exam": "Diploma Placement",
+          "branch": "Engineering Placement",
+          "status": "Selected at ESSAR",
+          "school": "Noble Engineering, Vadodara",
+          "image": "/images/results/meet-more.jpg"
+      },
+      {
+          "name": "Shrushti Shah",
+          "score": "9.33 SPI",
+          "exam": "Diploma Engineering",
+          "branch": "Computer Engineering",
+          "status": "GTU Top Scorer",
+          "school": "Noble Engineering, Vadodara",
+          "image": "/images/results/shrushti-shah.jpg"
+      },
+      {
+          "name": "Machhi Dev",
+          "score": "9.30 SPI",
+          "exam": "Diploma Engineering",
+          "branch": "Computer Engineering",
+          "status": "GTU Top Scorer",
+          "school": "Noble Engineering, Vadodara",
+          "image": "/images/results/machhi-dev.jpg"
+      },
+      {
+          "name": "Jalpit Bhatt",
+          "score": "9.14 SPI",
+          "exam": "Diploma Engineering",
+          "branch": "Computer Engineering",
+          "status": "GTU Top Scorer",
+          "school": "Noble Engineering, Vadodara",
+          "image": "/images/results/jalpit-bhatt.jpg"
+      },
+      {
+          "name": "Gothgaste Jawal",
+          "score": "8.75 SPI",
+          "exam": "Diploma Engineering",
+          "branch": "Chemical Engineering",
+          "status": "GTU Top Scorer",
+          "school": "Noble Engineering, Vadodara",
+          "image": "/images/results/gothgaste-jawal.jpg"
+      },
+      {
+          "name": "Prince Rana",
+          "score": "8.22 SPI",
+          "exam": "Diploma Engineering",
+          "branch": "Chemical Engineering",
+          "status": "GTU Top Scorer",
+          "school": "Noble Engineering, Vadodara",
+          "image": "/images/results/prince-rana.jpg"
+      },
+      {
+          "name": "Sufiyan Memon",
+          "score": "8.13 SPI",
+          "exam": "Diploma Engineering",
+          "branch": "Computer Engineering",
+          "status": "GTU Top Scorer",
+          "school": "Noble Engineering, Vadodara",
+          "image": "/images/results/sufiyan-memon.jpg"
+      },
+      {
+          "name": "Shivam Patel",
+          "score": "8.22 SPI",
+          "exam": "Diploma Engineering",
+          "branch": "Chemical Engineering",
+          "status": "GTU Top Scorer",
+          "school": "Noble Engineering, Vadodara",
+          "image": "/images/results/shivam-patel.jpg"
+      },
+      {
+          "name": "Karunesh Patel",
+          "score": "JEE 96.38 · GUJCET 96.38",
+          "exam": "12th Science & JEE",
+          "branch": "NIT Surat · Boards 96.45 PR",
+          "status": "NIT Surat Selected",
+          "school": "BHS ONGC · Manjalpur Branch",
+          "image": "/images/results/karunesh-patel.jpg"
+      },
+      {
+          "name": "Harshvardhan Sate",
+          "score": "JEE 91.86 · GUJCET 90.56",
+          "exam": "12th Science & JEE",
+          "branch": "GEC Dahod Computer Engg.",
+          "status": "Engineering Admission",
+          "school": "Ambe · Manjalpur Branch",
+          "image": "/images/results/harshvardhan-sate.jpg"
+      },
+      {
+          "name": "Samarth Parekh",
+          "score": "GUJCET 96.17 PR",
+          "exam": "GUJCET & Board",
+          "branch": "DDU - IT",
+          "status": "DDU IT Selected",
+          "school": "Shreyas · Manjalpur Branch",
+          "image": "/images/results/samarth-parekh.jpg"
+      },
+      {
+          "name": "Jansi Bhatt",
+          "score": "96.00 PR",
+          "exam": "HSC Board (12th Science)",
+          "branch": "12th Science",
+          "status": "School Topper",
+          "school": "Auxilium · Manjalpur Branch",
+          "image": "/images/results/jansi-bhatt.jpg"
+      },
+      {
+          "name": "IJ Starry Esther",
+          "score": "95.00 PR",
+          "exam": "HSC Board (12th Science)",
+          "branch": "12th Science",
+          "status": "School Topper",
+          "school": "Auxilium · Manjalpur Branch",
+          "image": "/images/results/ij-starry-esther.jpg"
+      },
+      {
+          "name": "Smit Chawda",
+          "score": "1st in School",
+          "exam": "12th Science",
+          "branch": "Don Bosco 1st",
+          "status": "School Topper",
+          "school": "Don Bosco · Manjalpur Branch",
+          "image": "/images/results/smit-chawda.jpg"
+      },
+      {
+          "name": "Vraj Panchal",
+          "score": "1st in School",
+          "exam": "12th Science",
+          "branch": "GPS 1st",
+          "status": "School Topper",
+          "school": "GPS · Manjalpur Branch",
+          "image": "/images/results/vraj-panchal.jpg"
+      },
+      {
+          "name": "Nupur Patel",
+          "score": "1st in School",
+          "exam": "12th Science",
+          "branch": "Uma 1st",
+          "status": "School Topper",
+          "school": "Uma · Manjalpur Branch",
+          "image": "/images/results/nupur-patel.jpg"
+      },
+      {
+          "name": "Mrunali Mistry",
+          "score": "1st in School",
+          "exam": "12th Science",
+          "branch": "BHS 1st",
+          "status": "School Topper",
+          "school": "BHS · Manjalpur Branch",
+          "image": "/images/results/mrunali-mistry.jpg"
+      },
+      {
+          "name": "Dr. Kesha Vaghani",
+          "score": "Present Doctor",
+          "exam": "NEET UG Alumni",
+          "branch": "Medical",
+          "status": "Medical Doctor",
+          "school": "Auxilium - 2nd · Manjalpur",
+          "image": "/images/results/kesha-vaghani.jpg"
+      },
+      {
+          "name": "Dr. Rutvi Nakum",
+          "score": "Present Doctor",
+          "exam": "NEET UG Alumni",
+          "branch": "Medical",
+          "status": "Medical Doctor",
+          "school": "Shreyas - 3rd · Manjalpur",
+          "image": "/images/results/rutvi-nakum.jpg"
+      },
+      {
+          "name": "Karandeep",
+          "score": "JEE Qualified",
+          "exam": "JEE Main",
+          "branch": "11-12 Science",
+          "status": "JEE-Main Qualified",
+          "school": "Manjalpur Branch, Vadodara",
+          "image": "/images/results/karandeep.jpg"
+      },
+      {
+          "name": "Shivam",
+          "score": "JEE Qualified",
+          "exam": "JEE Main",
+          "branch": "11-12 Science",
+          "status": "JEE-Main Qualified",
+          "school": "Manjalpur Branch, Vadodara",
+          "image": "/images/results/shivam.jpg"
+      },
+      {
+          "name": "Bhavin",
+          "score": "JEE Qualified",
+          "exam": "JEE Main",
+          "branch": "11-12 Science",
+          "status": "JEE-Main Qualified",
+          "school": "Manjalpur Branch, Vadodara",
+          "image": "/images/results/bhavin.jpg"
+      },
+      {
+          "name": "Abhishek",
+          "score": "JEE Qualified",
+          "exam": "JEE Main",
+          "branch": "11-12 Science",
+          "status": "JEE-Main Qualified",
+          "school": "Manjalpur Branch, Vadodara",
+          "image": "/images/results/abhishek.jpg"
+      },
+      {
+          "name": "Divyesh",
+          "score": "JEE Qualified",
+          "exam": "JEE Main",
+          "branch": "11-12 Science",
+          "status": "JEE-Main Qualified",
+          "school": "Manjalpur Branch, Vadodara",
+          "image": "/images/results/divyesh.jpg"
+      },
+      {
+          "name": "Rushab",
+          "score": "JEE Qualified",
+          "exam": "JEE Main",
+          "branch": "11-12 Science",
+          "status": "JEE-Main Qualified",
+          "school": "Manjalpur Branch, Vadodara",
+          "image": "/images/results/rushab.jpg"
+      },
+      {
+          "name": "Aditya",
+          "score": "JEE Qualified",
+          "exam": "JEE Main",
+          "branch": "11-12 Science",
+          "status": "JEE-Main Qualified",
+          "school": "Manjalpur Branch, Vadodara",
+          "image": "/images/results/aditya-manjalpur.jpg"
+      },
+      {
+          "name": "Deep",
+          "score": "JEE Qualified",
+          "exam": "JEE Main",
+          "branch": "11-12 Science",
+          "status": "JEE-Main Qualified",
+          "school": "Manjalpur Branch, Vadodara",
+          "image": "/images/results/deep-manjalpur.jpg"
+      }
   ],
   gallery: [
     {
