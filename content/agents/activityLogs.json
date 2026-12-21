@@ -1,5 +1,29 @@
 [
   {
+    "id": "1797847534516_b8wgf",
+    "timestamp": "2026-12-21T10:05:34.516Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"weekly_update\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1797847534514_zyh2q",
+    "timestamp": "2026-12-21T10:05:34.514Z",
+    "level": "info",
+    "agentId": "contentUpdater",
+    "message": "Content Update Agent reviewed 15 articles (0 updated).",
+    "meta": {}
+  },
+  {
+    "id": "1797847534510_cj7iy",
+    "timestamp": "2026-12-21T10:05:34.510Z",
+    "level": "info",
+    "agentId": "seoGrowth",
+    "message": "SEO audit completed across 15 articles.",
+    "meta": {}
+  },
+  {
     "id": "1797845595383_rb222",
     "timestamp": "2026-12-21T09:33:15.383Z",
     "level": "info",
@@ -1973,30 +1997,6 @@
     "level": "info",
     "agentId": "websiteManager",
     "message": "Health check completed: 100% uptime, 219ms avg latency.",
-    "meta": {}
-  },
-  {
-    "id": "1796701358778_lana0",
-    "timestamp": "2026-12-08T03:42:38.778Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"evening_analytics\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1796701358776_hjdqa",
-    "timestamp": "2026-12-08T03:42:38.776Z",
-    "level": "info",
-    "agentId": "websiteManager",
-    "message": "Health check completed: 100% uptime, 286ms avg latency.",
-    "meta": {}
-  },
-  {
-    "id": "1796701356767_7srch",
-    "timestamp": "2026-12-08T03:42:36.767Z",
-    "level": "info",
-    "agentId": "websiteAnalytics",
-    "message": "Analytics report generated (GA4: Connected, GSC: Connected).",
     "meta": {}
   }
 ]
