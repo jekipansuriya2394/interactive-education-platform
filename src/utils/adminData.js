@@ -163,17 +163,27 @@ const DEFAULTS = {
     { emoji: "📍", text: "Visit Waghodia Road Campus (Above Bank of India) or Call 9104206999" }
   ],
   results: [
-    { name: "Shital Kumavat", score: "99.60 PR", exam: "SSC Board 2025", branch: "10th Standard Topper", status: "A1-Grade Performer", school: "Royal School, Vadodara", image: "/images/shital-result.png" },
-    { name: "Dhairya Darji", score: "97.14 PR", exam: "SSC Board 2025", branch: "10th Standard Topper", status: "Outstanding Score", school: "Royal School, Vadodara", image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&auto=format&fit=crop&q=80" },
-    { name: "Dave Raj", score: "95% Score", exam: "Std 10 Boards", branch: "Foundation Batch", status: "Perfect Score in Maths", school: "Royal School, Vadodara", image: "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?w=300&auto=format&fit=crop&q=80" },
-    { name: "Prachi Parmar", score: "99.22 PR", exam: "SSC Board 2025", branch: "10th Standard Topper", status: "A1-Grade Performer", school: "Raghukul Vidyalay, Vadodara", image: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=300&auto=format&fit=crop&q=80" },
-    { name: "Patel Harsh", score: "99.4 PR", exam: "12th Science Board", branch: "A-Group", status: "Admitted in LD College", school: "Raghukul Vidyalay, Vadodara", image: "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=300&auto=format&fit=crop&q=80" },
-    { name: "Rana Dev", score: "98.8 PR", exam: "GUJCET Exam", branch: "Maths Stream", status: "Top Merit Ranker", school: "Raghukul Vidyalay, Vadodara", image: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=300&auto=format&fit=crop&q=80" },
-    { name: "Pratiksha Pandey", score: "97.52 PR", exam: "SSC Board 2025", branch: "10th Standard Topper", status: "Outstanding Score", school: "New Heaven Vidyalaya, Vadodara", image: "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=300&auto=format&fit=crop&q=80" },
-    { name: "Jethi Suthar", score: "97.27 PR", exam: "SSC Board 2025", branch: "10th Standard Topper", status: "Outstanding Score", school: "New Heaven Vidyalaya, Vadodara", image: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=300&auto=format&fit=crop&q=80" },
-    { name: "Mehta Keyur", score: "Rank 12", exam: "DDCET Entrance", branch: "IT Branch Target", status: "Admission in VGEC", school: "New Heaven Vidyalaya, Vadodara", image: "https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?w=300&auto=format&fit=crop&q=80" },
-    { name: "Shah Miti", score: "10.0 SPI", exam: "Diploma Sem-4 Computer", branch: "Computer Engineering", status: "Class First Rank", school: "New Heaven Vidyalaya, Vadodara", image: "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=300&auto=format&fit=crop&q=80" },
-    { name: "Panchal Diya", score: "9.80 CPI", exam: "Degree Sem-6 IT", branch: "Information Technology", status: "Outstanding Project grade", school: "Royal School, Vadodara", image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=300&auto=format&fit=crop&q=80" }
+    { name: "Deep Rohit", score: "AIR 947 (Cat.)", exam: "JEE Advanced 2026", branch: "IIT Admission", status: "Category AIR 947", school: "Noble Education & Heaven Vidyalaya", image: "/images/results/deep-rohit.jpg" },
+    { name: "Jay Soni", score: "99.45 PR", exam: "12th Board / GUJCET / JEE", branch: "GUJCET 109/120 · JEE 96.34 PR", status: "A1-Grade Topper", school: "Noble Education, Vadodara", image: "/images/results/jay-soni.jpg" },
+    { name: "Swayam Rana", score: "99.12 PR", exam: "12th Board / GUJCET / JEE", branch: "GUJCET 107/120 · JEE 99.10 PR", status: "A1-Grade Topper", school: "Noble Education, Vadodara", image: "/images/results/swayam-rana.jpg" },
+    { name: "Mahi Shah", score: "MBBS Selected", exam: "NEET UG", branch: "Medical Stream", status: "MBBS Admission", school: "Noble Education, Vadodara", image: "/images/results/mahi-shah.jpg" },
+    { name: "Gaurav Damor", score: "NIT Selected", exam: "JEE Main", branch: "Engineering Stream", status: "NIT Admission", school: "Noble Education, Vadodara", image: "/images/results/gaurav-damor.jpg" },
+    { name: "Sahil Patel", score: "97.57 PR · NIT", exam: "HSC Board & JEE Main", branch: "12th Science + NIT", status: "NIT Admission", school: "Noble Education, Vadodara", image: "/images/results/sahil-patel.jpg" },
+    { name: "Diya Sharma", score: "99.63 PR", exam: "HSC Board (12th Science)", branch: "12th Science Topper", status: "A1-Grade Performer", school: "Noble Education, Vadodara", image: "/images/results/diya-sharma.jpg" },
+    { name: "Harvi Pancholi", score: "98.00 PR", exam: "HSC Board (12th Science)", branch: "12th Science Topper", status: "Outstanding Score", school: "Noble Education, Vadodara", image: "/images/results/harvi-pancholi.jpg" },
+    { name: "Krishna Parmar", score: "97.49 PR", exam: "HSC Board (12th Science)", branch: "12th Science Topper", status: "Outstanding Score", school: "Noble Education, Vadodara", image: "/images/results/krishna-parmar.jpg" },
+    { name: "Simran", score: "97.41 PR", exam: "HSC Board (12th Science)", branch: "12th Science Topper", status: "Outstanding Score", school: "Noble Education, Vadodara", image: "/images/results/simran.jpg" },
+    { name: "Krish Rohit", score: "97.31 PR", exam: "HSC Board (12th Science)", branch: "12th Science Topper", status: "Outstanding Score", school: "Noble Education, Vadodara", image: "/images/results/krish-rohit.jpg" },
+    { name: "Darsh Patel", score: "97.31 PR", exam: "HSC Board (12th Science)", branch: "12th Science Topper", status: "Outstanding Score", school: "Noble Education, Vadodara", image: "/images/results/darsh-patel.jpg" },
+    { name: "Shital Kumavat", score: "99.60 PR", exam: "SSC Board (Std 10th)", branch: "10th Standard Topper", status: "A1-Grade Performer", school: "Noble Education, Vadodara", image: "/images/results/shital-kumavat.jpg" },
+    { name: "Jiya Patel", score: "99.53 PR", exam: "SSC Board (Std 10th)", branch: "10th Standard Topper", status: "A1-Grade Performer", school: "Noble Education, Vadodara", image: "/images/results/jiya-patel.jpg" },
+    { name: "Prachi Parmar", score: "99.22 PR", exam: "SSC Board (Std 10th)", branch: "10th Standard Topper", status: "A1-Grade Performer", school: "Noble Education, Vadodara", image: "/images/results/prachi-parmar.jpg" },
+    { name: "Rohit Lohar", score: "98.82 PR", exam: "SSC Board (Std 10th)", branch: "10th Standard Topper", status: "A1-Grade Performer", school: "Noble Education, Vadodara", image: "/images/results/rohit-lohar.jpg" },
+    { name: "Pratiksha Pandey", score: "97.52 PR", exam: "SSC Board (Std 10th)", branch: "10th Standard Topper", status: "Outstanding Score", school: "Noble Education, Vadodara", image: "/images/results/pratiksha-pandey.jpg" },
+    { name: "Jethi Suthar", score: "97.27 PR", exam: "SSC Board (Std 10th)", branch: "10th Standard Topper", status: "Outstanding Score", school: "Noble Education, Vadodara", image: "/images/results/jethi-suthar.jpg" },
+    { name: "Dhairya Darji", score: "97.14 PR", exam: "SSC Board (Std 10th)", branch: "10th Standard Topper", status: "Outstanding Score", school: "Noble Education, Vadodara", image: "/images/results/dhairya-darji.jpg" },
+    { name: "D2D Merit Topper", score: "Rank 1", exam: "DDCET Entrance", branch: "All Gujarat Merit", status: "State 1st Ranker", school: "Noble Engineering, Vadodara", image: "/images/results/ddcet-rank1.jpg" },
+    { name: "Shrushti Shah", score: "9.33 SPI", exam: "Diploma Engineering", branch: "Computer Engineering", status: "GTU Top Scorer", school: "Noble Engineering, Vadodara", image: "/images/results/shrushti-shah.jpg" }
   ],
   gallery: [
     {
