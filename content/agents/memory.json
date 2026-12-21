@@ -10,6 +10,13 @@
     {
       "agent": "blogWriter",
       "action": "drafted",
+      "title": "GTU Degree Engineering Semester Study Guide: Computer, IT, Mechanical & Civil Core Tips",
+      "category": "Degree Engineering",
+      "timestamp": "2026-12-21T12:11:03.128Z"
+    },
+    {
+      "agent": "blogWriter",
+      "action": "drafted",
       "title": "GSEB Class 12 Science vs GUJCET: Master Strategy to Balance Board Descriptive Writing and Entrance Exam 50:50 Merit Weightage",
       "category": "GUJCET",
       "timestamp": "2026-12-20T10:20:06.269Z"
@@ -78,5 +85,5 @@
       "timestamp": "2026-12-11T12:29:05.302Z"
     }
   ],
-  "updatedAt": "2026-12-20T10:20:06.269Z"
+  "updatedAt": "2026-12-21T12:11:03.128Z"
 }

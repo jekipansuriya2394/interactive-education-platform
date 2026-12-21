@@ -1,6 +1,75 @@
 {
   "reports": [
     {
+      "id": "res_1797855061216",
+      "createdAt": "2026-12-21T12:11:01.216Z",
+      "lastVerifiedAt": "2026-12-21T12:11:01.216Z",
+      "recommendedTopic": "GTU Degree Engineering Semester Study Guide: Computer, IT, Mechanical & Civil Core Tips",
+      "category": "Degree Engineering",
+      "contentType": "Engineering Academic Updates",
+      "examYear": "2026-27",
+      "keywords": [
+        "gtu degree engineering study guide",
+        "gtu computer it mechanical civil",
+        "gtu exam tips"
+      ],
+      "educationalAngles": [
+        "Structured syllabus & concept breakdown for Degree Engineering (2026-27)",
+        "Official verification steps, important question areas, and common student mistakes to avoid"
+      ],
+      "sources": [
+        {
+          "source": "GTU Official Portal",
+          "headline": "GTU Academic Calendar, Syllabus & Exam Circulars",
+          "url": "https://www.gtu.ac.in/",
+          "notificationDate": "2026-12-21",
+          "lastVerifiedAt": "2026-12-21T12:10:58.856Z",
+          "isOfficial": true
+        },
+        {
+          "source": "ACPC Gujarat",
+          "headline": "Gujarat Degree Engineering Admission & Merit Process",
+          "url": "https://acpc.gujarat.gov.in/",
+          "notificationDate": "2026-12-21",
+          "lastVerifiedAt": "2026-12-21T12:10:58.856Z",
+          "isOfficial": true
+        },
+        {
+          "headline": "Who is Wasil Ayoub Kashkarie? Meet the Kashmir mechanical engineering graduate named National Youth Icon for his community service and youth leadership",
+          "url": "https://timesofindia.indiatimes.com/education/news/who-is-wasil-ayoub-kashkarie-meet-the-kashmir-mechanical-engineering-graduate-named-national-youth-icon-for-his-community-service-and-youth-leadership/articleshow/136912839.cms",
+          "notificationDate": "2026-12-21",
+          "lastVerifiedAt": "2026-12-21T12:10:55.913Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "BSEB Bihar Board Class 10 Exam Date Sheet 2027 released; check complete subject-wise timetable",
+          "url": "https://timesofindia.indiatimes.com/education/news/bseb-bihar-board-class-10-exam-date-sheet-2027-released-check-complete-subject-wise-timetable/articleshow/136918791.cms",
+          "notificationDate": "2026-12-21",
+          "lastVerifiedAt": "2026-12-21T12:10:55.913Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "CLAT UG Counselling 2027 put on hold amid answer key discrepancies; next hearing on January 7",
+          "url": "https://timesofindia.indiatimes.com/education/news/clat-ug-counselling-2027-put-on-hold-amid-answer-key-discrepancies-next-hearing-on-january-7/articleshow/136918564.cms",
+          "notificationDate": "2026-12-21",
+          "lastVerifiedAt": "2026-12-21T12:10:55.913Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "Kerala schools may introduce SOPs to identify drug use among students; child rights panel issues directions",
+          "url": "https://timesofindia.indiatimes.com/education/news/kerala-schools-may-introduce-sops-to-identify-drug-use-among-students-child-rights-panel-issues-directions/articleshow/136914023.cms",
+          "notificationDate": "2026-12-21",
+          "lastVerifiedAt": "2026-12-21T12:10:55.913Z",
+          "source": "Times of India Education",
+          "region": "India"
+        }
+      ],
+      "verifiedCount": 6
+    },
+    {
       "id": "res_1797845595372",
       "createdAt": "2026-12-21T09:33:15.372Z",
       "lastVerifiedAt": "2026-12-21T09:33:15.372Z",
@@ -3189,6 +3258,7 @@
     }
   ],
   "usedTopics": [
+    "GTU Degree Engineering Semester Study Guide: Computer, IT, Mechanical & Civil Core Tips",
     "GSEB SSC Class 10 Science & Maths Model Paper Practice and Time Management Tips",
     "GSEB Class 12 Science vs GUJCET: Master Strategy to Balance Board Descriptive Writing and Entrance Exam 50:50 Merit Weightage",
     "JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap",
@@ -3197,7 +3267,6 @@
     "Mechanical, Civil & Electrical Engineering: Core Subjects, GATE Foundation & PSU Scope",
     "Gujarat DDCET Preparation Blueprint: Syllabus Breakdown, Engineering Aptitude Strategy & Choice Filling for Direct 2nd Year (D2D) Engineering",
     "NDA, NTSE & Science Olympiads: Early Competitive Exam Foundation for School Students",
-    "GTU Degree Engineering Semester Study Guide: Computer, IT, Mechanical & Civil Core Tips",
     "ACPC Gujarat B.Tech Admissions Guide: Percentile Merit Rank Calculation, TFWS Quota & Choice-Filling Strategy",
     "NEET UG Physics 150+ Strategy: Chapter-Wise Formula Mastery, Mechanics Breakdown & Error Log System for Medical Aspirants",
     "Mastering Competency-Based Questions for CBSE Class 10 & 12: Proven Strategies for Case-Based, Assertion-Reasoning & Analytical Numericals",

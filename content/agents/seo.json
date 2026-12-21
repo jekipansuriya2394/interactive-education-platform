@@ -1,6 +1,36 @@
 {
   "audits": [
     {
+      "id": "seo_1797855061222",
+      "auditedAt": "2026-12-21T12:11:01.222Z",
+      "totalPostsAudited": 15,
+      "cannibalizationWarnings": [],
+      "missingMetaSlugs": [],
+      "recommendations": [
+        "Continue building topic clusters around GSEB/CBSE Std 8-12, JEE Main, NEET UG, GUJCET, DDCET, and GTU Engineering."
+      ],
+      "latestOptimization": {
+        "optimizedTitle": "GTU Degree Engineering Semester Study Guide: Computer, IT, Mechanical & Civil Core Tips",
+        "keywords": [
+          "gtu degree engineering study guide",
+          "gtu computer it mechanical civil",
+          "gtu exam tips"
+        ],
+        "schemaMarkup": {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "GTU Degree Engineering Semester Study Guide: Computer, IT, Mechanical & Civil Core Tips",
+          "description": "Academic guide on GTU Degree Engineering Semester Study Guide: Computer, IT, Mechanical & Civil Core Tips",
+          "author": {
+            "@type": "Organization",
+            "name": "Noble Education"
+          },
+          "datePublished": "2026-12-21T12:11:01.222Z"
+        },
+        "seoScore": 94
+      }
+    },
+    {
       "id": "seo_1797847534509",
       "auditedAt": "2026-12-21T10:05:34.509Z",
       "totalPostsAudited": 15,
@@ -858,36 +888,6 @@
             "name": "Noble Education"
           },
           "datePublished": "2026-12-09T18:14:55.843Z"
-        },
-        "seoScore": 94
-      }
-    },
-    {
-      "id": "seo_1796829339300",
-      "auditedAt": "2026-12-09T15:15:39.300Z",
-      "totalPostsAudited": 5,
-      "cannibalizationWarnings": [],
-      "missingMetaSlugs": [],
-      "recommendations": [
-        "Continue building topic clusters around GSEB/CBSE Std 8-12, JEE Main, NEET UG, GUJCET, DDCET, and GTU Engineering."
-      ],
-      "latestOptimization": {
-        "optimizedTitle": "JEE Main Physics & Chemistry: How to Avoid Negative Marking and Boost Accuracy",
-        "keywords": [
-          "jee negative marking strategy",
-          "jee mock test analysis",
-          "jee accuracy tips"
-        ],
-        "schemaMarkup": {
-          "@context": "https://schema.org",
-          "@type": "Article",
-          "headline": "JEE Main Physics & Chemistry: How to Avoid Negative Marking and Boost Accuracy",
-          "description": "Academic guide on JEE Main Physics & Chemistry: How to Avoid Negative Marking and Boost Accuracy",
-          "author": {
-            "@type": "Organization",
-            "name": "Noble Education"
-          },
-          "datePublished": "2026-12-09T15:15:39.300Z"
         },
         "seoScore": 94
       }

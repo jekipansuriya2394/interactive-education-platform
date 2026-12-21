@@ -1,5 +1,53 @@
 [
   {
+    "id": "1797855063147_9il5o",
+    "timestamp": "2026-12-21T12:11:03.147Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"content_production\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1797855063145_oaaf2",
+    "timestamp": "2026-12-21T12:11:03.145Z",
+    "level": "info",
+    "agentId": "contentPublisher",
+    "message": "Queued \"GTU Degree Engineering Semester Study Guide: Computer, IT, Mechanical & Civil Core Tips\" in Approval Centre for admin review.",
+    "meta": {}
+  },
+  {
+    "id": "1797855063134_kl845",
+    "timestamp": "2026-12-21T12:11:03.134Z",
+    "level": "info",
+    "agentId": "mediaCreator",
+    "message": "Generated educational featured image and study roadmap for \"gtu-degree-engineering-semester-study-guide-comput\".",
+    "meta": {}
+  },
+  {
+    "id": "1797855063130_bxdww",
+    "timestamp": "2026-12-21T12:11:03.130Z",
+    "level": "info",
+    "agentId": "blogWriter",
+    "message": "Generated academic article draft: \"GTU Degree Engineering Semester Study Guide: Computer, IT, Mechanical & Civil Core Tips\" (Degree Engineering).",
+    "meta": {}
+  },
+  {
+    "id": "1797855061223_nvm1e",
+    "timestamp": "2026-12-21T12:11:01.223Z",
+    "level": "info",
+    "agentId": "seoGrowth",
+    "message": "SEO audit completed across 15 articles.",
+    "meta": {}
+  },
+  {
+    "id": "1797855061219_pc9iy",
+    "timestamp": "2026-12-21T12:11:01.219Z",
+    "level": "info",
+    "agentId": "marketResearch",
+    "message": "Education research completed for \"GTU Degree Engineering Semester Study Guide: Computer, IT, Mechanical & Civil Core Tips\" (Degree Engineering).",
+    "meta": {}
+  },
+  {
     "id": "1797847534516_b8wgf",
     "timestamp": "2026-12-21T10:05:34.516Z",
     "level": "info",
@@ -1949,54 +1997,6 @@
     "level": "info",
     "agentId": "supervisor",
     "message": "Supervisor completed \"content_production\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1796734950477_uqo55",
-    "timestamp": "2026-12-08T13:02:30.477Z",
-    "level": "info",
-    "agentId": "contentPublisher",
-    "message": "Queued \"CBSE & GSEB Class 12 Physics High-Weightage Chapters, Derivations & Numericals Strategy\" in Approval Centre for admin review.",
-    "meta": {}
-  },
-  {
-    "id": "1796734950472_7megk",
-    "timestamp": "2026-12-08T13:02:30.472Z",
-    "level": "info",
-    "agentId": "mediaCreator",
-    "message": "Generated educational featured image and study roadmap for \"cbse-gseb-class-12-physics-high-weightage-chapters\".",
-    "meta": {}
-  },
-  {
-    "id": "1796734950469_e6jjm",
-    "timestamp": "2026-12-08T13:02:30.469Z",
-    "level": "info",
-    "agentId": "blogWriter",
-    "message": "Generated academic article draft: \"CBSE & GSEB Class 12 Physics High-Weightage Chapters, Derivations & Numericals Strategy\" (School Education (Std 8-12)).",
-    "meta": {}
-  },
-  {
-    "id": "1796734950396_2z99j",
-    "timestamp": "2026-12-08T13:02:30.396Z",
-    "level": "info",
-    "agentId": "seoGrowth",
-    "message": "SEO audit completed across 3 articles.",
-    "meta": {}
-  },
-  {
-    "id": "1796734950393_qikf4",
-    "timestamp": "2026-12-08T13:02:30.393Z",
-    "level": "info",
-    "agentId": "marketResearch",
-    "message": "Education research completed for \"CBSE & GSEB Class 12 Physics High-Weightage Chapters, Derivations & Numericals Strategy\" (School Education (Std 8-12)).",
-    "meta": {}
-  },
-  {
-    "id": "1796734780191_ja6qi",
-    "timestamp": "2026-12-08T12:59:40.191Z",
-    "level": "info",
-    "agentId": "websiteManager",
-    "message": "Health check completed: 100% uptime, 219ms avg latency.",
     "meta": {}
   }
 ]

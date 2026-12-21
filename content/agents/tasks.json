@@ -1,5 +1,59 @@
 [
   {
+    "id": "task_contentPublisher_1797855063139",
+    "agentId": "contentPublisher",
+    "name": "CMS Content Publishing",
+    "status": "Completed",
+    "createdAt": "2026-12-21T12:11:03.139Z",
+    "updatedAt": "2026-12-21T12:11:03.144Z",
+    "summary": "Queued \"GTU Degree Engineering Semester Study Guide: Computer, IT, Mechanical & Civil Core Tips\" in Approval Centre"
+  },
+  {
+    "id": "task_mediaCreator_1797855063130",
+    "agentId": "mediaCreator",
+    "name": "AI Educational Media & Infographic Generation",
+    "status": "Completed",
+    "createdAt": "2026-12-21T12:11:03.131Z",
+    "updatedAt": "2026-12-21T12:11:03.133Z",
+    "summary": "Generated 2 educational SVGs (gtu-degree-engineering-semester-study-guide-comput-featured.svg, gtu-degree-engineering-semester-study-guide-comput-roadmap.svg)"
+  },
+  {
+    "id": "task_blogWriter_1797855061224",
+    "agentId": "blogWriter",
+    "name": "AI Academic Blog Article Generation",
+    "status": "Completed",
+    "createdAt": "2026-12-21T12:11:01.225Z",
+    "updatedAt": "2026-12-21T12:11:03.129Z",
+    "summary": "Drafted \"GTU Degree Engineering Semester Study Guide: Computer, IT, Mechanical & Civil Core Tips\" (Degree Engineering · 2026-27)"
+  },
+  {
+    "id": "task_seoGrowth_1797855061220",
+    "agentId": "seoGrowth",
+    "name": "SEO & Growth Optimization Audit",
+    "status": "Completed",
+    "createdAt": "2026-12-21T12:11:01.220Z",
+    "updatedAt": "2026-12-21T12:11:01.223Z",
+    "summary": "Audited 15 posts (0 cannibalization alerts)"
+  },
+  {
+    "id": "task_marketResearch_1797855055768",
+    "agentId": "marketResearch",
+    "name": "Education & Exam Notification Research",
+    "status": "Completed",
+    "createdAt": "2026-12-21T12:10:55.769Z",
+    "updatedAt": "2026-12-21T12:11:01.218Z",
+    "summary": "Topic: \"GTU Degree Engineering Semester Study Guide: Computer, IT, Mechanical & Civil Core Tips\" (6 official & news sources)"
+  },
+  {
+    "id": "task_supervisor_1797855055766",
+    "agentId": "supervisor",
+    "name": "Supervisor Pipeline (content_production)",
+    "status": "Completed",
+    "createdAt": "2026-12-21T12:10:55.767Z",
+    "updatedAt": "2026-12-21T12:11:03.146Z",
+    "summary": "Completed content_production pipeline successfully"
+  },
+  {
     "id": "task_contentUpdater_1797847534511",
     "agentId": "contentUpdater",
     "name": "Outdated Content Review & Refresh",
@@ -1744,59 +1798,5 @@
     "createdAt": "2026-12-11T07:15:01.836Z",
     "updatedAt": "2026-12-11T07:15:04.108Z",
     "summary": "Completed evening_analytics pipeline successfully"
-  },
-  {
-    "id": "task_contentPublisher_1796932797525",
-    "agentId": "contentPublisher",
-    "name": "CMS Content Publishing",
-    "status": "Completed",
-    "createdAt": "2026-12-10T19:59:57.526Z",
-    "updatedAt": "2026-12-10T19:59:57.540Z",
-    "summary": "Auto-published \"ACPDC Gujarat Diploma Engineering Admission: Merit List, Choice Filling & College Selection\""
-  },
-  {
-    "id": "task_mediaCreator_1796932797521",
-    "agentId": "mediaCreator",
-    "name": "AI Educational Media & Infographic Generation",
-    "status": "Completed",
-    "createdAt": "2026-12-10T19:59:57.521Z",
-    "updatedAt": "2026-12-10T19:59:57.523Z",
-    "summary": "Generated 2 educational SVGs (acpdc-gujarat-diploma-engineering-admission-merit--featured.svg, acpdc-gujarat-diploma-engineering-admission-merit--roadmap.svg)"
-  },
-  {
-    "id": "task_blogWriter_1796932797401",
-    "agentId": "blogWriter",
-    "name": "AI Academic Blog Article Generation",
-    "status": "Completed",
-    "createdAt": "2026-12-10T19:59:57.402Z",
-    "updatedAt": "2026-12-10T19:59:57.520Z",
-    "summary": "Drafted \"ACPDC Gujarat Diploma Engineering Admission: Merit List, Choice Filling & College Selection\" (Diploma & DDCET · 2026-27)"
-  },
-  {
-    "id": "task_seoGrowth_1796932797395",
-    "agentId": "seoGrowth",
-    "name": "SEO & Growth Optimization Audit",
-    "status": "Completed",
-    "createdAt": "2026-12-10T19:59:57.397Z",
-    "updatedAt": "2026-12-10T19:59:57.400Z",
-    "summary": "Audited 8 posts (0 cannibalization alerts)"
-  },
-  {
-    "id": "task_marketResearch_1796932796501",
-    "agentId": "marketResearch",
-    "name": "Education & Exam Notification Research",
-    "status": "Completed",
-    "createdAt": "2026-12-10T19:59:56.502Z",
-    "updatedAt": "2026-12-10T19:59:57.394Z",
-    "summary": "Topic: \"ACPDC Gujarat Diploma Engineering Admission: Merit List, Choice Filling & College Selection\" (7 official & news sources)"
-  },
-  {
-    "id": "task_supervisor_1796932796499",
-    "agentId": "supervisor",
-    "name": "Supervisor Pipeline (content_production)",
-    "status": "Completed",
-    "createdAt": "2026-12-10T19:59:56.500Z",
-    "updatedAt": "2026-12-10T19:59:57.542Z",
-    "summary": "Completed content_production pipeline successfully"
   }
 ]
