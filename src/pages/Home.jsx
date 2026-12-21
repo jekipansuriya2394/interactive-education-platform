@@ -684,12 +684,13 @@ export default function Home() {
                     </div>
                   </div>
 
-                  {/* 2. 100% CRISP UNTOUCHED STUDENT PHOTO */}
-                  <div className="relative h-60 w-full flex-shrink-0 overflow-hidden bg-slate-900">
+                  {/* 2. FULL PORTRAIT STUDENT PHOTO (NO CROPPING ON ANY SCREEN) */}
+                  <div className="relative aspect-[3/4] w-full flex-shrink-0 overflow-hidden bg-gradient-to-b from-[#EEF2F7] to-[#E2E8F0] flex items-center justify-center">
                     <img 
                       src={studentPhoto} 
                       alt={item.name} 
-                      className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
+                      loading="lazy"
+                      className="w-full h-full object-contain object-center group-hover:scale-105 transition-transform duration-500"
                       onError={(e) => { e.target.src = fallbackPhotos[idx % fallbackPhotos.length]; }}
                     />
                     {isVid && (

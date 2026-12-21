@@ -190,7 +190,7 @@ export default function Results() {
                   </div>
 
                   {/* School Student Ranker Cards Grid */}
-                  <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                  <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 sm:gap-8">
                     {students.map((item, idx) => {
                       const isVid = item.mediaType === 'video' || !!item.videoUrl || isVideoMedia(item);
                       const photoUrl = (item.image || item.videoUrl) ? getEmbedImageUrl(item.image || item.videoUrl) : null;
@@ -220,13 +220,14 @@ export default function Results() {
                               </div>
                             </div>
 
-                            {/* 2. PURE 100% UNTOUCHED PHOTO CONTAINER */}
-                            <div className="relative h-72 sm:h-80 w-full overflow-hidden bg-slate-900 border-b border-slate-100">
+                            {/* 2. FULL PORTRAIT PHOTO CONTAINER (NO CROPPING ON ANY SCREEN) */}
+                            <div className="relative aspect-[3/4] w-full overflow-hidden bg-gradient-to-b from-[#EEF2F7] to-[#E2E8F0] border-b border-slate-100 flex items-center justify-center">
                               {photoUrl ? (
                                 <img
                                   src={photoUrl}
                                   alt={item.name}
-                                  className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
+                                  loading="lazy"
+                                  className="w-full h-full object-contain object-center group-hover:scale-105 transition-transform duration-700"
                                   onError={(e) => { e.target.style.display = 'none'; if (e.target.nextSibling) e.target.nextSibling.style.display = 'flex'; }}
                                 />
                               ) : null}
