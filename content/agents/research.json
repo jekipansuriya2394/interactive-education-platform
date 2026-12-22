@@ -1,6 +1,75 @@
 {
   "reports": [
     {
+      "id": "res_1797940919532",
+      "createdAt": "2026-12-22T12:01:59.532Z",
+      "lastVerifiedAt": "2026-12-22T12:01:59.532Z",
+      "recommendedTopic": "GUJCET & ACPC Engineering Admission Process: Syllabus, Pattern & Counselling Guide",
+      "category": "GUJCET",
+      "contentType": "Admission Updates",
+      "examYear": "2026-27",
+      "keywords": [
+        "gujcet exam pattern syllabus",
+        "acpc gujarat counselling",
+        "gujarat engineering admission"
+      ],
+      "educationalAngles": [
+        "Structured syllabus & concept breakdown for GUJCET (2026-27)",
+        "Official verification steps, important question areas, and common student mistakes to avoid"
+      ],
+      "sources": [
+        {
+          "source": "GUJCET GSEB Portal",
+          "headline": "GUJCET Official Registration & Exam Updates",
+          "url": "https://gujcet.gseb.org/",
+          "notificationDate": "2026-12-22",
+          "lastVerifiedAt": "2026-12-22T12:01:59.040Z",
+          "isOfficial": true
+        },
+        {
+          "source": "ACPC Gujarat",
+          "headline": "ACPC Degree Engineering & Pharmacy Admissions",
+          "url": "https://acpc.gujarat.gov.in/",
+          "notificationDate": "2026-12-22",
+          "lastVerifiedAt": "2026-12-22T12:01:59.040Z",
+          "isOfficial": true
+        },
+        {
+          "headline": "Meet Kaushik Katta, the Indian-origin Florida high school student selected among 111 candidates from over 3,000 applicants for NASA's prestigious Earth and space science internship programme",
+          "url": "https://timesofindia.indiatimes.com/education/news/meet-kaushik-katta-the-indian-origin-florida-high-school-student-selected-among-111-candidates-from-over-3000-applicants-for-nasas-prestigious-earth-and-space-science-internship-programme/articleshow/136941917.cms",
+          "notificationDate": "2026-12-22",
+          "lastVerifiedAt": "2026-12-22T11:56:58.412Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "CBSE reportedly scraps two-level Class 10 Mathematics scheme, new assessment structure to replace Basic and Standard Maths",
+          "url": "https://timesofindia.indiatimes.com/education/news/cbse-reportedly-scraps-two-level-class-10-mathematics-scheme-new-assessment-structure-to-replace-basic-and-standard-maths/articleshow/136948146.cms",
+          "notificationDate": "2026-12-22",
+          "lastVerifiedAt": "2026-12-22T11:56:58.412Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "Meet Nidhi Sarin, the Indian energy and climate policy expert appointed to lead the University of Chicago's India programme on sustainable growth and clean energy transition",
+          "url": "https://timesofindia.indiatimes.com/education/news/meet-nidhi-sarin-the-indian-energy-and-climate-policy-expert-appointed-to-lead-the-university-of-chicagos-india-programme-on-sustainable-growth-and-clean-energy-transition/articleshow/136943593.cms",
+          "notificationDate": "2026-12-22",
+          "lastVerifiedAt": "2026-12-22T11:56:58.412Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "Meet Andhra University professor M. James Stephen, recipient of Bharat Gaurav Puraskar 2026 for contributions to education, technological innovation, digital inclusion and social development",
+          "url": "https://timesofindia.indiatimes.com/education/news/meet-andhra-university-professor-m-james-stephen-recipient-of-bharat-gaurav-puraskar-2026-for-contributions-to-education-technological-innovation-digital-inclusion-and-social-development/articleshow/136946975.cms",
+          "notificationDate": "2026-12-22",
+          "lastVerifiedAt": "2026-12-22T11:56:58.412Z",
+          "source": "Times of India Education",
+          "region": "India"
+        }
+      ],
+      "verifiedCount": 6
+    },
+    {
       "id": "res_1797931501902",
       "createdAt": "2026-12-22T09:25:01.902Z",
       "lastVerifiedAt": "2026-12-22T09:25:01.902Z",
@@ -3331,6 +3400,7 @@
     }
   ],
   "usedTopics": [
+    "GUJCET & ACPC Engineering Admission Process: Syllabus, Pattern & Counselling Guide",
     "NATA & JEE Main Paper 2 Architecture Blueprint: Aptitude Scoring, Drawing Section Techniques & Top B.Arch Admissions",
     "GTU Degree Engineering Semester Study Guide: Computer, IT, Mechanical & Civil Core Tips",
     "GSEB SSC Class 10 Science & Maths Model Paper Practice and Time Management Tips",
@@ -3362,7 +3432,6 @@
     "CUET UG, BITSAT, VITEEE & IISER Aptitude Test: Complete Guide to Major Indian Entrance Exams",
     "NCERT Class 8, 9 & 10 Science and Mathematics Foundation Guide for Board & Olympiad Success",
     "DDCET & Gujarat Diploma-to-Degree Engineering Lateral Entry: Syllabus & Preparation Guide",
-    "GUJCET & ACPC Engineering Admission Process: Syllabus, Pattern & Counselling Guide",
     "NEET UG Biology, Physics & Chemistry NCERT-Focused Preparation Guide",
     "GSEB & CBSE Class 10 and 12 Board Exam Preparation Strategy & Subject-Wise Study Plan"
   ]
