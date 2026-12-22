@@ -1,5 +1,29 @@
 [
   {
+    "id": "1797931501913_e2gqa",
+    "timestamp": "2026-12-22T09:25:01.913Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"morning_research\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1797931501911_65t93",
+    "timestamp": "2026-12-22T09:25:01.911Z",
+    "level": "info",
+    "agentId": "seoGrowth",
+    "message": "SEO audit completed across 12 articles.",
+    "meta": {}
+  },
+  {
+    "id": "1797931501906_qy838",
+    "timestamp": "2026-12-22T09:25:01.906Z",
+    "level": "info",
+    "agentId": "marketResearch",
+    "message": "Education research completed for \"NATA & JEE Main Paper 2 Architecture Blueprint: Aptitude Scoring, Drawing Section Techniques & Top B.Arch Admissions\" (Competitive Exams).",
+    "meta": {}
+  },
+  {
     "id": "1797921120204_84bnr",
     "timestamp": "2026-12-22T06:32:00.204Z",
     "level": "info",

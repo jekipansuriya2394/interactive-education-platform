@@ -1,6 +1,79 @@
 {
   "reports": [
     {
+      "id": "res_1797931501902",
+      "createdAt": "2026-12-22T09:25:01.902Z",
+      "lastVerifiedAt": "2026-12-22T09:25:01.902Z",
+      "recommendedTopic": "NATA & JEE Main Paper 2 Architecture Blueprint: Aptitude Scoring, Drawing Section Techniques & Top B.Arch Admissions",
+      "category": "Competitive Exams",
+      "contentType": "Comprehensive Guide & Exam Strategy",
+      "examYear": "2026-27",
+      "keywords": [
+        "NATA 2026",
+        "JEE Main Paper 2",
+        "B.Arch Admissions",
+        "Architectural Aptitude",
+        "Perspective Drawing Tips",
+        "CEPT University",
+        "SPA Cutoffs"
+      ],
+      "educationalAngles": [
+        "Structured syllabus & concept breakdown for Competitive Exams (2026-27)",
+        "Official verification steps, important question areas, and common student mistakes to avoid"
+      ],
+      "sources": [
+        {
+          "source": "NTA CUET Portal",
+          "headline": "CUET UG & PG Official Entrance Updates",
+          "url": "https://www.nta.ac.in/",
+          "notificationDate": "2026-12-22",
+          "lastVerifiedAt": "2026-12-22T09:23:17.042Z",
+          "isOfficial": true
+        },
+        {
+          "source": "Ministry of Education",
+          "headline": "Ministry of Education National Exam & Scholarship Notices",
+          "url": "https://www.education.gov.in/",
+          "notificationDate": "2026-12-22",
+          "lastVerifiedAt": "2026-12-22T09:23:17.042Z",
+          "isOfficial": true
+        },
+        {
+          "headline": "Bihar schools shift to online classes amid cold wave: Check new timings and arrangements for students",
+          "url": "https://timesofindia.indiatimes.com/education/news/bihar-schools-shift-to-online-classes-amid-cold-wave-check-new-timings-and-arrangements-for-students/articleshow/136943967.cms",
+          "notificationDate": "2026-12-22",
+          "lastVerifiedAt": "2026-12-22T09:21:53.082Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "Dr Mohan Manghnani: From Refugee Roots to a Life of Service",
+          "url": "https://timesofindia.indiatimes.com/education/news/dr-mohan-manghnani-from-refugee-roots-to-a-life-of-service/articleshow/136942995.cms",
+          "notificationDate": "2026-12-22",
+          "lastVerifiedAt": "2026-12-22T09:21:53.082Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "National Mathematics Day 2026: Ramanujan's lost progress reports reveal what the legendary mathematician wrote before leaving India for Cambridge",
+          "url": "https://timesofindia.indiatimes.com/education/news/national-mathematics-day-2026-ramanujans-lost-progress-reports-reveal-what-the-legendary-mathematician-wrote-before-leaving-india-for-cambridge/articleshow/136942427.cms",
+          "notificationDate": "2026-12-22",
+          "lastVerifiedAt": "2026-12-22T09:21:53.082Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "Beyond academics: Rajasthan youth roundtable encourages young people to explore AI-based farming, innovation and public health initiatives for a sustainable future",
+          "url": "https://timesofindia.indiatimes.com/education/news/beyond-academics-rajasthan-youth-roundtable-encourages-young-people-to-explore-ai-based-farming-innovation-and-public-health-initiatives-for-a-sustainable-future/articleshow/136940530.cms",
+          "notificationDate": "2026-12-22",
+          "lastVerifiedAt": "2026-12-22T09:21:53.082Z",
+          "source": "Times of India Education",
+          "region": "India"
+        }
+      ],
+      "verifiedCount": 6
+    },
+    {
       "id": "res_1797855061216",
       "createdAt": "2026-12-21T12:11:01.216Z",
       "lastVerifiedAt": "2026-12-21T12:11:01.216Z",
@@ -3258,6 +3331,7 @@
     }
   ],
   "usedTopics": [
+    "NATA & JEE Main Paper 2 Architecture Blueprint: Aptitude Scoring, Drawing Section Techniques & Top B.Arch Admissions",
     "GTU Degree Engineering Semester Study Guide: Computer, IT, Mechanical & Civil Core Tips",
     "GSEB SSC Class 10 Science & Maths Model Paper Practice and Time Management Tips",
     "GSEB Class 12 Science vs GUJCET: Master Strategy to Balance Board Descriptive Writing and Entrance Exam 50:50 Merit Weightage",

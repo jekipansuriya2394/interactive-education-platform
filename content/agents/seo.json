@@ -1,6 +1,40 @@
 {
   "audits": [
     {
+      "id": "seo_1797931501909",
+      "auditedAt": "2026-12-22T09:25:01.909Z",
+      "totalPostsAudited": 12,
+      "cannibalizationWarnings": [],
+      "missingMetaSlugs": [],
+      "recommendations": [
+        "Continue building topic clusters around GSEB/CBSE Std 8-12, JEE Main, NEET UG, GUJCET, DDCET, and GTU Engineering."
+      ],
+      "latestOptimization": {
+        "optimizedTitle": "NATA & JEE Main Paper 2 Architecture Blueprint: Aptitude Scoring, Drawing Section Techniques & Top B.Arch Admissions",
+        "keywords": [
+          "NATA 2026",
+          "JEE Main Paper 2",
+          "B.Arch Admissions",
+          "Architectural Aptitude",
+          "Perspective Drawing Tips",
+          "CEPT University",
+          "SPA Cutoffs"
+        ],
+        "schemaMarkup": {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "NATA & JEE Main Paper 2 Architecture Blueprint: Aptitude Scoring, Drawing Section Techniques & Top B.Arch Admissions",
+          "description": "Academic guide on NATA & JEE Main Paper 2 Architecture Blueprint: Aptitude Scoring, Drawing Section Techniques & Top B.Arch Admissions",
+          "author": {
+            "@type": "Organization",
+            "name": "Noble Education"
+          },
+          "datePublished": "2026-12-22T09:25:01.909Z"
+        },
+        "seoScore": 94
+      }
+    },
+    {
       "id": "seo_1797855061222",
       "auditedAt": "2026-12-21T12:11:01.222Z",
       "totalPostsAudited": 15,
@@ -861,42 +895,9 @@
         },
         "seoScore": 94
       }
-    },
-    {
-      "id": "seo_1796840095843",
-      "auditedAt": "2026-12-09T18:14:55.843Z",
-      "totalPostsAudited": 5,
-      "cannibalizationWarnings": [],
-      "missingMetaSlugs": [],
-      "recommendations": [
-        "Continue building topic clusters around GSEB/CBSE Std 8-12, JEE Main, NEET UG, GUJCET, DDCET, and GTU Engineering."
-      ],
-      "latestOptimization": {
-        "optimizedTitle": "NEET UG Biology Line-by-Line NCERT Mastery: Botany & Zoology High-Yield Topics",
-        "keywords": [
-          "neet biology ncert line by line",
-          "neet botany zoology weightage",
-          "neet 340+ biology"
-        ],
-        "schemaMarkup": {
-          "@context": "https://schema.org",
-          "@type": "Article",
-          "headline": "NEET UG Biology Line-by-Line NCERT Mastery: Botany & Zoology High-Yield Topics",
-          "description": "Academic guide on NEET UG Biology Line-by-Line NCERT Mastery: Botany & Zoology High-Yield Topics",
-          "author": {
-            "@type": "Organization",
-            "name": "Noble Education"
-          },
-          "datePublished": "2026-12-09T18:14:55.843Z"
-        },
-        "seoScore": 94
-      }
     }
   ],
   "keywordsTracked": [
-    "acpc gujarat admission",
-    "neet ug alternative careers",
-    "competitive exams school",
     "computer engineering roadmap",
     "gseb ssc time table 2027",
     "gtu diploma semester exam",
