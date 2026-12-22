@@ -1,10 +1,10 @@
 {
   "latest": {
-    "id": "health_1797965007798",
-    "checkedAt": "2026-12-22T18:43:27.799Z",
+    "id": "health_1797971366069",
+    "checkedAt": "2026-12-22T20:29:26.069Z",
     "baseUrl": "https://nobleedu.in",
     "uptimePct": 100,
-    "avgLatencyMs": 270,
+    "avgLatencyMs": 132,
     "routesChecked": 7,
     "routesHealthy": 7,
     "checks": [
@@ -12,7 +12,7 @@
         "url": "https://nobleedu.in/",
         "status": 200,
         "ok": true,
-        "latencyMs": 444,
+        "latencyMs": 228,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
@@ -25,7 +25,7 @@
         "url": "https://nobleedu.in/about",
         "status": 200,
         "ok": true,
-        "latencyMs": 298,
+        "latencyMs": 166,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
@@ -38,7 +38,7 @@
         "url": "https://nobleedu.in/courses",
         "status": 200,
         "ok": true,
-        "latencyMs": 217,
+        "latencyMs": 124,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
@@ -51,7 +51,7 @@
         "url": "https://nobleedu.in/gallery",
         "status": 200,
         "ok": true,
-        "latencyMs": 220,
+        "latencyMs": 121,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
@@ -64,7 +64,7 @@
         "url": "https://nobleedu.in/blog",
         "status": 200,
         "ok": true,
-        "latencyMs": 239,
+        "latencyMs": 105,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
@@ -77,7 +77,7 @@
         "url": "https://nobleedu.in/results",
         "status": 200,
         "ok": true,
-        "latencyMs": 246,
+        "latencyMs": 95,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
@@ -90,7 +90,7 @@
         "url": "https://nobleedu.in/contact",
         "status": 200,
         "ok": true,
-        "latencyMs": 227,
+        "latencyMs": 85,
         "hasViewport": true,
         "hasTitle": true,
         "headers": {
@@ -114,6 +114,120 @@
     ]
   },
   "history": [
+    {
+      "id": "health_1797971366069",
+      "checkedAt": "2026-12-22T20:29:26.069Z",
+      "baseUrl": "https://nobleedu.in",
+      "uptimePct": 100,
+      "avgLatencyMs": 132,
+      "routesChecked": 7,
+      "routesHealthy": 7,
+      "checks": [
+        {
+          "url": "https://nobleedu.in/",
+          "status": 200,
+          "ok": true,
+          "latencyMs": 228,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": "max-age=600"
+          }
+        },
+        {
+          "url": "https://nobleedu.in/about",
+          "status": 200,
+          "ok": true,
+          "latencyMs": 166,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": "max-age=600"
+          }
+        },
+        {
+          "url": "https://nobleedu.in/courses",
+          "status": 200,
+          "ok": true,
+          "latencyMs": 124,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": "max-age=600"
+          }
+        },
+        {
+          "url": "https://nobleedu.in/gallery",
+          "status": 200,
+          "ok": true,
+          "latencyMs": 121,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": "max-age=600"
+          }
+        },
+        {
+          "url": "https://nobleedu.in/blog",
+          "status": 200,
+          "ok": true,
+          "latencyMs": 105,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": "max-age=600"
+          }
+        },
+        {
+          "url": "https://nobleedu.in/results",
+          "status": 200,
+          "ok": true,
+          "latencyMs": 95,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": "max-age=600"
+          }
+        },
+        {
+          "url": "https://nobleedu.in/contact",
+          "status": 200,
+          "ok": true,
+          "latencyMs": 85,
+          "hasViewport": true,
+          "hasTitle": true,
+          "headers": {
+            "xFrameOptions": null,
+            "contentType": "text/html; charset=utf-8",
+            "cacheControl": "max-age=600"
+          }
+        }
+      ],
+      "contentHealth": {
+        "totalBlogPosts": 12,
+        "outdatedCount": 1,
+        "brokenLocalMedia": [],
+        "mobileReady": true,
+        "recommendations": [
+          "1 blog post(s) have not been reviewed in 90+ days; schedule Content Update Agent."
+        ]
+      },
+      "recommendations": [
+        "1 blog post(s) have not been reviewed in 90+ days; schedule Content Update Agent."
+      ]
+    },
     {
       "id": "health_1797965007798",
       "checkedAt": "2026-12-22T18:43:27.799Z",
@@ -3306,116 +3420,6 @@
           "status": 200,
           "ok": true,
           "latencyMs": 136,
-          "hasViewport": true,
-          "hasTitle": true,
-          "headers": {
-            "xFrameOptions": null,
-            "contentType": "text/html; charset=utf-8",
-            "cacheControl": "max-age=600"
-          }
-        }
-      ],
-      "contentHealth": {
-        "totalBlogPosts": 14,
-        "outdatedCount": 0,
-        "brokenLocalMedia": [],
-        "mobileReady": true,
-        "recommendations": []
-      },
-      "recommendations": []
-    },
-    {
-      "id": "health_1797385943941",
-      "checkedAt": "2026-12-16T01:52:23.941Z",
-      "baseUrl": "https://nobleedu.in",
-      "uptimePct": 100,
-      "avgLatencyMs": 238,
-      "routesChecked": 7,
-      "routesHealthy": 7,
-      "checks": [
-        {
-          "url": "https://nobleedu.in/",
-          "status": 200,
-          "ok": true,
-          "latencyMs": 459,
-          "hasViewport": true,
-          "hasTitle": true,
-          "headers": {
-            "xFrameOptions": null,
-            "contentType": "text/html; charset=utf-8",
-            "cacheControl": "max-age=600"
-          }
-        },
-        {
-          "url": "https://nobleedu.in/about",
-          "status": 200,
-          "ok": true,
-          "latencyMs": 284,
-          "hasViewport": true,
-          "hasTitle": true,
-          "headers": {
-            "xFrameOptions": null,
-            "contentType": "text/html; charset=utf-8",
-            "cacheControl": "max-age=600"
-          }
-        },
-        {
-          "url": "https://nobleedu.in/courses",
-          "status": 200,
-          "ok": true,
-          "latencyMs": 174,
-          "hasViewport": true,
-          "hasTitle": true,
-          "headers": {
-            "xFrameOptions": null,
-            "contentType": "text/html; charset=utf-8",
-            "cacheControl": "max-age=600"
-          }
-        },
-        {
-          "url": "https://nobleedu.in/gallery",
-          "status": 200,
-          "ok": true,
-          "latencyMs": 203,
-          "hasViewport": true,
-          "hasTitle": true,
-          "headers": {
-            "xFrameOptions": null,
-            "contentType": "text/html; charset=utf-8",
-            "cacheControl": "max-age=600"
-          }
-        },
-        {
-          "url": "https://nobleedu.in/blog",
-          "status": 200,
-          "ok": true,
-          "latencyMs": 200,
-          "hasViewport": true,
-          "hasTitle": true,
-          "headers": {
-            "xFrameOptions": null,
-            "contentType": "text/html; charset=utf-8",
-            "cacheControl": "max-age=600"
-          }
-        },
-        {
-          "url": "https://nobleedu.in/results",
-          "status": 200,
-          "ok": true,
-          "latencyMs": 168,
-          "hasViewport": true,
-          "hasTitle": true,
-          "headers": {
-            "xFrameOptions": null,
-            "contentType": "text/html; charset=utf-8",
-            "cacheControl": "max-age=600"
-          }
-        },
-        {
-          "url": "https://nobleedu.in/contact",
-          "status": 200,
-          "ok": true,
-          "latencyMs": 177,
           "hasViewport": true,
           "hasTitle": true,
           "headers": {
