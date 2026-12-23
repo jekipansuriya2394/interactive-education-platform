@@ -1,6 +1,78 @@
 {
   "reports": [
     {
+      "id": "res_1798026715484",
+      "createdAt": "2026-12-23T11:51:55.484Z",
+      "lastVerifiedAt": "2026-12-23T11:51:55.484Z",
+      "recommendedTopic": "Gujarat ACPC B.Pharm & D.Pharm Admission Blueprint: Eligibility Criteria, GUJCET Merit Calculation, Top Pharmacy Colleges & Choice-Filling Guide",
+      "category": "GUJCET",
+      "contentType": "Comprehensive Admission Guide & College Selection Strategy",
+      "examYear": "2026-27",
+      "keywords": [
+        "ACPC Pharmacy Admission",
+        "GUJCET B.Pharm Cutoff",
+        "Gujarat D.Pharm Admission",
+        "ACPC Choice Filling Pharmacy",
+        "Pharmacy Merit Rank Gujarat",
+        "PCI Approved Colleges Gujarat"
+      ],
+      "educationalAngles": [
+        "Structured syllabus & concept breakdown for GUJCET (2026-27)",
+        "Official verification steps, important question areas, and common student mistakes to avoid"
+      ],
+      "sources": [
+        {
+          "source": "GUJCET GSEB Portal",
+          "headline": "GUJCET Official Registration & Exam Updates",
+          "url": "https://gujcet.gseb.org/",
+          "notificationDate": "2026-12-23",
+          "lastVerifiedAt": "2026-12-23T11:46:54.712Z",
+          "isOfficial": true
+        },
+        {
+          "source": "ACPC Gujarat",
+          "headline": "ACPC Degree Engineering & Pharmacy Admissions",
+          "url": "https://acpc.gujarat.gov.in/",
+          "notificationDate": "2026-12-23",
+          "lastVerifiedAt": "2026-12-23T11:46:54.712Z",
+          "isOfficial": true
+        },
+        {
+          "headline": "Meet Anusha Chakraborty and Charvi Deorah: The two Indian-origin teenagers who won first and second place in Virginia’s inaugural high school poetry contest",
+          "url": "https://timesofindia.indiatimes.com/education/news/meet-anusha-chakraborty-and-charvi-deorah-the-two-indian-origin-teenagers-who-won-first-and-second-place-in-virginias-inaugural-high-school-poetry-contest/articleshow/136978429.cms",
+          "notificationDate": "2026-12-23",
+          "lastVerifiedAt": "2026-12-23T11:44:17.057Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "Haryana HBSE D.El.Ed result 2026 declared, check batch-wise pass percentages and reappear application dates",
+          "url": "https://timesofindia.indiatimes.com/education/news/haryana-hbse-d-el-ed-result-2026-declared-check-batch-wise-pass-percentages-and-reappear-application-dates/articleshow/136980901.cms",
+          "notificationDate": "2026-12-23",
+          "lastVerifiedAt": "2026-12-23T11:44:17.057Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "BPSC 72nd CCE prelims 2027 to be held on January 17; admit card expected to be released soon",
+          "url": "https://timesofindia.indiatimes.com/education/news/bpsc-72nd-cce-prelims-2027-to-be-held-on-january-17-admit-card-expected-to-be-released-soon/articleshow/136979749.cms",
+          "notificationDate": "2026-12-23",
+          "lastVerifiedAt": "2026-12-23T11:44:17.057Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "CAT 2026 toppers: 3 female candidates among 12 to score 100 percentile; engineering candidates dominate top ranks",
+          "url": "https://timesofindia.indiatimes.com/education/news/cat-2026-toppers-3-female-candidates-among-12-to-score-100-percentile-engineering-candidates-dominate-top-ranks/articleshow/136978784.cms",
+          "notificationDate": "2026-12-23",
+          "lastVerifiedAt": "2026-12-23T11:44:17.057Z",
+          "source": "Times of India Education",
+          "region": "India"
+        }
+      ],
+      "verifiedCount": 6
+    },
+    {
       "id": "res_1798016307648",
       "createdAt": "2026-12-23T08:58:27.648Z",
       "lastVerifiedAt": "2026-12-23T08:58:27.648Z",
@@ -3477,6 +3549,7 @@
     }
   ],
   "usedTopics": [
+    "Gujarat ACPC B.Pharm & D.Pharm Admission Blueprint: Eligibility Criteria, GUJCET Merit Calculation, Top Pharmacy Colleges & Choice-Filling Guide",
     "GSEB SSC Class 10 Science & Maths Model Paper Practice and Time Management Tips",
     "GUJCET & ACPC Engineering Admission Process: Syllabus, Pattern & Counselling Guide",
     "NATA & JEE Main Paper 2 Architecture Blueprint: Aptitude Scoring, Drawing Section Techniques & Top B.Arch Admissions",

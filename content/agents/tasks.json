@@ -1,5 +1,59 @@
 [
   {
+    "id": "task_contentPublisher_1798026894673",
+    "agentId": "contentPublisher",
+    "name": "CMS Content Publishing",
+    "status": "Completed",
+    "createdAt": "2026-12-23T11:54:54.674Z",
+    "updatedAt": "2026-12-23T11:54:54.677Z",
+    "summary": "Queued \"Gujarat ACPC B.Pharm & D.Pharm Admission Blueprint 2026-27: Merit Calculation, Cutoffs, and Choice-Filling Strategy\" in Approval Centre"
+  },
+  {
+    "id": "task_mediaCreator_1798026894662",
+    "agentId": "mediaCreator",
+    "name": "AI Educational Media & Infographic Generation",
+    "status": "Completed",
+    "createdAt": "2026-12-23T11:54:54.663Z",
+    "updatedAt": "2026-12-23T11:54:54.665Z",
+    "summary": "Generated 2 educational SVGs (acpc-gujarat-bpharm-dpharm-admission-guide-featured.svg, acpc-gujarat-bpharm-dpharm-admission-guide-roadmap.svg)"
+  },
+  {
+    "id": "task_blogWriter_1798026715492",
+    "agentId": "blogWriter",
+    "name": "AI Academic Blog Article Generation",
+    "status": "Completed",
+    "createdAt": "2026-12-23T11:51:55.493Z",
+    "updatedAt": "2026-12-23T11:54:54.660Z",
+    "summary": "Drafted \"Gujarat ACPC B.Pharm & D.Pharm Admission Blueprint 2026-27: Merit Calculation, Cutoffs, and Choice-Filling Strategy\" (GUJCET · 2026-27)"
+  },
+  {
+    "id": "task_seoGrowth_1798026715488",
+    "agentId": "seoGrowth",
+    "name": "SEO & Growth Optimization Audit",
+    "status": "Completed",
+    "createdAt": "2026-12-23T11:51:55.489Z",
+    "updatedAt": "2026-12-23T11:51:55.491Z",
+    "summary": "Audited 12 posts (0 cannibalization alerts)"
+  },
+  {
+    "id": "task_marketResearch_1798026256331",
+    "agentId": "marketResearch",
+    "name": "Education & Exam Notification Research",
+    "status": "Completed",
+    "createdAt": "2026-12-23T11:44:16.381Z",
+    "updatedAt": "2026-12-23T11:51:55.486Z",
+    "summary": "Topic: \"Gujarat ACPC B.Pharm & D.Pharm Admission Blueprint: Eligibility Criteria, GUJCET Merit Calculation, Top Pharmacy Colleges & Choice-Filling Guide\" (6 official & news sources)"
+  },
+  {
+    "id": "task_supervisor_1798026256328",
+    "agentId": "supervisor",
+    "name": "Supervisor Pipeline (content_production)",
+    "status": "Completed",
+    "createdAt": "2026-12-23T11:44:16.329Z",
+    "updatedAt": "2026-12-23T11:54:54.680Z",
+    "summary": "Completed content_production pipeline successfully"
+  },
+  {
     "id": "task_seoGrowth_1798016307652",
     "agentId": "seoGrowth",
     "name": "SEO & Growth Optimization Audit",
@@ -1744,59 +1798,5 @@
     "createdAt": "2026-12-12T07:11:17.471Z",
     "updatedAt": "2026-12-12T07:11:20.276Z",
     "summary": "Completed evening_analytics pipeline successfully"
-  },
-  {
-    "id": "task_websiteManager_1797051732209",
-    "agentId": "websiteManager",
-    "name": "24/7 Website Health & Technical Audit",
-    "status": "Completed",
-    "createdAt": "2026-12-12T05:02:12.209Z",
-    "updatedAt": "2026-12-12T05:02:13.988Z",
-    "summary": "100% uptime across 7 routes (252ms avg)"
-  },
-  {
-    "id": "task_supervisor_1797051732206",
-    "agentId": "supervisor",
-    "name": "Supervisor Pipeline (monitoring_24x7)",
-    "status": "Completed",
-    "createdAt": "2026-12-12T05:02:12.207Z",
-    "updatedAt": "2026-12-12T05:02:13.990Z",
-    "summary": "Completed monitoring_24x7 pipeline successfully"
-  },
-  {
-    "id": "task_contentPublisher_1797023748763",
-    "agentId": "contentPublisher",
-    "name": "CMS Content Publishing",
-    "status": "Completed",
-    "createdAt": "2026-12-11T21:15:48.763Z",
-    "updatedAt": "2026-12-11T21:15:48.767Z",
-    "summary": "Queued \"NDA, NTSE & Science Olympiad Foundation: Early Competitive Exam Guide for Classes 8 to 12\" in Approval Centre"
-  },
-  {
-    "id": "task_mediaCreator_1797023748755",
-    "agentId": "mediaCreator",
-    "name": "AI Educational Media & Infographic Generation",
-    "status": "Completed",
-    "createdAt": "2026-12-11T21:15:48.755Z",
-    "updatedAt": "2026-12-11T21:15:48.759Z",
-    "summary": "Generated 2 educational SVGs (nda-ntse-science-olympiad-early-foundation-school--featured.svg, nda-ntse-science-olympiad-early-foundation-school--roadmap.svg)"
-  },
-  {
-    "id": "task_blogWriter_1797023680186",
-    "agentId": "blogWriter",
-    "name": "AI Academic Blog Article Generation",
-    "status": "Completed",
-    "createdAt": "2026-12-11T21:14:40.186Z",
-    "updatedAt": "2026-12-11T21:15:48.753Z",
-    "summary": "Drafted \"NDA, NTSE & Science Olympiad Foundation: Early Competitive Exam Guide for Classes 8 to 12\" (Competitive Exams · 2026-27)"
-  },
-  {
-    "id": "task_seoGrowth_1797023680181",
-    "agentId": "seoGrowth",
-    "name": "SEO & Growth Optimization Audit",
-    "status": "Completed",
-    "createdAt": "2026-12-11T21:14:40.182Z",
-    "updatedAt": "2026-12-11T21:14:40.184Z",
-    "summary": "Audited 12 posts (0 cannibalization alerts)"
   }
 ]
