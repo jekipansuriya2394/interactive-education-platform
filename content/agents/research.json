@@ -1,6 +1,83 @@
 {
   "reports": [
     {
+      "id": "res_1798016307648",
+      "createdAt": "2026-12-23T08:58:27.648Z",
+      "lastVerifiedAt": "2026-12-23T08:58:27.648Z",
+      "recommendedTopic": "GSEB SSC Class 10 Science & Maths Model Paper Practice and Time Management Tips",
+      "category": "School Education (Std 8-12)",
+      "contentType": "Exam Preparation Guides",
+      "examYear": "2026-27",
+      "keywords": [
+        "gseb ssc class 10 maths",
+        "class 10 science model paper",
+        "board time management"
+      ],
+      "educationalAngles": [
+        "Structured syllabus & concept breakdown for School Education (Std 8-12) (2026-27)",
+        "Official verification steps, important question areas, and common student mistakes to avoid"
+      ],
+      "sources": [
+        {
+          "source": "NCERT Official Portal",
+          "headline": "NCERT Textbooks, Syllabus & Curriculum Updates",
+          "url": "https://ncert.nic.in/",
+          "notificationDate": "2026-12-23",
+          "lastVerifiedAt": "2026-12-23T08:58:24.218Z",
+          "isOfficial": true
+        },
+        {
+          "source": "CBSE Official Portal",
+          "headline": "CBSE Academic Circulars & Board Exam Updates",
+          "url": "https://www.cbse.gov.in/",
+          "notificationDate": "2026-12-23",
+          "lastVerifiedAt": "2026-12-23T08:58:24.218Z",
+          "isOfficial": true
+        },
+        {
+          "source": "GSEB Official Portal",
+          "headline": "Gujarat Secondary & Higher Secondary Education Board",
+          "url": "https://www.gseb.org/",
+          "notificationDate": "2026-12-23",
+          "lastVerifiedAt": "2026-12-23T08:58:24.218Z",
+          "isOfficial": true
+        },
+        {
+          "headline": "CTET December 2026 answer key, response sheet to be released soon at ctet.nic.in; check steps to download",
+          "url": "https://timesofindia.indiatimes.com/education/news/ctet-december-2026-answer-key-response-sheet-to-be-released-soon-at-ctet-nic-in-check-steps-to-download/articleshow/136975239.cms",
+          "notificationDate": "2026-12-23",
+          "lastVerifiedAt": "2026-12-23T08:58:15.579Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "NABARD Grade A recruitment 2027: Registration begins for Assistant Manager posts; check direct link to apply",
+          "url": "https://timesofindia.indiatimes.com/education/news/nabard-grade-a-recruitment-2027-registration-begins-for-assistant-manager-posts-check-direct-link-to-apply/articleshow/136973121.cms",
+          "notificationDate": "2026-12-23",
+          "lastVerifiedAt": "2026-12-23T08:58:15.579Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "CRPF Paramedical Staff recruitment 2027: Notification released for 502 Group B and C posts; check eligibility, application dates",
+          "url": "https://timesofindia.indiatimes.com/education/news/crpf-paramedical-staff-recruitment-2027-notification-released-for-502-group-b-and-c-posts-check-eligibility-application-dates/articleshow/136972221.cms",
+          "notificationDate": "2026-12-23",
+          "lastVerifiedAt": "2026-12-23T08:58:15.579Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "ICAI announces CA May 2027 exam dates, check Foundation, Intermediate and Final timetable",
+          "url": "https://timesofindia.indiatimes.com/education/news/icai-announces-ca-may-2027-exam-dates-check-foundation-intermediate-and-final-timetable/articleshow/136971256.cms",
+          "notificationDate": "2026-12-23",
+          "lastVerifiedAt": "2026-12-23T08:58:15.579Z",
+          "source": "Times of India Education",
+          "region": "India"
+        }
+      ],
+      "verifiedCount": 7
+    },
+    {
       "id": "res_1797940919532",
       "createdAt": "2026-12-22T12:01:59.532Z",
       "lastVerifiedAt": "2026-12-22T12:01:59.532Z",
@@ -3400,10 +3477,10 @@
     }
   ],
   "usedTopics": [
+    "GSEB SSC Class 10 Science & Maths Model Paper Practice and Time Management Tips",
     "GUJCET & ACPC Engineering Admission Process: Syllabus, Pattern & Counselling Guide",
     "NATA & JEE Main Paper 2 Architecture Blueprint: Aptitude Scoring, Drawing Section Techniques & Top B.Arch Admissions",
     "GTU Degree Engineering Semester Study Guide: Computer, IT, Mechanical & Civil Core Tips",
-    "GSEB SSC Class 10 Science & Maths Model Paper Practice and Time Management Tips",
     "GSEB Class 12 Science vs GUJCET: Master Strategy to Balance Board Descriptive Writing and Entrance Exam 50:50 Merit Weightage",
     "JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap",
     "IISER Aptitude Test (IAT) & NEST Complete Guide: Eligibility, Exam Pattern, PCB/PCM Preparation Strategy & Research Admissions (BS-MS)",

@@ -1,6 +1,36 @@
 {
   "audits": [
     {
+      "id": "seo_1798016307655",
+      "auditedAt": "2026-12-23T08:58:27.655Z",
+      "totalPostsAudited": 12,
+      "cannibalizationWarnings": [],
+      "missingMetaSlugs": [],
+      "recommendations": [
+        "Continue building topic clusters around GSEB/CBSE Std 8-12, JEE Main, NEET UG, GUJCET, DDCET, and GTU Engineering."
+      ],
+      "latestOptimization": {
+        "optimizedTitle": "GSEB SSC Class 10 Science & Maths Model Paper Practice and Time Management Tips",
+        "keywords": [
+          "gseb ssc class 10 maths",
+          "class 10 science model paper",
+          "board time management"
+        ],
+        "schemaMarkup": {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "GSEB SSC Class 10 Science & Maths Model Paper Practice and Time Management Tips",
+          "description": "Academic guide on GSEB SSC Class 10 Science & Maths Model Paper Practice and Time Management Tips",
+          "author": {
+            "@type": "Organization",
+            "name": "Noble Education"
+          },
+          "datePublished": "2026-12-23T08:58:27.655Z"
+        },
+        "seoScore": 94
+      }
+    },
+    {
       "id": "seo_1797940919539",
       "auditedAt": "2026-12-22T12:01:59.539Z",
       "totalPostsAudited": 12,
@@ -862,36 +892,6 @@
             "name": "Noble Education"
           },
           "datePublished": "2026-12-10T19:59:57.397Z"
-        },
-        "seoScore": 94
-      }
-    },
-    {
-      "id": "seo_1796922420096",
-      "auditedAt": "2026-12-10T17:07:00.096Z",
-      "totalPostsAudited": 8,
-      "cannibalizationWarnings": [],
-      "missingMetaSlugs": [],
-      "recommendations": [
-        "Continue building topic clusters around GSEB/CBSE Std 8-12, JEE Main, NEET UG, GUJCET, DDCET, and GTU Engineering."
-      ],
-      "latestOptimization": {
-        "optimizedTitle": "GUJCET Physics, Chemistry & Maths/Biology MCQ Speed and Accuracy Blueprint",
-        "keywords": [
-          "gujcet mcq practice",
-          "gujcet board percentage weightage",
-          "gujcet score booster"
-        ],
-        "schemaMarkup": {
-          "@context": "https://schema.org",
-          "@type": "Article",
-          "headline": "GUJCET Physics, Chemistry & Maths/Biology MCQ Speed and Accuracy Blueprint",
-          "description": "Academic guide on GUJCET Physics, Chemistry & Maths/Biology MCQ Speed and Accuracy Blueprint",
-          "author": {
-            "@type": "Organization",
-            "name": "Noble Education"
-          },
-          "datePublished": "2026-12-10T17:07:00.096Z"
         },
         "seoScore": 94
       }
