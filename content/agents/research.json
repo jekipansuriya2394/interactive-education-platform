@@ -1,6 +1,75 @@
 {
   "reports": [
     {
+      "id": "res_1798112991440",
+      "createdAt": "2026-12-24T11:49:51.440Z",
+      "lastVerifiedAt": "2026-12-24T11:49:51.440Z",
+      "recommendedTopic": "GUJCET Physics, Chemistry & Maths/Biology MCQ Speed and Accuracy Blueprint",
+      "category": "GUJCET",
+      "contentType": "Exam Preparation Guides",
+      "examYear": "2026-27",
+      "keywords": [
+        "gujcet mcq practice",
+        "gujcet board percentage weightage",
+        "gujcet score booster"
+      ],
+      "educationalAngles": [
+        "Structured syllabus & concept breakdown for GUJCET (2026-27)",
+        "Official verification steps, important question areas, and common student mistakes to avoid"
+      ],
+      "sources": [
+        {
+          "source": "GUJCET GSEB Portal",
+          "headline": "GUJCET Official Registration & Exam Updates",
+          "url": "https://gujcet.gseb.org/",
+          "notificationDate": "2026-12-24",
+          "lastVerifiedAt": "2026-12-24T11:49:48.075Z",
+          "isOfficial": true
+        },
+        {
+          "source": "ACPC Gujarat",
+          "headline": "ACPC Degree Engineering & Pharmacy Admissions",
+          "url": "https://acpc.gujarat.gov.in/",
+          "notificationDate": "2026-12-24",
+          "lastVerifiedAt": "2026-12-24T11:49:48.075Z",
+          "isOfficial": true
+        },
+        {
+          "headline": "NTA adds CMAT, CSIR NET mock tests to ExamPrepKaro platform; check how to access free practice tests",
+          "url": "https://timesofindia.indiatimes.com/education/news/nta-adds-cmat-csir-net-mock-tests-to-examprepkaro-platform-check-how-to-access-free-practice-tests/articleshow/137011427.cms",
+          "notificationDate": "2026-12-24",
+          "lastVerifiedAt": "2026-12-24T11:49:21.905Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "'No space of regret can make amends for one life's opportunities misused': What Charles Dickens' words in A Christmas Carol teach students about time, ambition and missed chances",
+          "url": "https://timesofindia.indiatimes.com/education/news/no-space-of-regret-can-make-amends-for-one-lifes-opportunities-misused-what-charles-dickens-words-in-a-christmas-carol-teach-students-about-time-ambition-and-missed-chances/articleshow/137010149.cms",
+          "notificationDate": "2026-12-24",
+          "lastVerifiedAt": "2026-12-24T11:49:21.905Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "XAT 2027 test city slip released at xatonline.in; exam scheduled for January 3: Check direct link to download",
+          "url": "https://timesofindia.indiatimes.com/education/news/xat-2027-test-city-slip-released-at-xatonline-in-exam-scheduled-for-january-3-check-direct-link-to-download/articleshow/137009462.cms",
+          "notificationDate": "2026-12-24",
+          "lastVerifiedAt": "2026-12-24T11:49:21.905Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "Telangana school holidays 2027: Check Sankranti, summer vacation dates and complete month-wise holiday list",
+          "url": "https://timesofindia.indiatimes.com/education/news/telangana-school-holidays-2027-check-sankranti-summer-vacation-dates-and-complete-month-wise-holiday-list/articleshow/137007990.cms",
+          "notificationDate": "2026-12-24",
+          "lastVerifiedAt": "2026-12-24T11:49:21.905Z",
+          "source": "Times of India Education",
+          "region": "India"
+        }
+      ],
+      "verifiedCount": 6
+    },
+    {
       "id": "res_1798103370072",
       "createdAt": "2026-12-24T09:09:30.072Z",
       "lastVerifiedAt": "2026-12-24T09:09:30.072Z",
@@ -3626,6 +3695,7 @@
     }
   ],
   "usedTopics": [
+    "GUJCET Physics, Chemistry & Maths/Biology MCQ Speed and Accuracy Blueprint",
     "JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap",
     "Gujarat ACPC B.Pharm & D.Pharm Admission Blueprint: Eligibility Criteria, GUJCET Merit Calculation, Top Pharmacy Colleges & Choice-Filling Guide",
     "GSEB SSC Class 10 Science & Maths Model Paper Practice and Time Management Tips",
@@ -3650,7 +3720,6 @@
     "Computer & IT Engineering Career Roadmap: DSA, Web Development, AI/ML & Campus Placements",
     "GTU Diploma Engineering Semester Exams: Backlogs Prevention, Practicals & Study Notes",
     "ACPDC Gujarat Diploma Engineering Admission: Merit List, Choice Filling & College Selection",
-    "GUJCET Physics, Chemistry & Maths/Biology MCQ Speed and Accuracy Blueprint",
     "MBBS & BDS Admission Counselling Guide: All India Quota vs Gujarat State Quota Process",
     "JEE Main Physics & Chemistry: How to Avoid Negative Marking and Boost Accuracy",
     "JEE Main Mathematics: Calculus, Coordinate Geometry & Algebra Scoring Strategy",

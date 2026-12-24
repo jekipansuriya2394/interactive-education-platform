@@ -10,6 +10,13 @@
     {
       "agent": "blogWriter",
       "action": "drafted",
+      "title": "GUJCET Physics, Chemistry & Maths/Biology: MCQ Speed and Accuracy Blueprint",
+      "category": "GUJCET",
+      "timestamp": "2026-12-24T11:54:02.332Z"
+    },
+    {
+      "agent": "blogWriter",
+      "action": "drafted",
       "title": "Gujarat ACPC B.Pharm & D.Pharm Admission Blueprint 2026-27: Merit Calculation, Cutoffs, and Choice-Filling Strategy",
       "category": "GUJCET",
       "timestamp": "2026-12-23T11:54:54.659Z"
@@ -99,5 +106,5 @@
       "timestamp": "2026-12-11T12:29:05.302Z"
     }
   ],
-  "updatedAt": "2026-12-23T11:54:54.659Z"
+  "updatedAt": "2026-12-24T11:54:02.332Z"
 }
