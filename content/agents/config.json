@@ -102,8 +102,8 @@
       "name": "Education & Exam Research Agent",
       "enabled": true,
       "status": "Idle",
-      "lastRun": "2026-12-23T11:51:55.486Z",
-      "runsCount": 48,
+      "lastRun": "2026-12-24T09:09:30.073Z",
+      "runsCount": 49,
       "errorCount": 0
     },
     "blogWriter": {
@@ -129,8 +129,8 @@
       "name": "Education SEO & Growth Agent",
       "enabled": true,
       "status": "Idle",
-      "lastRun": "2026-12-23T11:51:55.490Z",
-      "runsCount": 50,
+      "lastRun": "2026-12-24T09:09:30.078Z",
+      "runsCount": 51,
       "errorCount": 0
     },
     "contentPublisher": {
@@ -165,8 +165,8 @@
       "name": "AI Supervisor Agent",
       "enabled": true,
       "status": "Idle",
-      "lastRun": "2026-12-24T04:47:09.911Z",
-      "runsCount": 118,
+      "lastRun": "2026-12-24T09:09:30.081Z",
+      "runsCount": 119,
       "errorCount": 1
     }
   }
