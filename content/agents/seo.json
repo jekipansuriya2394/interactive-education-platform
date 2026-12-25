@@ -1,6 +1,39 @@
 {
   "audits": [
     {
+      "id": "seo_1798199177011",
+      "auditedAt": "2026-12-25T11:46:17.011Z",
+      "totalPostsAudited": 12,
+      "cannibalizationWarnings": [],
+      "missingMetaSlugs": [],
+      "recommendations": [
+        "Continue building topic clusters around GSEB/CBSE Std 8-12, JEE Main, NEET UG, GUJCET, DDCET, and GTU Engineering."
+      ],
+      "latestOptimization": {
+        "optimizedTitle": "IPMAT Preparation Blueprint After Class 12: Syllabus Breakdown, IIM Indore vs Rohtak Exam Pattern, Quant Shortcuts & WAT-PI Mastery",
+        "keywords": [
+          "IPMAT preparation after 12th",
+          "IIM Indore IPMAT syllabus",
+          "IIM Rohtak IPM exam pattern",
+          "Quantitative Aptitude shortcuts IPMAT",
+          "Integrated Programme in Management",
+          "WAT PI interview prep IPMAT"
+        ],
+        "schemaMarkup": {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "IPMAT Preparation Blueprint After Class 12: Syllabus Breakdown, IIM Indore vs Rohtak Exam Pattern, Quant Shortcuts & WAT-PI Mastery",
+          "description": "Academic guide on IPMAT Preparation Blueprint After Class 12: Syllabus Breakdown, IIM Indore vs Rohtak Exam Pattern, Quant Shortcuts & WAT-PI Mastery",
+          "author": {
+            "@type": "Organization",
+            "name": "Noble Education"
+          },
+          "datePublished": "2026-12-25T11:46:17.011Z"
+        },
+        "seoScore": 94
+      }
+    },
+    {
       "id": "seo_1798190595393",
       "auditedAt": "2026-12-25T09:23:15.393Z",
       "totalPostsAudited": 12,
@@ -865,36 +898,6 @@
             "name": "Noble Education"
           },
           "datePublished": "2026-12-11T21:14:40.183Z"
-        },
-        "seoScore": 94
-      }
-    },
-    {
-      "id": "seo_1797013963561",
-      "auditedAt": "2026-12-11T18:32:43.561Z",
-      "totalPostsAudited": 12,
-      "cannibalizationWarnings": [],
-      "missingMetaSlugs": [],
-      "recommendations": [
-        "Continue building topic clusters around GSEB/CBSE Std 8-12, JEE Main, NEET UG, GUJCET, DDCET, and GTU Engineering."
-      ],
-      "latestOptimization": {
-        "optimizedTitle": "Mechanical, Civil & Electrical Engineering: Core Subjects, GATE Foundation & PSU Scope",
-        "keywords": [
-          "mechanical civil electrical scope",
-          "gate foundation engineering",
-          "core engineering careers"
-        ],
-        "schemaMarkup": {
-          "@context": "https://schema.org",
-          "@type": "Article",
-          "headline": "Mechanical, Civil & Electrical Engineering: Core Subjects, GATE Foundation & PSU Scope",
-          "description": "Academic guide on Mechanical, Civil & Electrical Engineering: Core Subjects, GATE Foundation & PSU Scope",
-          "author": {
-            "@type": "Organization",
-            "name": "Noble Education"
-          },
-          "datePublished": "2026-12-11T18:32:43.561Z"
         },
         "seoScore": 94
       }
