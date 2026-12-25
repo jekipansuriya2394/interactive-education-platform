@@ -1,5 +1,32 @@
 [
   {
+    "id": "task_websiteManager_1798228891907",
+    "agentId": "websiteManager",
+    "name": "24/7 Website Health & Technical Audit",
+    "status": "Completed",
+    "createdAt": "2026-12-25T20:01:31.908Z",
+    "updatedAt": "2026-12-25T20:01:32.825Z",
+    "summary": "100% uptime across 7 routes (129ms avg)"
+  },
+  {
+    "id": "task_websiteAnalytics_1798228890756",
+    "agentId": "websiteAnalytics",
+    "name": "Website Analytics & Performance Report",
+    "status": "Completed",
+    "createdAt": "2026-12-25T20:01:30.757Z",
+    "updatedAt": "2026-12-25T20:01:31.905Z",
+    "summary": "GA4: Connected · GSC: Connected · 12 articles"
+  },
+  {
+    "id": "task_supervisor_1798228890754",
+    "agentId": "supervisor",
+    "name": "Supervisor Pipeline (evening_analytics)",
+    "status": "Completed",
+    "createdAt": "2026-12-25T20:01:30.755Z",
+    "updatedAt": "2026-12-25T20:01:32.826Z",
+    "summary": "Completed evening_analytics pipeline successfully"
+  },
+  {
     "id": "task_websiteManager_1798203598358",
     "agentId": "websiteManager",
     "name": "24/7 Website Health & Technical Audit",
@@ -1771,32 +1798,5 @@
     "createdAt": "2026-12-14T21:28:08.909Z",
     "updatedAt": "2026-12-14T21:28:08.913Z",
     "summary": "Audited 13 posts (0 cannibalization alerts)"
-  },
-  {
-    "id": "task_marketResearch_1797283436646",
-    "agentId": "marketResearch",
-    "name": "Education & Exam Notification Research",
-    "status": "Completed",
-    "createdAt": "2026-12-14T21:23:56.647Z",
-    "updatedAt": "2026-12-14T21:28:08.907Z",
-    "summary": "Topic: \"Mastering Competency-Based Questions for CBSE Class 10 & 12: Proven Strategies for Case-Based, Assertion-Reasoning & Analytical Numericals\" (7 official & news sources)"
-  },
-  {
-    "id": "task_supervisor_1797283436644",
-    "agentId": "supervisor",
-    "name": "Supervisor Pipeline (content_production)",
-    "status": "Completed",
-    "createdAt": "2026-12-14T21:23:56.645Z",
-    "updatedAt": "2026-12-14T21:29:42.511Z",
-    "summary": "Completed content_production pipeline successfully"
-  },
-  {
-    "id": "task_contentUpdater_1797273188128",
-    "agentId": "contentUpdater",
-    "name": "Outdated Content Review & Refresh",
-    "status": "Completed",
-    "createdAt": "2026-12-14T18:33:08.129Z",
-    "updatedAt": "2026-12-14T18:33:08.135Z",
-    "summary": "Reviewed 13 articles, updated 2"
   }
 ]

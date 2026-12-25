@@ -1,5 +1,29 @@
 [
   {
+    "id": "1798228892827_w0q6h",
+    "timestamp": "2026-12-25T20:01:32.827Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"evening_analytics\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1798228892825_omth3",
+    "timestamp": "2026-12-25T20:01:32.825Z",
+    "level": "info",
+    "agentId": "websiteManager",
+    "message": "Health check completed: 100% uptime, 129ms avg latency.",
+    "meta": {}
+  },
+  {
+    "id": "1798228891906_sp30k",
+    "timestamp": "2026-12-25T20:01:31.906Z",
+    "level": "info",
+    "agentId": "websiteAnalytics",
+    "message": "Analytics report generated (GA4: Connected, GSC: Connected).",
+    "meta": {}
+  },
+  {
     "id": "1798203599771_zqzu2",
     "timestamp": "2026-12-25T12:59:59.771Z",
     "level": "info",
@@ -1973,30 +1997,6 @@
     "level": "info",
     "agentId": "websiteManager",
     "message": "Health check completed: 14% uptime, 103ms avg latency.",
-    "meta": {}
-  },
-  {
-    "id": "1796307280883_i6tbw",
-    "timestamp": "2026-12-03T14:14:40.883Z",
-    "level": "info",
-    "agentId": "websiteAnalytics",
-    "message": "Analytics report generated (GA4: Connected, GSC: Connected).",
-    "meta": {}
-  },
-  {
-    "id": "1796307018619_nasx1",
-    "timestamp": "2026-12-03T14:10:18.619Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"evening_analytics\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1796307018618_znlov",
-    "timestamp": "2026-12-03T14:10:18.618Z",
-    "level": "info",
-    "agentId": "websiteManager",
-    "message": "Health check completed: 14% uptime, 192ms avg latency.",
     "meta": {}
   }
 ]
