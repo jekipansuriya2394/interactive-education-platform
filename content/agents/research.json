@@ -1,6 +1,78 @@
 {
   "reports": [
     {
+      "id": "res_1798190595388",
+      "createdAt": "2026-12-25T09:23:15.388Z",
+      "lastVerifiedAt": "2026-12-25T09:23:15.388Z",
+      "recommendedTopic": "Mastering BITSAT 2027: Speed Optimization, Logical Reasoning & English Mastery, and the 12 Bonus Questions Strategy",
+      "category": "Competitive Exams",
+      "contentType": "Comprehensive Strategy Guide",
+      "examYear": "2026-27",
+      "keywords": [
+        "BITSAT 2027 preparation",
+        "BITSAT bonus questions strategy",
+        "BITSAT logical reasoning syllabus",
+        "BITS Pilani cutoff trends",
+        "engineering entrance speed tips"
+      ],
+      "educationalAngles": [
+        "Speed vs. Accuracy Calibration: Developing section-wise time-budgeting strategies to comfortably attempt 130 questions within the 180-minute window without compromising precision in Physics, Chemistry, and Mathematics.",
+        "Strategic Mastery of Non-PCM Sections: Curating daily practice routines for English Proficiency and Logical Reasoning to convert these 30 questions into high-yield, low-time score boosters.",
+        "The Bonus Questions Assessment Framework: Formulating a data-driven threshold strategy to determine whether attempting all 130 questions to unlock the 12 bonus questions is statistically advantageous based on individual mock performance."
+      ],
+      "sources": [
+        {
+          "source": "NTA CUET Portal",
+          "headline": "CUET UG & PG Official Entrance Updates",
+          "url": "https://www.nta.ac.in/",
+          "notificationDate": "2026-12-25",
+          "lastVerifiedAt": "2026-12-25T09:21:08.003Z",
+          "isOfficial": true
+        },
+        {
+          "source": "Ministry of Education",
+          "headline": "Ministry of Education National Exam & Scholarship Notices",
+          "url": "https://www.education.gov.in/",
+          "notificationDate": "2026-12-25",
+          "lastVerifiedAt": "2026-12-25T09:21:08.003Z",
+          "isOfficial": true
+        },
+        {
+          "headline": "BITSAT 2027 registration delayed; BITS Pilani to begin application process from December 28",
+          "url": "https://timesofindia.indiatimes.com/education/news/bitsat-2027-registration-delayed-bits-pilani-to-begin-application-process-from-december-28/articleshow/137036620.cms",
+          "notificationDate": "2026-12-25",
+          "lastVerifiedAt": "2026-12-25T09:19:51.310Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "Punjab announces winter vacation in schools from December 25; classes to resume on January 4",
+          "url": "https://timesofindia.indiatimes.com/education/news/punjab-announces-winter-vacation-in-schools-from-december-25-classes-to-resume-on-january-4/articleshow/137035856.cms",
+          "notificationDate": "2026-12-25",
+          "lastVerifiedAt": "2026-12-25T09:19:51.310Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "RRB NTPC UG exam city intimation slip 2026 released: Check direct link to download, admit card details",
+          "url": "https://timesofindia.indiatimes.com/education/news/rrb-ntpc-ug-exam-city-intimation-slip-2026-released-check-direct-link-to-download-admit-card-details/articleshow/137034618.cms",
+          "notificationDate": "2026-12-25",
+          "lastVerifiedAt": "2026-12-25T09:19:51.310Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "Planning to study in Canada in 2027? Falling visa approvals and stricter checks raise concerns for Indian students",
+          "url": "https://timesofindia.indiatimes.com/education/news/planning-to-study-in-canada-in-2027-falling-visa-approvals-and-stricter-checks-raise-concerns-for-indian-students/articleshow/137032409.cms",
+          "notificationDate": "2026-12-25",
+          "lastVerifiedAt": "2026-12-25T09:19:51.310Z",
+          "source": "Times of India Education",
+          "region": "India"
+        }
+      ],
+      "verifiedCount": 6
+    },
+    {
       "id": "res_1798112991440",
       "createdAt": "2026-12-24T11:49:51.440Z",
       "lastVerifiedAt": "2026-12-24T11:49:51.440Z",
@@ -3615,86 +3687,10 @@
         }
       ],
       "verifiedCount": 7
-    },
-    {
-      "id": "res_1796307690192",
-      "createdAt": "2026-12-03T14:21:30.192Z",
-      "lastVerifiedAt": "2026-12-03T14:21:30.193Z",
-      "recommendedTopic": "GSEB & CBSE Class 10 and 12 Board Exam Preparation Strategy & Subject-Wise Study Plan",
-      "category": "School Education (Std 8-12)",
-      "contentType": "Exam Preparation Guides",
-      "examYear": "2026-27",
-      "keywords": [
-        "gseb board exam preparation",
-        "cbse class 10 12 study plan",
-        "ncert study material"
-      ],
-      "educationalAngles": [
-        "Structured syllabus & concept breakdown for School Education (Std 8-12) (2026-27)",
-        "Official verification steps, important question areas, and common student mistakes to avoid"
-      ],
-      "sources": [
-        {
-          "source": "NCERT Official Portal",
-          "headline": "NCERT Textbooks, Syllabus & Curriculum Updates",
-          "url": "https://ncert.nic.in/",
-          "notificationDate": "2026-12-03",
-          "lastVerifiedAt": "2026-12-03T14:21:30.192Z",
-          "isOfficial": true
-        },
-        {
-          "source": "CBSE Official Portal",
-          "headline": "CBSE Academic Circulars & Board Exam Updates",
-          "url": "https://www.cbse.gov.in/",
-          "notificationDate": "2026-12-03",
-          "lastVerifiedAt": "2026-12-03T14:21:30.192Z",
-          "isOfficial": true
-        },
-        {
-          "source": "GSEB Official Portal",
-          "headline": "Gujarat Secondary & Higher Secondary Education Board",
-          "url": "https://www.gseb.org/",
-          "notificationDate": "2026-12-03",
-          "lastVerifiedAt": "2026-12-03T14:21:30.192Z",
-          "isOfficial": true
-        },
-        {
-          "headline": "US Senate votes 46–52 against taking up bid to overturn fixed-stay student visa rule: Why Indian F-1 students remain protected by a court order for now",
-          "url": "https://timesofindia.indiatimes.com/education/news/us-senate-votes-4652-against-taking-up-bid-to-overturn-fixed-stay-student-visa-rule-why-indian-f-1-students-remain-protected-by-a-court-order-for-now/articleshow/136413725.cms",
-          "notificationDate": "2026-12-03",
-          "lastVerifiedAt": "2026-12-03T14:21:29.689Z",
-          "source": "Times of India Education",
-          "region": "India"
-        },
-        {
-          "headline": "CCL Apprentice recruitment 2026: Applications open for 1,181 trade, technician and graduate posts",
-          "url": "https://timesofindia.indiatimes.com/education/news/ccl-apprentice-recruitment-2026-applications-open-for-1181-trade-technician-and-graduate-posts/articleshow/136410543.cms",
-          "notificationDate": "2026-12-03",
-          "lastVerifiedAt": "2026-12-03T14:21:29.689Z",
-          "source": "Times of India Education",
-          "region": "India"
-        },
-        {
-          "headline": "UIDAI offers paid internships for engineering, management graduates; apply by December 8: Check eligibility, stipend details",
-          "url": "https://timesofindia.indiatimes.com/education/news/uidai-offers-paid-internships-for-engineering-management-graduates-apply-by-december-8-check-eligibility-stipend-details/articleshow/136416254.cms",
-          "notificationDate": "2026-12-03",
-          "lastVerifiedAt": "2026-12-03T14:21:29.689Z",
-          "source": "Times of India Education",
-          "region": "India"
-        },
-        {
-          "headline": "JKSSB recruitment 2026: Notification released for 178 driver, technician and other posts",
-          "url": "https://timesofindia.indiatimes.com/education/news/jkssb-recruitment-2026-notification-released-for-178-driver-technician-and-other-posts/articleshow/136412018.cms",
-          "notificationDate": "2026-12-03",
-          "lastVerifiedAt": "2026-12-03T14:21:29.689Z",
-          "source": "Times of India Education",
-          "region": "India"
-        }
-      ],
-      "verifiedCount": 7
     }
   ],
   "usedTopics": [
+    "Mastering BITSAT 2027: Speed Optimization, Logical Reasoning & English Mastery, and the 12 Bonus Questions Strategy",
     "GUJCET Physics, Chemistry & Maths/Biology MCQ Speed and Accuracy Blueprint",
     "JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap",
     "Gujarat ACPC B.Pharm & D.Pharm Admission Blueprint: Eligibility Criteria, GUJCET Merit Calculation, Top Pharmacy Colleges & Choice-Filling Guide",
