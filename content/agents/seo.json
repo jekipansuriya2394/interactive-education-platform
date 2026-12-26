@@ -1,6 +1,40 @@
 {
   "audits": [
     {
+      "id": "seo_1798283921385",
+      "auditedAt": "2026-12-26T11:18:41.385Z",
+      "totalPostsAudited": 12,
+      "cannibalizationWarnings": [],
+      "missingMetaSlugs": [],
+      "recommendations": [
+        "Continue building topic clusters around GSEB/CBSE Std 8-12, JEE Main, NEET UG, GUJCET, DDCET, and GTU Engineering."
+      ],
+      "latestOptimization": {
+        "optimizedTitle": "Gujarat ACPDC Diploma Engineering Admission Blueprint After Class 10: Eligibility, SSC Merit Marks Calculation, TFWS Quota & Web Choice-Filling Guide",
+        "keywords": [
+          "Gujarat ACPDC",
+          "Diploma Engineering after 10th",
+          "ACPDC merit marks calculation",
+          "TFWS diploma seats Gujarat",
+          "ACPDC choice filling strategy",
+          "Polytechnic admissions Gujarat",
+          "GSEB 10th after diploma"
+        ],
+        "schemaMarkup": {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Gujarat ACPDC Diploma Engineering Admission Blueprint After Class 10: Eligibility, SSC Merit Marks Calculation, TFWS Quota & Web Choice-Filling Guide",
+          "description": "Academic guide on Gujarat ACPDC Diploma Engineering Admission Blueprint After Class 10: Eligibility, SSC Merit Marks Calculation, TFWS Quota & Web Choice-Filling Guide",
+          "author": {
+            "@type": "Organization",
+            "name": "Noble Education"
+          },
+          "datePublished": "2026-12-26T11:18:41.384Z"
+        },
+        "seoScore": 94
+      }
+    },
+    {
       "id": "seo_1798275361427",
       "auditedAt": "2026-12-26T08:56:01.427Z",
       "totalPostsAudited": 12,
@@ -866,38 +900,6 @@
             "name": "Noble Education"
           },
           "datePublished": "2026-12-12T19:57:44.298Z"
-        },
-        "seoScore": 94
-      }
-    },
-    {
-      "id": "seo_1797095462613",
-      "auditedAt": "2026-12-12T17:11:02.613Z",
-      "totalPostsAudited": 13,
-      "cannibalizationWarnings": [],
-      "missingMetaSlugs": [],
-      "recommendations": [
-        "Continue building topic clusters around GSEB/CBSE Std 8-12, JEE Main, NEET UG, GUJCET, DDCET, and GTU Engineering."
-      ],
-      "latestOptimization": {
-        "optimizedTitle": "Class 10 to 11 Transition: PCM, PCB, or PCMB? How to Choose the Right Science Stream for Your Career Goals",
-        "keywords": [
-          "Class 11 science stream selection",
-          "PCM vs PCB vs PCMB",
-          "career options after Class 10 science",
-          "choosing stream after 10th board",
-          "science stream subject combinations"
-        ],
-        "schemaMarkup": {
-          "@context": "https://schema.org",
-          "@type": "Article",
-          "headline": "Class 10 to 11 Transition: PCM, PCB, or PCMB? How to Choose the Right Science Stream for Your Career Goals",
-          "description": "Academic guide on Class 10 to 11 Transition: PCM, PCB, or PCMB? How to Choose the Right Science Stream for Your Career Goals",
-          "author": {
-            "@type": "Organization",
-            "name": "Noble Education"
-          },
-          "datePublished": "2026-12-12T17:11:02.613Z"
         },
         "seoScore": 94
       }

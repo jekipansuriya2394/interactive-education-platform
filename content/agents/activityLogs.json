@@ -1,5 +1,53 @@
 [
   {
+    "id": "1798284080695_c3mg5",
+    "timestamp": "2026-12-26T11:21:20.695Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"content_production\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1798284080693_zgsqq",
+    "timestamp": "2026-12-26T11:21:20.693Z",
+    "level": "info",
+    "agentId": "contentPublisher",
+    "message": "Queued \"Gujarat ACPDC Diploma Engineering Admission Blueprint After Class 10: Eligibility, SSC Merit Marks Calculation, TFWS Quota & Web Choice-Filling Guide\" in Approval Centre for admin review.",
+    "meta": {}
+  },
+  {
+    "id": "1798284080686_c0cf5",
+    "timestamp": "2026-12-26T11:21:20.686Z",
+    "level": "info",
+    "agentId": "mediaCreator",
+    "message": "Generated educational featured image and study roadmap for \"gujarat-acpdc-diploma-engineering-admission-bluepr\".",
+    "meta": {}
+  },
+  {
+    "id": "1798284080683_pyf3j",
+    "timestamp": "2026-12-26T11:21:20.683Z",
+    "level": "info",
+    "agentId": "blogWriter",
+    "message": "Generated academic article draft: \"Gujarat ACPDC Diploma Engineering Admission Blueprint After Class 10: Eligibility, SSC Merit Marks Calculation, TFWS Quota & Web Choice-Filling Guide\" (Diploma & DDCET).",
+    "meta": {}
+  },
+  {
+    "id": "1798283921386_7snjd",
+    "timestamp": "2026-12-26T11:18:41.386Z",
+    "level": "info",
+    "agentId": "seoGrowth",
+    "message": "SEO audit completed across 12 articles.",
+    "meta": {}
+  },
+  {
+    "id": "1798283921382_tcly1",
+    "timestamp": "2026-12-26T11:18:41.382Z",
+    "level": "info",
+    "agentId": "marketResearch",
+    "message": "Education research completed for \"Gujarat ACPDC Diploma Engineering Admission Blueprint After Class 10: Eligibility, SSC Merit Marks Calculation, TFWS Quota & Web Choice-Filling Guide\" (Diploma & DDCET).",
+    "meta": {}
+  },
+  {
     "id": "1798275361431_i7nwt",
     "timestamp": "2026-12-26T08:56:01.431Z",
     "level": "info",
@@ -1946,54 +1994,6 @@
   {
     "id": "1796307790367_tnrhq",
     "timestamp": "2026-12-03T14:23:10.367Z",
-    "level": "info",
-    "agentId": "seoGrowth",
-    "message": "SEO audit completed across 1 articles.",
-    "meta": {}
-  },
-  {
-    "id": "1796307790364_drb9a",
-    "timestamp": "2026-12-03T14:23:10.364Z",
-    "level": "info",
-    "agentId": "marketResearch",
-    "message": "Education research completed for \"NEET UG Biology, Physics & Chemistry NCERT-Focused Preparation Guide\" (NEET UG).",
-    "meta": {}
-  },
-  {
-    "id": "1796307720351_9p3t8",
-    "timestamp": "2026-12-03T14:22:00.351Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"content_production\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1796307720343_r7jx3",
-    "timestamp": "2026-12-03T14:22:00.343Z",
-    "level": "info",
-    "agentId": "contentPublisher",
-    "message": "Queued \"JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap\" in Approval Centre for admin review.",
-    "meta": {}
-  },
-  {
-    "id": "1796307720324_81n1z",
-    "timestamp": "2026-12-03T14:22:00.324Z",
-    "level": "info",
-    "agentId": "mediaCreator",
-    "message": "Generated educational featured image and study roadmap for \"jee-main-advanced-chapter-wise-weightage-exam-patt\".",
-    "meta": {}
-  },
-  {
-    "id": "1796307720307_qlymt",
-    "timestamp": "2026-12-03T14:22:00.307Z",
-    "level": "info",
-    "agentId": "blogWriter",
-    "message": "Generated academic article draft: \"JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap\" (JEE Main & Advanced).",
-    "meta": {}
-  },
-  {
-    "id": "1796307720291_k5tvt",
-    "timestamp": "2026-12-03T14:22:00.291Z",
     "level": "info",
     "agentId": "seoGrowth",
     "message": "SEO audit completed across 1 articles.",

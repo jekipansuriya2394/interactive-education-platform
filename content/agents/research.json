@@ -1,6 +1,88 @@
 {
   "reports": [
     {
+      "id": "res_1798283921380",
+      "createdAt": "2026-12-26T11:18:41.380Z",
+      "lastVerifiedAt": "2026-12-26T11:18:41.380Z",
+      "recommendedTopic": "Gujarat ACPDC Diploma Engineering Admission Blueprint After Class 10: Eligibility, SSC Merit Marks Calculation, TFWS Quota & Web Choice-Filling Guide",
+      "category": "Diploma & DDCET",
+      "contentType": "Admission Guide & Strategy",
+      "examYear": "2026-27",
+      "keywords": [
+        "Gujarat ACPDC",
+        "Diploma Engineering after 10th",
+        "ACPDC merit marks calculation",
+        "TFWS diploma seats Gujarat",
+        "ACPDC choice filling strategy",
+        "Polytechnic admissions Gujarat",
+        "GSEB 10th after diploma"
+      ],
+      "educationalAngles": [
+        "Step-by-step breakdown of Gujarat SSC merit marks calculation: Understanding core subject weightage (Mathematics, Science, and English) and official tie-breaking rules for ACPDC general merit list generation.",
+        "Navigating the Tuition Fee Waiver Scheme (TFWS): Understanding mandatory income certificate guidelines, family income limits, seat availability rules, and distinct choice-code entries on the ACPDC portal.",
+        "Strategic web choice-filling and preference ordering: Analyzing past years' opening and closing merit ranks, leveraging the mock round results, and prioritizing Government vs SFI polytechnic institutions."
+      ],
+      "sources": [
+        {
+          "source": "ACPDC Gujarat",
+          "headline": "ACPDC Gujarat Diploma Admission Notifications",
+          "url": "https://acpdc.gujarat.gov.in/",
+          "notificationDate": "2026-12-26",
+          "lastVerifiedAt": "2026-12-26T11:15:59.053Z",
+          "isOfficial": true
+        },
+        {
+          "source": "ACPC DDCET Portal",
+          "headline": "DDCET Diploma-to-Degree Entrance & Counselling",
+          "url": "https://acpc.gujarat.gov.in/",
+          "notificationDate": "2026-12-26",
+          "lastVerifiedAt": "2026-12-26T11:15:59.053Z",
+          "isOfficial": true
+        },
+        {
+          "source": "GTU Official",
+          "headline": "Gujarat Technological University Diploma Circulars",
+          "url": "https://www.gtu.ac.in/",
+          "notificationDate": "2026-12-26",
+          "lastVerifiedAt": "2026-12-26T11:15:59.053Z",
+          "isOfficial": true
+        },
+        {
+          "headline": "West Bengal issues closure notices to 221 more unrecognised madrasas, total reaches 464",
+          "url": "https://timesofindia.indiatimes.com/education/news/west-bengal-issues-closure-notices-to-221-more-unrecognised-madrasas-total-reaches-464/articleshow/137058460.cms",
+          "notificationDate": "2026-12-26",
+          "lastVerifiedAt": "2026-12-26T11:12:23.351Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "TN Special TET 2026: TRB revises exam timings for January 2 and 3; check detailed schedule",
+          "url": "https://timesofindia.indiatimes.com/education/news/tn-special-tet-2026-trb-revises-exam-timings-for-january-2-and-3-check-detailed-schedule/articleshow/137057028.cms",
+          "notificationDate": "2026-12-26",
+          "lastVerifiedAt": "2026-12-26T11:12:23.351Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "Pariksha Pe Charcha 2027 registration begins; PM Modi to interact with students, teachers and parents",
+          "url": "https://timesofindia.indiatimes.com/education/news/pariksha-pe-charcha-2027-registration-begins-pm-modi-to-interact-with-students-teachers-and-parents/articleshow/137056824.cms",
+          "notificationDate": "2026-12-26",
+          "lastVerifiedAt": "2026-12-26T11:12:23.351Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "UP TGT answer key 2026 released at upessc.up.gov.in: Check direct link to download, objection details here",
+          "url": "https://timesofindia.indiatimes.com/education/news/up-tgt-answer-key-2026-released-at-upessc-up-gov-in-check-direct-link-to-download-objection-details-here/articleshow/137055279.cms",
+          "notificationDate": "2026-12-26",
+          "lastVerifiedAt": "2026-12-26T11:12:23.351Z",
+          "source": "Times of India Education",
+          "region": "India"
+        }
+      ],
+      "verifiedCount": 7
+    },
+    {
       "id": "res_1798275361420",
       "createdAt": "2026-12-26T08:56:01.420Z",
       "lastVerifiedAt": "2026-12-26T08:56:01.420Z",
@@ -3613,79 +3695,10 @@
         }
       ],
       "verifiedCount": 7
-    },
-    {
-      "id": "res_1796391791505",
-      "createdAt": "2026-12-04T13:43:11.505Z",
-      "lastVerifiedAt": "2026-12-04T13:43:11.505Z",
-      "recommendedTopic": "GUJCET & ACPC Engineering Admission Process: Syllabus, Pattern & Counselling Guide",
-      "category": "GUJCET",
-      "contentType": "Admission Updates",
-      "examYear": "2026-27",
-      "keywords": [
-        "gujcet exam pattern syllabus",
-        "acpc gujarat counselling",
-        "gujarat engineering admission"
-      ],
-      "educationalAngles": [
-        "Understanding the GUJCET 2026 syllabus weightage and exam pattern for Physics, Chemistry, and Mathematics/Biology to maximize percentile scores.",
-        "Step-by-step ACPC counselling guide for 2026-27 admissions, including choice filling strategies, merit rank calculation, and document verification.",
-        "Navigating institutional versus state-level engineering seat allocations in Gujarat colleges through previous year cutoff trends."
-      ],
-      "sources": [
-        {
-          "source": "GUJCET GSEB Portal",
-          "headline": "GUJCET Official Registration & Exam Updates",
-          "url": "https://gujcet.gseb.org/",
-          "notificationDate": "2026-12-04",
-          "lastVerifiedAt": "2026-12-04T13:43:10.545Z",
-          "isOfficial": true
-        },
-        {
-          "source": "ACPC Gujarat",
-          "headline": "ACPC Degree Engineering & Pharmacy Admissions",
-          "url": "https://acpc.gujarat.gov.in/",
-          "notificationDate": "2026-12-04",
-          "lastVerifiedAt": "2026-12-04T13:43:10.545Z",
-          "isOfficial": true
-        },
-        {
-          "headline": "Allahabad HC seeks clarity on migration of reserved candidates to unreserved category in UP Assistant Professor exam 2026",
-          "url": "https://timesofindia.indiatimes.com/education/news/allahabad-hc-seeks-clarity-on-migration-of-reserved-candidates-to-unreserved-category-in-up-assistant-professor-exam-2026/articleshow/136446096.cms",
-          "notificationDate": "2026-12-04",
-          "lastVerifiedAt": "2026-12-04T13:43:10.298Z",
-          "source": "Times of India Education",
-          "region": "India"
-        },
-        {
-          "headline": "RBI Grade A recruitment 2026: Registration begins for 40 Officer posts; check eligibility, exam date and how to apply",
-          "url": "https://timesofindia.indiatimes.com/education/news/rbi-grade-a-recruitment-2026-registration-begins-for-40-officer-posts-check-eligibility-exam-date-and-how-to-apply/articleshow/136445411.cms",
-          "notificationDate": "2026-12-04",
-          "lastVerifiedAt": "2026-12-04T13:43:10.298Z",
-          "source": "Times of India Education",
-          "region": "India"
-        },
-        {
-          "headline": "SSC CHSL Tier 1 admit card 2026 released at ssc.gov.in: Check steps to download and exam day instructions",
-          "url": "https://timesofindia.indiatimes.com/education/news/ssc-chsl-tier-1-admit-card-2026-released-at-ssc-gov-in-check-steps-to-download-and-exam-day-instructions/articleshow/136441746.cms",
-          "notificationDate": "2026-12-04",
-          "lastVerifiedAt": "2026-12-04T13:43:10.298Z",
-          "source": "Times of India Education",
-          "region": "India"
-        },
-        {
-          "headline": "MBOSE HSSLC 2027 date sheet released: Class 12 theory exams to begin from February 19; check complete schedule",
-          "url": "https://timesofindia.indiatimes.com/education/news/mbose-hsslc-2027-date-sheet-released-class-12-theory-exams-to-begin-from-february-19-check-complete-schedule/articleshow/136440770.cms",
-          "notificationDate": "2026-12-04",
-          "lastVerifiedAt": "2026-12-04T13:43:10.298Z",
-          "source": "Times of India Education",
-          "region": "India"
-        }
-      ],
-      "verifiedCount": 6
     }
   ],
   "usedTopics": [
+    "Gujarat ACPDC Diploma Engineering Admission Blueprint After Class 10: Eligibility, SSC Merit Marks Calculation, TFWS Quota & Web Choice-Filling Guide",
     "GTU Degree Engineering Semester Study Guide: Computer, IT, Mechanical & Civil Core Tips",
     "IPMAT Preparation Blueprint After Class 12: Syllabus Breakdown, IIM Indore vs Rohtak Exam Pattern, Quant Shortcuts & WAT-PI Mastery",
     "Mastering BITSAT 2027: Speed Optimization, Logical Reasoning & English Mastery, and the 12 Bonus Questions Strategy",
