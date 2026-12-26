@@ -1,5 +1,29 @@
 [
   {
+    "id": "1798311640499_4ori2",
+    "timestamp": "2026-12-26T19:00:40.499Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"evening_analytics\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1798311640497_ocg8m",
+    "timestamp": "2026-12-26T19:00:40.497Z",
+    "level": "info",
+    "agentId": "websiteManager",
+    "message": "Health check completed: 100% uptime, 131ms avg latency.",
+    "meta": {}
+  },
+  {
+    "id": "1798311639570_c5pd1",
+    "timestamp": "2026-12-26T19:00:39.570Z",
+    "level": "info",
+    "agentId": "websiteAnalytics",
+    "message": "Analytics report generated (GA4: Connected, GSC: Connected).",
+    "meta": {}
+  },
+  {
     "id": "1798287775612_qva6i",
     "timestamp": "2026-12-26T12:22:55.612Z",
     "level": "info",
@@ -1973,30 +1997,6 @@
     "level": "info",
     "agentId": "websiteAnalytics",
     "message": "Analytics report generated (GA4: Connected, GSC: Connected).",
-    "meta": {}
-  },
-  {
-    "id": "1796307798518_352ap",
-    "timestamp": "2026-12-03T14:23:18.518Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"content_production\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1796307798517_aal88",
-    "timestamp": "2026-12-03T14:23:18.517Z",
-    "level": "info",
-    "agentId": "contentPublisher",
-    "message": "Queued \"NEET UG Biology, Physics & Chemistry NCERT-Focused Preparation Guide\" in Approval Centre for admin review.",
-    "meta": {}
-  },
-  {
-    "id": "1796307798514_gknwz",
-    "timestamp": "2026-12-03T14:23:18.514Z",
-    "level": "info",
-    "agentId": "mediaCreator",
-    "message": "Generated educational featured image and study roadmap for \"neet-ug-ncert-biology-physics-chemistry-preparatio\".",
     "meta": {}
   }
 ]
