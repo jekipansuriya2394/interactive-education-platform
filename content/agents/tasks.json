@@ -1,5 +1,23 @@
 [
   {
+    "id": "task_websiteManager_1798408332432",
+    "agentId": "websiteManager",
+    "name": "24/7 Website Health & Technical Audit",
+    "status": "Completed",
+    "createdAt": "2026-12-27T21:52:12.432Z",
+    "updatedAt": "2026-12-27T21:52:13.433Z",
+    "summary": "100% uptime across 7 routes (141ms avg)"
+  },
+  {
+    "id": "task_supervisor_1798408332430",
+    "agentId": "supervisor",
+    "name": "Supervisor Pipeline (monitoring_24x7)",
+    "status": "Completed",
+    "createdAt": "2026-12-27T21:52:12.431Z",
+    "updatedAt": "2026-12-27T21:52:13.442Z",
+    "summary": "Completed monitoring_24x7 pipeline successfully"
+  },
+  {
     "id": "task_websiteManager_1798398074745",
     "agentId": "websiteManager",
     "name": "24/7 Website Health & Technical Audit",
@@ -1780,23 +1798,5 @@
     "createdAt": "2026-12-16T16:39:44.409Z",
     "updatedAt": "2026-12-16T16:39:46.433Z",
     "summary": "Completed monitoring_24x7 pipeline successfully"
-  },
-  {
-    "id": "task_contentPublisher_1797435222928",
-    "agentId": "contentPublisher",
-    "name": "CMS Content Publishing",
-    "status": "Completed",
-    "createdAt": "2026-12-16T15:33:42.928Z",
-    "updatedAt": "2026-12-16T15:33:42.933Z",
-    "summary": "Queued \"NDA, NTSE & Science Olympiads: Early Competitive Exam Foundation for School Students\" in Approval Centre"
-  },
-  {
-    "id": "task_mediaCreator_1797435222920",
-    "agentId": "mediaCreator",
-    "name": "AI Educational Media & Infographic Generation",
-    "status": "Completed",
-    "createdAt": "2026-12-16T15:33:42.921Z",
-    "updatedAt": "2026-12-16T15:33:42.923Z",
-    "summary": "Generated 2 educational SVGs (nda-ntse-science-olympiads-early-competitive-exam--featured.svg, nda-ntse-science-olympiads-early-competitive-exam--roadmap.svg)"
   }
 ]
