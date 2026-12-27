@@ -1,6 +1,39 @@
 {
   "audits": [
     {
+      "id": "seo_1798363131746",
+      "auditedAt": "2026-12-27T09:18:51.746Z",
+      "totalPostsAudited": 12,
+      "cannibalizationWarnings": [],
+      "missingMetaSlugs": [],
+      "recommendations": [
+        "Continue building topic clusters around GSEB/CBSE Std 8-12, JEE Main, NEET UG, GUJCET, DDCET, and GTU Engineering."
+      ],
+      "latestOptimization": {
+        "optimizedTitle": "IIIT Hyderabad UGEE Complete Preparation Guide: SUPR & REAP Syllabus Breakdown, Mental Ability Mastery & Dual-Degree Research Admissions",
+        "keywords": [
+          "IIIT Hyderabad UGEE",
+          "SUPR syllabus",
+          "REAP preparation",
+          "UGEE dual degree admission",
+          "IIIT-H B.Tech MS research",
+          "linguistic and creative aptitude"
+        ],
+        "schemaMarkup": {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "IIIT Hyderabad UGEE Complete Preparation Guide: SUPR & REAP Syllabus Breakdown, Mental Ability Mastery & Dual-Degree Research Admissions",
+          "description": "Academic guide on IIIT Hyderabad UGEE Complete Preparation Guide: SUPR & REAP Syllabus Breakdown, Mental Ability Mastery & Dual-Degree Research Admissions",
+          "author": {
+            "@type": "Organization",
+            "name": "Noble Education"
+          },
+          "datePublished": "2026-12-27T09:18:51.746Z"
+        },
+        "seoScore": 94
+      }
+    },
+    {
       "id": "seo_1798283921385",
       "auditedAt": "2026-12-26T11:18:41.385Z",
       "totalPostsAudited": 12,
@@ -867,39 +900,6 @@
             "name": "Noble Education"
           },
           "datePublished": "2026-12-13T16:28:35.959Z"
-        },
-        "seoScore": 94
-      }
-    },
-    {
-      "id": "seo_1797105464298",
-      "auditedAt": "2026-12-12T19:57:44.298Z",
-      "totalPostsAudited": 13,
-      "cannibalizationWarnings": [],
-      "missingMetaSlugs": [],
-      "recommendations": [
-        "Continue building topic clusters around GSEB/CBSE Std 8-12, JEE Main, NEET UG, GUJCET, DDCET, and GTU Engineering."
-      ],
-      "latestOptimization": {
-        "optimizedTitle": "Beyond MBBS and BDS: BAMS, BHMS, B.V.Sc and Physiotherapy (BPT) Admission Guide, NEET Cutoff Trends & Career Scope",
-        "keywords": [
-          "NEET UG alternative careers",
-          "BAMS BHMS admission process",
-          "AACCC AYUSH counselling",
-          "Physiotherapy BPT course scope",
-          "BVSc admission through NEET",
-          "NEET qualifying marks for AYUSH"
-        ],
-        "schemaMarkup": {
-          "@context": "https://schema.org",
-          "@type": "Article",
-          "headline": "Beyond MBBS and BDS: BAMS, BHMS, B.V.Sc and Physiotherapy (BPT) Admission Guide, NEET Cutoff Trends & Career Scope",
-          "description": "Academic guide on Beyond MBBS and BDS: BAMS, BHMS, B.V.Sc and Physiotherapy (BPT) Admission Guide, NEET Cutoff Trends & Career Scope",
-          "author": {
-            "@type": "Organization",
-            "name": "Noble Education"
-          },
-          "datePublished": "2026-12-12T19:57:44.298Z"
         },
         "seoScore": 94
       }

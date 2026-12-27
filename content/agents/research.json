@@ -1,6 +1,79 @@
 {
   "reports": [
     {
+      "id": "res_1798363131740",
+      "createdAt": "2026-12-27T09:18:51.740Z",
+      "lastVerifiedAt": "2026-12-27T09:18:51.740Z",
+      "recommendedTopic": "IIIT Hyderabad UGEE Complete Preparation Guide: SUPR & REAP Syllabus Breakdown, Mental Ability Mastery & Dual-Degree Research Admissions",
+      "category": "Competitive Exams",
+      "contentType": "Exam Strategy & Admissions Guide",
+      "examYear": "2026-27",
+      "keywords": [
+        "IIIT Hyderabad UGEE",
+        "SUPR syllabus",
+        "REAP preparation",
+        "UGEE dual degree admission",
+        "IIIT-H B.Tech MS research",
+        "linguistic and creative aptitude"
+      ],
+      "educationalAngles": [
+        "Balancing JEE Core Concepts with SUPR Speed: Structuring high-velocity problem-solving drills across Class 11-12 Physics, Chemistry, and Mathematics without getting bogged down by extreme calculative hurdles.",
+        "Cracking the REAP Section: Methodical development of critical thinking, linguistic logic, pattern recognition, and scientific data interpretation tailored for research aptitude.",
+        "Navigating Dual-Degree Pathways & Interview Readiness: Transitioning from written exam excellence to articulating research interest and logical clarity for the post-UGEE faculty interview."
+      ],
+      "sources": [
+        {
+          "source": "NTA CUET Portal",
+          "headline": "CUET UG & PG Official Entrance Updates",
+          "url": "https://www.nta.ac.in/",
+          "notificationDate": "2026-12-27",
+          "lastVerifiedAt": "2026-12-27T09:14:31.820Z",
+          "isOfficial": true
+        },
+        {
+          "source": "Ministry of Education",
+          "headline": "Ministry of Education National Exam & Scholarship Notices",
+          "url": "https://www.education.gov.in/",
+          "notificationDate": "2026-12-27",
+          "lastVerifiedAt": "2026-12-27T09:14:31.820Z",
+          "isOfficial": true
+        },
+        {
+          "headline": "HSSC Group D exam 2027: Haryana schools hosting CET asked to declare February 5, 6 as non-working days",
+          "url": "https://timesofindia.indiatimes.com/education/news/hssc-group-d-exam-2027-haryana-schools-hosting-cet-asked-to-declare-february-5-6-as-non-working-days/articleshow/137077740.cms",
+          "notificationDate": "2026-12-27",
+          "lastVerifiedAt": "2026-12-27T09:12:03.178Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "MP TET answer key 2026 released at chayan.mponline.gov.in; raise objections by December 29",
+          "url": "https://timesofindia.indiatimes.com/education/news/mp-tet-answer-key-2026-released-at-chayan-mponline-gov-in-raise-objections-by-december-29/articleshow/137077024.cms",
+          "notificationDate": "2026-12-27",
+          "lastVerifiedAt": "2026-12-27T09:12:03.178Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "GATE 2027: 86 applications rejected after scrutiny; IIT Madras shares helpdesk email for queries",
+          "url": "https://timesofindia.indiatimes.com/education/news/gate-2027-86-applications-rejected-after-scrutiny-iit-madras-shares-helpdesk-email-for-queries/articleshow/137066871.cms",
+          "notificationDate": "2026-12-27",
+          "lastVerifiedAt": "2026-12-27T09:12:03.178Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "Meet the  billionaire behind BlackRock's $12.5 billion deal who is still searching for the Harvard assistant he credits with shaping his career after accepting his late application",
+          "url": "https://timesofindia.indiatimes.com/education/news/meet-the-billionaire-behind-blackrocks-12-5-billion-deal-who-is-still-searching-for-the-harvard-assistant-he-credits-with-shaping-his-career-after-accepting-his-late-application/articleshow/137065913.cms",
+          "notificationDate": "2026-12-26",
+          "lastVerifiedAt": "2026-12-27T09:12:03.178Z",
+          "source": "Times of India Education",
+          "region": "India"
+        }
+      ],
+      "verifiedCount": 6
+    },
+    {
       "id": "res_1798283921380",
       "createdAt": "2026-12-26T11:18:41.380Z",
       "lastVerifiedAt": "2026-12-26T11:18:41.380Z",
@@ -3617,87 +3690,10 @@
         }
       ],
       "verifiedCount": 6
-    },
-    {
-      "id": "res_1796392554468",
-      "createdAt": "2026-12-04T13:55:54.468Z",
-      "lastVerifiedAt": "2026-12-04T13:55:54.468Z",
-      "recommendedTopic": "DDCET & Gujarat Diploma-to-Degree Engineering Lateral Entry: Syllabus & Preparation Guide",
-      "category": "Diploma & DDCET",
-      "contentType": "Exam Preparation Guides",
-      "examYear": "2026-27",
-      "keywords": [
-        "ddcet syllabus pattern",
-        "diploma to degree admission gujarat",
-        "acpdc ddcet guide"
-      ],
-      "educationalAngles": [
-        "Navigating DDCET lateral entry eligibility criteria and mapping diploma branch specializations to appropriate degree engineering branches in Gujarat for the 2026-27 academic session.",
-        "Designing a structured bridge-course preparation strategy for second-year diploma students aiming to clear the DDCET entrance exam without affecting their current semester academics.",
-        "Understanding the ACPC Gujarat counseling process, seat matrix distribution, and merit calculation rules for diploma-to-degree lateral entry admissions."
-      ],
-      "sources": [
-        {
-          "source": "ACPDC Gujarat",
-          "headline": "ACPDC Gujarat Diploma Admission Notifications",
-          "url": "https://acpdc.gujarat.gov.in/",
-          "notificationDate": "2026-12-04",
-          "lastVerifiedAt": "2026-12-04T13:55:50.420Z",
-          "isOfficial": true
-        },
-        {
-          "source": "ACPC DDCET Portal",
-          "headline": "DDCET Diploma-to-Degree Entrance & Counselling",
-          "url": "https://acpc.gujarat.gov.in/",
-          "notificationDate": "2026-12-04",
-          "lastVerifiedAt": "2026-12-04T13:55:50.420Z",
-          "isOfficial": true
-        },
-        {
-          "source": "GTU Official",
-          "headline": "Gujarat Technological University Diploma Circulars",
-          "url": "https://www.gtu.ac.in/",
-          "notificationDate": "2026-12-04",
-          "lastVerifiedAt": "2026-12-04T13:55:50.420Z",
-          "isOfficial": true
-        },
-        {
-          "headline": "Allahabad HC seeks clarity on migration of reserved candidates to unreserved category in UP Assistant Professor exam 2026",
-          "url": "https://timesofindia.indiatimes.com/education/news/allahabad-hc-seeks-clarity-on-migration-of-reserved-candidates-to-unreserved-category-in-up-assistant-professor-exam-2026/articleshow/136446096.cms",
-          "notificationDate": "2026-12-04",
-          "lastVerifiedAt": "2026-12-04T13:55:50.163Z",
-          "source": "Times of India Education",
-          "region": "India"
-        },
-        {
-          "headline": "RBI Grade A recruitment 2026: Registration begins for 40 Officer posts; check eligibility, exam date and how to apply",
-          "url": "https://timesofindia.indiatimes.com/education/news/rbi-grade-a-recruitment-2026-registration-begins-for-40-officer-posts-check-eligibility-exam-date-and-how-to-apply/articleshow/136445411.cms",
-          "notificationDate": "2026-12-04",
-          "lastVerifiedAt": "2026-12-04T13:55:50.163Z",
-          "source": "Times of India Education",
-          "region": "India"
-        },
-        {
-          "headline": "SSC CHSL Tier 1 admit card 2026 released at ssc.gov.in: Check steps to download and exam day instructions",
-          "url": "https://timesofindia.indiatimes.com/education/news/ssc-chsl-tier-1-admit-card-2026-released-at-ssc-gov-in-check-steps-to-download-and-exam-day-instructions/articleshow/136441746.cms",
-          "notificationDate": "2026-12-04",
-          "lastVerifiedAt": "2026-12-04T13:55:50.163Z",
-          "source": "Times of India Education",
-          "region": "India"
-        },
-        {
-          "headline": "MBOSE HSSLC 2027 date sheet released: Class 12 theory exams to begin from February 19; check complete schedule",
-          "url": "https://timesofindia.indiatimes.com/education/news/mbose-hsslc-2027-date-sheet-released-class-12-theory-exams-to-begin-from-february-19-check-complete-schedule/articleshow/136440770.cms",
-          "notificationDate": "2026-12-04",
-          "lastVerifiedAt": "2026-12-04T13:55:50.163Z",
-          "source": "Times of India Education",
-          "region": "India"
-        }
-      ],
-      "verifiedCount": 7
     }
   ],
   "usedTopics": [
+    "IIIT Hyderabad UGEE Complete Preparation Guide: SUPR & REAP Syllabus Breakdown, Mental Ability Mastery & Dual-Degree Research Admissions",
     "Gujarat ACPDC Diploma Engineering Admission Blueprint After Class 10: Eligibility, SSC Merit Marks Calculation, TFWS Quota & Web Choice-Filling Guide",
     "GTU Degree Engineering Semester Study Guide: Computer, IT, Mechanical & Civil Core Tips",
     "IPMAT Preparation Blueprint After Class 12: Syllabus Breakdown, IIM Indore vs Rohtak Exam Pattern, Quant Shortcuts & WAT-PI Mastery",
