@@ -10,6 +10,13 @@
     {
       "agent": "blogWriter",
       "action": "drafted",
+      "title": "JEE Main Physics & Chemistry: How to Avoid Negative Marking and Boost Accuracy",
+      "category": "JEE Main & Advanced",
+      "timestamp": "2026-12-28T13:35:22.518Z"
+    },
+    {
+      "agent": "blogWriter",
+      "action": "drafted",
       "title": "Gujarat ACPDC Diploma Engineering Admission Blueprint After Class 10: Eligibility, SSC Merit Marks Calculation, TFWS Quota & Web Choice-Filling Guide",
       "category": "Diploma & DDCET",
       "timestamp": "2026-12-26T11:21:20.681Z"
@@ -120,5 +127,5 @@
       "timestamp": "2026-12-11T12:29:05.302Z"
     }
   ],
-  "updatedAt": "2026-12-26T11:21:20.681Z"
+  "updatedAt": "2026-12-28T13:35:22.518Z"
 }

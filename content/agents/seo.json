@@ -1,6 +1,36 @@
 {
   "audits": [
     {
+      "id": "seo_1798464873017",
+      "auditedAt": "2026-12-28T13:34:33.017Z",
+      "totalPostsAudited": 12,
+      "cannibalizationWarnings": [],
+      "missingMetaSlugs": [],
+      "recommendations": [
+        "Continue building topic clusters around GSEB/CBSE Std 8-12, JEE Main, NEET UG, GUJCET, DDCET, and GTU Engineering."
+      ],
+      "latestOptimization": {
+        "optimizedTitle": "JEE Main Physics & Chemistry: How to Avoid Negative Marking and Boost Accuracy",
+        "keywords": [
+          "jee negative marking strategy",
+          "jee mock test analysis",
+          "jee accuracy tips"
+        ],
+        "schemaMarkup": {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "JEE Main Physics & Chemistry: How to Avoid Negative Marking and Boost Accuracy",
+          "description": "Academic guide on JEE Main Physics & Chemistry: How to Avoid Negative Marking and Boost Accuracy",
+          "author": {
+            "@type": "Organization",
+            "name": "Noble Education"
+          },
+          "datePublished": "2026-12-28T13:34:33.016Z"
+        },
+        "seoScore": 94
+      }
+    },
+    {
       "id": "seo_1798455096786",
       "auditedAt": "2026-12-28T10:51:36.786Z",
       "totalPostsAudited": 12,
@@ -849,36 +879,6 @@
         "Continue building topic clusters around GSEB/CBSE Std 8-12, JEE Main, NEET UG, GUJCET, DDCET, and GTU Engineering."
       ],
       "latestOptimization": null
-    },
-    {
-      "id": "seo_1797270752496",
-      "auditedAt": "2026-12-14T17:52:32.496Z",
-      "totalPostsAudited": 13,
-      "cannibalizationWarnings": [],
-      "missingMetaSlugs": [],
-      "recommendations": [
-        "Continue building topic clusters around GSEB/CBSE Std 8-12, JEE Main, NEET UG, GUJCET, DDCET, and GTU Engineering."
-      ],
-      "latestOptimization": {
-        "optimizedTitle": "NEET UG Biology Line-by-Line NCERT Mastery: Botany & Zoology High-Yield Topics",
-        "keywords": [
-          "neet biology ncert line by line",
-          "neet botany zoology weightage",
-          "neet 340+ biology"
-        ],
-        "schemaMarkup": {
-          "@context": "https://schema.org",
-          "@type": "Article",
-          "headline": "NEET UG Biology Line-by-Line NCERT Mastery: Botany & Zoology High-Yield Topics",
-          "description": "Academic guide on NEET UG Biology Line-by-Line NCERT Mastery: Botany & Zoology High-Yield Topics",
-          "author": {
-            "@type": "Organization",
-            "name": "Noble Education"
-          },
-          "datePublished": "2026-12-14T17:52:32.496Z"
-        },
-        "seoScore": 94
-      }
     }
   ],
   "keywordsTracked": [

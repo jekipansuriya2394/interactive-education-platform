@@ -1,6 +1,83 @@
 {
   "reports": [
     {
+      "id": "res_1798464873011",
+      "createdAt": "2026-12-28T13:34:33.011Z",
+      "lastVerifiedAt": "2026-12-28T13:34:33.011Z",
+      "recommendedTopic": "JEE Main Physics & Chemistry: How to Avoid Negative Marking and Boost Accuracy",
+      "category": "JEE Main & Advanced",
+      "contentType": "Exam Preparation Guides",
+      "examYear": "2026-27",
+      "keywords": [
+        "jee negative marking strategy",
+        "jee mock test analysis",
+        "jee accuracy tips"
+      ],
+      "educationalAngles": [
+        "Structured syllabus & concept breakdown for JEE Main & Advanced (2026-27)",
+        "Official verification steps, important question areas, and common student mistakes to avoid"
+      ],
+      "sources": [
+        {
+          "source": "NTA JEE Main Portal",
+          "headline": "JEE Main Official Information Bulletins & Notices",
+          "url": "https://jeemain.nta.nic.in/",
+          "notificationDate": "2026-12-28",
+          "lastVerifiedAt": "2026-12-28T13:34:28.414Z",
+          "isOfficial": true
+        },
+        {
+          "source": "JEE Advanced Portal",
+          "headline": "JEE Advanced Official Eligibility & Exam Portal",
+          "url": "https://jeeadv.ac.in/",
+          "notificationDate": "2026-12-28",
+          "lastVerifiedAt": "2026-12-28T13:34:28.414Z",
+          "isOfficial": true
+        },
+        {
+          "source": "NTA Official",
+          "headline": "National Testing Agency Public Notices",
+          "url": "https://www.nta.ac.in/",
+          "notificationDate": "2026-12-28",
+          "lastVerifiedAt": "2026-12-28T13:34:28.414Z",
+          "isOfficial": true
+        },
+        {
+          "headline": "UGC warns students against university admission scams; asks candidates to verify recognition status before paying fees",
+          "url": "https://timesofindia.indiatimes.com/education/news/ugc-warns-students-against-university-admission-scams-asks-candidates-to-verify-recognition-status-before-paying-fees/articleshow/137107358.cms",
+          "notificationDate": "2026-12-28",
+          "lastVerifiedAt": "2026-12-28T13:34:24.395Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "Who is Iqra Khursheed? Meet the 15-year-old Latur student, daughter of a footwear vendor, winning national recognition for her painting inspired by Swami Vivekananda's vision of India's unity",
+          "url": "https://timesofindia.indiatimes.com/education/news/who-is-iqra-khursheed-meet-the-15-year-old-latur-student-daughter-of-a-footwear-vendor-winning-national-recognition-for-her-painting-inspired-by-swami-vivekanandas-vision-of-indias-unity/articleshow/137106883.cms",
+          "notificationDate": "2026-12-28",
+          "lastVerifiedAt": "2026-12-28T13:34:24.395Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "TNPSC Group 4 Hall Ticket 2027 expected soon; check exam date, centre details and download process",
+          "url": "https://timesofindia.indiatimes.com/education/news/tnpsc-group-4-hall-ticket-2027-expected-soon-check-exam-date-centre-details-and-download-process/articleshow/137104339.cms",
+          "notificationDate": "2026-12-28",
+          "lastVerifiedAt": "2026-12-28T13:34:24.395Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "Meet Casey Rickey, the 27-year-old Gen Z founder who turned handmade collage art into an $10,000 business and counts AI companies among his clients",
+          "url": "https://timesofindia.indiatimes.com/education/news/meet-casey-rickey-the-27-year-old-gen-z-founder-who-turned-handmade-collage-art-into-an-10000-business-and-counts-ai-companies-among-his-clients/articleshow/137106121.cms",
+          "notificationDate": "2026-12-28",
+          "lastVerifiedAt": "2026-12-28T13:34:24.395Z",
+          "source": "Times of India Education",
+          "region": "India"
+        }
+      ],
+      "verifiedCount": 7
+    },
+    {
       "id": "res_1798452757796",
       "createdAt": "2026-12-28T10:12:37.796Z",
       "lastVerifiedAt": "2026-12-28T10:12:37.796Z",
@@ -3627,79 +3704,10 @@
         }
       ],
       "verifiedCount": 7
-    },
-    {
-      "id": "res_1796477839129",
-      "createdAt": "2026-12-05T13:37:19.129Z",
-      "lastVerifiedAt": "2026-12-05T13:37:19.129Z",
-      "recommendedTopic": "CUET UG, BITSAT, VITEEE & IISER Aptitude Test: Complete Guide to Major Indian Entrance Exams",
-      "category": "Competitive Exams",
-      "contentType": "Educational Explainers",
-      "examYear": "2026-27",
-      "keywords": [
-        "cuet ug bitsat viteee guide",
-        "indian competitive exams after 12th",
-        "iiser nda entrance"
-      ],
-      "educationalAngles": [
-        "Comprehensive preparation strategies for CUET UG, BITSAT, VITEEE, and IISER Aptitude Test targeting the 2026-27 academic cycles.",
-        "Balancing diverse national entrance exam syllabi (NCERT/CBSE) for multidisciplinary career pathways in science, engineering, and central universities.",
-        "Leveraging foundational Indian education systems and standardized testing to unlock global higher education and domestic professional opportunities."
-      ],
-      "sources": [
-        {
-          "source": "NTA CUET Portal",
-          "headline": "CUET UG & PG Official Entrance Updates",
-          "url": "https://www.nta.ac.in/",
-          "notificationDate": "2026-12-05",
-          "lastVerifiedAt": "2026-12-05T13:37:17.954Z",
-          "isOfficial": true
-        },
-        {
-          "source": "Ministry of Education",
-          "headline": "Ministry of Education National Exam & Scholarship Notices",
-          "url": "https://www.education.gov.in/",
-          "notificationDate": "2026-12-05",
-          "lastVerifiedAt": "2026-12-05T13:37:17.954Z",
-          "isOfficial": true
-        },
-        {
-          "headline": "No elite school or fancy campus: University of Houston president Renu Khator reveals how her modest Indian education prepared her to thrive at Purdue University and beyond",
-          "url": "https://timesofindia.indiatimes.com/education/news/no-elite-school-or-fancy-campus-university-of-houston-president-renu-khator-reveals-how-her-modest-indian-education-prepared-her-to-thrive-at-purdue-university-and-beyond/articleshow/136475481.cms",
-          "notificationDate": "2026-12-05",
-          "lastVerifiedAt": "2026-12-05T13:37:17.724Z",
-          "source": "Times of India Education",
-          "region": "India"
-        },
-        {
-          "headline": "MPESB Exam Calendar 2027 released: 19 exams and 27,943 vacancies, check complete schedule",
-          "url": "https://timesofindia.indiatimes.com/education/news/mpesb-exam-calendar-2027-released-19-exams-and-27943-vacancies-check-complete-schedule/articleshow/136478292.cms",
-          "notificationDate": "2026-12-05",
-          "lastVerifiedAt": "2026-12-05T13:37:17.725Z",
-          "source": "Times of India Education",
-          "region": "India"
-        },
-        {
-          "headline": "IOCL Panipat Refinery Apprentice Recruitment 2026: Notification released for 324 posts, apply online",
-          "url": "https://timesofindia.indiatimes.com/education/news/iocl-panipat-refinery-apprentice-recruitment-2026-notification-released-for-324-posts-apply-online/articleshow/136478000.cms",
-          "notificationDate": "2026-12-05",
-          "lastVerifiedAt": "2026-12-05T13:37:17.725Z",
-          "source": "Times of India Education",
-          "region": "India"
-        },
-        {
-          "headline": "US judge orders release of Princeton researcher detained by ICE: What the ruling means for international students, immigration paperwork and winter travel plans in the United States",
-          "url": "https://timesofindia.indiatimes.com/education/news/us-judge-orders-release-of-princeton-researcher-detained-by-ice-what-the-ruling-means-for-international-students-immigration-paperwork-and-winter-travel-plans-in-the-united-states/articleshow/136475081.cms",
-          "notificationDate": "2026-12-05",
-          "lastVerifiedAt": "2026-12-05T13:37:17.725Z",
-          "source": "Times of India Education",
-          "region": "India"
-        }
-      ],
-      "verifiedCount": 6
     }
   ],
   "usedTopics": [
+    "JEE Main Physics & Chemistry: How to Avoid Negative Marking and Boost Accuracy",
     "GTU Diploma Engineering Semester Exams: Backlogs Prevention, Practicals & Study Notes",
     "IIIT Hyderabad UGEE Complete Preparation Guide: SUPR & REAP Syllabus Breakdown, Mental Ability Mastery & Dual-Degree Research Admissions",
     "Gujarat ACPDC Diploma Engineering Admission Blueprint After Class 10: Eligibility, SSC Merit Marks Calculation, TFWS Quota & Web Choice-Filling Guide",
@@ -3730,7 +3738,6 @@
     "Computer & IT Engineering Career Roadmap: DSA, Web Development, AI/ML & Campus Placements",
     "ACPDC Gujarat Diploma Engineering Admission: Merit List, Choice Filling & College Selection",
     "MBBS & BDS Admission Counselling Guide: All India Quota vs Gujarat State Quota Process",
-    "JEE Main Physics & Chemistry: How to Avoid Negative Marking and Boost Accuracy",
     "JEE Main Mathematics: Calculus, Coordinate Geometry & Algebra Scoring Strategy",
     "Class 11 & 12 Chemistry: Organic Mechanisms, Named Reactions & Inorganic Revision Plan",
     "CBSE & GSEB Class 12 Physics High-Weightage Chapters, Derivations & Numericals Strategy",
