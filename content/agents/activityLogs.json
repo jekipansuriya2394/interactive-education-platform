@@ -1,5 +1,29 @@
 [
   {
+    "id": "1798502117223_kr8oh",
+    "timestamp": "2026-12-28T23:55:17.223Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"evening_analytics\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1798502117221_cn9n3",
+    "timestamp": "2026-12-28T23:55:17.221Z",
+    "level": "info",
+    "agentId": "websiteManager",
+    "message": "Health check completed: 100% uptime, 257ms avg latency.",
+    "meta": {}
+  },
+  {
+    "id": "1798502115410_wzu1t",
+    "timestamp": "2026-12-28T23:55:15.410Z",
+    "level": "info",
+    "agentId": "websiteAnalytics",
+    "message": "Analytics report generated (GA4: Connected, GSC: Connected).",
+    "meta": {}
+  },
+  {
     "id": "1798471836502_mqsqe",
     "timestamp": "2026-12-28T15:30:36.502Z",
     "level": "info",
@@ -1973,30 +1997,6 @@
     "level": "info",
     "agentId": "websiteManager",
     "message": "Health check completed: 100% uptime, 93ms avg latency.",
-    "meta": {}
-  },
-  {
-    "id": "1796477844373_28hu0",
-    "timestamp": "2026-12-05T13:37:24.373Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"content_production\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1796477844371_xs9es",
-    "timestamp": "2026-12-05T13:37:24.371Z",
-    "level": "info",
-    "agentId": "contentPublisher",
-    "message": "Queued \"CUET UG, BITSAT, VITEEE & IISER Aptitude Test: Complete Guide to Major Indian Entrance Exams\" in Approval Centre for admin review.",
-    "meta": {}
-  },
-  {
-    "id": "1796477844368_9expz",
-    "timestamp": "2026-12-05T13:37:24.368Z",
-    "level": "info",
-    "agentId": "mediaCreator",
-    "message": "Generated educational featured image and study roadmap for \"cuet-ug-bitsat-viteee-iiser-complete-guide-indian-\".",
     "meta": {}
   }
 ]
