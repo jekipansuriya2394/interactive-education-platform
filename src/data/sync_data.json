@@ -2606,7 +2606,7 @@
       "slug": "annual-student-felicitation-ceremony",
       "status": "published",
       "title": "Annual Student Felicitation & Excellence Celebration",
-      "updatedAt": "2026-12-14T18:33:08.130Z",
+      "updatedAt": "2026-12-28T10:51:36.796Z",
       "examYear": "2026-27",
       "contentType": "Educational Explainers"
     },
@@ -2620,7 +2620,7 @@
       "author": "Noble Education",
       "authorAvatar": "",
       "publishedAt": "2026-12-11T12:21:11.359Z",
-      "updatedAt": "2026-12-14T18:33:08.130Z",
+      "updatedAt": "2026-12-28T10:51:36.796Z",
       "status": "published",
       "tags": [
         "GSEB"
@@ -2629,7 +2629,9 @@
       "seo": {
         "metaTitle": "GSEB SSC Time Table 2027: Gujarat Board Class 10 Exam Schedule, Date Sheet & Preparation Guide",
         "metaDescription": "Comprehensive academic guide covering GSEB SSC Time Table 2027: Gujarat Board Class 10 Exam Schedule, Date Sheet & Preparation Guide."
-      }
+      },
+      "examYear": "2026-27",
+      "contentType": "Educational Explainers"
     }
   ],
   "founders": [

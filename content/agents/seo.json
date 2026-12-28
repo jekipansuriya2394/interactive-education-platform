@@ -1,6 +1,17 @@
 {
   "audits": [
     {
+      "id": "seo_1798455096786",
+      "auditedAt": "2026-12-28T10:51:36.786Z",
+      "totalPostsAudited": 12,
+      "cannibalizationWarnings": [],
+      "missingMetaSlugs": [],
+      "recommendations": [
+        "Continue building topic clusters around GSEB/CBSE Std 8-12, JEE Main, NEET UG, GUJCET, DDCET, and GTU Engineering."
+      ],
+      "latestOptimization": null
+    },
+    {
       "id": "seo_1798452757802",
       "auditedAt": "2026-12-28T10:12:37.802Z",
       "totalPostsAudited": 12,
@@ -865,39 +876,6 @@
             "name": "Noble Education"
           },
           "datePublished": "2026-12-14T17:52:32.496Z"
-        },
-        "seoScore": 94
-      }
-    },
-    {
-      "id": "seo_1797189806350",
-      "auditedAt": "2026-12-13T19:23:26.350Z",
-      "totalPostsAudited": 13,
-      "cannibalizationWarnings": [],
-      "missingMetaSlugs": [],
-      "recommendations": [
-        "Continue building topic clusters around GSEB/CBSE Std 8-12, JEE Main, NEET UG, GUJCET, DDCET, and GTU Engineering."
-      ],
-      "latestOptimization": {
-        "optimizedTitle": "CBSE & State Board Class 12 Practical Exams: Physics, Chemistry & Biology Viva Voce, Experiment Records and 30-Mark Scoring Blueprint",
-        "keywords": [
-          "Class 12 Practical Exams",
-          "Physics Viva Voce Questions",
-          "Chemistry Salt Analysis Class 12",
-          "Biology Spotting Experiments",
-          "CBSE Board Practicals",
-          "Internal Assessment Scoring"
-        ],
-        "schemaMarkup": {
-          "@context": "https://schema.org",
-          "@type": "Article",
-          "headline": "CBSE & State Board Class 12 Practical Exams: Physics, Chemistry & Biology Viva Voce, Experiment Records and 30-Mark Scoring Blueprint",
-          "description": "Academic guide on CBSE & State Board Class 12 Practical Exams: Physics, Chemistry & Biology Viva Voce, Experiment Records and 30-Mark Scoring Blueprint",
-          "author": {
-            "@type": "Organization",
-            "name": "Noble Education"
-          },
-          "datePublished": "2026-12-13T19:23:26.350Z"
         },
         "seoScore": 94
       }
