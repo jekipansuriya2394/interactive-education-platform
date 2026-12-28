@@ -1,6 +1,83 @@
 {
   "reports": [
     {
+      "id": "res_1798452757796",
+      "createdAt": "2026-12-28T10:12:37.796Z",
+      "lastVerifiedAt": "2026-12-28T10:12:37.796Z",
+      "recommendedTopic": "GTU Diploma Engineering Semester Exams: Backlogs Prevention, Practicals & Study Notes",
+      "category": "Diploma & DDCET",
+      "contentType": "Study Materials",
+      "examYear": "2026-27",
+      "keywords": [
+        "gtu diploma semester exam",
+        "gtu practical viva tips",
+        "diploma engineering study"
+      ],
+      "educationalAngles": [
+        "Structured syllabus & concept breakdown for Diploma & DDCET (2026-27)",
+        "Official verification steps, important question areas, and common student mistakes to avoid"
+      ],
+      "sources": [
+        {
+          "source": "ACPDC Gujarat",
+          "headline": "ACPDC Gujarat Diploma Admission Notifications",
+          "url": "https://acpdc.gujarat.gov.in/",
+          "notificationDate": "2026-12-28",
+          "lastVerifiedAt": "2026-12-28T10:07:37.025Z",
+          "isOfficial": true
+        },
+        {
+          "source": "ACPC DDCET Portal",
+          "headline": "DDCET Diploma-to-Degree Entrance & Counselling",
+          "url": "https://acpc.gujarat.gov.in/",
+          "notificationDate": "2026-12-28",
+          "lastVerifiedAt": "2026-12-28T10:07:37.025Z",
+          "isOfficial": true
+        },
+        {
+          "source": "GTU Official",
+          "headline": "Gujarat Technological University Diploma Circulars",
+          "url": "https://www.gtu.ac.in/",
+          "notificationDate": "2026-12-28",
+          "lastVerifiedAt": "2026-12-28T10:07:37.025Z",
+          "isOfficial": true
+        },
+        {
+          "headline": "Meet Shriya Bhat, the Harvard senior who won the 2027 Marshall Scholarship for her groundbreaking CRISPR research, AI-driven antibiotic discovery and efforts to bring science education to rural India",
+          "url": "https://timesofindia.indiatimes.com/education/news/meet-shriya-bhat-the-harvard-senior-who-won-the-2027-marshall-scholarship-for-her-groundbreaking-crispr-research-ai-driven-antibiotic-discovery-and-efforts-to-bring-science-education-to-rural-india/articleshow/137099460.cms",
+          "notificationDate": "2026-12-28",
+          "lastVerifiedAt": "2026-12-28T10:07:29.325Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "Meet Md Asad Akhter, the 17-year-old from Jharkhand who grew up without his mother, discovered coding in Class 9 and built an AI startup while dreaming of becoming an IAS officer",
+          "url": "https://timesofindia.indiatimes.com/education/news/meet-md-asad-akhter-the-17-year-old-from-jharkhand-who-grew-up-without-his-mother-discovered-coding-in-class-9-and-built-an-ai-startup-while-dreaming-of-becoming-an-ias-officer/articleshow/137102982.cms",
+          "notificationDate": "2026-12-28",
+          "lastVerifiedAt": "2026-12-28T10:07:29.325Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "JKSSB SI Recruitment 2026: 274 vacancies announced, applications open January 22; Constable Photographer medical exam postponed",
+          "url": "https://timesofindia.indiatimes.com/education/news/jkssb-si-recruitment-2026-274-vacancies-announced-applications-open-january-22-constable-photographer-medical-exam-postponed/articleshow/137102677.cms",
+          "notificationDate": "2026-12-28",
+          "lastVerifiedAt": "2026-12-28T10:07:29.325Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "NIT Hamirpur Odd Semester Result 2026-27 out? Check latest updates and result portal",
+          "url": "https://timesofindia.indiatimes.com/education/news/nit-hamirpur-odd-semester-result-2026-27-out-check-latest-updates-and-result-portal/articleshow/137101705.cms",
+          "notificationDate": "2026-12-28",
+          "lastVerifiedAt": "2026-12-28T10:07:29.325Z",
+          "source": "Times of India Education",
+          "region": "India"
+        }
+      ],
+      "verifiedCount": 7
+    },
+    {
       "id": "res_1798363131740",
       "createdAt": "2026-12-27T09:18:51.740Z",
       "lastVerifiedAt": "2026-12-27T09:18:51.740Z",
@@ -3620,79 +3697,10 @@
         }
       ],
       "verifiedCount": 6
-    },
-    {
-      "id": "res_1796468416850",
-      "createdAt": "2026-12-05T11:00:16.850Z",
-      "lastVerifiedAt": "2026-12-05T11:00:16.850Z",
-      "recommendedTopic": "GTU Degree Engineering Semester Study Guide: Computer, IT, Mechanical & Civil Core Tips",
-      "category": "Degree Engineering",
-      "contentType": "Engineering Academic Updates",
-      "examYear": "2026-27",
-      "keywords": [
-        "gtu degree engineering study guide",
-        "gtu computer it mechanical civil",
-        "gtu exam tips"
-      ],
-      "educationalAngles": [
-        "Bridging GTU engineering core fundamentals with top-tier product company placement standards inspired by 2026 IIT recruitment benchmarks.",
-        "Strategic semester study planning for Computer, IT, Mechanical, and Civil branches to maximize CGPA for higher studies and global career pathways.",
-        "Adapting to evolving international STEM employment frameworks by building rigorous practical project portfolios during undergraduate engineering years."
-      ],
-      "sources": [
-        {
-          "source": "GTU Official Portal",
-          "headline": "GTU Academic Calendar, Syllabus & Exam Circulars",
-          "url": "https://www.gtu.ac.in/",
-          "notificationDate": "2026-12-05",
-          "lastVerifiedAt": "2026-12-05T11:00:15.616Z",
-          "isOfficial": true
-        },
-        {
-          "source": "ACPC Gujarat",
-          "headline": "Gujarat Degree Engineering Admission & Merit Process",
-          "url": "https://acpc.gujarat.gov.in/",
-          "notificationDate": "2026-12-05",
-          "lastVerifiedAt": "2026-12-05T11:00:15.616Z",
-          "isOfficial": true
-        },
-        {
-          "headline": "IIT Kharagpur placements 2026: Student bags Rs 9 crore annual package from Hudson River Trading; four receive over Rs 2 crore",
-          "url": "https://timesofindia.indiatimes.com/education/news/iit-kharagpur-placements-2026-student-bags-rs-9-crore-annual-package-from-hudson-river-trading-four-receive-over-rs-2-crore/articleshow/136477120.cms",
-          "notificationDate": "2026-12-05",
-          "lastVerifiedAt": "2026-12-05T11:00:15.425Z",
-          "source": "Times of India Education",
-          "region": "India"
-        },
-        {
-          "headline": "NVS Final Result 2026 released for seven PGT language subjects; check selected candidates' list",
-          "url": "https://timesofindia.indiatimes.com/education/news/nvs-final-result-2026-released-for-seven-pgt-language-subjects-check-selected-candidates-list/articleshow/136474424.cms",
-          "notificationDate": "2026-12-05",
-          "lastVerifiedAt": "2026-12-05T11:00:15.425Z",
-          "source": "Times of India Education",
-          "region": "India"
-        },
-        {
-          "headline": "H-1B, OPT and STEM OPT processing timelines may change as White House clears USCIS proposal: How the proposed immigration revisions could affect Indian students and graduates seeking employment",
-          "url": "https://timesofindia.indiatimes.com/education/news/h-1b-opt-and-stem-opt-processing-timelines-may-change-as-white-house-clears-uscis-proposal-how-the-proposed-immigration-revisions-could-affect-indian-students-and-graduates-seeking-employment/articleshow/136471125.cms",
-          "notificationDate": "2026-12-05",
-          "lastVerifiedAt": "2026-12-05T11:00:15.425Z",
-          "source": "Times of India Education",
-          "region": "India"
-        },
-        {
-          "headline": "IIT Roorkee placements 2026-27: 607 offers recorded by Day 3, Microsoft, Amazon among recruiters",
-          "url": "https://timesofindia.indiatimes.com/education/news/iit-roorkee-placements-2026-27-607-offers-recorded-by-day-3-microsoft-amazon-among-recruiters/articleshow/136470681.cms",
-          "notificationDate": "2026-12-05",
-          "lastVerifiedAt": "2026-12-05T11:00:15.425Z",
-          "source": "Times of India Education",
-          "region": "India"
-        }
-      ],
-      "verifiedCount": 6
     }
   ],
   "usedTopics": [
+    "GTU Diploma Engineering Semester Exams: Backlogs Prevention, Practicals & Study Notes",
     "IIIT Hyderabad UGEE Complete Preparation Guide: SUPR & REAP Syllabus Breakdown, Mental Ability Mastery & Dual-Degree Research Admissions",
     "Gujarat ACPDC Diploma Engineering Admission Blueprint After Class 10: Eligibility, SSC Merit Marks Calculation, TFWS Quota & Web Choice-Filling Guide",
     "GTU Degree Engineering Semester Study Guide: Computer, IT, Mechanical & Civil Core Tips",
@@ -3720,7 +3728,6 @@
     "Class 10 to 11 Transition: PCM, PCB, or PCMB? How to Choose the Right Science Stream for Your Career Goals",
     "GSEB SSC Time Table 2027 - Gujarat Board Class 10 New Exam Schedule",
     "Computer & IT Engineering Career Roadmap: DSA, Web Development, AI/ML & Campus Placements",
-    "GTU Diploma Engineering Semester Exams: Backlogs Prevention, Practicals & Study Notes",
     "ACPDC Gujarat Diploma Engineering Admission: Merit List, Choice Filling & College Selection",
     "MBBS & BDS Admission Counselling Guide: All India Quota vs Gujarat State Quota Process",
     "JEE Main Physics & Chemistry: How to Avoid Negative Marking and Boost Accuracy",
