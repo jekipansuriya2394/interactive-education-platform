@@ -1,6 +1,36 @@
 {
   "audits": [
     {
+      "id": "seo_1798537991313",
+      "auditedAt": "2026-12-29T09:53:11.313Z",
+      "totalPostsAudited": 12,
+      "cannibalizationWarnings": [],
+      "missingMetaSlugs": [],
+      "recommendations": [
+        "Continue building topic clusters around GSEB/CBSE Std 8-12, JEE Main, NEET UG, GUJCET, DDCET, and GTU Engineering."
+      ],
+      "latestOptimization": {
+        "optimizedTitle": "Mechanical, Civil & Electrical Engineering: Core Subjects, GATE Foundation & PSU Scope",
+        "keywords": [
+          "mechanical civil electrical scope",
+          "gate foundation engineering",
+          "core engineering careers"
+        ],
+        "schemaMarkup": {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Mechanical, Civil & Electrical Engineering: Core Subjects, GATE Foundation & PSU Scope",
+          "description": "Academic guide on Mechanical, Civil & Electrical Engineering: Core Subjects, GATE Foundation & PSU Scope",
+          "author": {
+            "@type": "Organization",
+            "name": "Noble Education"
+          },
+          "datePublished": "2026-12-29T09:53:11.313Z"
+        },
+        "seoScore": 94
+      }
+    },
+    {
       "id": "seo_1798464873017",
       "auditedAt": "2026-12-28T13:34:33.017Z",
       "totalPostsAudited": 12,
@@ -868,17 +898,6 @@
         },
         "seoScore": 94
       }
-    },
-    {
-      "id": "seo_1797273188126",
-      "auditedAt": "2026-12-14T18:33:08.126Z",
-      "totalPostsAudited": 13,
-      "cannibalizationWarnings": [],
-      "missingMetaSlugs": [],
-      "recommendations": [
-        "Continue building topic clusters around GSEB/CBSE Std 8-12, JEE Main, NEET UG, GUJCET, DDCET, and GTU Engineering."
-      ],
-      "latestOptimization": null
     }
   ],
   "keywordsTracked": [

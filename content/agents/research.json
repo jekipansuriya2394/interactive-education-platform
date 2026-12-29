@@ -1,6 +1,75 @@
 {
   "reports": [
     {
+      "id": "res_1798537991306",
+      "createdAt": "2026-12-29T09:53:11.306Z",
+      "lastVerifiedAt": "2026-12-29T09:53:11.306Z",
+      "recommendedTopic": "Mechanical, Civil & Electrical Engineering: Core Subjects, GATE Foundation & PSU Scope",
+      "category": "Degree Engineering",
+      "contentType": "Engineering Academic Updates",
+      "examYear": "2026-27",
+      "keywords": [
+        "mechanical civil electrical scope",
+        "gate foundation engineering",
+        "core engineering careers"
+      ],
+      "educationalAngles": [
+        "Structured syllabus & concept breakdown for Degree Engineering (2026-27)",
+        "Official verification steps, important question areas, and common student mistakes to avoid"
+      ],
+      "sources": [
+        {
+          "source": "GTU Official Portal",
+          "headline": "GTU Academic Calendar, Syllabus & Exam Circulars",
+          "url": "https://www.gtu.ac.in/",
+          "notificationDate": "2026-12-29",
+          "lastVerifiedAt": "2026-12-29T09:53:08.878Z",
+          "isOfficial": true
+        },
+        {
+          "source": "ACPC Gujarat",
+          "headline": "Gujarat Degree Engineering Admission & Merit Process",
+          "url": "https://acpc.gujarat.gov.in/",
+          "notificationDate": "2026-12-29",
+          "lastVerifiedAt": "2026-12-29T09:53:08.878Z",
+          "isOfficial": true
+        },
+        {
+          "headline": "MP Madrasa Board reschedules Class 10, 12 Urdu-medium exams to June-July 2027; registration begins January 1",
+          "url": "https://timesofindia.indiatimes.com/education/news/mp-madrasa-board-reschedules-class-10-12-urdu-medium-exams-to-june-july-2027-registration-begins-january-1/articleshow/137132354.cms",
+          "notificationDate": "2026-12-29",
+          "lastVerifiedAt": "2026-12-29T09:51:45.949Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "NAAC stopped fresh accreditation in June 2024, why are thousands of Indian colleges still waiting for a new assessment system?",
+          "url": "https://timesofindia.indiatimes.com/education/news/naac-stopped-fresh-accreditation-in-june-2024-why-are-thousands-of-indian-colleges-still-waiting-for-a-new-assessment-system/articleshow/137130169.cms",
+          "notificationDate": "2026-12-29",
+          "lastVerifiedAt": "2026-12-29T09:51:45.949Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "UIDAI paid internship: Applications open for BE, BTech, ME, MTech and design students, check eligibility",
+          "url": "https://timesofindia.indiatimes.com/education/news/uidai-paid-internship-applications-open-for-be-btech-me-mtech-and-design-students-check-eligibility/articleshow/137132329.cms",
+          "notificationDate": "2026-12-29",
+          "lastVerifiedAt": "2026-12-29T09:51:45.949Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "UPESSC principal, headmaster recruitment exam 2027 city slip out; admit card to be released on January 4",
+          "url": "https://timesofindia.indiatimes.com/education/news/upessc-principal-headmaster-recruitment-exam-2027-city-slip-out-admit-card-to-be-released-on-january-4/articleshow/137130054.cms",
+          "notificationDate": "2026-12-29",
+          "lastVerifiedAt": "2026-12-29T09:51:45.949Z",
+          "source": "Times of India Education",
+          "region": "India"
+        }
+      ],
+      "verifiedCount": 6
+    },
+    {
       "id": "res_1798464873011",
       "createdAt": "2026-12-28T13:34:33.011Z",
       "lastVerifiedAt": "2026-12-28T13:34:33.011Z",
@@ -3626,87 +3695,10 @@
         }
       ],
       "verifiedCount": 7
-    },
-    {
-      "id": "res_1796553691743",
-      "createdAt": "2026-12-06T10:41:31.743Z",
-      "lastVerifiedAt": "2026-12-06T10:41:31.743Z",
-      "recommendedTopic": "NCERT Class 8, 9 & 10 Science and Mathematics Foundation Guide for Board & Olympiad Success",
-      "category": "School Education (Std 8-12)",
-      "contentType": "Study Materials",
-      "examYear": "2026-27",
-      "keywords": [
-        "ncert class 8 9 10 foundation",
-        "science maths important questions",
-        "olympiad preparation"
-      ],
-      "educationalAngles": [
-        "Building robust conceptual foundations in Mathematics and Science during Classes 8 to 10 to prepare early for competitive entrances like JEE, NEET, and Olympiads",
-        "Adopting NCERT-centric learning strategies to bridge school board exams with higher-order thinking skills required for national level tests",
-        "Developing disciplined self-study and analytical problem-solving habits early to transition smoothly into advanced professional degree tracks"
-      ],
-      "sources": [
-        {
-          "source": "NCERT Official Portal",
-          "headline": "NCERT Textbooks, Syllabus & Curriculum Updates",
-          "url": "https://ncert.nic.in/",
-          "notificationDate": "2026-12-06",
-          "lastVerifiedAt": "2026-12-06T10:41:28.528Z",
-          "isOfficial": true
-        },
-        {
-          "source": "CBSE Official Portal",
-          "headline": "CBSE Academic Circulars & Board Exam Updates",
-          "url": "https://www.cbse.gov.in/",
-          "notificationDate": "2026-12-06",
-          "lastVerifiedAt": "2026-12-06T10:41:28.528Z",
-          "isOfficial": true
-        },
-        {
-          "source": "GSEB Official Portal",
-          "headline": "Gujarat Secondary & Higher Secondary Education Board",
-          "url": "https://www.gseb.org/",
-          "notificationDate": "2026-12-06",
-          "lastVerifiedAt": "2026-12-06T10:41:28.528Z",
-          "isOfficial": true
-        },
-        {
-          "headline": "IBPS Clerk Result 2026 still awaited: No official announcement yet, Mains scheduled for December 27",
-          "url": "https://timesofindia.indiatimes.com/education/news/ibps-clerk-result-2026-still-awaited-no-official-announcement-yet-mains-scheduled-for-december-27/articleshow/136495783.cms",
-          "notificationDate": "2026-12-06",
-          "lastVerifiedAt": "2026-12-06T10:41:28.263Z",
-          "source": "Times of India Education",
-          "region": "India"
-        },
-        {
-          "headline": "JKBOSE 10th, 12th winter zone results: Check expected dates and online marksheet download process",
-          "url": "https://timesofindia.indiatimes.com/education/news/jkbose-10th-12th-winter-zone-results-check-expected-dates-and-online-marksheet-download-process/articleshow/136495642.cms",
-          "notificationDate": "2026-12-06",
-          "lastVerifiedAt": "2026-12-06T10:41:28.263Z",
-          "source": "Times of India Education",
-          "region": "India"
-        },
-        {
-          "headline": "He left home at 15 to study at IIT Delhi, arrived in the US with $200 and a one-way ticket, and went on to build a Rs 615-crore AI startup",
-          "url": "https://timesofindia.indiatimes.com/education/news/he-left-home-at-15-to-study-at-iit-delhi-arrived-in-the-us-with-200-and-a-one-way-ticket-and-went-on-to-build-a-rs-615-crore-ai-startup/articleshow/136495050.cms",
-          "notificationDate": "2026-12-06",
-          "lastVerifiedAt": "2026-12-06T10:41:28.263Z",
-          "source": "Times of India Education",
-          "region": "India"
-        },
-        {
-          "headline": "CLAT 2027 paper leak claims: Consortium dismisses viral Telegram offers, warns candidates against fraud",
-          "url": "https://timesofindia.indiatimes.com/education/news/clat-2027-paper-leak-claims-consortium-dismisses-viral-telegram-offers-warns-candidates-against-fraud/articleshow/136495525.cms",
-          "notificationDate": "2026-12-06",
-          "lastVerifiedAt": "2026-12-06T10:41:28.263Z",
-          "source": "Times of India Education",
-          "region": "India"
-        }
-      ],
-      "verifiedCount": 7
     }
   ],
   "usedTopics": [
+    "Mechanical, Civil & Electrical Engineering: Core Subjects, GATE Foundation & PSU Scope",
     "JEE Main Physics & Chemistry: How to Avoid Negative Marking and Boost Accuracy",
     "GTU Diploma Engineering Semester Exams: Backlogs Prevention, Practicals & Study Notes",
     "IIIT Hyderabad UGEE Complete Preparation Guide: SUPR & REAP Syllabus Breakdown, Mental Ability Mastery & Dual-Degree Research Admissions",
@@ -3723,7 +3715,6 @@
     "GSEB Class 12 Science vs GUJCET: Master Strategy to Balance Board Descriptive Writing and Entrance Exam 50:50 Merit Weightage",
     "IISER Aptitude Test (IAT) & NEST Complete Guide: Eligibility, Exam Pattern, PCB/PCM Preparation Strategy & Research Admissions (BS-MS)",
     "NEET UG Chemistry 160+ Blueprint: High-Yield NCERT Inorganic Trends, Organic Conversions & Mental Math Shortcuts for Physical Chemistry",
-    "Mechanical, Civil & Electrical Engineering: Core Subjects, GATE Foundation & PSU Scope",
     "Gujarat DDCET Preparation Blueprint: Syllabus Breakdown, Engineering Aptitude Strategy & Choice Filling for Direct 2nd Year (D2D) Engineering",
     "NDA, NTSE & Science Olympiads: Early Competitive Exam Foundation for School Students",
     "ACPC Gujarat B.Tech Admissions Guide: Percentile Merit Rank Calculation, TFWS Quota & Choice-Filling Strategy",
