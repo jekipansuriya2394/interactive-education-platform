@@ -1,5 +1,21 @@
 [
   {
+    "id": "1798507670346_1aksd",
+    "timestamp": "2026-12-29T01:27:50.346Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"monitoring_24x7\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1798507670344_5hibj",
+    "timestamp": "2026-12-29T01:27:50.344Z",
+    "level": "info",
+    "agentId": "websiteManager",
+    "message": "Health check completed: 100% uptime, 297ms avg latency.",
+    "meta": {}
+  },
+  {
     "id": "1798502117223_kr8oh",
     "timestamp": "2026-12-28T23:55:17.223Z",
     "level": "info",
@@ -1981,22 +1997,6 @@
     "level": "info",
     "agentId": "websiteAnalytics",
     "message": "Analytics report generated (GA4: Connected, GSC: Connected).",
-    "meta": {}
-  },
-  {
-    "id": "1796483403368_urzc1",
-    "timestamp": "2026-12-05T15:10:03.368Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"monitoring_24x7\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1796483403365_5sbn3",
-    "timestamp": "2026-12-05T15:10:03.365Z",
-    "level": "info",
-    "agentId": "websiteManager",
-    "message": "Health check completed: 100% uptime, 93ms avg latency.",
     "meta": {}
   }
 ]
