@@ -1,6 +1,86 @@
 {
   "reports": [
     {
+      "id": "res_1798624073952",
+      "createdAt": "2026-12-30T09:47:53.952Z",
+      "lastVerifiedAt": "2026-12-30T09:47:53.952Z",
+      "recommendedTopic": "JoSAA & CSAB Seat Allocation Blueprint: Rank-Based Choice Filling, Float vs Slide Rules, Document Verification & College vs Branch Dilemma for IITs, NITs and IIITs",
+      "category": "JEE Main & Advanced",
+      "contentType": "Admission & Counselling Guide",
+      "examYear": "2026-27",
+      "keywords": [
+        "JoSAA counselling process",
+        "CSAB special round cutoffs",
+        "Float Slide Freeze options",
+        "Home State vs Other State quota NITs",
+        "College vs Branch selection strategy"
+      ],
+      "educationalAngles": [
+        "Strategic evaluation of the 'Top IIT Core Branch vs Top NIT Computer Science/Electronics' dilemma, accounting for India's emerging domestic hardware, AI chips, and semiconductor sectors alongside traditional software career pathways.",
+        "Systematic preference-list structuring: Calibrating rank-based choices across Dream, Realistic, and Safe tiers while mastering the Float, Slide, and Freeze decision matrix throughout JoSAA rounds before entering CSAB Special Rounds.",
+        "Seat retention and reporting compliance: Preventing seat cancellation by ensuring precise Class 12 State of Eligibility codes, medical fitness certificates, and updated central-format category documentation (OBC-NCL and Gen-EWS)."
+      ],
+      "sources": [
+        {
+          "source": "NTA JEE Main Portal",
+          "headline": "JEE Main Official Information Bulletins & Notices",
+          "url": "https://jeemain.nta.nic.in/",
+          "notificationDate": "2026-12-30",
+          "lastVerifiedAt": "2026-12-30T09:45:23.469Z",
+          "isOfficial": true
+        },
+        {
+          "source": "JEE Advanced Portal",
+          "headline": "JEE Advanced Official Eligibility & Exam Portal",
+          "url": "https://jeeadv.ac.in/",
+          "notificationDate": "2026-12-30",
+          "lastVerifiedAt": "2026-12-30T09:45:23.469Z",
+          "isOfficial": true
+        },
+        {
+          "source": "NTA Official",
+          "headline": "National Testing Agency Public Notices",
+          "url": "https://www.nta.ac.in/",
+          "notificationDate": "2026-12-30",
+          "lastVerifiedAt": "2026-12-30T09:45:23.469Z",
+          "isOfficial": true
+        },
+        {
+          "headline": "H-1B visa year-ender 2026: How Trump's immigration overhaul is reshaping the American dream for Indian tech workers",
+          "url": "https://timesofindia.indiatimes.com/education/news/h-1b-visa-year-ender-2026-how-trumps-immigration-overhaul-is-reshaping-the-american-dream-for-indian-tech-workers/articleshow/137162776.cms",
+          "notificationDate": "2026-12-30",
+          "lastVerifiedAt": "2026-12-30T09:42:17.814Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "Schools, colleges closed in Himachal's Lahaul and Spiti amid avalanche threat",
+          "url": "https://timesofindia.indiatimes.com/education/news/schools-colleges-closed-in-himachals-lahaul-and-spiti-amid-avalanche-threat/articleshow/137164064.cms",
+          "notificationDate": "2026-12-30",
+          "lastVerifiedAt": "2026-12-30T09:42:17.814Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "Meet Jyothis Indirabhai, the Malayali engineer whose semiconductor project was cancelled after India's Pokhran nuclear tests, and who returned decades later to build indigenous AI chips in Kerala",
+          "url": "https://timesofindia.indiatimes.com/education/news/meet-jyothis-indirabhai-the-malayali-engineer-whose-semiconductor-project-was-cancelled-after-indias-pokhran-nuclear-tests-and-who-returned-decades-later-to-build-indigenous-ai-chips-in-kerala/articleshow/137162422.cms",
+          "notificationDate": "2026-12-30",
+          "lastVerifiedAt": "2026-12-30T09:42:17.814Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "NMC proposes raising upper age limit for medical faculty from 70 to 75 years",
+          "url": "https://timesofindia.indiatimes.com/education/news/nmc-proposes-raising-upper-age-limit-for-medical-faculty-from-70-to-75-years/articleshow/137162404.cms",
+          "notificationDate": "2026-12-30",
+          "lastVerifiedAt": "2026-12-30T09:42:17.814Z",
+          "source": "Times of India Education",
+          "region": "India"
+        }
+      ],
+      "verifiedCount": 7
+    },
+    {
       "id": "res_1798537991306",
       "createdAt": "2026-12-29T09:53:11.306Z",
       "lastVerifiedAt": "2026-12-29T09:53:11.306Z",
@@ -3617,87 +3697,10 @@
         }
       ],
       "verifiedCount": 7
-    },
-    {
-      "id": "res_1796565008534",
-      "createdAt": "2026-12-06T13:50:08.534Z",
-      "lastVerifiedAt": "2026-12-06T13:50:08.534Z",
-      "recommendedTopic": "JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap",
-      "category": "JEE Main & Advanced",
-      "contentType": "Exam Preparation Guides",
-      "examYear": "2026-27",
-      "keywords": [
-        "jee main chapter weightage",
-        "jee advanced exam pattern",
-        "nta jee preparation"
-      ],
-      "educationalAngles": [
-        "Analyzing the JEE Main & Advanced chapter-wise weightage for 2026-27 to prioritize high-scoring topics in Physics, Chemistry, and Mathematics.",
-        "Designing a structured 2-year preparation roadmap for Std 11 and 12 aspirants balancing school boards and competitive exam rigor.",
-        "Decoding the latest JEE exam pattern changes, negative marking schemes, and time-management strategies for computer-based testing."
-      ],
-      "sources": [
-        {
-          "source": "NTA JEE Main Portal",
-          "headline": "JEE Main Official Information Bulletins & Notices",
-          "url": "https://jeemain.nta.nic.in/",
-          "notificationDate": "2026-12-06",
-          "lastVerifiedAt": "2026-12-06T13:50:07.345Z",
-          "isOfficial": true
-        },
-        {
-          "source": "JEE Advanced Portal",
-          "headline": "JEE Advanced Official Eligibility & Exam Portal",
-          "url": "https://jeeadv.ac.in/",
-          "notificationDate": "2026-12-06",
-          "lastVerifiedAt": "2026-12-06T13:50:07.345Z",
-          "isOfficial": true
-        },
-        {
-          "source": "NTA Official",
-          "headline": "National Testing Agency Public Notices",
-          "url": "https://www.nta.ac.in/",
-          "notificationDate": "2026-12-06",
-          "lastVerifiedAt": "2026-12-06T13:50:07.345Z",
-          "isOfficial": true
-        },
-        {
-          "headline": "US launches nationwide audit of H-1B and green card programmes to weed out fraud: What Indian students and tech workers need to know",
-          "url": "https://timesofindia.indiatimes.com/education/news/us-launches-nationwide-audit-of-h-1b-and-green-card-programmes-to-weed-out-fraud-what-indian-students-and-tech-workers-need-to-know/articleshow/136498400.cms",
-          "notificationDate": "2026-12-06",
-          "lastVerifiedAt": "2026-12-06T13:50:07.006Z",
-          "source": "Times of India Education",
-          "region": "India"
-        },
-        {
-          "headline": "CTET December 2026: CBSE releases important instructions for December 12 and 13 examinations",
-          "url": "https://timesofindia.indiatimes.com/education/news/ctet-december-2026-cbse-releases-important-instructions-for-december-12-and-13-examinations/articleshow/136496064.cms",
-          "notificationDate": "2026-12-06",
-          "lastVerifiedAt": "2026-12-06T13:50:07.006Z",
-          "source": "Times of India Education",
-          "region": "India"
-        },
-        {
-          "headline": "From high school science fairs to governing US science: Indian-origin Harvard physician Vamsi Mootha joins Society for Science board",
-          "url": "https://timesofindia.indiatimes.com/education/news/from-high-school-science-fairs-to-governing-us-science-indian-origin-harvard-physician-vamsi-mootha-joins-society-for-science-board/articleshow/136495897.cms",
-          "notificationDate": "2026-12-06",
-          "lastVerifiedAt": "2026-12-06T13:50:07.006Z",
-          "source": "Times of India Education",
-          "region": "India"
-        },
-        {
-          "headline": "IBPS Clerk Result 2026 still awaited: No official announcement yet, Mains scheduled for December 27",
-          "url": "https://timesofindia.indiatimes.com/education/news/ibps-clerk-result-2026-still-awaited-no-official-announcement-yet-mains-scheduled-for-december-27/articleshow/136495783.cms",
-          "notificationDate": "2026-12-06",
-          "lastVerifiedAt": "2026-12-06T13:50:07.006Z",
-          "source": "Times of India Education",
-          "region": "India"
-        }
-      ],
-      "verifiedCount": 7
     }
   ],
   "usedTopics": [
+    "JoSAA & CSAB Seat Allocation Blueprint: Rank-Based Choice Filling, Float vs Slide Rules, Document Verification & College vs Branch Dilemma for IITs, NITs and IIITs",
     "Mechanical, Civil & Electrical Engineering: Core Subjects, GATE Foundation & PSU Scope",
     "JEE Main Physics & Chemistry: How to Avoid Negative Marking and Boost Accuracy",
     "GTU Diploma Engineering Semester Exams: Backlogs Prevention, Practicals & Study Notes",

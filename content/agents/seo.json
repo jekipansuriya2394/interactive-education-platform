@@ -1,6 +1,38 @@
 {
   "audits": [
     {
+      "id": "seo_1798624073959",
+      "auditedAt": "2026-12-30T09:47:53.959Z",
+      "totalPostsAudited": 12,
+      "cannibalizationWarnings": [],
+      "missingMetaSlugs": [],
+      "recommendations": [
+        "Continue building topic clusters around GSEB/CBSE Std 8-12, JEE Main, NEET UG, GUJCET, DDCET, and GTU Engineering."
+      ],
+      "latestOptimization": {
+        "optimizedTitle": "JoSAA & CSAB Seat Allocation Blueprint: Rank-Based Choice Filling, Float vs Slide Rules, Document Verification & College vs Branch Dilemma for IITs, NITs and IIITs",
+        "keywords": [
+          "JoSAA counselling process",
+          "CSAB special round cutoffs",
+          "Float Slide Freeze options",
+          "Home State vs Other State quota NITs",
+          "College vs Branch selection strategy"
+        ],
+        "schemaMarkup": {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "JoSAA & CSAB Seat Allocation Blueprint: Rank-Based Choice Filling, Float vs Slide Rules, Document Verification & College vs Branch Dilemma for IITs, NITs and IIITs",
+          "description": "Academic guide on JoSAA & CSAB Seat Allocation Blueprint: Rank-Based Choice Filling, Float vs Slide Rules, Document Verification & College vs Branch Dilemma for IITs, NITs and IIITs",
+          "author": {
+            "@type": "Organization",
+            "name": "Noble Education"
+          },
+          "datePublished": "2026-12-30T09:47:53.958Z"
+        },
+        "seoScore": 94
+      }
+    },
+    {
       "id": "seo_1798537991313",
       "auditedAt": "2026-12-29T09:53:11.313Z",
       "totalPostsAudited": 12,
@@ -863,38 +895,6 @@
             "name": "Noble Education"
           },
           "datePublished": "2026-12-15T21:59:13.796Z"
-        },
-        "seoScore": 94
-      }
-    },
-    {
-      "id": "seo_1797283688912",
-      "auditedAt": "2026-12-14T21:28:08.912Z",
-      "totalPostsAudited": 13,
-      "cannibalizationWarnings": [],
-      "missingMetaSlugs": [],
-      "recommendations": [
-        "Continue building topic clusters around GSEB/CBSE Std 8-12, JEE Main, NEET UG, GUJCET, DDCET, and GTU Engineering."
-      ],
-      "latestOptimization": {
-        "optimizedTitle": "Mastering Competency-Based Questions for CBSE Class 10 & 12: Proven Strategies for Case-Based, Assertion-Reasoning & Analytical Numericals",
-        "keywords": [
-          "CBSE competency based questions",
-          "case study questions class 12 physics",
-          "assertion reasoning strategy class 10",
-          "CBSE new pattern 50 percent competency",
-          "high scoring tips board exam 2026"
-        ],
-        "schemaMarkup": {
-          "@context": "https://schema.org",
-          "@type": "Article",
-          "headline": "Mastering Competency-Based Questions for CBSE Class 10 & 12: Proven Strategies for Case-Based, Assertion-Reasoning & Analytical Numericals",
-          "description": "Academic guide on Mastering Competency-Based Questions for CBSE Class 10 & 12: Proven Strategies for Case-Based, Assertion-Reasoning & Analytical Numericals",
-          "author": {
-            "@type": "Organization",
-            "name": "Noble Education"
-          },
-          "datePublished": "2026-12-14T21:28:08.912Z"
         },
         "seoScore": 94
       }

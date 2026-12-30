@@ -1,5 +1,29 @@
 [
   {
+    "id": "1798624073963_rxr48",
+    "timestamp": "2026-12-30T09:47:53.963Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"morning_research\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1798624073961_0im54",
+    "timestamp": "2026-12-30T09:47:53.961Z",
+    "level": "info",
+    "agentId": "seoGrowth",
+    "message": "SEO audit completed across 12 articles.",
+    "meta": {}
+  },
+  {
+    "id": "1798624073956_a349c",
+    "timestamp": "2026-12-30T09:47:53.956Z",
+    "level": "info",
+    "agentId": "marketResearch",
+    "message": "Education research completed for \"JoSAA & CSAB Seat Allocation Blueprint: Rank-Based Choice Filling, Float vs Slide Rules, Document Verification & College vs Branch Dilemma for IITs, NITs and IIITs\" (JEE Main & Advanced).",
+    "meta": {}
+  },
+  {
     "id": "1798606197452_prbbo",
     "timestamp": "2026-12-30T04:49:57.452Z",
     "level": "info",
@@ -1973,30 +1997,6 @@
     "level": "info",
     "agentId": "supervisor",
     "message": "Supervisor completed \"content_production\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1796565014167_tkuo0",
-    "timestamp": "2026-12-06T13:50:14.168Z",
-    "level": "info",
-    "agentId": "contentPublisher",
-    "message": "Queued \"JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap\" in Approval Centre for admin review.",
-    "meta": {}
-  },
-  {
-    "id": "1796565014164_2jvr7",
-    "timestamp": "2026-12-06T13:50:14.164Z",
-    "level": "info",
-    "agentId": "mediaCreator",
-    "message": "Generated educational featured image and study roadmap for \"jee-main-advanced-chapter-wise-weightage-exam-patt\".",
-    "meta": {}
-  },
-  {
-    "id": "1796565014162_ofysm",
-    "timestamp": "2026-12-06T13:50:14.162Z",
-    "level": "info",
-    "agentId": "blogWriter",
-    "message": "Generated academic article draft: \"JEE Main & Advanced Chapter-Wise Weightage, Exam Pattern & Preparation Roadmap\" (JEE Main & Advanced).",
     "meta": {}
   }
 ]
