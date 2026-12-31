@@ -1,6 +1,75 @@
 {
   "reports": [
     {
+      "id": "res_1798720788972",
+      "createdAt": "2026-12-31T12:39:48.972Z",
+      "lastVerifiedAt": "2026-12-31T12:39:48.972Z",
+      "recommendedTopic": "Computer & IT Engineering Career Roadmap: DSA, Web Development, AI/ML & Campus Placements",
+      "category": "Degree Engineering",
+      "contentType": "Engineering Academic Updates",
+      "examYear": "2026-27",
+      "keywords": [
+        "computer engineering roadmap",
+        "dsa placement preparation",
+        "gtu computer engineering"
+      ],
+      "educationalAngles": [
+        "Structured syllabus & concept breakdown for Degree Engineering (2026-27)",
+        "Official verification steps, important question areas, and common student mistakes to avoid"
+      ],
+      "sources": [
+        {
+          "source": "GTU Official Portal",
+          "headline": "GTU Academic Calendar, Syllabus & Exam Circulars",
+          "url": "https://www.gtu.ac.in/",
+          "notificationDate": "2026-12-31",
+          "lastVerifiedAt": "2026-12-31T12:37:49.329Z",
+          "isOfficial": true
+        },
+        {
+          "source": "ACPC Gujarat",
+          "headline": "Gujarat Degree Engineering Admission & Merit Process",
+          "url": "https://acpc.gujarat.gov.in/",
+          "notificationDate": "2026-12-31",
+          "lastVerifiedAt": "2026-12-31T12:37:49.329Z",
+          "isOfficial": true
+        },
+        {
+          "headline": "MPBSE D.El.Ed Result 2026 declared at mponline.gov.in for first and second year; check marksheet here",
+          "url": "https://timesofindia.indiatimes.com/education/news/mpbse-d-el-ed-result-2026-declared-at-mponline-gov-in-for-first-and-second-year-check-marksheet-here/articleshow/137198006.cms",
+          "notificationDate": "2026-12-31",
+          "lastVerifiedAt": "2026-12-31T12:37:39.317Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "MP Teacher Eligibility Test 2027: Second TET exam on February 7, applications begin January 1",
+          "url": "https://timesofindia.indiatimes.com/education/news/mp-teacher-eligibility-test-2027-second-tet-exam-on-february-7-applications-begin-january-1/articleshow/137195978.cms",
+          "notificationDate": "2026-12-31",
+          "lastVerifiedAt": "2026-12-31T12:37:39.317Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "AP District Court Recruitment 2027: Notification out for 2,060 posts, apply online from January 18",
+          "url": "https://timesofindia.indiatimes.com/education/news/ap-district-court-recruitment-2027-notification-out-for-2060-posts-apply-online-from-january-18/articleshow/137195633.cms",
+          "notificationDate": "2026-12-31",
+          "lastVerifiedAt": "2026-12-31T12:37:39.317Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "Meet Srishti Shreya Singh, an IIT Patna graduate earning 5-10 times more than her Indian Railways father in the US, but facing longer hours and job uncertainty",
+          "url": "https://timesofindia.indiatimes.com/education/news/meet-srishti-shreya-singh-an-iit-patna-graduate-earning-5-10-times-more-than-her-indian-railways-father-in-the-us-but-facing-longer-hours-and-job-uncertainty/articleshow/137192202.cms",
+          "notificationDate": "2026-12-31",
+          "lastVerifiedAt": "2026-12-31T12:37:39.317Z",
+          "source": "Times of India Education",
+          "region": "India"
+        }
+      ],
+      "verifiedCount": 6
+    },
+    {
       "id": "res_1798710205931",
       "createdAt": "2026-12-31T09:43:25.931Z",
       "lastVerifiedAt": "2026-12-31T09:43:25.931Z",
@@ -3623,78 +3692,10 @@
         }
       ],
       "verifiedCount": 7
-    },
-    {
-      "id": "res_1796659065348",
-      "createdAt": "2026-12-07T15:57:45.348Z",
-      "lastVerifiedAt": "2026-12-07T15:57:45.348Z",
-      "recommendedTopic": "CUET UG, BITSAT, VITEEE & IISER Aptitude Test: Complete Guide to Major Indian Entrance Exams",
-      "category": "Competitive Exams",
-      "contentType": "Educational Explainers",
-      "examYear": "2026-27",
-      "keywords": [
-        "cuet ug bitsat viteee guide",
-        "indian competitive exams after 12th",
-        "iiser nda entrance"
-      ],
-      "educationalAngles": [
-        "Structured syllabus & concept breakdown for Competitive Exams (2026-27)",
-        "Official verification steps, important question areas, and common student mistakes to avoid"
-      ],
-      "sources": [
-        {
-          "source": "NTA CUET Portal",
-          "headline": "CUET UG & PG Official Entrance Updates",
-          "url": "https://www.nta.ac.in/",
-          "notificationDate": "2026-12-07",
-          "lastVerifiedAt": "2026-12-07T15:57:44.643Z",
-          "isOfficial": true
-        },
-        {
-          "source": "Ministry of Education",
-          "headline": "Ministry of Education National Exam & Scholarship Notices",
-          "url": "https://www.education.gov.in/",
-          "notificationDate": "2026-12-07",
-          "lastVerifiedAt": "2026-12-07T15:57:44.643Z",
-          "isOfficial": true
-        },
-        {
-          "headline": "CAT 2026 answer key objection window opens tomorrow at iimcat.ac.in: Check steps to raise objections",
-          "url": "https://timesofindia.indiatimes.com/education/news/cat-2026-answer-key-objection-window-opens-tomorrow-at-iimcat-ac-in-check-steps-to-raise-objections/articleshow/136523228.cms",
-          "notificationDate": "2026-12-07",
-          "lastVerifiedAt": "2026-12-07T15:57:44.459Z",
-          "source": "Times of India Education",
-          "region": "India"
-        },
-        {
-          "headline": "BSF Constable Tradesman answer key 2026 out at rectt.bsf.gov.in: Direct link to download here",
-          "url": "https://timesofindia.indiatimes.com/education/news/bsf-constable-tradesman-answer-key-2026-out-at-rectt-bsf-gov-in-direct-link-to-download-here/articleshow/136522928.cms",
-          "notificationDate": "2026-12-07",
-          "lastVerifiedAt": "2026-12-07T15:57:44.459Z",
-          "source": "Times of India Education",
-          "region": "India"
-        },
-        {
-          "headline": "CTET 2026: CBSE issues exam-day guidelines; check reporting time, documents required and barred items",
-          "url": "https://timesofindia.indiatimes.com/education/news/ctet-2026-cbse-issues-exam-day-guidelines-check-reporting-time-documents-required-and-barred-items/articleshow/136518552.cms",
-          "notificationDate": "2026-12-07",
-          "lastVerifiedAt": "2026-12-07T15:57:44.459Z",
-          "source": "Times of India Education",
-          "region": "India"
-        },
-        {
-          "headline": "GATE 2027 branch-wise exam dates: When will IIT Madras release the detailed schedule?",
-          "url": "https://timesofindia.indiatimes.com/education/news/gate-2027-branch-wise-exam-dates-when-will-iit-madras-release-the-detailed-schedule/articleshow/136518194.cms",
-          "notificationDate": "2026-12-07",
-          "lastVerifiedAt": "2026-12-07T15:57:44.459Z",
-          "source": "Times of India Education",
-          "region": "India"
-        }
-      ],
-      "verifiedCount": 6
     }
   ],
   "usedTopics": [
+    "Computer & IT Engineering Career Roadmap: DSA, Web Development, AI/ML & Campus Placements",
     "CUET UG Science Stream Blueprint: Domain Subject NCERT Mapping, General Test Strategy, Language Paper Mastery & Central University Admissions (DU, BHU)",
     "JoSAA & CSAB Seat Allocation Blueprint: Rank-Based Choice Filling, Float vs Slide Rules, Document Verification & College vs Branch Dilemma for IITs, NITs and IIITs",
     "Mechanical, Civil & Electrical Engineering: Core Subjects, GATE Foundation & PSU Scope",
@@ -3725,7 +3726,6 @@
     "Beyond MBBS and BDS: BAMS, BHMS, B.V.Sc and Physiotherapy (BPT) Admission Guide, NEET Cutoff Trends & Career Scope",
     "Class 10 to 11 Transition: PCM, PCB, or PCMB? How to Choose the Right Science Stream for Your Career Goals",
     "GSEB SSC Time Table 2027 - Gujarat Board Class 10 New Exam Schedule",
-    "Computer & IT Engineering Career Roadmap: DSA, Web Development, AI/ML & Campus Placements",
     "ACPDC Gujarat Diploma Engineering Admission: Merit List, Choice Filling & College Selection",
     "MBBS & BDS Admission Counselling Guide: All India Quota vs Gujarat State Quota Process",
     "JEE Main Mathematics: Calculus, Coordinate Geometry & Algebra Scoring Strategy",

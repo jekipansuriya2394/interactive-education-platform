@@ -1,5 +1,53 @@
 [
   {
+    "id": "1798720948654_iof9t",
+    "timestamp": "2026-12-31T12:42:28.654Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"content_production\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1798720948652_vr34y",
+    "timestamp": "2026-12-31T12:42:28.652Z",
+    "level": "info",
+    "agentId": "contentPublisher",
+    "message": "Queued \"B.Tech Computer & IT Engineering 4-Year Action Plan: DSA, Tech Stack Mastery, and Placement Strategy for GTU & Indian Universities\" in Approval Centre for admin review.",
+    "meta": {}
+  },
+  {
+    "id": "1798720948642_zttyt",
+    "timestamp": "2026-12-31T12:42:28.642Z",
+    "level": "info",
+    "agentId": "mediaCreator",
+    "message": "Generated educational featured image and study roadmap for \"computer-it-engineering-career-roadmap-dsa-web-dev\".",
+    "meta": {}
+  },
+  {
+    "id": "1798720948638_fczls",
+    "timestamp": "2026-12-31T12:42:28.638Z",
+    "level": "info",
+    "agentId": "blogWriter",
+    "message": "Generated academic article draft: \"B.Tech Computer & IT Engineering 4-Year Action Plan: DSA, Tech Stack Mastery, and Placement Strategy for GTU & Indian Universities\" (Degree Engineering).",
+    "meta": {}
+  },
+  {
+    "id": "1798720788979_o2r2p",
+    "timestamp": "2026-12-31T12:39:48.979Z",
+    "level": "info",
+    "agentId": "seoGrowth",
+    "message": "SEO audit completed across 12 articles.",
+    "meta": {}
+  },
+  {
+    "id": "1798720788975_lmna6",
+    "timestamp": "2026-12-31T12:39:48.975Z",
+    "level": "info",
+    "agentId": "marketResearch",
+    "message": "Education research completed for \"Computer & IT Engineering Career Roadmap: DSA, Web Development, AI/ML & Campus Placements\" (Degree Engineering).",
+    "meta": {}
+  },
+  {
     "id": "1798710205942_157m5",
     "timestamp": "2026-12-31T09:43:25.942Z",
     "level": "info",
@@ -1949,54 +1997,6 @@
     "level": "info",
     "agentId": "blogWriter",
     "message": "Generated academic article draft: \"CUET UG, BITSAT, VITEEE & IISER Aptitude Test: Complete Guide to Major Indian Entrance Exams\" (Competitive Exams).",
-    "meta": {}
-  },
-  {
-    "id": "1796659065354_adf6g",
-    "timestamp": "2026-12-07T15:57:45.354Z",
-    "level": "info",
-    "agentId": "seoGrowth",
-    "message": "SEO audit completed across 2 articles.",
-    "meta": {}
-  },
-  {
-    "id": "1796659065350_qi881",
-    "timestamp": "2026-12-07T15:57:45.350Z",
-    "level": "info",
-    "agentId": "marketResearch",
-    "message": "Education research completed for \"CUET UG, BITSAT, VITEEE & IISER Aptitude Test: Complete Guide to Major Indian Entrance Exams\" (Competitive Exams).",
-    "meta": {}
-  },
-  {
-    "id": "1796647302053_5v8wm",
-    "timestamp": "2026-12-07T12:41:42.053Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"weekly_update\" workflow.",
-    "meta": {}
-  },
-  {
-    "id": "1796647302051_o07eg",
-    "timestamp": "2026-12-07T12:41:42.051Z",
-    "level": "info",
-    "agentId": "contentUpdater",
-    "message": "Content Update Agent reviewed 2 articles (0 updated).",
-    "meta": {}
-  },
-  {
-    "id": "1796647302048_off7b",
-    "timestamp": "2026-12-07T12:41:42.048Z",
-    "level": "info",
-    "agentId": "seoGrowth",
-    "message": "SEO audit completed across 2 articles.",
-    "meta": {}
-  },
-  {
-    "id": "1796644424117_gomkl",
-    "timestamp": "2026-12-07T11:53:44.117Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"morning_research\" workflow.",
     "meta": {}
   }
 ]

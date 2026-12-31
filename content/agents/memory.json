@@ -10,6 +10,13 @@
     {
       "agent": "blogWriter",
       "action": "drafted",
+      "title": "B.Tech Computer & IT Engineering 4-Year Action Plan: DSA, Tech Stack Mastery, and Placement Strategy for GTU & Indian Universities",
+      "category": "Degree Engineering",
+      "timestamp": "2026-12-31T12:42:28.636Z"
+    },
+    {
+      "agent": "blogWriter",
+      "action": "drafted",
       "title": "JEE Main Physics & Chemistry: How to Avoid Negative Marking and Boost Accuracy",
       "category": "JEE Main & Advanced",
       "timestamp": "2026-12-28T13:35:22.518Z"
@@ -127,5 +134,5 @@
       "timestamp": "2026-12-11T12:29:05.302Z"
     }
   ],
-  "updatedAt": "2026-12-28T13:35:22.518Z"
+  "updatedAt": "2026-12-31T12:42:28.636Z"
 }
