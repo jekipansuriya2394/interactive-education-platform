@@ -1,7 +1,7 @@
 {
   "latest": {
-    "id": "ana_1798663869214",
-    "generatedAt": "2026-12-30T20:51:09.214Z",
+    "id": "ana_1798750780174",
+    "generatedAt": "2026-12-31T20:59:40.174Z",
     "period": "daily",
     "integrations": {
       "googleAnalytics4": "Connected",
@@ -11,26 +11,20 @@
       "publishedArticles": 12,
       "trackedKeywords": 12,
       "uptimePct": 100,
-      "avgLatencyMs": 263,
-      "activeUsers28d": 412,
-      "pageViews28d": 2186,
-      "bounceRate": 0.5368043087971275,
-      "avgSessionDurationSec": 165,
-      "clicks28d": 13,
-      "impressions28d": 74,
-      "ctrPct": 17.57,
+      "avgLatencyMs": 110,
+      "activeUsers28d": 432,
+      "pageViews28d": 2276,
+      "bounceRate": 0.5396290050590219,
+      "avgSessionDurationSec": 156,
+      "clicks28d": 12,
+      "impressions28d": 65,
+      "ctrPct": 18.46,
       "topQueries": [
         {
           "query": "noble education",
-          "clicks": 10,
+          "clicks": 11,
           "impressions": 53,
           "position": 2.5
-        },
-        {
-          "query": "noble education vadodara",
-          "clicks": 2,
-          "impressions": 10,
-          "position": 1
         },
         {
           "query": "nobel school",
@@ -49,6 +43,12 @@
           "clicks": 0,
           "impressions": 1,
           "position": 47
+        },
+        {
+          "query": "best cbse school vadodara",
+          "clicks": 0,
+          "impressions": 1,
+          "position": 20
         }
       ]
     },
@@ -92,6 +92,98 @@
     "recommendations": []
   },
   "history": [
+    {
+      "id": "ana_1798750780174",
+      "generatedAt": "2026-12-31T20:59:40.174Z",
+      "period": "daily",
+      "integrations": {
+        "googleAnalytics4": "Connected",
+        "googleSearchConsole": "Connected"
+      },
+      "metrics": {
+        "publishedArticles": 12,
+        "trackedKeywords": 12,
+        "uptimePct": 100,
+        "avgLatencyMs": 110,
+        "activeUsers28d": 432,
+        "pageViews28d": 2276,
+        "bounceRate": 0.5396290050590219,
+        "avgSessionDurationSec": 156,
+        "clicks28d": 12,
+        "impressions28d": 65,
+        "ctrPct": 18.46,
+        "topQueries": [
+          {
+            "query": "noble education",
+            "clicks": 11,
+            "impressions": 53,
+            "position": 2.5
+          },
+          {
+            "query": "nobel school",
+            "clicks": 1,
+            "impressions": 1,
+            "position": 1
+          },
+          {
+            "query": "11th cbse schools near me",
+            "clicks": 0,
+            "impressions": 1,
+            "position": 44
+          },
+          {
+            "query": "be education",
+            "clicks": 0,
+            "impressions": 1,
+            "position": 47
+          },
+          {
+            "query": "best cbse school vadodara",
+            "clicks": 0,
+            "impressions": 1,
+            "position": 20
+          }
+        ]
+      },
+      "topBlogs": [
+        {
+          "title": "Computer & IT Engineering Career Roadmap: DSA, Web Development, AI/ML & Campus Placements",
+          "slug": "computer-it-engineering-career-roadmap-dsa-web-development-ai-ml-campus-pla-0331",
+          "category": "Degree Engineering",
+          "readTimeMinutes": 6,
+          "seoScore": 92
+        },
+        {
+          "title": "GSEB SSC Time Table 2027: Gujarat Board Class 10 Expected Exam Schedule & Preparation Roadmap",
+          "slug": "gseb-ssc-time-table-2027-exam-schedule",
+          "category": "School Education (Std 8-12)",
+          "readTimeMinutes": 8,
+          "seoScore": 89
+        },
+        {
+          "title": "GTU Diploma Engineering Semester Exams: Backlogs Prevention, Practicals & Study Notes",
+          "slug": "gtu-diploma-engineering-semester-exams-backlogs-prevention-practicals-study-3255",
+          "category": "Diploma & DDCET",
+          "readTimeMinutes": 6,
+          "seoScore": 86
+        },
+        {
+          "title": "ACPDC Gujarat Diploma Engineering Admission: Merit List, Choice Filling & College Selection",
+          "slug": "acpdc-gujarat-diploma-engineering-admission-merit-list-choice-filling-colle-7519",
+          "category": "Diploma & DDCET",
+          "readTimeMinutes": 6,
+          "seoScore": 83
+        },
+        {
+          "title": "NEET UG Biology Line-by-Line NCERT Mastery: Botany & Zoology High-Yield Topics",
+          "slug": "neet-ug-biology-line-by-line-ncert-mastery-botany-zoology-high-yield-topics-5947",
+          "category": "NEET UG",
+          "readTimeMinutes": 6,
+          "seoScore": 80
+        }
+      ],
+      "recommendations": []
+    },
     {
       "id": "ana_1798663869214",
       "generatedAt": "2026-12-30T20:51:09.214Z",
@@ -2583,30 +2675,6 @@
       },
       "topBlogs": [],
       "recommendations": [
-        "Publish at least 5 cornerstone Trading Education guides to accelerate organic search indexing."
-      ]
-    },
-    {
-      "id": "ana_1796307017262",
-      "generatedAt": "2026-12-03T14:10:17.262Z",
-      "period": "daily",
-      "integrations": {
-        "googleAnalytics4": "Error: GA4 API error (403): {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"User does not have sufficient permissions for this property. To learn more about Property ID, see https://developers.google.com/analytics/devguides/repo",
-        "googleSearchConsole": "Connected"
-      },
-      "metrics": {
-        "publishedArticles": 0,
-        "trackedKeywords": 0,
-        "uptimePct": 14,
-        "avgLatencyMs": 609,
-        "clicks28d": 0,
-        "impressions28d": 0,
-        "ctrPct": 0,
-        "topQueries": []
-      },
-      "topBlogs": [],
-      "recommendations": [
-        "GA4 status: Error: GA4 API error (403): {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"User does not have sufficient permissions for this property. To learn more about Property ID, see https://developers.google.com/analytics/devguides/repo. Ensure GA4_PROPERTY_ID & GOOGLE_SERVICE_ACCOUNT_JSON are configured with Viewer access.",
         "Publish at least 5 cornerstone Trading Education guides to accelerate organic search indexing."
       ]
     }
