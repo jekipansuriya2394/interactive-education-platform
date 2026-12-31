@@ -1,6 +1,79 @@
 {
   "reports": [
     {
+      "id": "res_1798710205931",
+      "createdAt": "2026-12-31T09:43:25.931Z",
+      "lastVerifiedAt": "2026-12-31T09:43:25.931Z",
+      "recommendedTopic": "CUET UG Science Stream Blueprint: Domain Subject NCERT Mapping, General Test Strategy, Language Paper Mastery & Central University Admissions (DU, BHU)",
+      "category": "Competitive Exams",
+      "contentType": "Comprehensive Guide & Preparation Strategy",
+      "examYear": "2026-27",
+      "keywords": [
+        "CUET UG Science preparation",
+        "CUET domain subjects syllabus",
+        "Delhi University B.Sc admissions",
+        "CUET General Test shortcuts",
+        "NCERT Class 12 to CUET mapping",
+        "CUET cutoffs for BHU and DU"
+      ],
+      "educationalAngles": [
+        "Rigorous Class 12 NCERT mapping: Converting subjective board concepts into high-speed objective problem-solving for Physics, Chemistry, and Mathematics or Biology domain tests.",
+        "Section-wise prep balancing: Structuring weekly schedules to master Section IA Language comprehension and Section III General Test aptitude without diluting core Science revision.",
+        "Targeted university course mapping: Aligning specific subject combinations with eligibility norms of top institutions like University of Delhi (DU) and Banaras Hindu University (BHU)."
+      ],
+      "sources": [
+        {
+          "source": "NTA CUET Portal",
+          "headline": "CUET UG & PG Official Entrance Updates",
+          "url": "https://www.nta.ac.in/",
+          "notificationDate": "2026-12-31",
+          "lastVerifiedAt": "2026-12-31T09:43:13.657Z",
+          "isOfficial": true
+        },
+        {
+          "source": "Ministry of Education",
+          "headline": "Ministry of Education National Exam & Scholarship Notices",
+          "url": "https://www.education.gov.in/",
+          "notificationDate": "2026-12-31",
+          "lastVerifiedAt": "2026-12-31T09:43:13.657Z",
+          "isOfficial": true
+        },
+        {
+          "headline": "Meet Srishti Shreya Singh, an IIT Patna graduate earning 5-10 times more than her Indian Railways father in the US, but facing longer hours and job uncertainty",
+          "url": "https://timesofindia.indiatimes.com/education/news/meet-srishti-shreya-singh-an-iit-patna-graduate-earning-5-10-times-more-than-her-indian-railways-father-in-the-us-but-facing-longer-hours-and-job-uncertainty/articleshow/137192202.cms",
+          "notificationDate": "2026-12-31",
+          "lastVerifiedAt": "2026-12-31T09:43:05.740Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "January 1 school holiday in AP and Telangana: Will government schools remain closed?",
+          "url": "https://timesofindia.indiatimes.com/education/news/january-1-school-holiday-in-ap-and-telangana-will-government-schools-remain-closed/articleshow/137193556.cms",
+          "notificationDate": "2026-12-31",
+          "lastVerifiedAt": "2026-12-31T09:43:05.741Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "Meet Tasfiah Tasnim Maha, who turned two PhD rejections into two fully funded global scholarships after graduating with a perfect 4.00 CGPA from BRAC University in Bangladesh",
+          "url": "https://timesofindia.indiatimes.com/education/news/meet-tasfiah-tasnim-maha-who-turned-two-phd-rejections-into-two-fully-funded-global-scholarships-after-graduating-with-a-perfect-4-00-cgpa-from-brac-university-in-bangladesh/articleshow/137191394.cms",
+          "notificationDate": "2026-12-31",
+          "lastVerifiedAt": "2026-12-31T09:43:05.741Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "BPSC exam calendar 2027: TRE 4.0, AEDO examination dates announced; check complete schedule",
+          "url": "https://timesofindia.indiatimes.com/education/news/bpsc-exam-calendar-2027-tre-4-0-aedo-examination-dates-announced-check-complete-schedule/articleshow/137189162.cms",
+          "notificationDate": "2026-12-31",
+          "lastVerifiedAt": "2026-12-31T09:43:05.741Z",
+          "source": "Times of India Education",
+          "region": "India"
+        }
+      ],
+      "verifiedCount": 6
+    },
+    {
       "id": "res_1798624073952",
       "createdAt": "2026-12-30T09:47:53.952Z",
       "lastVerifiedAt": "2026-12-30T09:47:53.952Z",
@@ -3619,87 +3692,10 @@
         }
       ],
       "verifiedCount": 6
-    },
-    {
-      "id": "res_1796644424105",
-      "createdAt": "2026-12-07T11:53:44.105Z",
-      "lastVerifiedAt": "2026-12-07T11:53:44.105Z",
-      "recommendedTopic": "NCERT Class 8, 9 & 10 Science and Mathematics Foundation Guide for Board & Olympiad Success",
-      "category": "School Education (Std 8-12)",
-      "contentType": "Study Materials",
-      "examYear": "2026-27",
-      "keywords": [
-        "ncert class 8 9 10 foundation",
-        "science maths important questions",
-        "olympiad preparation"
-      ],
-      "educationalAngles": [
-        "Building a strong conceptual foundation in NCERT Class 8, 9, and 10 Science and Mathematics to seamlessly transition into advanced JEE, NEET, and Olympiad problem-solving tracks.",
-        "Adopting structured time-management and rigorous practice routines early to handle school board examinations alongside competitive aptitude tests without burnout.",
-        "Mastering analytical thinking and application-based learning through NCERT exemplar problems to excel in national-level competitive benchmarks."
-      ],
-      "sources": [
-        {
-          "source": "NCERT Official Portal",
-          "headline": "NCERT Textbooks, Syllabus & Curriculum Updates",
-          "url": "https://ncert.nic.in/",
-          "notificationDate": "2026-12-07",
-          "lastVerifiedAt": "2026-12-07T11:53:43.046Z",
-          "isOfficial": true
-        },
-        {
-          "source": "CBSE Official Portal",
-          "headline": "CBSE Academic Circulars & Board Exam Updates",
-          "url": "https://www.cbse.gov.in/",
-          "notificationDate": "2026-12-07",
-          "lastVerifiedAt": "2026-12-07T11:53:43.046Z",
-          "isOfficial": true
-        },
-        {
-          "source": "GSEB Official Portal",
-          "headline": "Gujarat Secondary & Higher Secondary Education Board",
-          "url": "https://www.gseb.org/",
-          "notificationDate": "2026-12-07",
-          "lastVerifiedAt": "2026-12-07T11:53:43.046Z",
-          "isOfficial": true
-        },
-        {
-          "headline": "BSF Constable Tradesman answer key 2026 out at rectt.bsf.gov.in: Direct link to download here",
-          "url": "https://timesofindia.indiatimes.com/education/news/bsf-constable-tradesman-answer-key-2026-out-at-rectt-bsf-gov-in-direct-link-to-download-here/articleshow/136522928.cms",
-          "notificationDate": "2026-12-07",
-          "lastVerifiedAt": "2026-12-07T11:53:42.812Z",
-          "source": "Times of India Education",
-          "region": "India"
-        },
-        {
-          "headline": "CTET 2026: CBSE issues exam-day guidelines; check reporting time, documents required and barred items",
-          "url": "https://timesofindia.indiatimes.com/education/news/ctet-2026-cbse-issues-exam-day-guidelines-check-reporting-time-documents-required-and-barred-items/articleshow/136518552.cms",
-          "notificationDate": "2026-12-07",
-          "lastVerifiedAt": "2026-12-07T11:53:42.812Z",
-          "source": "Times of India Education",
-          "region": "India"
-        },
-        {
-          "headline": "GATE 2027 branch-wise exam dates: When will IIT Madras release the detailed schedule?",
-          "url": "https://timesofindia.indiatimes.com/education/news/gate-2027-branch-wise-exam-dates-when-will-iit-madras-release-the-detailed-schedule/articleshow/136518194.cms",
-          "notificationDate": "2026-12-07",
-          "lastVerifiedAt": "2026-12-07T11:53:42.812Z",
-          "source": "Times of India Education",
-          "region": "India"
-        },
-        {
-          "headline": "NEET SS 2026 admit card released at natboard.edu.in: Direct link to download hall ticket here",
-          "url": "https://timesofindia.indiatimes.com/education/news/neet-ss-2026-admit-card-released-at-natboard-edu-in-direct-link-to-download-hall-ticket-here/articleshow/136516944.cms",
-          "notificationDate": "2026-12-07",
-          "lastVerifiedAt": "2026-12-07T11:53:42.812Z",
-          "source": "Times of India Education",
-          "region": "India"
-        }
-      ],
-      "verifiedCount": 7
     }
   ],
   "usedTopics": [
+    "CUET UG Science Stream Blueprint: Domain Subject NCERT Mapping, General Test Strategy, Language Paper Mastery & Central University Admissions (DU, BHU)",
     "JoSAA & CSAB Seat Allocation Blueprint: Rank-Based Choice Filling, Float vs Slide Rules, Document Verification & College vs Branch Dilemma for IITs, NITs and IIITs",
     "Mechanical, Civil & Electrical Engineering: Core Subjects, GATE Foundation & PSU Scope",
     "JEE Main Physics & Chemistry: How to Avoid Negative Marking and Boost Accuracy",

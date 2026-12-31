@@ -1,6 +1,39 @@
 {
   "audits": [
     {
+      "id": "seo_1798710205937",
+      "auditedAt": "2026-12-31T09:43:25.937Z",
+      "totalPostsAudited": 12,
+      "cannibalizationWarnings": [],
+      "missingMetaSlugs": [],
+      "recommendations": [
+        "Continue building topic clusters around GSEB/CBSE Std 8-12, JEE Main, NEET UG, GUJCET, DDCET, and GTU Engineering."
+      ],
+      "latestOptimization": {
+        "optimizedTitle": "CUET UG Science Stream Blueprint: Domain Subject NCERT Mapping, General Test Strategy, Language Paper Mastery & Central University Admissions (DU, BHU)",
+        "keywords": [
+          "CUET UG Science preparation",
+          "CUET domain subjects syllabus",
+          "Delhi University B.Sc admissions",
+          "CUET General Test shortcuts",
+          "NCERT Class 12 to CUET mapping",
+          "CUET cutoffs for BHU and DU"
+        ],
+        "schemaMarkup": {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "CUET UG Science Stream Blueprint: Domain Subject NCERT Mapping, General Test Strategy, Language Paper Mastery & Central University Admissions (DU, BHU)",
+          "description": "Academic guide on CUET UG Science Stream Blueprint: Domain Subject NCERT Mapping, General Test Strategy, Language Paper Mastery & Central University Admissions (DU, BHU)",
+          "author": {
+            "@type": "Organization",
+            "name": "Noble Education"
+          },
+          "datePublished": "2026-12-31T09:43:25.937Z"
+        },
+        "seoScore": 94
+      }
+    },
+    {
       "id": "seo_1798624073959",
       "auditedAt": "2026-12-30T09:47:53.959Z",
       "totalPostsAudited": 12,
@@ -862,39 +895,6 @@
             "name": "Noble Education"
           },
           "datePublished": "2026-12-16T00:38:02.552Z"
-        },
-        "seoScore": 94
-      }
-    },
-    {
-      "id": "seo_1797371953796",
-      "auditedAt": "2026-12-15T21:59:13.796Z",
-      "totalPostsAudited": 14,
-      "cannibalizationWarnings": [],
-      "missingMetaSlugs": [],
-      "recommendations": [
-        "Continue building topic clusters around GSEB/CBSE Std 8-12, JEE Main, NEET UG, GUJCET, DDCET, and GTU Engineering."
-      ],
-      "latestOptimization": {
-        "optimizedTitle": "NEET UG Physics 150+ Strategy: Chapter-Wise Formula Mastery, Mechanics Breakdown & Error Log System for Medical Aspirants",
-        "keywords": [
-          "NEET UG Physics preparation",
-          "NEET Physics formula sheet",
-          "How to score 150 in NEET Physics",
-          "Mechanics and Electrodynamics NEET",
-          "NEET numerical solving strategy",
-          "Error notebook for NEET"
-        ],
-        "schemaMarkup": {
-          "@context": "https://schema.org",
-          "@type": "Article",
-          "headline": "NEET UG Physics 150+ Strategy: Chapter-Wise Formula Mastery, Mechanics Breakdown & Error Log System for Medical Aspirants",
-          "description": "Academic guide on NEET UG Physics 150+ Strategy: Chapter-Wise Formula Mastery, Mechanics Breakdown & Error Log System for Medical Aspirants",
-          "author": {
-            "@type": "Organization",
-            "name": "Noble Education"
-          },
-          "datePublished": "2026-12-15T21:59:13.796Z"
         },
         "seoScore": 94
       }
