@@ -1,6 +1,79 @@
 {
   "reports": [
     {
+      "id": "res_1798797782829",
+      "createdAt": "2027-01-01T10:03:02.829Z",
+      "lastVerifiedAt": "2027-01-01T10:03:02.829Z",
+      "recommendedTopic": "NEET UG Biology 350+ Master Blueprint: Line-by-Line NCERT Decoding, High-Yield Diagrams, Genetics Crosses & Taxonomy Mnemonics",
+      "category": "NEET UG",
+      "contentType": "Comprehensive Subject Guide & Preparation Strategy",
+      "examYear": "2026-27",
+      "keywords": [
+        "NEET Biology preparation",
+        "NCERT line by line biology",
+        "NEET 350 plus score strategy",
+        "NEET Botany and Zoology high yield",
+        "Genetics numericals for NEET",
+        "NEET Biology diagram questions"
+      ],
+      "educationalAngles": [
+        "Systematic NCERT Annotation and Statement-Based Mastery: Technique for isolating hidden facts, supplementary chapter summaries, and scientist preludes to tackle assertion-reason and multiple-statement questions without ambiguity.",
+        "Diagrammatic & Flowchart Decoding Protocol: Visual mapping of high-weightage anatomical sections, physiological cascades (e.g., Calvin cycle, ETS, hormonal loops), and unlabelled textbook graphics to secure zero-error diagrammatic recall.",
+        "Quantitative Genetics and Taxonomic Mnemonics Integration: Standardized frameworks for rapid pedigree analysis, dihybrid/trihybrid probability crosses, and structured associative mnemonics for plant and animal kingdom classification."
+      ],
+      "sources": [
+        {
+          "source": "NTA NEET UG Portal",
+          "headline": "NEET UG Official Notifications & Syllabus",
+          "url": "https://neet.nta.nic.in/",
+          "notificationDate": "2027-01-01",
+          "lastVerifiedAt": "2027-01-01T10:02:42.041Z",
+          "isOfficial": true
+        },
+        {
+          "source": "NTA Official",
+          "headline": "National Testing Agency Medical Entrance Notices",
+          "url": "https://www.nta.ac.in/",
+          "notificationDate": "2027-01-01",
+          "lastVerifiedAt": "2027-01-01T10:02:42.041Z",
+          "isOfficial": true
+        },
+        {
+          "headline": "ISRO Assistant, UDC Result 2026: 173 candidates selected, JPA and Stenographer panels awaited",
+          "url": "https://timesofindia.indiatimes.com/education/news/isro-assistant-udc-result-2026-173-candidates-selected-jpa-and-stenographer-panels-awaited/articleshow/137220097.cms",
+          "notificationDate": "2027-01-01",
+          "lastVerifiedAt": "2027-01-01T10:01:25.008Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "CISF Constable Driver Marks 2026 released for 1,512 posts, check direct link and details here",
+          "url": "https://timesofindia.indiatimes.com/education/news/cisf-constable-driver-marks-2026-released-for-1512-posts-check-direct-link-and-details-here/articleshow/137219746.cms",
+          "notificationDate": "2027-01-01",
+          "lastVerifiedAt": "2027-01-01T10:01:25.008Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "Delhi CM Rekha Gupta announces three major initiatives for 2027: What's changing for women and students?",
+          "url": "https://timesofindia.indiatimes.com/education/news/delhi-cm-rekha-gupta-announces-three-major-initiatives-for-2027-whats-changing-for-women-and-students/articleshow/137219588.cms",
+          "notificationDate": "2027-01-01",
+          "lastVerifiedAt": "2027-01-01T10:01:25.008Z",
+          "source": "Times of India Education",
+          "region": "India"
+        },
+        {
+          "headline": "Who is teaching AI to think differently? OpenAI's latest mathematical breakthroughs have left experts struggling to understand how machines are developing theories humans never considered",
+          "url": "https://timesofindia.indiatimes.com/education/news/who-is-teaching-ai-to-think-differently-openais-latest-mathematical-breakthroughs-have-left-experts-struggling-to-understand-how-machines-are-developing-theories-humans-never-considered/articleshow/137218208.cms",
+          "notificationDate": "2027-01-01",
+          "lastVerifiedAt": "2027-01-01T10:01:25.008Z",
+          "source": "Times of India Education",
+          "region": "India"
+        }
+      ],
+      "verifiedCount": 6
+    },
+    {
       "id": "res_1798720788972",
       "createdAt": "2026-12-31T12:39:48.972Z",
       "lastVerifiedAt": "2026-12-31T12:39:48.972Z",
@@ -3615,86 +3688,10 @@
         }
       ],
       "verifiedCount": 7
-    },
-    {
-      "id": "res_1796734950391",
-      "createdAt": "2026-12-08T13:02:30.391Z",
-      "lastVerifiedAt": "2026-12-08T13:02:30.391Z",
-      "recommendedTopic": "CBSE & GSEB Class 12 Physics High-Weightage Chapters, Derivations & Numericals Strategy",
-      "category": "School Education (Std 8-12)",
-      "contentType": "Study Materials",
-      "examYear": "2026-27",
-      "keywords": [
-        "class 12 physics derivations",
-        "gseb physics blueprint",
-        "cbse class 12 physics"
-      ],
-      "educationalAngles": [
-        "Structured syllabus & concept breakdown for School Education (Std 8-12) (2026-27)",
-        "Official verification steps, important question areas, and common student mistakes to avoid"
-      ],
-      "sources": [
-        {
-          "source": "NCERT Official Portal",
-          "headline": "NCERT Textbooks, Syllabus & Curriculum Updates",
-          "url": "https://ncert.nic.in/",
-          "notificationDate": "2026-12-08",
-          "lastVerifiedAt": "2026-12-08T13:02:30.270Z",
-          "isOfficial": true
-        },
-        {
-          "source": "CBSE Official Portal",
-          "headline": "CBSE Academic Circulars & Board Exam Updates",
-          "url": "https://www.cbse.gov.in/",
-          "notificationDate": "2026-12-08",
-          "lastVerifiedAt": "2026-12-08T13:02:30.270Z",
-          "isOfficial": true
-        },
-        {
-          "source": "GSEB Official Portal",
-          "headline": "Gujarat Secondary & Higher Secondary Education Board",
-          "url": "https://www.gseb.org/",
-          "notificationDate": "2026-12-08",
-          "lastVerifiedAt": "2026-12-08T13:02:30.270Z",
-          "isOfficial": true
-        },
-        {
-          "headline": "UK visa shock: Buckinghamshire New University international students lose Graduate Route eligibility after Home Office revokes sponsor licence, leaving final-year graduates facing uncertainty over post-study work opportunities",
-          "url": "https://timesofindia.indiatimes.com/education/news/uk-visa-shock-buckinghamshire-new-university-international-students-lose-graduate-route-eligibility-after-home-office-revokes-sponsor-licence-leaving-final-year-graduates-facing-uncertainty-over-post-study-work-opportunities/articleshow/136558153.cms",
-          "notificationDate": "2026-12-08",
-          "lastVerifiedAt": "2026-12-08T13:02:29.899Z",
-          "source": "Times of India Education",
-          "region": "India"
-        },
-        {
-          "headline": "From India to US academic leadership: Meet Beena Sukumaran, the Indian-origin Miami University dean recognised among Ohio's AI25 leaders for introducing UG programmes in artificial intelligence and quantum computing",
-          "url": "https://timesofindia.indiatimes.com/education/news/from-india-to-us-academic-leadership-meet-beena-sukumaran-the-indian-origin-miami-university-dean-recognised-among-ohios-ai25-leaders-for-introducing-ug-programmes-in-artificial-intelligence-and-quantum-computing/articleshow/136552872.cms",
-          "notificationDate": "2026-12-08",
-          "lastVerifiedAt": "2026-12-08T13:02:29.899Z",
-          "source": "Times of India Education",
-          "region": "India"
-        },
-        {
-          "headline": "Tamil Nadu abolishes Class 11 arrear exams from March 2027; students with pending papers to get relief, check complete details here",
-          "url": "https://timesofindia.indiatimes.com/education/news/tamil-nadu-abolishes-class-11-arrear-exams-from-march-2027-students-with-pending-papers-to-get-relief-check-complete-details-here/articleshow/136556531.cms",
-          "notificationDate": "2026-12-08",
-          "lastVerifiedAt": "2026-12-08T13:02:29.899Z",
-          "source": "Times of India Education",
-          "region": "India"
-        },
-        {
-          "headline": "CBSE OHAM 2026: Board introduces single-window system for affiliation issues; first meeting on December 22",
-          "url": "https://timesofindia.indiatimes.com/education/news/cbse-oham-2026-board-introduces-single-window-system-for-affiliation-issues-first-meeting-on-december-22/articleshow/136554429.cms",
-          "notificationDate": "2026-12-08",
-          "lastVerifiedAt": "2026-12-08T13:02:29.899Z",
-          "source": "Times of India Education",
-          "region": "India"
-        }
-      ],
-      "verifiedCount": 7
     }
   ],
   "usedTopics": [
+    "NEET UG Biology 350+ Master Blueprint: Line-by-Line NCERT Decoding, High-Yield Diagrams, Genetics Crosses & Taxonomy Mnemonics",
     "Computer & IT Engineering Career Roadmap: DSA, Web Development, AI/ML & Campus Placements",
     "CUET UG Science Stream Blueprint: Domain Subject NCERT Mapping, General Test Strategy, Language Paper Mastery & Central University Admissions (DU, BHU)",
     "JoSAA & CSAB Seat Allocation Blueprint: Rank-Based Choice Filling, Float vs Slide Rules, Document Verification & College vs Branch Dilemma for IITs, NITs and IIITs",
