@@ -1,5 +1,29 @@
 [
   {
+    "id": "1798838741939_kjucz",
+    "timestamp": "2027-01-01T21:25:41.939Z",
+    "level": "info",
+    "agentId": "supervisor",
+    "message": "Supervisor completed \"evening_analytics\" workflow.",
+    "meta": {}
+  },
+  {
+    "id": "1798838741938_to1bk",
+    "timestamp": "2027-01-01T21:25:41.938Z",
+    "level": "info",
+    "agentId": "websiteManager",
+    "message": "Health check completed: 100% uptime, 358ms avg latency.",
+    "meta": {}
+  },
+  {
+    "id": "1798838739426_zcaue",
+    "timestamp": "2027-01-01T21:25:39.426Z",
+    "level": "info",
+    "agentId": "websiteAnalytics",
+    "message": "Analytics report generated (GA4: Connected, GSC: Connected).",
+    "meta": {}
+  },
+  {
     "id": "1798813670088_2u5fr",
     "timestamp": "2027-01-01T14:27:50.088Z",
     "level": "info",
@@ -1973,30 +1997,6 @@
     "level": "info",
     "agentId": "marketResearch",
     "message": "Education research completed for \"JEE Main Mathematics: Calculus, Coordinate Geometry & Algebra Scoring Strategy\" (JEE Main & Advanced).",
-    "meta": {}
-  },
-  {
-    "id": "1796737249492_bahnl",
-    "timestamp": "2026-12-08T13:40:49.492Z",
-    "level": "info",
-    "agentId": "websiteManager",
-    "message": "Health check completed: 100% uptime, 95ms avg latency.",
-    "meta": {}
-  },
-  {
-    "id": "1796737226277_axvj3",
-    "timestamp": "2026-12-08T13:40:26.277Z",
-    "level": "info",
-    "agentId": "marketResearch",
-    "message": "Education research completed for \"GSEB SSC Class 10 Science & Maths Model Paper Practice and Time Management Tips\" (School Education (Std 8-12)).",
-    "meta": {}
-  },
-  {
-    "id": "1796736817011_ec2kt",
-    "timestamp": "2026-12-08T13:33:37.011Z",
-    "level": "info",
-    "agentId": "supervisor",
-    "message": "Supervisor completed \"morning_research\" workflow.",
     "meta": {}
   }
 ]

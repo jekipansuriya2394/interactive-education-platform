@@ -1,7 +1,7 @@
 {
   "latest": {
-    "id": "ana_1798804656612",
-    "generatedAt": "2027-01-01T11:57:36.612Z",
+    "id": "ana_1798838739423",
+    "generatedAt": "2027-01-01T21:25:39.423Z",
     "period": "daily",
     "integrations": {
       "googleAnalytics4": "Connected",
@@ -11,11 +11,11 @@
       "publishedArticles": 12,
       "trackedKeywords": 12,
       "uptimePct": 100,
-      "avgLatencyMs": 308,
-      "activeUsers28d": 448,
-      "pageViews28d": 2308,
-      "bounceRate": 0.5414634146341464,
-      "avgSessionDurationSec": 153,
+      "avgLatencyMs": 280,
+      "activeUsers28d": 440,
+      "pageViews28d": 2248,
+      "bounceRate": 0.5385878489326765,
+      "avgSessionDurationSec": 150,
       "clicks28d": 10,
       "impressions28d": 63,
       "ctrPct": 15.87,
@@ -92,6 +92,98 @@
     "recommendations": []
   },
   "history": [
+    {
+      "id": "ana_1798838739423",
+      "generatedAt": "2027-01-01T21:25:39.423Z",
+      "period": "daily",
+      "integrations": {
+        "googleAnalytics4": "Connected",
+        "googleSearchConsole": "Connected"
+      },
+      "metrics": {
+        "publishedArticles": 12,
+        "trackedKeywords": 12,
+        "uptimePct": 100,
+        "avgLatencyMs": 280,
+        "activeUsers28d": 440,
+        "pageViews28d": 2248,
+        "bounceRate": 0.5385878489326765,
+        "avgSessionDurationSec": 150,
+        "clicks28d": 10,
+        "impressions28d": 63,
+        "ctrPct": 15.87,
+        "topQueries": [
+          {
+            "query": "noble education",
+            "clicks": 9,
+            "impressions": 49,
+            "position": 2.6
+          },
+          {
+            "query": "nobel school",
+            "clicks": 1,
+            "impressions": 1,
+            "position": 1
+          },
+          {
+            "query": "11th cbse schools near me",
+            "clicks": 0,
+            "impressions": 1,
+            "position": 44
+          },
+          {
+            "query": "be education",
+            "clicks": 0,
+            "impressions": 1,
+            "position": 47
+          },
+          {
+            "query": "best cbse school vadodara",
+            "clicks": 0,
+            "impressions": 1,
+            "position": 20
+          }
+        ]
+      },
+      "topBlogs": [
+        {
+          "title": "Computer & IT Engineering Career Roadmap: DSA, Web Development, AI/ML & Campus Placements",
+          "slug": "computer-it-engineering-career-roadmap-dsa-web-development-ai-ml-campus-pla-0331",
+          "category": "Degree Engineering",
+          "readTimeMinutes": 6,
+          "seoScore": 92
+        },
+        {
+          "title": "GSEB SSC Time Table 2027: Gujarat Board Class 10 Expected Exam Schedule & Preparation Roadmap",
+          "slug": "gseb-ssc-time-table-2027-exam-schedule",
+          "category": "School Education (Std 8-12)",
+          "readTimeMinutes": 8,
+          "seoScore": 89
+        },
+        {
+          "title": "GTU Diploma Engineering Semester Exams: Backlogs Prevention, Practicals & Study Notes",
+          "slug": "gtu-diploma-engineering-semester-exams-backlogs-prevention-practicals-study-3255",
+          "category": "Diploma & DDCET",
+          "readTimeMinutes": 6,
+          "seoScore": 86
+        },
+        {
+          "title": "ACPDC Gujarat Diploma Engineering Admission: Merit List, Choice Filling & College Selection",
+          "slug": "acpdc-gujarat-diploma-engineering-admission-merit-list-choice-filling-colle-7519",
+          "category": "Diploma & DDCET",
+          "readTimeMinutes": 6,
+          "seoScore": 83
+        },
+        {
+          "title": "NEET UG Biology Line-by-Line NCERT Mastery: Botany & Zoology High-Yield Topics",
+          "slug": "neet-ug-biology-line-by-line-ncert-mastery-botany-zoology-high-yield-topics-5947",
+          "category": "NEET UG",
+          "readTimeMinutes": 6,
+          "seoScore": 80
+        }
+      ],
+      "recommendations": []
+    },
     {
       "id": "ana_1798804656612",
       "generatedAt": "2027-01-01T11:57:36.612Z",
@@ -2628,72 +2720,6 @@
         "pageViews28d": 129,
         "bounceRate": 0.42424242424242425,
         "avgSessionDurationSec": 203,
-        "clicks28d": 2,
-        "impressions28d": 15,
-        "ctrPct": 13.33,
-        "topQueries": [
-          {
-            "query": "noble education vadodara",
-            "clicks": 2,
-            "impressions": 3,
-            "position": 1
-          },
-          {
-            "query": "coaching classes in vadodara",
-            "clicks": 0,
-            "impressions": 1,
-            "position": 121
-          },
-          {
-            "query": "ddcet",
-            "clicks": 0,
-            "impressions": 1,
-            "position": 13
-          },
-          {
-            "query": "diploma",
-            "clicks": 0,
-            "impressions": 2,
-            "position": 6
-          },
-          {
-            "query": "education",
-            "clicks": 0,
-            "impressions": 1,
-            "position": 5
-          }
-        ]
-      },
-      "topBlogs": [
-        {
-          "title": "Candlestick Patterns Explained: Pin Bar, Engulfing & Doji",
-          "slug": "candlestick-patterns-explained-pin-bar-engulfing-doji-2744",
-          "category": "Technical Analysis",
-          "readTimeMinutes": 6,
-          "seoScore": 92
-        }
-      ],
-      "recommendations": [
-        "Publish cornerstone Education & Exam Guides (Std 8-12, JEE, NEET, GUJCET, DDCET, GTU) to grow organic student traffic."
-      ]
-    },
-    {
-      "id": "ana_1796373617610",
-      "generatedAt": "2026-12-04T08:40:17.610Z",
-      "period": "daily",
-      "integrations": {
-        "googleAnalytics4": "Connected",
-        "googleSearchConsole": "Connected"
-      },
-      "metrics": {
-        "publishedArticles": 1,
-        "trackedKeywords": 1,
-        "uptimePct": 14,
-        "avgLatencyMs": 103,
-        "activeUsers28d": 16,
-        "pageViews28d": 55,
-        "bounceRate": 0.29411764705882354,
-        "avgSessionDurationSec": 282,
         "clicks28d": 2,
         "impressions28d": 15,
         "ctrPct": 13.33,
