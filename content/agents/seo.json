@@ -1,6 +1,36 @@
 {
   "audits": [
     {
+      "id": "seo_1798882261365",
+      "auditedAt": "2027-01-02T09:31:01.365Z",
+      "totalPostsAudited": 12,
+      "cannibalizationWarnings": [],
+      "missingMetaSlugs": [],
+      "recommendations": [
+        "Continue building topic clusters around GSEB/CBSE Std 8-12, JEE Main, NEET UG, GUJCET, DDCET, and GTU Engineering."
+      ],
+      "latestOptimization": {
+        "optimizedTitle": "Class 11 & 12 Chemistry: Organic Mechanisms, Named Reactions & Inorganic Revision Plan",
+        "keywords": [
+          "class 12 organic chemistry",
+          "named reactions chemistry",
+          "ncert chemistry revision"
+        ],
+        "schemaMarkup": {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Class 11 & 12 Chemistry: Organic Mechanisms, Named Reactions & Inorganic Revision Plan",
+          "description": "Academic guide on Class 11 & 12 Chemistry: Organic Mechanisms, Named Reactions & Inorganic Revision Plan",
+          "author": {
+            "@type": "Organization",
+            "name": "Noble Education"
+          },
+          "datePublished": "2027-01-02T09:31:01.365Z"
+        },
+        "seoScore": 94
+      }
+    },
+    {
       "id": "seo_1798804656618",
       "auditedAt": "2027-01-01T11:57:36.618Z",
       "totalPostsAudited": 12,
@@ -844,39 +874,6 @@
             "name": "Noble Education"
           },
           "datePublished": "2026-12-17T11:11:59.445Z"
-        },
-        "seoScore": 94
-      }
-    },
-    {
-      "id": "seo_1797497014969",
-      "auditedAt": "2026-12-17T08:43:34.969Z",
-      "totalPostsAudited": 15,
-      "cannibalizationWarnings": [],
-      "missingMetaSlugs": [],
-      "recommendations": [
-        "Continue building topic clusters around GSEB/CBSE Std 8-12, JEE Main, NEET UG, GUJCET, DDCET, and GTU Engineering."
-      ],
-      "latestOptimization": {
-        "optimizedTitle": "Gujarat DDCET Preparation Blueprint: Syllabus Breakdown, Engineering Aptitude Strategy & Choice Filling for Direct 2nd Year (D2D) Engineering",
-        "keywords": [
-          "DDCET Gujarat",
-          "Direct Second Year Engineering Admission",
-          "D2D ACPC Gujarat",
-          "Diploma to Degree Common Entrance Test",
-          "DDCET Syllabus and Exam Pattern",
-          "Lateral Entry Engineering Gujarat"
-        ],
-        "schemaMarkup": {
-          "@context": "https://schema.org",
-          "@type": "Article",
-          "headline": "Gujarat DDCET Preparation Blueprint: Syllabus Breakdown, Engineering Aptitude Strategy & Choice Filling for Direct 2nd Year (D2D) Engineering",
-          "description": "Academic guide on Gujarat DDCET Preparation Blueprint: Syllabus Breakdown, Engineering Aptitude Strategy & Choice Filling for Direct 2nd Year (D2D) Engineering",
-          "author": {
-            "@type": "Organization",
-            "name": "Noble Education"
-          },
-          "datePublished": "2026-12-17T08:43:34.968Z"
         },
         "seoScore": 94
       }
